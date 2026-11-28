@@ -1,0 +1,9 @@
+{
+ "file": "voiceover.wav",
+ "sha1": "a82f80dd42c442c66267aab5c61aa81a1f1eae3f",
+ "verdict": "PASS",
+ "warnings": [],
+ "rule": "> 0.23 s → 0.19 s",
+ "approved_by": "voice gate (clean PASS)",
+ "approved": "2026-11-28T19:18:35.334Z"
+}

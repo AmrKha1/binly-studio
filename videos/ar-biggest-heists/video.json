@@ -1,0 +1,14 @@
+{
+ "slug": "ar-biggest-heists",
+ "title": "أكبر السرقات في التاريخ",
+ "lang": "ar",
+ "duration": 640.03,
+ "sampleRate": 48000,
+ "channels": 1,
+ "codec": "pcm_s24le",
+ "audio": "voiceover.wav",
+ "source": "11 parts",
+ "voPrep": true,
+ "tail": 5,
+ "created": "2026-11-28T19:18:35.496Z"
+}
