@@ -294,21 +294,14 @@ something truly cannot be decided from the docs.
 Builders follow docs/BUILDER.md "Known mistakes" (phone size · host never over story elements · only spoken numbers ·
 ranges in words · no English in art · sound gains 1.0) — the render gate checks most of them automatically.
 Builder prompts: always the same short form (identical opening = shared prompt cache): `Build the custom shots of chapter C03 of video <slug> (src/videos/<slug>/chapters/C03.custom.tsx). Brief: videos/<slug>/briefs/C03.md, shot list: videos/<slug>/shots/C03.json` (+ anything special).
-**MODEL SPLIT + MODEL TEST (owner 2026-11-28, Max plan; tested on the next Arabic video after ar-costly-mistakes):**
-ALWAYS pass `model` explicitly on every builder (a builder without one runs Opus 5.5 medium, its frontmatter default).
+**MODELS (owner 2026-11-28, Max plan): ALL OPUS, NO SONNET.**
 - **Director = this main session on Opus 5.5 HIGH** (plan, briefs, every review, the gate review, QA, /polish-video).
   The owner picks Opus high in the app when starting the session; checks themselves are code (gate, layout, sync, loudness).
-- **`model: "opus"` (medium)** = the hook (C01), the climax chapter(s), the ending, any chapter whose brief builds a NEW
-  signature piece, the shared assets (step 3) and the hook/signature pass (5b).
-- **`model: "sonnet"`** = every other chapter — FIRST VERSION ONLY.
-- **ALL fixes on Sonnet chapters go to ONE Opus "fixer"** (`binly-builder`, `model: "opus"`), started at the first Sonnet
-  fix and kept alive with SendMessage for the whole video (review fixes, sync-check fixes, polish) so it reads each
-  chapter once. Prompt: `Fix chapter C05 of video <slug> (src/videos/<slug>/chapters/C05.custom.tsx). Brief: videos/<slug>/briefs/C05.md, shot list: videos/<slug>/shots/C05.json. Fixes: …`.
-  Sonnet never gets a fix round. Opus chapters' fixes go back to their own builder as usual.
-- Only the MODEL is tested, never the quality: the video is a real upload with the full standard. Record every chapter
-  in videos/<slug>/builders.md and at delivery APPLY THE RULE in docs/MODEL-TEST.md (baseline = ar-costly-mistakes):
-  it decides keep-the-split or back-to-all-Opus by itself; write the result in docs/LESSONS.md, make the winner the
-  standard here (drop "MODEL TEST" from this heading), tell the owner in one line. Note any usage-limit pause.
+- **Every builder = Opus 5.5 medium** (`binly-builder` frontmatter: `model: opus`, `effort: medium`) — every chapter,
+  shared assets, the hook/signature pass, every fix. Pass `model: "opus"` explicitly anyway. Never `sonnet`.
+- **USAGE RUN — the next Arabic video after ar-costly-mistakes:** record every chapter + time + every usage-limit pause
+  in videos/<slug>/builders.md (docs/MODEL-TEST.md), and at delivery report the numbers to the owner. The OWNER decides
+  afterwards whether Sonnet comes back for some chapters — never switch on your own.
 Optional (experimental, Pro needs /config → Dynamic workflows on): run the saved workflow `/build-chapters` with args
 `{slug, chapters:[{id:"C02"},…], batch:3}` instead of spawning builders one by one — its helpers pause and resume at usage
 limits instead of failing, and you get one combined report. If it isn't available or misbehaves, use subagents as above.
@@ -323,7 +316,7 @@ its cue = a sentence over a still frame), focal point, readability, each shot's 
 items acceptable, nothing broken/empty. (Collisions — text on text, over a face, off the edge, crowded — are NOT an eye
 check any more: the layout scan in the Render Gate measures them exactly.) Send back only what
 really matters. Send concrete fixes to the SAME builder with SendMessage
-(it keeps its context) — except a Sonnet chapter: its fixes go to the Opus fixer (step 4 "MODEL SPLIT"). **At most 2 fix rounds per chapter** — after that, anything imperfect but not broken goes on a
+(it keeps its context). **At most 2 fix rounds per chapter** — after that, anything imperfect but not broken goes on a
 short list for /polish-video; move on. Spot-check only boundaries with a special transition (match cut, ink/iris into a detail): `node tools/sheet.mjs --times <b-0.6>,<b-0.2>,<b+0.2>,<b+0.6>`
 — simple fades/cuts don't need a picture.
 `node tools/status.mjs` shows which chapters are still placeholders.
@@ -388,10 +381,10 @@ say so and let the owner decide. After his OK: `node tools/short.mjs make --from
 the long master + library/vo/short-outro.* over the 3.5 s freeze) → `videos/<slug>/output/<slug>-short-1.mp4`. Tell the
 owner: publish it AFTER the long video and link it to the long video in YouTube Studio ("Related video").
 
-**8 · Deliver** — ⚑ **MODEL DECISION REMINDER (owner 2026-11-16):** if this is the SECOND Arabic video (the one after
-ar-costly-mistakes) — before writing REPORT.md, apply docs/MODEL-TEST.md: decide "all Opus" vs the step-4 MODEL SPLIT
-(Sonnet first versions + Opus fixer) from the measured numbers, make the winner the standard in step 4, log it in LESSONS.md,
-tell the owner the decision + the numbers in REPORT.md and in the final message, then delete this reminder.
+**8 · Deliver** — ⚑ **USAGE REPORT REMINDER (owner 2026-11-28):** if this is the SECOND Arabic video (the one after
+ar-costly-mistakes) — fill the usage report in docs/MODEL-TEST.md, put the numbers in REPORT.md and the final message,
+and ASK the owner: stay all Opus, or bring Sonnet back for some chapters? Write their answer into step 4, then delete
+this reminder.
 Run `node tools/upload-pack.mjs` → `videos/<slug>/youtube/` (description draft with clickable
 chapter timestamps — so give chapters viewer-friendly titles in chapters.json: curiosity, never spoilers ("The king's
 report", not "Doctors thought baths let the plague in"; a title must never give away an open loop or a reveal) — subtitles `captions.srt` with the exact

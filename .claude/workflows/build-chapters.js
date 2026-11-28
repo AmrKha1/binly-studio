@@ -28,7 +28,7 @@ for (let i = 0; i < list.length; i += batch) {
           `build the custom shots of chapter ${c.id} of video ${slug} ` +
           `(src/videos/${slug}/chapters/${c.id}.custom.tsx — or ${c.id}.tsx if the chapter has no shots JSON). ` +
           `Brief: videos/${slug}/briefs/${c.id}.md · shot list: videos/${slug}/shots/${c.id}.json (if present).`,
-        {label: c.id, model: c.model || 'sonnet'}
+        {label: c.id, model: c.model || 'opus'}
       )
     )
   )

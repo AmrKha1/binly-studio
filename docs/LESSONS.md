@@ -1,9 +1,9 @@
 # Lessons learned (append 1–5 short lines after every video)
 
 
-⚑ **MODEL TEST on Arabic video #2** (owner 2026-11-16): Opus for hook/climax/ending, `model: "sonnet"` set explicitly
-for the other chapters; record each chapter in videos/<slug>/builders.md; at delivery the rule in docs/MODEL-TEST.md
-decides all-Opus vs the mix (PIPELINE step 8 reminder). Remove this line once decided.
+⚑ **USAGE RUN on Arabic video #2** (owner 2026-11-28, Max plan): ALL Opus — director Opus high, every builder/fix
+Opus medium, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
+delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
 **ARABIC VIDEOS FINISHED: 1** (ar-costly-mistakes, 2026-11-17) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
