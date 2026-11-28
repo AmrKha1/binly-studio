@@ -295,8 +295,8 @@ Builders follow docs/BUILDER.md "Known mistakes" (phone size · host never over 
 ranges in words · no English in art · sound gains 1.0) — the render gate checks most of them automatically.
 Builder prompts: always the same short form (identical opening = shared prompt cache): `Build the custom shots of chapter C03 of video <slug> (src/videos/<slug>/chapters/C03.custom.tsx). Brief: videos/<slug>/briefs/C03.md, shot list: videos/<slug>/shots/C03.json` (+ anything special).
 **MODELS (owner 2026-11-28, Max plan): ALL OPUS, NO SONNET.**
-- **Director = this main session on Opus 5.5 HIGH** (plan, briefs, every review, the gate review, QA, /polish-video).
-  The owner picks Opus high in the app when starting the session; checks themselves are code (gate, layout, sync, loudness).
+- **Director = this main session on Opus 5.5 medium** (plan, briefs, every review, the gate review, QA, /polish-video).
+  The owner picks it in the app when starting the session; checks themselves are code (gate, layout, sync, loudness).
 - **Every builder = Opus 5.5 medium** (`binly-builder` frontmatter: `model: opus`, `effort: medium`) — every chapter,
   shared assets, the hook/signature pass, every fix. Pass `model: "opus"` explicitly anyway. Never `sonnet`.
 - **USAGE RUN — the next Arabic video after ar-costly-mistakes:** record every chapter + time + every usage-limit pause

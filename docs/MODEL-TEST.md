@@ -1,5 +1,5 @@
 # USAGE RUN — all Opus on the Max plan (owner 2026-11-28)
-Setup: director (main session) = Opus 5.5 HIGH · every builder and every fix = Opus 5.5 medium · no Sonnet.
+Setup: director (main session) = Opus 5.5 medium · every builder and every fix = Opus 5.5 medium · no Sonnet.
 Run on the SECOND Arabic video (the one after ar-costly-mistakes). The goal is to measure time, effort and usage on the
 Max plan. Afterwards the OWNER decides whether Sonnet comes back for some chapters — the director only reports.
 (History: a Sonnet split was planned 2026-11-16 for the Pro plan's limits; dropped by the owner 2026-11-28 for quality.)
