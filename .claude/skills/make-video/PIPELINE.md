@@ -44,8 +44,9 @@ REFERENCE is the standard) · automatic gates, not memory · only THREE stops fo
 | 11 THE HOOK SHORT: recommend ONE moment (say so if a second is truly as strong) → ⏸ **STOP 4**: the owner OKs moment + title → `tools/short.mjs` | owner | OK |
 | 12 deliver (upload pack + the Short) · after a week /learn-from-youtube · every 3–5 videos /improve-studio | Claude | — |
 **Claude is the standard, Flow is a helper (owner 2026-11-11):** the plan is complete WITHOUT Flow; Claude's own
-animation carries the video like in the reference; Flow only adds some objects and painted backgrounds (≤ 25 % of the
-screen time, never a shot on its own — Claude animation on top; plan-check FLOW). If Flow is not connected, refuses,
+animation carries the video like in the reference; Flow adds objects and a painted background for every real place
+of the story (aim 12–18 % of the screen time, ≤ 25 %, never a shot on its own — Claude animation on top; step 1b,
+plan-check FLOW). If Flow is not connected, refuses,
 times out or delivers only part of the list: keep the Claude version, do NOT stop or ask again, and report in one line
 at the end which items used the fallback. Every object — Claude-drawn or Flow — gets the hero finish (glow, light,
 rays, sparkles, the reference pop): it must look as rich as the reference's diamond and crown.
@@ -97,10 +98,17 @@ the script/transcript, decide the generated art (rules + exact prompt blocks: do
    exact place, era, time of day, mood and what the scene's animation needs (where the host, characters, objects and
    text will sit). No generic pre-made background sets. `node tools/art.mjs find <words>` only for OBJECTS, or for a
    library background that fits this exact scene just as well (rare).
-2. Write `videos/<slug>/art/plan.json`: **≤ 12 images** — 4–6 key BACKGROUNDS (hook, the story's main places, climax;
-   each named after its scene/time in the plan, empty, an open area for host/objects) + 4–6 OBJECT SHEETS (6 objects
-   each, in reading order). No text, no real
-   people/events presented as real (those stay archival), clean flat style only.
+2. **EVERY REAL PLACE GETS ITS BACKGROUND (owner 2026-11-28 — video #1 used painted backgrounds for only 3 % of the
+   screen, in 2–3 s flashes; the viewer never felt WHERE the stories happen).** Count the places in THIS story: every
+   mini-story's real place (a city, a factory, a court, a ship, a lab…) + the hook + the climax gets its own painted
+   background, made for that exact scene. Usually **10–14** for a 10–15 min video, **up to 18** when the story has many
+   places — the story decides the number, not a quota. Each is a **5–10 s moment** with Claude's animation on top
+   (characters, objects, counts, camera push); one background carries every shot of the same place (new elements on top each time). Screen time: aim
+   **12–18 %**, never over 25 % (the night worlds — board, stages, rays — stay the main look). plan-check flags < 8 %
+   (Arabic) and any plate under 4 s; a story with few real places sets `"platesOk": "why"` in art/plan.json.
+   Write `videos/<slug>/art/plan.json`: **≤ 22 images** — the BACKGROUNDS above (each named after its scene/time in the
+   plan, empty, an open area where host/characters/objects/text will sit) + 4–6 OBJECT SHEETS (6 objects each, in
+   reading order). No text, no real people/events presented as real (those stay archival), clean flat style only.
 3. `node tools/art.mjs prompts <slug>` → art/prompts.json + art/prompts.md (owner fallback).
 4. ONE `flow_generate` call: project `art-<slug>`, scenes = art/prompts.json (model Nano Banana 2.1 = DEFAULT, omit `model`;
    Pro only if the owner asks; for speed → Nano Banana 2 Lite — docs/ART-STYLE.md "Image model ORDER"; max_credits 0 — free).

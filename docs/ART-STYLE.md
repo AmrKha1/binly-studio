@@ -72,6 +72,12 @@ tile 3:33, palace 6:16, antimatter capsule 10:18.
 > ground with its edge cut like a cake slice); planets, rocks and every other object float free with no base or ground. Background: plain pure flat white everywhere, no floor, no shadows, no glow, no light rays, no
 > sparkles in the background, no scenery, no text, no labels, no numbers, no logos, no watermark.
 
+## HOW MANY BACKGROUNDS (owner 2026-11-28 — PIPELINE step 1b)
+Every real place of the story (each mini-story's place + the hook + the climax) gets its own plate, made for that scene:
+usually 10–14 per 10–15 min video, up to 18 for a place-rich story — the story decides. Each held as a 5–10 s moment
+with animation on top and reused for later shots of the same place; 12–18 % of the screen time, never over 25 %.
+Video #1 had 5 plates in 2–3 s flashes (3 % of the screen) — too few, too short: plan-check now flags < 8 % and < 4 s.
+
 ## NIGHT BACKGROUND block — "painted history plates" (worlds are code-built; plates are for REAL PLACES)
 Use a plate when the story stands in a real, recognisable place the code worlds can't show (the Roman Forum, Abbasid
 Baghdad, Tenochtitlan on its lake, the Great Wall, Constantinople's walls). Idea from the second reference
