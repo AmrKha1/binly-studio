@@ -52,3 +52,4 @@ Owner present (2026-11-28 evening). USAGE RUN (Arabic video #2): all Opus medium
 - OWNER: Short #1 = BAGHDAD (C07, «بغداد، 18 مارس 2003…» → «…ما أحد يعرف وينه»), made right after the final render; Boston/Antwerp only as extra if clearly as strong.
 - 02:16 GATE ✅ GO (round 3). C01 preview render (cloud, 0.5) started.
 - 02:25 C01 preview QA: motion all in reference range, -14 LUFS, sync 0.999; per-kind sfx deltas noisy on 38 s (slam/powerup 1–2 dB over phone rule) → judge on full render. FINAL RENDER started (Arabic default 1440p, CRF 17).
+- Sources researched → youtube/sources.md (18 links). Honest notes for REPORT: Fortaleza sources say ~160 M reais (VO «حوالي 164»); Baghdad date 18 vs 19 March differs by source (VO 18, note dated 3/19); Iraq Museum count 10k–15k by source (VO «حوالي 15 ألف»); Louvre "4 main suspects" per AP (7 arrested total); NK 2025 = 2.02 B (Chainalysis) → Bybit 1.5 B ≈ 74 % ✓ «ثلاث أرباع».
