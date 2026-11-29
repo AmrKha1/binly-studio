@@ -2,13 +2,13 @@
  "slug": "ar-lost-treasures",
  "title": "أغلى الأشياء اللي ضاعت في التاريخ",
  "lang": "ar",
- "duration": 765.1,
+ "duration": 764.94,
  "sampleRate": 48000,
  "channels": 1,
  "codec": "pcm_s24le",
  "audio": "voiceover.wav",
- "source": "13 parts",
+ "source": "12 parts",
  "voPrep": true,
  "tail": 5,
- "created": "2026-11-29T17:56:21.215Z"
+ "created": "2026-11-29T18:16:07.871Z"
 }
