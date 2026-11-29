@@ -7,7 +7,7 @@
  * Origin: built for ar-lost-treasures (2026-11-29). Screen coordinates (draw it over the plate, under the overlays).
  *
  * Props: t · id · water {y0, y1, x0? (0), x1? (1920)} (the band of water on the plate) · books [{at, x, y? (surface y,
- *   default ⅓ into the band), size? (1 = 150 px tall), from? (-1 thrown from the left bank, 1 from the right, 0 dropped
+ *   default ⅓ into the band), size? (1 = 190 px tall), from? (-1 thrown from the left bank, 1 from the right, 0 dropped
  *   from above; default -1), tone? 0..3}] (at = the moment it hits the water) · black? {from, to} · bookSrc? + bookAr?
  *   (use generated art instead of the code book) · flow (26 px/s: current speed to the right) · ambience (true: low water
  *   bed while the overlay is on screen).
@@ -83,9 +83,9 @@ export const InkRiver: React.FC<InkRiverProps> = ({t, id, water, books = [], bla
           const spread = (r0 - 0.35) * 420 * grow + flow * e * (0.6 + 0.6 * r1);
           const bx = b.x + spread + 20 * noise1(t * 0.3 + j, bi + 2);
           const by = sy + (r1 - 0.3) * bandH * 0.5 * grow + 26 * grow + 10 * noise1(t * 0.25 + j * 2, bi + 9);
-          const rx = (40 + 130 * r1) * (0.25 + grow) * (b.size ?? 1);
+          const rx = (60 + 150 * r1) * (0.3 + grow) * (b.size ?? 1);
           const ry = rx * (0.3 + 0.15 * r0);
-          const o = clamp01(e / 0.8) * (0.55 + 0.3 * r0);
+          const o = clamp01(e / 0.8) * (0.7 + 0.25 * r0);
           return <ellipse key={j} cx={bx} cy={by} rx={rx} ry={ry} fill={INK} opacity={o} />;
         })}
       </g>
@@ -122,7 +122,7 @@ export const InkRiver: React.FC<InkRiverProps> = ({t, id, water, books = [], bla
   const bookEls = books.map((b, bi) => {
     const e = t - b.at;
     if (e < -FALL || e > 3.2) return null;
-    const sz = b.size ?? 1, h = 150 * sz, w = h * (bookSrc ? bookAr : 0.78);
+    const sz = b.size ?? 1, h = 190 * sz, w = h * (bookSrc ? bookAr : 0.78);
     const sy = b.y ?? y0 + bandH * 0.33;
     const dir = b.from ?? -1;
     let bx: number, by: number, rot: number, o = 1, under = 0;
@@ -149,9 +149,8 @@ export const InkRiver: React.FC<InkRiverProps> = ({t, id, water, books = [], bla
           <g transform={`translate(${bx} ${by}) rotate(${rot})`}>{img}</g>
         </g>
         {/* under the surface: dimmed + tinted, sinking */}
-        <g clipPath={`url(#${g}-below-${bi})`} opacity={0.55 * (1 - under * 0.6)}>
+        <g clipPath={`url(#${g}-below-${bi})`} opacity={0.42 * (1 - under * 0.7)}>
           <g transform={`translate(${bx} ${by}) rotate(${rot})`}>{img}</g>
-          <rect x={bx - h} y={sy} width={h * 2} height={h * 1.5} fill="#0B1A3A" opacity={0.45 + 0.4 * under} />
         </g>
         <defs>
           <clipPath id={`${g}-above-${bi}`}><rect x={bx - h * 2} y={sy - 900} width={h * 4} height={900 + 4} /></clipPath>

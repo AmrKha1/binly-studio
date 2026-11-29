@@ -1,11 +1,11 @@
 {
  "file": "voiceover.wav",
- "sha1": "1580285afd43d3463f8983236fc08cf42a2f572c",
+ "sha1": "1a4c0f6ce4ef1f99b039be255e1abf3e1ee80f1f",
  "verdict": "WARN",
  "warnings": [
   "Even delivery"
  ],
  "rule": "> 0.23 s → 0.19 s",
  "approved_by": "owner (--vo-ok after listening to the warnings)",
- "approved": "2026-11-29T17:27:18.821Z"
+ "approved": "2026-11-29T17:56:21.057Z"
 }
