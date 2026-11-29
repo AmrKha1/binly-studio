@@ -82,9 +82,13 @@ if (cmd === 'make') {
   if (!outro) console.log('  NOTE: no library/vo/short-outro.* yet — the freeze is silent until the owner\'s «الفيديو الكامل على القناة» voice is added');
   const mix = path.join(tmp, 'mix.wav');
   const inputs = ['-ss', String(p.from), '-t', String(dur), '-i', master, ...(outro ? ['-i', outro] : [])];
+  // audioTo (owner 2026-11-29, Louvre Short): the master's sound stops (fast fade) at this long-video time while the
+  // PICTURE runs on to `to` — so the Short can end on the next shot (crown close-up) without the next sentence's voice
+  const aDur = p.audioTo ? Math.min(dur, p.audioTo - p.from) : dur;
+  const cut = aDur < dur ? `atrim=0:${aDur},afade=t=out:st=${Math.max(0, aDur - 0.06)}:d=0.06,` : '';
   const filter = outro
-    ? `[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=${dur}[m];[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(delay * 1000)}:all=1,apad=whole_dur=${freeze},atrim=0:${freeze}[o];[m][o]concat=n=2:v=0:a=1[a]`
-    : `[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=${dur + freeze}[a]`;
+    ? `[0:a]aresample=48000,aformat=channel_layouts=stereo,${cut}apad=whole_dur=${dur}[m];[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(delay * 1000)}:all=1,apad=whole_dur=${freeze},atrim=0:${freeze}[o];[m][o]concat=n=2:v=0:a=1[a]`
+    : `[0:a]aresample=48000,aformat=channel_layouts=stereo,${cut}apad=whole_dur=${dur + freeze}[a]`;
   ff([...inputs, '-filter_complex', filter, '-map', '[a]', '-c:a', 'pcm_s24le', mix]);
   const m1 = spawnSync(FF, ['-hide_banner', '-nostats', '-i', mix, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=20:print_format=json', '-f', 'null', '-'], {encoding: 'utf8'}).stderr.match(/\{[\s\S]*\}/);
   const L = JSON.parse(m1[0]);

@@ -4,11 +4,11 @@ Made by `node tools/seo-pack.mjs` from YouTube autocomplete (0 requests, 80 cach
 
 ## Titles (≤ 60 characters)
 
-1. **أكبر السرقات في التاريخ… والأخيرة ما تتوقعها** ← recommended · 44 chars · keyword at the start
-2. أكبر السرقات في التاريخ… سرقة ما تنحسب بالدولار أصلاً · 53 chars · keyword at the start
-3. أكبر السرقات في التاريخ: من 26 مليون لين…؟ · 42 chars · keyword at the start
-4. ساندويتش نصّه مأكول وإطارات فاضية معلّقة… أكبر السرقات · 54 chars
-5. وش أكبر السرقات في التاريخ؟ ساندويتش نصّه مأكول… · 48 chars · keyword at the start
+1. **أكبر السرقات في التاريخ… وأكبرها في بلد عربي** ← recommended · 44 chars · keyword at the start
+2. أكبر السرقات في التاريخ… والأخيرة ما تتوقعها · 44 chars · keyword at the start
+3. أكبر السرقات في التاريخ… سرقة ما تنحسب بالدولار أصلاً · 53 chars · keyword at the start
+4. أكبر السرقات في التاريخ: من 26 مليون لين…؟ · 42 chars · keyword at the start
+5. ساندويتش نصّه مأكول وإطارات فاضية معلّقة… أكبر السرقات · 54 chars
 
 ## Description (paste into YouTube)
 

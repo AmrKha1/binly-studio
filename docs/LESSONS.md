@@ -5,7 +5,7 @@
 every fix, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
 delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
-**ARABIC VIDEOS FINISHED: 1** (ar-costly-mistakes, 2026-11-17) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
+**ARABIC VIDEOS FINISHED: 2** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
 > Where one contradicts PLAYBOOK / RETENTION / BUILDER, the docs win — lines marked (old style) are history only.
 
@@ -19,6 +19,7 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - (superseded 2026-10-20) Text sizes: see PLAYBOOK owner prefs (key ≥ 72 · read ≥ 48 · secondary ≥ 36 · credits 26).
 
 ## Kit backlog
+- (ar-biggest-heists) StairGame twist Flash is drawn INSIDE the camera transform → move it to screen space. Sound: `card` cue gain ≈ −8 dB, `slam`/`powerup`/`sparkle` −2 dB (phone peaks < 10 dB under the voice in the final QA).
 - See docs/ASSETS.md (catalog of reusable pieces from past videos).
 - Collage with many prints + two-line credits fills the board; prefer ≤ 4 prints when every print has label + long credit.
 - Gallery tiles are rendered at 25%; check text sizes on full-res stills (`node tools/still.mjs`), not on the catalog sheet.
@@ -78,3 +79,11 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - The local audio-only mix (merge-sfx + make-audio + sound-qa) reproduced the cloud QA sound table exactly → sound can be verified before rendering (proposal: render-gate step, owner decides).
 - Short ending: a Short cut exactly on a chapter boundary freezes on the next chapter's StripeWipe (3.5 s of yellow stripes). New `holdAt` in short-1.json (src/short/Short.tsx): the picture holds a clean frame before the wipe while the voice finishes. Always check the freeze frame on a still before the Short render.
 - (owner, by ear) 39 long risers in one video felt "everywhere and a bad feeling". Now the default for every video: risers play only when they build into a hit (merge-sfx riser rule, story risers first, ≥ 45 s apart → ~8–9 per 13 min) at 22 dB under the voice (sound-ref OWNER_KIND, calibrated on this video: measured 22.0). Only the riser family changed — every other effect keeps its level. A video can pick its own moments with score.json kindOnly.
+
+## ar-biggest-heists (2026-11-29)
+- The CASE FILE (CaseFile + LootMeter «رجع؟») closing every heist gave the ladder a repeatable payoff; cheap to reuse for any "list of cases" video.
+- Flow breaks when Google renames UI: check the connector upstream first (GTAI-1/flow-mcp) — the fix was already there; stale connector processes keep old code until stopped.
+- Flow sometimes returns a different scene (perfume bottle for scene-13) — always check each download before ingest; never accept fake Arabic script in art (draw writing in code).
+- ASR can drop the first seconds of the voice (0–7.7 s here): hand-time the hook and add the missing lines to captions.srt.
+- Short: when the story ends on a chapter wipe, use `holdAt` to freeze the last good frame while the voice finishes.
+- CRF 17 (VMAF 96.1 vs 96.9 at CRF 12) halved the master; 10:45 at 1440p60 = 1.19 GB.

@@ -53,3 +53,11 @@ Owner present (2026-11-28 evening). USAGE RUN (Arabic video #2): all Opus medium
 - 02:16 GATE ✅ GO (round 3). C01 preview render (cloud, 0.5) started.
 - 02:25 C01 preview QA: motion all in reference range, -14 LUFS, sync 0.999; per-kind sfx deltas noisy on 38 s (slam/powerup 1–2 dB over phone rule) → judge on full render. FINAL RENDER started (Arabic default 1440p, CRF 17).
 - Sources researched → youtube/sources.md (18 links). Honest notes for REPORT: Fortaleza sources say ~160 M reais (VO «حوالي 164»); Baghdad date 18 vs 19 March differs by source (VO 18, note dated 3/19); Iraq Museum count 10k–15k by source (VO «حوالي 15 ألف»); Louvre "4 main suspects" per AP (7 arrested total); NK 2025 = 2.02 B (Chainalysis) → Bybit 1.5 B ≈ 74 % ✓ «ثلاث أرباع».
+
+## 2026-11-29 — DELIVERY
+- FINAL RENDER done (run 46206283099, 52 min): output/ar-biggest-heists.mp4, 1440p60 CRF 17, 1188 MB, −14.01 LUFS / −1.43 dBTP, sync 0.998, 11/11 YouTube checks. 8 sheets reviewed, dark frames clean. Sound warnings accepted (REPORT.md); no re-render.
+- Hook Short #1 Baghdad (400.3–455.95, holdAt 454.9 «وينه؟»): cloud render started → output/ar-biggest-heists-short-1.mp4.
+- upload-pack + seo-pack done; youtube/UPLOAD.md = final paste-ready (title, description + 18 sources, tags, hashtags). captions.srt: added the dropped 0–7.7 s lines, Latin names → Arabic.
+- REPORT.md, LESSONS (counter → 2), ASSETS, builders.md, MODEL-TEST done. OPEN: owner's answer "all Opus or Sonnet back?" ; owner confirms the title.
+- Short #1 DONE: output/ar-biggest-heists-short-1.mp4 — 1080×1920 60, 59.1 s, −14.11 LUFS / −1.46 dBTP, frames checked (start, middle, freeze on «وينه؟»). 1080p copy: owner stopped it (partial file left in output/, awaiting decision).
+- Owner: keep 1440p only → partial 1080p file deleted. Delivery complete.

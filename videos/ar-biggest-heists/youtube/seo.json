@@ -1,7 +1,7 @@
 {
  "slug": "ar-biggest-heists",
  "lang": "ar",
- "made": "2026-11-28T23:42:56.313Z",
+ "made": "2026-11-29T01:35:37.215Z",
  "requests": {
   "sent": 0,
   "cached": 80,
@@ -104,13 +104,21 @@
  ],
  "titles": [
   {
+   "title": "أكبر السرقات في التاريخ… وأكبرها في بلد عربي",
+   "chars": 44,
+   "keywordNearStart": true,
+   "issues": [],
+   "score": 7,
+   "kind": "yours",
+   "recommended": true
+  },
+  {
    "title": "أكبر السرقات في التاريخ… والأخيرة ما تتوقعها",
    "chars": 44,
    "keywordNearStart": true,
    "issues": [],
    "score": 7,
-   "kind": "twist-promise",
-   "recommended": true
+   "kind": "twist-promise"
   },
   {
    "title": "أكبر السرقات في التاريخ… سرقة ما تنحسب بالدولار أصلاً",
@@ -135,14 +143,6 @@
    "issues": [],
    "score": 4,
    "kind": "teasers"
-  },
-  {
-   "title": "وش أكبر السرقات في التاريخ؟ ساندويتش نصّه مأكول…",
-   "chars": 48,
-   "keywordNearStart": true,
-   "issues": [],
-   "score": 7,
-   "kind": "teaser-question"
   }
  ],
  "descriptionFirstLines": [

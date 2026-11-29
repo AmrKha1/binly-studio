@@ -34,3 +34,9 @@ all Opus, or bring Sonnet back for the simple chapters?
 | C11 | opus | 4 | 1 | 2 (unspoken year 1876, door over head) |
 | C12 ending | opus | 3 | 1 | 1 (recap pills doubled) |
 Averages: score 4.0 · fix rounds 0.67 · gate real issues 1.0 per chapter · usage-limit pauses in the build: 3 (Pro).
+
+## Run — Arabic video #2 `ar-biggest-heists` (Max plan, all Opus 5.5 medium) — 2026-11-29
+10 chapters + shared pieces · avg score 3.8 (baseline 4.0) · fix rounds 0.8 (baseline 0.67) · chapters with real gate
+issues 5/10 (counts not logged per chapter; most round-1 flags were kit-level, fixed centrally) · usage-limit pauses: 0
+(baseline 3 on Pro) · builds ≈ 2 h 15 wall clock (3 builders at a time) · ingest → final render ≈ 6 h.
+OWNER DECISION: pending (asked at delivery).
