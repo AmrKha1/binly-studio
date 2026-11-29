@@ -1,0 +1,245 @@
+{
+    "look":  "night",
+    "note":  "أغلى الأشياء اللي ضاعت — 17 scene plates (every real place of the story) + 5 object sheets. Library reuse: hard-drive, trash-bag, bitcoin-coin, bitcoin-pile, landfill-tile, melting-crucible, old-book, loose-diamonds, glowing-key, gold-bars, money-pile, vault-door, royal-palace. Fallbacks: night-kit worlds + code-drawn objects with HeroObject draw.",
+    "images":  [
+                   {
+                       "kind":  "bg",
+                       "name":  "antique-market",
+                       "place":  "an open-air antique flea market in a small American town, wooden stalls covered with old clocks, vases, lamps and trinkets, striped canopies, a gravel path between the stalls, trees behind",
+                       "era":  "2010s",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "scrap-gold-shop",
+                       "place":  "a small cluttered scrap-gold dealer\u0027s workshop at night, a glowing orange melting furnace in the corner, a workbench with scales, tweezers and a desk lamp, a computer monitor glowing blue on the desk, shelves with jars",
+                       "era":  "2010s",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "battlefield-dusk",
+                       "place":  "a misty late-medieval European battlefield at dusk after the battle, broken lances and fallen banners in the grass, a few riderless horses, a burning village far away, low orange sun",
+                       "era":  "1477",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "habsburg-palace",
+                       "place":  "the imperial Habsburg palace in Vienna in winter 1918, a huge baroque facade with a green dome, a cold grey sky, an empty square in front, horse carriages leaving",
+                       "era":  "1918",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "amber-room",
+                       "place":  "a dazzling palace room whose walls are completely covered in carved honey-coloured amber panels framed in gold leaf, gilded mirrors and candle sconces, a parquet floor, warm golden glow everywhere",
+                       "era":  "1941",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "konigsberg-burning",
+                       "place":  "an old Prussian brick castle on a hill above a German city at night in 1945, the castle burning with orange flames and smoke, ruined roofs, searchlights in the sky",
+                       "era":  "1945",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "wales-landfill",
+                       "place":  "a huge grey municipal landfill in rainy Wales, mountains of rubbish bags, a yellow bulldozer on top, seagulls circling, green Welsh hills and a small town with terraced houses far behind, a wire fence in front",
+                       "era":  "2013",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "taj-mahal-dawn",
+                       "place":  "the white marble Taj Mahal mausoleum at dusk, long reflecting pool with fountains, cypress trees on both sides, soft pink and violet sky",
+                       "era":  "17th century",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "mughal-throne-hall",
+                       "place":  "a Mughal imperial audience hall in 17th-century Delhi, white marble pillars with inlaid flowers and gold, scalloped arches, silk canopies, a raised marble platform in the middle, lamp light",
+                       "era":  "17th century",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "delhi-1739",
+                       "place":  "the red sandstone walls and gates of the Red Fort of Delhi in 1739, smoke rising over the city, Persian cavalry tents and banners outside the walls, hazy evening",
+                       "era":  "1739",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "khorfakkan-1507",
+                       "place":  "a rich Arabian Gulf harbour town in 1507 between rocky brown mountains and the sea, mud-brick houses and palm trees, wooden dhows on the beach, three tall Portuguese carrack warships with white sails anchored in the bay",
+                       "era":  "1507",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "malacca-palace",
+                       "place":  "a wooden Malay sultan\u0027s palace in Malacca in 1511, tall carved roofs, gold ornaments, tropical palm trees, a busy harbour with ships, warm evening light",
+                       "era":  "1511",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "sumatra-storm",
+                       "place":  "a violent night storm at sea near a tropical coast, huge dark waves, lightning in the black clouds, sharp coral reef rocks breaking the surface, rain",
+                       "era":  "1511",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "caribbean-battle-1708",
+                       "place":  "a naval battle at dusk off the Caribbean coast of Colombia in 1708, tall sailing warships firing cannons, gun smoke drifting over the water, a green coastline with a fortress far behind",
+                       "era":  "1708",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "deep-sea-wreck",
+                       "place":  "the dark deep ocean floor 600 metres down, an old wooden galleon wreck covered in coral and sand, scattered cannons and ceramic jars, beams of light from above in the darkness, floating particles",
+                       "era":  "today",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "house-of-wisdom",
+                       "place":  "a magnificent Abbasid library hall in old Baghdad, tall wooden shelves full of books and scrolls, pointed arches, hanging brass oil lamps, low reading desks with open blank pages, a courtyard with palms visible through an arch, warm golden light",
+                       "era":  "9th century",
+                       "open":  "centre"
+                   },
+                   {
+                       "kind":  "bg",
+                       "name":  "tigris-1258",
+                       "place":  "the wide Tigris river flowing through old Baghdad in 1258, the water dark black like ink, smoke and fire rising over domes and minarets on the riverbank, a grey-orange sky",
+                       "era":  "1258",
+                       "open":  "lower middle"
+                   },
+                   {
+                       "kind":  "sheet",
+                       "tags":  [
+                                    "lost",
+                                    "egg",
+                                    "diamond"
+                                ],
+                       "items":  [
+                                     "imperial-golden-egg",
+                                     "scrap-gold-jewelry",
+                                     "yellow-diamond",
+                                     "cardboard-suitcase",
+                                     "jewel-casket",
+                                     "jeweller-scale"
+                                 ],
+                       "what":  [
+                                    "a small ribbed golden egg standing on three golden lion-paw legs, its lid open showing a small white watch dial inside, sapphires on its band",
+                                    "a small pile of old broken gold jewellery: chains, rings, a bent bracelet",
+                                    "a big pale yellow cut diamond with many facets, the size of a golf ball",
+                                    "an old brown 1940s cardboard suitcase with leather corners and a handle, closed",
+                                    "an ornate old royal jewellery casket of dark wood and gold, its lid open with jewels inside",
+                                    "a small brass jeweller\u0027s balance scale with two pans"
+                                ]
+                   },
+                   {
+                       "kind":  "sheet",
+                       "tags":  [
+                                    "lost",
+                                    "amber",
+                                    "throne"
+                                ],
+                       "items":  [
+                                     "amber-panel",
+                                     "wooden-crate",
+                                     "wallpaper-roll",
+                                     "peacock-throne",
+                                     "taj-mahal",
+                                     "loose-gems"
+                                 ],
+                       "what":  [
+                                    "one tall carved amber wall panel glowing honey-orange inside an ornate gold frame",
+                                    "an old wooden shipping crate with rope handles, closed, no markings",
+                                    "a roll of plain beige patterned wallpaper partly unrolled",
+                                    "a magnificent golden jewelled royal throne on four legs with a canopy, two jewelled peacocks with spread tails facing each other on its back",
+                                    "the white marble Taj Mahal mausoleum with its big dome and four minarets, as a single object",
+                                    "a sparkling scattered handful of rubies, emeralds and pearls"
+                                ]
+                   },
+                   {
+                       "kind":  "sheet",
+                       "tags":  [
+                                    "lost",
+                                    "sea",
+                                    "ship"
+                                ],
+                       "items":  [
+                                     "portuguese-carrack",
+                                     "wooden-raft",
+                                     "treasure-chest-open",
+                                     "spanish-galleon",
+                                     "emerald-chest",
+                                     "gold-doubloon"
+                                 ],
+                       "what":  [
+                                    "a big old 16th-century carrack sailing ship with tall castles and white sails with plain red crosses, side view",
+                                    "a small rough raft of lashed wooden planks and rope floating",
+                                    "an open wooden treasure chest overflowing with gold coins, jewels and pearls",
+                                    "a big 18th-century Spanish galleon warship with three masts and white sails, side view, no flags",
+                                    "a small open wooden chest full of glowing green emeralds",
+                                    "one shiny old gold coin with a simple cross pattern and no letters"
+                                ]
+                   },
+                   {
+                       "kind":  "sheet",
+                       "tags":  [
+                                    "lost",
+                                    "deep",
+                                    "court"
+                                ],
+                       "items":  [
+                                     "deep-sea-rov",
+                                     "brass-diving-helmet",
+                                     "yellow-excavator",
+                                     "judge-gavel",
+                                     "chained-padlock",
+                                     "court-papers"
+                                 ],
+                       "what":  [
+                                    "a yellow underwater robot submersible with two bright lights and a robotic arm",
+                                    "an old round brass diving helmet with small round windows",
+                                    "a yellow excavator digger with its arm raised",
+                                    "a wooden judge\u0027s gavel on its round block",
+                                    "a heavy steel padlock with a thick chain wrapped around it",
+                                    "a thick stack of legal case papers tied with a red ribbon, no readable text"
+                                ]
+                   },
+                   {
+                       "kind":  "sheet",
+                       "tags":  [
+                                    "lost",
+                                    "baghdad",
+                                    "wisdom"
+                                ],
+                       "items":  [
+                                     "closed-manuscript",
+                                     "brass-astrolabe",
+                                     "reed-pen-inkwell",
+                                     "book-stack-ancient",
+                                     "brass-oil-lamp",
+                                     "burning-book"
+                                 ],
+                       "what":  [
+                                    "a closed old leather-bound book with gold geometric tooling on the cover and no letters",
+                                    "an ornate brass astrolabe with rings and pointers",
+                                    "a reed pen resting on a round brass inkwell",
+                                    "a tall stack of old leather-bound books with gold-tooled spines and no letters",
+                                    "a brass Arabian oil lamp with a small flame",
+                                    "an old closed leather book with flames burning along its edge and dark smoke"
+                                ]
+                   }
+               ]
+}
