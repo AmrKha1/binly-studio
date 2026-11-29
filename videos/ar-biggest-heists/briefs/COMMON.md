@@ -55,3 +55,13 @@ bybit «مليار ونص $» (crypto-coin-blue) · museum «15 ألف قطعة�
 5. No English/Latin inside images or text.
 6. Sound gains stay 1.0 in sfx/Cxx.json (0.8 slams; lower only for ambience).
 7. Risers are rare: only before the chapter's ONE biggest reveal.
+
+## Director edits after planning (2026-11-28)
+Shots whose note starts with "DIRECTOR: NO painted plate" use the code world named there (plate budget ≤ 25 %). Shots marked "(not a ★ signature any more…)" keep their brief detail. Signatures (8): C01 S11 · C02 S13 · C03 S8 · C04 S14 · C06 S10 · C07 S5 · C09 S9 · C10 S3.
+
+## Art status (director, after the ART CHECK)
+- In public/ar-biggest-heists/el: all COMMON items + library gold-bars, giant-diamond, vault-door, money-pile, money-bundles, golden-hourglass, bank-building (ar values in public/ar-biggest-heists/art.json).
+- NEVER use: gold-ring-necklace (white hole inside the chain) → use GoldMelt's ringArt/necklaceArt draws.
+- handwritten-order: NEVER use the image (it looks like English handwriting). C07 S5 and C01 S5 draw the order IN CODE: cream paper, abstract ink strokes that write themselves (no letters, no fake Arabic), a gold signature flourish.
+- mesopotamia-uruk plate: EXISTS now (bg/mesopotamia-uruk.jpg, excellent: ziggurat between two rivers at sunset).
+- Plates (bg/): all other 13 exist and look excellent — use them exactly as the shots say (PlateWorld look="natural", camera move + PlateFx + overlays).

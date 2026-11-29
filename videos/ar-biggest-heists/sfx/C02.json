@@ -1,0 +1,104 @@
+[
+ {
+  "t": 41.2,
+  "kind": "water",
+  "gain": 1,
+  "dur": 4.5
+ },
+ {
+  "t": 43.02,
+  "kind": "slam",
+  "gain": 0.8
+ },
+ {
+  "t": 44.5,
+  "kind": "whoosh"
+ },
+ {
+  "t": 44.7,
+  "kind": "rumble",
+  "gain": 1,
+  "dur": 1.4
+ },
+ {
+  "t": 48.2,
+  "kind": "cash"
+ },
+ {
+  "t": 49.62,
+  "kind": "thump"
+ },
+ {
+  "t": 49.92,
+  "kind": "thump"
+ },
+ {
+  "t": 50.22,
+  "kind": "thump"
+ },
+ {
+  "t": 51.1,
+  "kind": "riser",
+  "dur": 1
+ },
+ {
+  "t": 52.66,
+  "kind": "boom"
+ },
+ {
+  "t": 54.48,
+  "kind": "thump"
+ },
+ {
+  "t": 61.85,
+  "kind": "scratch"
+ },
+ {
+  "t": 70.24,
+  "kind": "fire",
+  "gain": 1,
+  "dur": 1.2
+ },
+ {
+  "t": 77.51,
+  "kind": "sparkle"
+ },
+ {
+  "t": 84.95,
+  "kind": "ding"
+ },
+ {
+  "t": 85.13,
+  "kind": "ding"
+ },
+ {
+  "t": 85.31,
+  "kind": "ding"
+ },
+ {
+  "t": 86.52,
+  "kind": "thump"
+ },
+ {
+  "t": 88.55,
+  "kind": "tease"
+ },
+ {
+  "t": 94.04,
+  "kind": "cash"
+ },
+ {
+  "t": 98.66,
+  "kind": "boom"
+ },
+ {
+  "t": 100.84,
+  "kind": "boom",
+  "gain": 0.8
+ },
+ {
+  "t": 104.7,
+  "kind": "suspense",
+  "gain": 1
+ }
+]

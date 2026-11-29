@@ -1,0 +1,219 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 591.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "recap",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "ok": "recap: 12 s camera pull-back with a lit step on every spoken item (RECIPE §6.1)",
+   "note": "RECAP on the board: StairGame + stairCamT from videos/ar-biggest-heists/board.json, recapAt 591.32 (camera pulls back to the whole staircase; the summit «؟» glows above everything; the museum is NOT on the board yet). C09's case file arrives from the top-left and fades into the summit glow (match). On للسؤال 592.38 WordPop under the stairs «أكبر سرقة في التاريخ؟» («أكبر» gold, y≈960, size 90). Then each step LIGHTS (glow pulse + tick, rising pitch), its case file flips forward, and a white NPill (48) with the SPOKEN words pops in front of it: «ذهب انصهر» 593.86 (heathrow) · «نفق تحت الشارع» 594.94 (fortaleza) · «ساندويتش» 596.34 (antwerp — the bitten-sandwich pops small beside the diamond) · «تاج طايح» 597.34 (louvre) · «إطارات فاضية» 598.46 (gardner) · «مليار بخط اليد» 599.84 (baghdad) · «مليار ونص في نص ساعة» 601.24 (bybit, gold).",
+   "beats": [
+    592.38,
+    593.86,
+    594.94,
+    596.34,
+    597.34,
+    598.46,
+    599.84,
+    601.24
+   ],
+   "host": [
+    {
+     "at": 591.2,
+     "spot": "smallLeft",
+     "pose": "think",
+     "why": "back to the question: the whole climb"
+    },
+    {
+     "at": 593.86,
+     "pose": "list",
+     "why": "counts the steps as they're named"
+    },
+    {
+     "at": 597.34,
+     "pose": "point",
+     "why": "points along the stairs"
+    },
+    {
+     "at": 601.24,
+     "pose": "wow",
+     "why": "the top: مليار ونص"
+    },
+    {
+     "at": 603.1,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 603.22,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "list",
+   "flow": "object",
+   "fallback": "gold-bars (library) + money-bundles (library) + coinArt('◆','blue') + cash-truck/code crates; Qusay = StoryPerson officer, beret",
+   "note": "«بس لاحظ شيء»: NightSky + GridFloor, four glossy tiles (2×2, reading right → left, top → bottom) pop on لاحظ 603.53 empty and dark; each comes alive on its sentence and ends with a green ✔ MarkPill of the spoken words (ding): TILE 1 on الذهب 604.41 a gold puddle in a crucible rises and re-forms into gold-bars (hiss) → ✔ «ينعاد صبّه» 604.80/605.10 · TILE 2 on الفلوس 605.52 a small printing press stamps out fresh bills (clunk ×2) → ✔ «تنطبع من جديد» 606.18 · TILE 3 on الكريبتو 607.22 a glowing block-chain, a cyan trace line runs along it and catches the blue coin → ✔ «يتتبعونه» 607.80 · TILE 4 on وحتى 609.10 Qusay (officer, beret, gold rim, name pill «قصي» 610.46) beside cash crates that slide back into a truck → ✔ «لقوا أغلبها» 611.10.",
+   "beats": [
+    603.53,
+    604.41,
+    604.8,
+    605.52,
+    606.18,
+    607.22,
+    607.8,
+    609.1,
+    610.46,
+    611.1
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 611.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "twist",
+   "signature": true,
+   "flow": "object",
+   "fallback": "code-drawn clay tablet with wedge rows (warm terracotta, gold glints)",
+   "idea": "every stolen thing comes back somehow — the copy machine prints only a blank slab for the clay tablet, its meter cracks, and the tablet crumbles to dust leaving just its glowing outline",
+   "note": "★ NO BACKUP. The four ✔ tiles slide off left on لكن 611.56; black stage, one warm spotlight on a stone plinth: the cuneiform-tablet (art, glow gold) pops on قطعة 612.02 with its CaseFile LootMeter strip under the plinth (from C09: red «آلاف القطع»). On صنعها 612.92 the C09 scribe appears behind it as a translucent ghost (gold rim, 35 %) pressing the stylus, a wedge glints; on أوائل 613.98 white pill «من أوائل البشر اللي تعلموا يكتبون» (fades with the ghost at 615.2). On تنطبع 615.46/615.91 a cyan copy-scanner beam passes over the tablet (scan hum) and beside it a second plinth prints a GREY BLANK slab — red ✖ on it (buzzer). On نسخة 617.56 the LootMeter strip CRACKS across (crack) + red MarkPill ✖ «ما لها نسخة احتياطية». PAYOFF on راحت 618.70 the tablet crumbles into gold dust that drifts up out of the light, leaving its glowing gold DASHED OUTLINE on the plinth (dust shimmer); on راحت 619.18 everything stops — near-silence, only the outline breathes. CAMERA slow push 1.0 → 1.2 on the plinth.",
+   "beats": [
+    612.02,
+    612.92,
+    613.98,
+    615.91,
+    617.56,
+    618.7,
+    619.18
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 619.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "note": "back on the stairs (board.json StairGame + stairCamT), side view of the whole staircase, summit «؟» glowing. On أكبر 620.40 the money steps DIM one by one from the top (bybit → baghdad → gardner …) with a soft power-down each; on مو 622.08 a red strike runs through the bybit pill «مليار ونص $»; on فلوس 622.80/623.06 grey MarkPill ✖ «مو اللي أخذت أكثر فلوس» under it (strike).",
+   "beats": [
+    620.4,
+    622.08,
+    622.8
+   ],
+   "host": [
+    {
+     "at": 619.68,
+     "spot": "smallLeft",
+     "pose": "think",
+     "why": "maybe it isn't the one that took the most money"
+    },
+    {
+     "at": 622.8,
+     "pose": "shrug",
+     "why": "«مو اللي أخذت أكثر فلوس»"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 623.48,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "thesis",
+   "ok": "the thesis line over the board — the words are the point (RECIPE §6.3), the summit twist is the mechanism",
+   "idea": "the summit «؟» that waited the whole video shatters — and what takes the top step is not an object but the glowing EMPTY OUTLINE of a clay tablet: the biggest theft is the one that left a hole",
+   "note": "★ TWIST + THESIS on the stairs (board.json: museum entry twist:true, at 625.25, label «15 ألف قطعة», topLabel «الأكبر»). NEAR-SILENCE 623.2–624.88 (all sfx off, the dimmed steps, only the summit «؟» breathes). Camera low, tilting up to the summit. WordPop line 1 (y≈200, white) «يمكن أكبر سرقة» on يمكن 623.48 / أكبر 623.83 / سرقة 624.46. On هي 624.88 the summit «؟» CRACKS (hairlines of light, riser from 624.5). PAYOFF on سرقت 625.25: the «؟» shatters into gold shards and the summit is taken by the cuneiform-tablet shown as its glowing gold OUTLINE (the art ghosted to ~20 % inside a bright dashed outline — the S3 outline flies up into place): gold step, flash, RevealRing tail, pill «15 ألف قطعة», topLabel «الأكبر» (glass break + boom + shimmer). Line 2 under it (y≈1000) WordPop «هي اللي سرقت ذاكرة البشر» with «ذاكرة» GOLD on 625.98 and «البشر» 626.40. On هذا 626.82 the camera eases back a little; AZTIKA turns to the viewer.",
+   "beats": [
+    623.83,
+    624.88,
+    625.25,
+    625.98,
+    626.4,
+    626.82
+   ],
+   "host": [
+    {
+     "at": 624.5,
+     "pose": "awe",
+     "why": "back view, looks up at the summit as it breaks (RECIPE §6.4)"
+    },
+    {
+     "at": 626.82,
+     "pose": "viewer",
+     "why": "«هذا كان مقطع اليوم»"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
+  },
+  {
+   "id": "S6",
+   "start": 628.32,
+   "template": "CtaShot",
+   "size": "wide",
+   "device": "signoff",
+   "props": {
+    "at": 628.5,
+    "like": 629.74,
+    "sub": 630.06,
+    "bell": 630.5
+   },
+   "beats": [
+    628.5,
+    629.74,
+    630.06,
+    633.18,
+    635.1,
+    637.34
+   ],
+   "note": "like/subscribe line = the LAST shot, holds to the end + 5 s (video.json tail 5). The comments question, the sources line and «في أمان الله» are carried by AZTIKA's beats over the CTA board. CUSTOM (builder): CtaShot + comment bubble «أي سرقة صدمتك أكثر؟» on التعليقات/صدمتك + pill «المصادر في الوصف ⬇» on الوصف (sfx-scan QUIET fix).",
+   "host": [
+    {
+     "at": 628.4,
+     "spot": "sideLeft",
+     "why": "steps beside the like/subscribe podiums"
+    },
+    {
+     "at": 629.74,
+     "pose": "higher",
+     "why": "points at the like button"
+    },
+    {
+     "at": 631.46,
+     "pose": "lower",
+     "why": "the arrows point down to the real buttons / the comments"
+    },
+    {
+     "at": 633.18,
+     "pose": "you",
+     "why": "«أي سرقة فيهم صدمتك أكثر؟» — asks the viewer"
+    },
+    {
+     "at": 635.1,
+     "pose": "lower",
+     "why": "sources in the description, below"
+    },
+    {
+     "at": 637.34,
+     "pose": "welcome",
+     "why": "«نشوفكم… في أمان الله» — waves goodbye"
+    }
+   ],
+   "ok": "the CtaShot is the LAST shot and holds to the end by rule (RECIPE §6.5, owner 2026-11-12); AZTIKA beats carry the comments / sources / goodbye lines",
+   "custom": true
+  }
+ ]
+}

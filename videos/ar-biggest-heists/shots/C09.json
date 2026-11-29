@@ -1,0 +1,191 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 534.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "timeline",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: NightCity pre-dawn blue + cash-truck art (or a code-drawn truck). PlateWorld look natural bg/baghdad-bank-dawn.jpg (the C07 place, reused), slow pan left. On لبغداد 535.64 the three cash-trucks (art) appear as faint translucent ghosts in front of the bank (memory of C07); on السنة 536.42 white NPill «نفس السنة» top-right; on أسابيع 538.18 blank calendar pages flutter off a small CalendarCard (no dates) + white pill «بعد حوالي ثلاث أسابيع»; on الشاحنات 539.24 the ghost trucks fade away with the night (sky warms a little).",
+   "beats": [
+    535.64,
+    536.42,
+    538.18,
+    539.24
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 539.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld warm (museum) + winged-bull drawn as a stone relief silhouette",
+   "note": "PlateWorld look natural bg/iraq-museum-hall.jpg, warm museum spotlights, PlateFx dust; camera starts wide in the doorway and pushes slowly to the winged bull. On وسط 540.19/540.50 white pill «في وسط بغداد»; on المتحف 542.08 gold name pill «المتحف العراقي» (60); on مو 543.33 a StrikeSwap «متحف عادي» struck ✖ (top right) and on عادي 543.70 a spotlight snaps on the winged-bull (art, HeroObject in front of the plate, glow gold, hum); on أهم 544.94 the glass cases down the hall light up one after another (warka-vase + cuneiform-tablet small inside two of them); on بلاد 547.10 gold NPill «بلاد الرافدين».",
+   "beats": [
+    540.5,
+    542.08,
+    543.33,
+    543.7,
+    544.94,
+    547.1
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 547.98,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "note": "NightMap mode paper, region bbox [[37,29],[50,38]] (Iraq + neighbours, warm sunset tint); two rivers as glowing cyan lines drawn north-west → south-east with nightProj along their real course: Tigris on دجلة 548.98 + white pill «دجلة», Euphrates on الفرات 549.36 + white pill «الفرات»; the land between them glows faint gold (the camera pushes in between them — the next shot dives into that land).",
+   "beats": [
+    548.98,
+    549.36,
+    550.38
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 551.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline desert + a code-drawn stepped ziggurat; tablet = code-drawn clay slab with wedge rows",
+   "idea": "a faceless scribe presses the first writing into clay — the wedges glow gold one by one in his hands: the place where writing was born",
+   "note": "(not a ★ signature any more, but keep it as rich as briefed) ★ PlateWorld look natural bg/mesopotamia-uruk.jpg (sunset ziggurat, palms, river), PlateFx dust. A scribe (StoryPerson man, outfit robe, hair bald, beard #2A1A10, gold rim) sits on a mud-brick step low-left holding the cuneiform-tablet (art) and a reed stylus. On المدن 551.80 thin gold outlines trace the ziggurat + houses (first cities) + white pill «أوائل المدن»; on الإمبراطوريات 553.62 a wash of gold light spreads across the plate from the ziggurat + white pill «أوائل الإمبراطوريات». On انولدت 555.10 the camera PUSHES into the tablet (1.0 → 2.2, the plate blurs/dims behind); on الكتابة 555.56 wedge marks press in one by one, each with a gold glint + tiny tap (6–8 marks in 0.5 s); PAYOFF on نفسها 556.08 every line flares gold, RevealRing with tail, shimmer + boom; gold NPill «الكتابة» under the tablet.",
+   "beats": [
+    551.8,
+    553.62,
+    555.1,
+    555.56,
+    556.08
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 556.54,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "pull out of the tablet into a NightMap neon WORLD at night, everything dark (only faint grid). On العالم 557.70 the continents appear as dim grey outlines; on هنا 559.76 ONE gold glowing spot pulses on Mesopotamia (between the two cyan rivers) with a small tablet icon + gold NPill «هنا يكتبون»; on يكتبون 559.92 soft gold rays from the spot (neon hum). Nothing else lights.",
+   "beats": [
+    557.7,
+    559.76,
+    559.92
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 560.44,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld dark + WarWorld red glow through a window",
+   "note": "PlateWorld look night bg/iraq-museum-hall.jpg (same hall, now dark), PlateFx smoke. On أبريل 560.75 white pill «أبريل»; on الحرب 561.54 red-orange flashes pulse through the high windows (distant blasts); on طلعوا 563.24 two staff (StoryPerson man, rim #7FD8FF, one with a key ring) walk out of frame right; on حراسة 564.60 two dashed white guard outlines by the winged bull stay EMPTY + red NPill «بدون حراسة»; on 10 565.59 YearBadge-style tile «10 أبريل»; on دخلوا 566.72 four looters (StoryPerson man, red rim #FF5A6A, bags) burst in through the doorway (doors bang).",
+   "beats": [
+    560.75,
+    561.54,
+    563.24,
+    564.6,
+    565.59,
+    566.72
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 567.6,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "measure",
+   "note": "a big ring of 48 ticks (gold) on a dark hall background; looters' shadows rush back and forth fast behind it (time-lapse); the ring's sweep races round (fast ticks) and on 48 568.48 gold NPill «أقل من 48 ساعة» pops in its centre; on انتهى 569.72 the sweep completes; on شيء 570.64 every light goes out at once (power-down), only the pill glows a beat, then fades.",
+   "beats": [
+    568.48,
+    569.72,
+    570.64
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 571.28,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "ok": "plate reused from S2/S6 (same hall, darker) — one place, three moments",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: RoomWorld dark + code-drawn smashed cases. PlateWorld look night bg/iraq-museum-hall.jpg, darker; two torch beams sweep. On مكسّرة 571.72 a glass-showcase (art) in the foreground SHATTERS (glass shards fly, shatter); on آلاف 573.54 a stone statue (code-drawn: an ancient praying figure, clasped hands, grey stone, no face detail) on a plinth + white pill «عمرها آلاف السنين»; on محطمة 574.52 it topples and breaks into pieces on the floor (stone thud, dust puff); on مفتوحة 576.32 a storeroom door at the back swings open on empty shelves (creak) + grey pill «مخازن مفتوحة».",
+   "beats": [
+    571.72,
+    573.54,
+    574.52,
+    576.32
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 576.86,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "signature": true,
+   "flow": "object",
+   "fallback": "artefacts as code-drawn small glowing silhouettes (tablet, vase, statue, seal)",
+   "spoken": "حوالي 15 ألف قطعة",
+   "idea": "a whole museum wall of display cases empties at once — every piece leaves behind only its glowing gold EMPTY OUTLINE, hundreds of them",
+   "note": "★ THE OUTLINES (the EmptyFrame motif returns). Start medium on a wall of lit display cases (3 rows), each with a small glowing artefact (cuneiform-tablet, warka-vase, a statue, a seal, a jar — art + code silhouettes). NEAR-SILENCE 576.6–577.6. On حوالي 577.66 the first pieces lift out and fade, each leaving a glowing gold DASHED OUTLINE of its shape; the camera pulls back (1.0 → 0.45) revealing a MassGrid of hundreds of cases; on 15 578.38 a big CountNumber climbs fast and lands GOLD «15 ألف قطعة» on قطعة 579.42 (flash, boom, RevealRing tail) with spoken words under it «حوالي 15 ألف قطعة»; PAYOFF on اختفت 579.76 every remaining piece vanishes at once — the whole wall is only gold outlines (wind). On الرقم 580.59 the count's digits flicker; on بالضبط 581.16 a grey «؟» pops beside it + grey pill «الرقم بالضبط»; on يعرفه 582.02 the «؟» pulses once.",
+   "beats": [
+    577.66,
+    578.38,
+    579.42,
+    579.76,
+    581.16,
+    582.02
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 582.48,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "NightMap mode neon, region Europe + Middle East + USA wide (or world), Baghdad pin gold. On ضخمة 583.94/584.48 green NPill «عملية استرجاع ضخمة»; on رجعت 585.56 green NeonLines arcs fly from several countries INTO Baghdad, each landing fills one gold outline icon next to the pin with green (ding); on كثيرة 586.12/586.38 white pill «من دول كثيرة». No country counts, no numbers.",
+   "beats": [
+    583.94,
+    585.56,
+    586.12
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 586.82,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "gauge",
+   "out": {
+    "kind": "fly"
+   },
+   "note": "CaseFile (shared): tab «المتحف العراقي · 2003» (2003 = spoken in C07 via «18 مارس» + «بعد 13 سنة» — gate-ok as in COMMON), art cuneiform-tablet; LootMeter: stolen label «15 ألف قطعة», back label grey «؟». On الأرقام 587.11/تختلف 587.68 the meter's back-fill jitters up and down (three ghost fills flicker, no numbers); on المصدر 588.82 grey pill «حسب المصدر»; on آلاف 589.34 the missing part locks RED + red label «آلاف القطع»; on مفقودة 590.74 a red stamp «للحين مفقودة» presses on the file (stamp). OUT: punch-in on the stamp, the file flies up-left out of frame (toward the summit) at 591.0.",
+   "beats": [
+    587.68,
+    588.82,
+    589.34,
+    590.74
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+ {"t": 0.05, "kind": "tease"},
+ {"t": 2.17, "kind": "thump", "gain": 0.8},
+ {"t": 5.05, "kind": "suspense"},
+ {"t": 5.55, "kind": "swish"},
+ {"t": 7.8, "kind": "tease"},
+ {"t": 10.9, "kind": "scribble", "dur": 0.7},
+ {"t": 11.62, "kind": "scribble", "dur": 0.4},
+ {"t": 12.62, "kind": "cash"},
+ {"t": 14.8, "kind": "swish"},
+ {"t": 15.3, "kind": "cash"},
+ {"t": 17.19, "kind": "ding"},
+ {"t": 18.3, "kind": "sparkle"},
+ {"t": 26.58, "kind": "tease"},
+ {"t": 29.12, "kind": "glass"},
+ {"t": 32.68, "kind": "thump"},
+ {"t": 37.94, "kind": "whoosh"}
+]

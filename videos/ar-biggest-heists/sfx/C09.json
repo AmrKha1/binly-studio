@@ -1,0 +1,80 @@
+[
+ {
+  "t": 534.9,
+  "kind": "wind",
+  "dur": 2,
+  "gain": 0.5
+ },
+ {
+  "t": 548.98,
+  "kind": "water",
+  "dur": 1.6,
+  "gain": 1
+ },
+ {
+  "t": 553.62,
+  "kind": "chime"
+ },
+ {
+  "t": 559.76,
+  "kind": "ding"
+ },
+ {
+  "t": 561.54,
+  "kind": "explosion",
+  "gain": 1
+ },
+ {
+  "t": 563.24,
+  "kind": "footsteps",
+  "dur": 1.4,
+  "gain": 1
+ },
+ {
+  "t": 564.6,
+  "kind": "suspense"
+ },
+ {
+  "t": 566.72,
+  "kind": "door"
+ },
+ {
+  "t": 567.6,
+  "kind": "clock"
+ },
+ {
+  "t": 570.64,
+  "kind": "thump"
+ },
+ {
+  "t": 571.72,
+  "kind": "glass"
+ },
+ {
+  "t": 576.32,
+  "kind": "door",
+  "gain": 1
+ },
+ {
+  "t": 579.76,
+  "kind": "wind",
+  "dur": 2,
+  "gain": 0.6
+ },
+ {
+  "t": 581.16,
+  "kind": "tease"
+ },
+ {
+  "t": 583.94,
+  "kind": "correct"
+ },
+ {
+  "t": 586.3,
+  "kind": "ding"
+ },
+ {
+  "t": 589.34,
+  "kind": "wrong"
+ }
+]

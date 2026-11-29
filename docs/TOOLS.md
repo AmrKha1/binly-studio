@@ -105,3 +105,23 @@ phone text · plan-check · sync-check (WEAK / FROZEN / BLANK) · sound density 
 letter off a spoken word (misspelled names) · every file the code uses exists. Accept a deliberate flag in
 videos/<slug>/gate-ok.json. GO → videos/<slug>/render-gate.json (fingerprint of the video); `cloud.mjs render` refuses
 without it (tools/lib/render-gate-lock.mjs).
+
+## YouTube SEO pack — tools/seo-pack.mjs (2026-11-29)
+`node tools/seo-pack.mjs [--slug s]` — run AFTER upload-pack (it reuses `youtube/chapters.txt`). Writes
+`videos/<slug>/youtube/seo.md` (ready to paste) + `seo.json` (all research). Arabic video → Arabic only (no Latin letters);
+English → English only.
+- **Keyword research = real search data:** YouTube's public autocomplete (no key; ~80 polite requests, 0.35 s apart, generic
+  User-Agent, nothing personal sent; cached 7 days in `.cache/seo/` so a re-run sends none; `--fresh` refetches). Seeds:
+  the video title, its short form, the chapter titles, the story names (Latin names in script.txt are matched to their
+  Arabic spelling in the transcript: Heathrow → هيثرو) + the alphabet trick on the 2 shortest seeds. Ranked by how often and
+  how early a phrase shows up, weighted by how much of it is this video's own vocabulary (off-topic suggestions sink).
+- **Titles:** 5 options built only from spoken phrases + searched keywords, each checked: ≤ 60 characters (counted),
+  every number exactly as in the transcript, no words that give away the ending (the chapters the plan ties to the
+  twist/summit/climax — words and word pairs that only appear there), keyword near the start. `--titles "a|b|c"` checks
+  your own titles the same way (listed first; the best clean one is recommended). `--spoiler "w,w"` adds ending words.
+- **Description:** hook line + keyword line (what search and "show more" read), a short paragraph, the chapters,
+  SOURCES placeholders (never invented — fill them), the CTA and the best 3 hashtags. **Tags:** ≤ 15, ≤ 500 characters
+  (spelled as people type them + the written spelling); when search data is thin, filled from the video's own words
+  (the report says how many). **Hashtags:** exactly 5, best 3 first, channel tag last (#ازتيكا / #ODDESTORY).
+- Limits: the built titles follow the ladder/list format (Arabic videos); for other formats it may build fewer than 5:
+  write better ones and check them with `--titles`. Search data for new topics can be thin (ar-costly-mistakes).

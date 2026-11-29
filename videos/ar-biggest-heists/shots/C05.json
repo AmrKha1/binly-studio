@@ -1,0 +1,367 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 264,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "in": {
+    "kind": "match"
+   },
+   "note": "BRIDGE (re-hook): years vs minutes. NightSky + GridFloor. RIGHT (x≈1350): the Antwerp CaseFile from C04 (small) + a CalendarCard whose blank pages tear slowly; white pill «أنتويرب» on أنتويرب 264.12, white pill «سنين تخطيط» on تخطيط 265.60. LEFT-CENTRE (x≈800): a gold MysteryTile «؟» drops on سرقة 266.41; on دقايق 268.02 a gold stopwatch (HeroObject draw) pops out of it, its hand whips a full turn (tick-tick) + red NPill «دقايق».",
+   "beats": [
+    265.6,
+    266.41,
+    268.02
+   ],
+   "host": [
+    {
+     "at": 264.12,
+     "spot": "peekLeft",
+     "pose": "think",
+     "why": "«أخذت سنين تخطيط»"
+    },
+    {
+     "at": 266.41,
+     "pose": "higher",
+     "why": "«بس في سرقة ثانية…»"
+    },
+    {
+     "at": 268.4,
+     "off": true,
+     "why": "the Paris mini-story starts"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 268.46,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "DayWorld (sunrise) + a drawn classical palace façade with arched first-floor windows",
+   "note": "PLACE. PlateWorld bg/louvre-morning — it starts in night grade and WARMS to natural golden morning on وضح 268.85 (the sun flares in the top corner, PlateFx dust in the light) + white pill «في وضح النهار». Slow pan along the façade. On متحف 270.74 gold pill «أشهر متحف في العالم»; on باريس 271.70 white NPill «باريس» (48) top-right with a small gold pin dropping on the façade.",
+   "beats": [
+    268.85,
+    270.74,
+    271.7
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 272.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "timeline",
+   "flow": "plate",
+   "fallback": "same as S2",
+   "note": "same plate, camera eases closer to the river-side road. YearBadge top-right lands «2025» on 2025 273.94 (no counting) with gold label pill «19 أكتوبر» on 19 272.50. On أحد 275.42 white pill «يوم أحد · الصبح» (pops on الصبح 276.02). On والمتحف 276.70 the museum wakes: a door light comes on, 3 tiny visitors (StoryPerson man/woman, white rim, small) stroll along the road; on بدأ 278.06 a pigeon flutters up from the road.",
+   "beats": [
+    272.5,
+    273.94,
+    276.02,
+    276.7,
+    278.06
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 278.74,
+   "custom": true,
+   "idea": "in broad daylight a furniture truck's lift ladder rises to a Louvre window while the city strolls past",
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "DayWorld + drawn façade; LadderTruck is code-drawn (shared) so it never depends on Flow",
+   "note": "(not a ★ signature any more, but keep it as rich as briefed) ★ LADDER TRUCK. STAGING: fg = the riverside road + a lamp post edge; mid = LadderTruck (shared; lift-truck art as its body if ingested) ; bg = the louvre-morning façade, one first-floor window. CAMERA: street level wide → tilts UP following the ladder, ends medium on the window. On شاحنة 278.74 the truck rolls in from the right (engine hum) and BRAKES under the window on توقف 280.10 (squeal, a small nose-dip); on شبّاك 280.88 the target window gets a soft gold outline; gold pill «اللوفر» on اللوفر 282.44. PAYOFF سلّم 283.44: the lift ladder EXTENDS diagonally up (hydraulic whine) and touches the window sill on لفوق 284.32 (clank). DONE WHEN a viewer would screenshot a moving-van ladder leaning on the world's most famous museum in golden morning light.",
+   "beats": [
+    280.1,
+    280.88,
+    282.44,
+    283.44,
+    284.32
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 284.68,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: same as S4. same world, camera drifts. Two workers (StoryPerson worker, hardhat, hi-vis yellow vest, gold rim) climb out of the cab on رجال 284.68 and step onto the ladder platform on لابسين 285.48; white pill «لبس عمّال» on عمّال 286.14. On يشوفهم 286.77 the camera pulls BACK: a passer-by (StoryPerson man, cyan rim) walks through the foreground, back to us, glances up; on يقول 287.82 a Bubble from him «عادي، صيانة» with a green ✔ (pop on عادي 288.14, ✔ on صيانة 288.84).",
+   "beats": [
+    285.48,
+    286.14,
+    286.77,
+    288.14,
+    288.84
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 289.52,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld gilded (gold walls) + 3 glass-showcase art pieces",
+   "note": "the platform RIDES UP the ladder with the two workers on السلّم 289.52 (camera rides with it); white pill «الدور الأول» on الأول 290.96. On للقاعة 291.38 push THROUGH the window → PlateWorld bg/louvre-gallery (gilded hall, cases down the middle); the glass cases glow on مجوهرات 292.50; gold pill «مجوهرات تاج فرنسا» on تاج 293.14.",
+   "beats": [
+    290.16,
+    290.96,
+    291.38,
+    292.5,
+    293.14
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 293.86,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: same as S6. louvre-gallery. On قطعوا 293.86 a disc cutter sprays sparks around the window pane and it falls out; on دخلوا 294.90 the two workers hop in; on كسروا 295.68 a glass-showcase (art) SMASHES — glass shards burst (glass smash), a second on الفترينات 296.38; on وأخذوا 297.02 jewels lift into a bag; on ثماني 297.82 eight small gold jewel icons line up in a row, one by one (tick each), gold pill «ثماني قطع» on قطع 298.28.",
+   "beats": [
+    294.9,
+    295.68,
+    296.38,
+    297.02,
+    297.82,
+    298.28
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 298.62,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "lineup",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "object",
+   "fallback": "royal-crown (library) for the crown; code-drawn sapphire necklace (HeroObject draw)",
+   "note": "the loot, close: NightSky + soft gold rays. empress-crown (art) pops right with white pill «تيجان» on تيجان 298.62; royal-necklace (art) pops left with white pill «قلائد» on قلائد 299.34. Behind them, faint gold-rim silhouettes appear: a queen (StoryPerson queen, crown) behind the necklace on لملكات 300.00, an empress (queen, gown, tall crown) behind the crown on وإمبراطورات 300.58.",
+   "beats": [
+    299.34,
+    300,
+    300.58
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 301.48,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "royal-crown (library)",
+   "spoken": "حوالي 88 مليون يورو",
+   "props": {
+    "at": 301.6,
+    "src": "ar-biggest-heists/el/empress-crown.png",
+    "ar": 1.1,
+    "glow": "#FFC928",
+    "rays": "gold",
+    "value": "88 مليون يورو",
+    "countAt": 302.74,
+    "label": {
+     "text": "القيمة",
+     "at": 301.48,
+     "kind": "white"
+    },
+    "spoken": [
+     {
+      "w": "حوالي",
+      "at": 302.22
+     },
+     {
+      "w": "88",
+      "at": 302.74
+     },
+     {
+      "w": "مليون",
+      "at": 303.02
+     },
+     {
+      "w": "يورو",
+      "at": 304.16,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the empress crown on gold rays, CountNumber «88 مليون يورو» lands gold on يورو 304.16",
+   "host": [
+    {
+     "at": 301.48,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the crown jewels"
+    },
+    {
+     "at": 303.02,
+     "pose": "point",
+     "why": "points at the count"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 304.56,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "entries": "@board",
+    "words": [
+     {
+      "w": "تقريباً",
+      "at": 304.83,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the crown flies from S9 onto step 4 «100 مليون $» — arrival at 305.72 (on 100). SAME HEIGHT, A NEW CHAMPION BESIDE IT: the camera frames steps 3 and 4 together; Antwerp's «أكثر من 100 مليون $» glows once as the Louvre step lands level-looking right beside it, AZTIKA shrugs between them («تقريباً» = about the same). Director: board.json values for antwerp/louvre should be (nearly) equal so the stairs don't read as a big jump.",
+   "ok": "board return 2.4 s: the step lands exactly on «100 مليون دولار», then the story's escape continues",
+   "host": [
+    {
+     "at": 305.9,
+     "pose": "shrug",
+     "why": "about the same as Antwerp — a new step beside it"
+    },
+    {
+     "at": 306.85,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 306.94,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "wipe"
+   },
+   "flow": "plate",
+   "fallback": "DayWorld road + drawn façade",
+   "note": "THE ESCAPE (back on louvre-morning, the road). On بسكوترات 307.60 two escape-scooters (art) with the two workers zoom out from under the ladder to the left (scooter zoom, motion streaks). On والطريف 308.24 the camera follows them; on هاربين 309.72 a bag swings; on طاح 310.36 the empress-crown slips out of the bag and tumbles in slow motion onto the cobbles (clang on منهم 310.70); gold pill «تاج إمبراطورة فرنسا» on تاج 311.16.",
+   "beats": [
+    307.6,
+    308.24,
+    309.72,
+    310.36,
+    311.16
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 312.52,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "object",
+   "fallback": "royal-crown (library) drawn bent: rotated 25°, one arch dented, two gems missing",
+   "note": "the FUNNY beat, close on the cobbles: the broken-crown (art) lies on its side; white pill «برا المتحف» on برا 313.16; red pill «مكسور» on مكسور 314.00 (a tiny gem rolls away, tink); red pill «ومنثني» on ومنثني 314.58 (the crown wobbles once, soft thud).",
+   "beats": [
+    313.16,
+    314,
+    314.58
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 315.1,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "lineup",
+   "note": "CAUGHT. NightSky + GridFloor; police (StoryPerson police, cyan rim) walks in from the right on الشرطة 315.10; green Stamp «انمسكوا» presses on مسكت 316.18. Four suspects (StoryPerson man/worker, hoods, red rim) pop into a row one by one 316.68 → 317.72 + white pill «4 متهمين» on الأربعة 316.68. On السجن 319.30 prison bars slide down over them (clang); white pill «ينتظرون المحاكمة» on المحاكمة 320.28 with a small gavel icon (StoryPropIcon gavel).",
+   "beats": [
+    316.18,
+    316.68,
+    317.72,
+    319.3,
+    320.28
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 320.94,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "story",
+   "note": "THE CASE FILE. CaseFile (shared) slides in centre on المجوهرات 321.17: tab «اللوفر · 2025», art royal-necklace, green stamp «انمسكوا» (pressed 321.4). White pill «بعد سنة كاملة» on سنة 322.36. LootMeter on للحين 323.40: stolen «100 مليون» full, back bar empty → red pill «مختفية» on مختفية 324.10.",
+   "beats": [
+    321.17,
+    322.36,
+    323.4,
+    324.1
+   ],
+   "host": [
+    {
+     "at": 321.17,
+     "spot": "peekLeft",
+     "pose": "think",
+     "why": "«بس المجوهرات؟»"
+    },
+    {
+     "at": 324.1,
+     "pose": "sad",
+     "why": "«للحين مختفية»"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 324.62,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "twist",
+   "out": {
+    "kind": "fly"
+   },
+   "flow": "object",
+   "fallback": "royal-crown (library) + loose gem sparkles drawn",
+   "note": "THE FEAR. Dark violet Rays; the empress-crown (art) floats centre; on انفكّت 325.74 it POPS APART — the gold frame fades and its gems scatter outward as loose sparkling stones (shatter-chime); on وانباعت 326.20 the gems slide away left into the dark, one by one; gold pill «أحجار» on أحجار 326.62. OUT: the last gems fly off frame at 326.9.",
+   "beats": [
+    325.74,
+    326.2,
+    326.62
+   ],
+   "ok": "2.4 s closing image",
+   "host": [
+    {
+     "at": 325.74,
+     "pose": "scared",
+     "why": "the crown breaks up"
+    },
+    {
+     "at": 326.9,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

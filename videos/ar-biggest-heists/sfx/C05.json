@@ -1,0 +1,93 @@
+[
+ {
+  "t": 266.41,
+  "kind": "tease"
+ },
+ {
+  "t": 268.02,
+  "kind": "clock"
+ },
+ {
+  "t": 268.85,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 280.1,
+  "kind": "scratch"
+ },
+ {
+  "t": 283.44,
+  "kind": "rise"
+ },
+ {
+  "t": 288.84,
+  "kind": "correct"
+ },
+ {
+  "t": 291.38,
+  "kind": "whoosh"
+ },
+ {
+  "t": 293.86,
+  "kind": "glitch",
+  "gain": 1
+ },
+ {
+  "t": 295.68,
+  "kind": "glass"
+ },
+ {
+  "t": 296.38,
+  "kind": "glass"
+ },
+ {
+  "t": 298.62,
+  "kind": "powerup"
+ },
+ {
+  "t": 304.16,
+  "kind": "cash"
+ },
+ {
+  "t": 307.6,
+  "kind": "whoosh"
+ },
+ {
+  "t": 310.36,
+  "kind": "fall"
+ },
+ {
+  "t": 310.7,
+  "kind": "impact"
+ },
+ {
+  "t": 314,
+  "kind": "wrong"
+ },
+ {
+  "t": 316.18,
+  "kind": "stamp"
+ },
+ {
+  "t": 319.55,
+  "kind": "slam",
+  "gain": 0.8
+ },
+ {
+  "t": 323.4,
+  "kind": "suspense"
+ },
+ {
+  "t": 324.1,
+  "kind": "wrong"
+ },
+ {
+  "t": 325.74,
+  "kind": "glass"
+ },
+ {
+  "t": 326.2,
+  "kind": "swish"
+ }
+]

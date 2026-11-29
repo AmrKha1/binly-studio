@@ -1,0 +1,21 @@
+[
+ {"t": 115.5, "kind": "whoosh"},
+ {"t": 116.16, "kind": "thump"},
+ {"t": 120.4, "kind": "pop"},
+ {"t": 128.5, "kind": "swoosh"},
+ {"t": 132.6, "kind": "tease"},
+ {"t": 135.6, "kind": "scratch"},
+ {"t": 139.16, "kind": "impact"},
+ {"t": 141.5, "kind": "swish"},
+ {"t": 146.0, "kind": "wind", "dur": 1.5, "gain": 0.7},
+ {"t": 150.54, "kind": "impact"},
+ {"t": 153.36, "kind": "cash"},
+ {"t": 157.38, "kind": "cash"},
+ {"t": 160.0, "kind": "coins"},
+ {"t": 162.0, "kind": "thump"},
+ {"t": 166.44, "kind": "suspense"},
+ {"t": 168.32, "kind": "bell", "dur": 1.5},
+ {"t": 172.1, "kind": "shutter"},
+ {"t": 172.5, "kind": "shutter"},
+ {"t": 176.9, "kind": "fall"}
+]

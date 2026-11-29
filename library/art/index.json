@@ -1069,5 +1069,539 @@
   "w": 540,
   "h": 627,
   "from": "ar-costly-mistakes"
+ },
+ "heathrow-warehouse": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/heathrow-warehouse.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "melting-workshop": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/melting-workshop.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "fortaleza-street": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/fortaleza-street.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "fortaleza-tunnel": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/fortaleza-tunnel.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "antwerp-district": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/antwerp-district.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "antwerp-vault": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/antwerp-vault.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "louvre-morning": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/louvre-morning.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "louvre-gallery": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/louvre-gallery.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "gardner-courtyard": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/gardner-courtyard.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "gardner-dutch-room": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/gardner-dutch-room.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "baghdad-bank-dawn": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/baghdad-bank-dawn.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "dubai-night": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/dubai-night.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "iraq-museum-hall": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/iraq-museum-hall.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
+ },
+ "melting-crucible": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/melting-crucible.png",
+  "w": 627,
+  "h": 635,
+  "from": "ar-biggest-heists",
+  "check": [
+   "SPECKS (4 loose bits)"
+  ],
+  "approved": "2026-11-28"
+ },
+ "gold-ring-necklace": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/gold-ring-necklace.png",
+  "w": 711,
+  "h": 612,
+  "from": "ar-biggest-heists"
+ },
+ "plain-gold-bar": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/plain-gold-bar.png",
+  "w": 662,
+  "h": 533,
+  "from": "ar-biggest-heists"
+ },
+ "artificial-grass-roll": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/artificial-grass-roll.png",
+  "w": 699,
+  "h": 646,
+  "from": "ar-biggest-heists"
+ },
+ "dirt-wheelbarrow": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/dirt-wheelbarrow.png",
+  "w": 808,
+  "h": 672,
+  "from": "ar-biggest-heists"
+ },
+ "cash-bales": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "gold",
+   "tunnel",
+   "night"
+  ],
+  "file": "el/cash-bales.png",
+  "w": 619,
+  "h": 673,
+  "from": "ar-biggest-heists"
+ },
+ "safe-deposit-box": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/safe-deposit-box.png",
+  "w": 790,
+  "h": 669,
+  "from": "ar-biggest-heists"
+ },
+ "combination-dial": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/combination-dial.png",
+  "w": 659,
+  "h": 661,
+  "from": "ar-biggest-heists"
+ },
+ "bitten-sandwich": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/bitten-sandwich.png",
+  "w": 853,
+  "h": 584,
+  "from": "ar-biggest-heists"
+ },
+ "cctv-camera": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/cctv-camera.png",
+  "w": 732,
+  "h": 598,
+  "from": "ar-biggest-heists"
+ },
+ "loose-diamonds": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/loose-diamonds.png",
+  "w": 773,
+  "h": 538,
+  "from": "ar-biggest-heists"
+ },
+ "office-key": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "diamond",
+   "security",
+   "night"
+  ],
+  "file": "el/office-key.png",
+  "w": 677,
+  "h": 584,
+  "from": "ar-biggest-heists"
+ },
+ "empress-crown": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/empress-crown.png",
+  "w": 648,
+  "h": 688,
+  "from": "ar-biggest-heists"
+ },
+ "royal-necklace": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/royal-necklace.png",
+  "w": 661,
+  "h": 670,
+  "from": "ar-biggest-heists"
+ },
+ "lift-truck": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/lift-truck.png",
+  "w": 727,
+  "h": 701,
+  "from": "ar-biggest-heists"
+ },
+ "escape-scooter": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/escape-scooter.png",
+  "w": 672,
+  "h": 699,
+  "from": "ar-biggest-heists"
+ },
+ "glass-showcase": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/glass-showcase.png",
+  "w": 534,
+  "h": 717,
+  "from": "ar-biggest-heists"
+ },
+ "broken-crown": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "louvre",
+   "jewels",
+   "night"
+  ],
+  "file": "el/broken-crown.png",
+  "w": 688,
+  "h": 605,
+  "from": "ar-biggest-heists"
+ },
+ "empty-gold-frame": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/empty-gold-frame.png",
+  "w": 751,
+  "h": 656,
+  "from": "ar-biggest-heists"
+ },
+ "storm-painting": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/storm-painting.png",
+  "w": 733,
+  "h": 595,
+  "from": "ar-biggest-heists"
+ },
+ "police-hat": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/police-hat.png",
+  "w": 694,
+  "h": 539,
+  "from": "ar-biggest-heists"
+ },
+ "handwritten-order": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/handwritten-order.png",
+  "w": 634,
+  "h": 677,
+  "from": "ar-biggest-heists"
+ },
+ "cash-truck": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/cash-truck.png",
+  "w": 920,
+  "h": 687,
+  "from": "ar-biggest-heists"
+ },
+ "dollar-stack": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "art",
+   "baghdad",
+   "night"
+  ],
+  "file": "el/dollar-stack.png",
+  "w": 687,
+  "h": 617,
+  "from": "ar-biggest-heists"
+ },
+ "cold-wallet": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/cold-wallet.png",
+  "w": 715,
+  "h": 749,
+  "from": "ar-biggest-heists"
+ },
+ "glowing-key": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/glowing-key.png",
+  "w": 718,
+  "h": 738,
+  "from": "ar-biggest-heists"
+ },
+ "crypto-coin-blue": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/crypto-coin-blue.png",
+  "w": 610,
+  "h": 651,
+  "from": "ar-biggest-heists"
+ },
+ "cuneiform-tablet": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/cuneiform-tablet.png",
+  "w": 664,
+  "h": 673,
+  "from": "ar-biggest-heists"
+ },
+ "winged-bull": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/winged-bull.png",
+  "w": 736,
+  "h": 749,
+  "from": "ar-biggest-heists"
+ },
+ "warka-vase": {
+  "kind": "el",
+  "tags": [
+   "heist",
+   "crypto",
+   "ancient",
+   "night"
+  ],
+  "file": "el/warka-vase.png",
+  "w": 475,
+  "h": 730,
+  "from": "ar-biggest-heists"
+ },
+ "mesopotamia-uruk": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/mesopotamia-uruk.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-biggest-heists"
  }
 }

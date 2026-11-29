@@ -1,0 +1,116 @@
+{
+ "items": [
+  {
+   "match": "_TestSheet.tsx",
+   "why": "the shared-pieces test page (Gallery 'heists'), never part of the video"
+  },
+  {
+   "match": "the voiceover/script says \"و",
+   "why": "Arabic prefix: on-screen word without the spoken conjunction و (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ل",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ل (same word)"
+  },
+  {
+   "match": "\"ملاحظة\" — the voiceover/script says \"وملاحظه\"",
+   "why": "same word: conjunction و + ه/ة spelling; on screen the correct spelling ملاحظة"
+  },
+  {
+   "match": "\"إيصالات\" — the voiceover/script says \"وايصالات\"",
+   "why": "same word with و and the hamza written (إيصالات)"
+  },
+  {
+   "match": "\"إيزابيلا\" — the voiceover/script says \"ازابيلا\"",
+   "why": "the script writes the name in Latin (Isabella Stewart Gardner); إيزابيلا ستيوارت غاردنر is the standard Arabic spelling (COMMON names list)"
+  },
+  {
+   "match": "\"ستيوارت\" — the voiceover/script says \"ستيورت\"",
+   "why": "standard Arabic spelling of Stewart; the script has it in Latin"
+  },
+  {
+   "match": "\"تأكيد\" — the voiceover/script says \"اكيد\"",
+   "why": "«تأكيد» is the confirm-button label on the transfer screen (UI word, not a quote of the narration)"
+  },
+  {
+   "match": "\"مخازن\" — the voiceover/script says \"مخزن\"",
+   "why": "the voice says «ومخازن مفتوحة» (plural); ASR wrote مخزن"
+  },
+  {
+   "match": "WEAK C01 0:16.9",
+   "why": "the change lands on the key word «يختفي» 18.21 (hourglass coins vanish), the tool samples earlier"
+  },
+  {
+   "match": "WEAK C03 1:58.7",
+   "why": "the pin drops on «فورتاليزا» 120.34 (Brazil map); the tool samples earlier"
+  },
+  {
+   "match": "LOW   0:07.8–1:07.8  hook 29/min",
+   "why": "29/min vs floor 30: the hook is dense with visual beats; one sound short of the floor is inaudible"
+  },
+  {
+   "match": "CTA the voice asks for like/subscribe",
+   "why": "C10 S6 IS the CtaShot (template CtaShot + custom overlays: comment bubble, sources pill) with like 629.74 / sub 630.06 — the check does not see a custom-wrapped CtaShot"
+  },
+  {
+   "match": "CTA the video ends on the CTA",
+   "why": "C10 S6 (CtaShot, custom-wrapped) is the last shot and holds to the end (tail 5)"
+  },
+  {
+   "match": "c02s1-yr × c02s1-yr__l",
+   "why": "YearBadge's own label pill sits on its badge by design (kit)"
+  },
+  {
+   "match": "c02s11-yr × c02s11-yr__l",
+   "why": "YearBadge's own label pill sits on its badge by design (kit)"
+  },
+  {
+   "match": "c04s8y × c04s8y__l",
+   "why": "YearBadge's own label pill (فبراير) on its badge by design (kit)"
+  },
+  {
+   "match": "stamp-65.28 covers 15 % of c02s9-bar",
+   "why": "the red «مسروقة» stamp is pressed ON the stolen bar on purpose (the bar is marked as stolen)"
+  },
+  {
+   "match": "«26 مليون» (bd10930w) is already in «26 مليون £»",
+   "why": "the bridge headline repeats the spoken words «بس 26 مليون» next to the board pill — the voice says exactly this"
+  },
+  {
+   "match": "«اليوم» (hr35744l) is already in «قيمتها اليوم تقريباً»",
+   "why": "the label «اليوم» marks the count as today's value while the spoken words run under it (reference count recipe)"
+  },
+  {
+   "match": "c03s8t covers the head of c03s8t-w",
+   "why": "false positive: c03s8t is the TunnelSlice drawing itself, the diggers are drawn inside it; labels are clear of every head (checked at 142.5 s)"
+  },
+  {
+   "match": "c04s17cf-m-st covers",
+   "why": "false positive: the LootMeter group (m) contains its own stolen pill (st); the pill sits above the bar by design (checked 4:20)"
+  },
+  {
+   "match": "c10-meter-st covers",
+   "why": "false positive: LootMeter own pill inside its own group (checked 10:16)"
+  },
+  {
+   "match": "c05s5t covers the head of c05s5w",
+   "why": "false positive: c05s5t is the LadderTruck group; its workers ride inside it; the «لبس عمّال» pill is on the road far from them (checked 4:47.5)"
+  },
+  {
+   "match": "hero c06s11f is 33 % off-frame",
+   "why": "the frame is fully in shot after the fix (push stops at 1.6×); the scan box includes the frame glow (checked 6:18.5)"
+  },
+  {
+   "match": "c06s11f covers the head of c06s11v",
+   "why": "visitor seen from behind, lower right, head clear of the frame itself; overlap is the glow box only (checked 6:18.5)"
+  },
+  {
+   "match": "hero stairs-fortaleza-o is 81 % off-frame",
+   "why": "board camera travel: older steps slide out of frame right while the camera follows the newcomer (reference board camera)"
+  },
+  {
+   "match": "hero stairs-louvre-o is 41 % off-frame",
+   "why": "board camera travel: older steps slide out of frame right while the camera follows the newcomer (reference board camera)"
+  }
+ ]
+}

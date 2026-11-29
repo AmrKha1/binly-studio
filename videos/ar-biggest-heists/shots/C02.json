@@ -1,0 +1,388 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 38.1,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "PLACE & TIME: NightMap mode neon, region bbox [[-8,49.5],[2.5,59]] (Britain), the island outline draws on cyan 38.20; «لندن» 38.92 a gold pin drops on London + white NPill «لندن» (48); «1983» 39.60 YearBadge «1983» (from 1990, counting BACK, riser) top-right with label «سنة». Slow push toward the pin",
+   "beats": [
+    38.92,
+    39.6
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 41.16,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "NightCity base + a drawn corrugated warehouse (long low box, roller shutter, orange floodlights on poles), wet tarmac",
+   "note": "PlateWorld look natural bg/heathrow-warehouse.jpg, slow push right→left + PlateFx rain (light). «ست» 41.16 the first Robber (shared, red rim) steps in from the left; «رجال» 41.89 the other five join in a line (walk, move()); «مسلحين» 42.46 they raise crowbars + torches (torch beams sweep); «يقتحمون» 43.02 the roller shutter SLAMS up (metal slam) and orange light spills out; «مطار هيثرو» 44.56 a plane silhouette roars low over the roof (whoosh + rumble) + white NPill «مطار هيثرو» (48) top",
+   "beats": [
+    41.89,
+    42.46,
+    43.02,
+    44.56
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 46.16,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "MoneyPile s=0.45 inside the bubble",
+   "note": "close on the leader Robber (waist-up, red rim, torch light on him); a thought Bubble grows from his head with the cash-bales (art) inside on «عشان» 46.16; «3 مليون» 47.38 white NPill «حوالي 3 مليون جنيه» (48) pops under the bubble; «كاش» 48.20 the bales glint (cash)",
+   "beats": [
+    46.44,
+    47.38,
+    48.2
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 48.54,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "flow": "object",
+   "fallback": "drawn round steel vault door (bolts, spoke wheel, thick outline)",
+   "note": "the vault-door (library art, ar 1.09, h≈620) fills the frame, torch beams of the robbers crossing it. «للخزنة» 49.58 the spoke wheel spins (clunk ×3); «لقوا» 50.12 the door cracks open — a blade of GOLD light spills out; «ما كان في الحسبة» 51.08 the robbers' shadows freeze on the floor. NEAR-SILENCE 52.10–52.66 (all sound drops, only a low riser)",
+   "beats": [
+    49.58,
+    50.12,
+    51.08
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 52.66,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "in": {
+    "kind": "flash"
+   },
+   "flow": "object",
+   "fallback": "HeroObject draw: stacked gold bars (trapezoid bars, bevel, highlight stripe)",
+   "note": "REVEAL: Flash + boom; gold-bars (library art, ar 1.45, h≈420) on gold Rays with RevealRing (tail — the chapter's big reveal); WordPop «ذهب» 52.66 gold 160 px top. «ثلاثة» 53.94 the stack MULTIPLIES — two more stacks slide out from behind, then a wall of bars fills the floor; «طن» 54.48 white NPill «حوالي ثلاثة طن» (52) with a heavy thump",
+   "beats": [
+    53.16,
+    53.94,
+    54.48
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 55.42,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "props.art = 'coin:£' if gold-bars is missing",
+   "props": {
+    "at": 55.42,
+    "src": "ar-biggest-heists/el/gold-bars.png",
+    "ar": 1.45,
+    "glow": "#FFC928",
+    "h": 380,
+    "label": {
+     "text": "قيمته وقتها",
+     "at": 55.73,
+     "kind": "white"
+    },
+    "value": "26 مليون £",
+    "countAt": 55.42,
+    "spoken": [
+     {
+      "w": "26",
+      "at": 56.4
+     },
+     {
+      "w": "مليون",
+      "at": 56.74,
+      "tone": "gold"
+     },
+     {
+      "w": "جنيه",
+      "at": 58.04
+     },
+     {
+      "w": "إسترليني",
+      "at": 58.42
+     }
+    ]
+   },
+   "spoken": "26 مليون جنيه إسترليني",
+   "host": [
+    {
+     "at": 55.42,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the gold's value"
+    },
+    {
+     "at": 57.06,
+     "pose": "wow",
+     "why": "26 million lands"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 59.02,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "game": "stairs",
+    "entries": "@board",
+    "words": [
+     {
+      "w": "مو",
+      "at": 60.64
+     },
+     {
+      "w": "كيف",
+      "at": 60.86
+     },
+     {
+      "w": "تسرق",
+      "at": 61.1,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the gold bars fly from S6 onto STEP 1 «26 مليون £» (board.json heathrow at 59.10, boom); the summit «؟» waits",
+   "host": [
+    {
+     "at": 59.1,
+     "pose": "point",
+     "why": "the gold takes step 1"
+    },
+    {
+     "at": 61.1,
+     "pose": "think",
+     "why": "stealing isn't the problem"
+    },
+    {
+     "at": 61.75,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 61.8,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "inside the dark warehouse (drawn: corrugated wall, orange floodlight): the six Robbers around a big mountain of gold bars; «مشكلتك» 61.80 they stop celebrating; «كيف» 62.72 they turn to each other (think poses, heads tilt); «تصرّفه» 63.01 gold NPill «كيف تصرّفه؟» (56) pops above the pile",
+   "beats": [
+    62.72,
+    63.01
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 63.86,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "measure",
+   "note": "GoldMelt (shared) stage 0: ONE big gold bar close (h≈360) with its SERIAL STRIP (abstract marks, never digits). «سبيكة» 64.13 the bar pops on cyan HoloRing; «المسروقة» 65.28 a red Stamp «مسروقة» (72) presses on its side; «أرقام» 66.34 the serial strip glows cyan + Callout «أرقام» (48); «يشوفها» 67.64 a Magnifier glides over the strip; «من وين جت» 68.64 a dotted red Route draws from the bar back to a tiny warehouse icon + white pill «هيثرو» (48)",
+   "beats": [
+    64.13,
+    65.28,
+    66.34,
+    67.64,
+    68.64
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 69.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld dark (no window) + a drawn brick furnace with orange mouth, PlateFx embers",
+   "note": "PlateWorld natural bg/melting-workshop.jpg, slow push + PlateFx embers; GoldMelt on top (p stages on the words): «سووا؟» 69.59 a gold «؟» pops over two Robbers; «ذوّبوه» 70.24 the serial bars drop into the crucible (furnace roar); «صهروه» 71.02 they melt and glow white-orange; «وأعادوا صبّه» 71.86 the crucible tips — a molten stream pours into plain moulds (pour hiss); «وباعوه» 72.84 PLAIN bars (no strip) stack up; «ذهب عادي» 74.08 green ✔ MarkPill «ذهب عادي» (ding)",
+   "beats": [
+    69.59,
+    70.24,
+    71.02,
+    71.86,
+    72.84,
+    74.08
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 74.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "a British high street at night (NightCity base, warm lamps) with a JEWELLER's window glowing gold (rings + chains on velvet, drawn). Three shoppers (woman, man, oldMan; gold rims) at the window. «مقولة مشهورة» 75.66 a whisper passes from one to the next (small Bubbles «…» hop between them) + gold NPill «مقولة مشهورة» (48) top; «بريطانيا» 76.72 white NPill «بريطانيا» (48); «اشتريت ذهب» 77.51 the woman buys a ring — the box opens with a glint; «بعد 1983» 79.12 a small YearBadge «1983» with label «بعد» pops top-right",
+   "beats": [
+    75.66,
+    76.72,
+    77.51,
+    79.12
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 80.8,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "measure",
+   "note": "extreme close on the new ring in its box (drawn gold band, big). «ممكن» 81.94 a Magnifier slides over it; inside the lens a faint glowing piece of the SERIAL MARKS from S9 shows in the gold; «شوي» 82.86 the marks glow brighter (shimmer); «هالسرقة» 83.92 a red rim pulses round the lens + red NPill «ذهب هالسرقة» (44)",
+   "beats": [
+    81.94,
+    82.86,
+    83.92
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 84.38,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "reveal",
+   "signature": true,
+   "flow": "object",
+   "fallback": "drawn rings/necklace (gold torus band, chain of small gold ovals with a pendant)",
+   "idea": "the melted gold comes out of the mould as wedding rings and necklaces — on smiling people's hands, each tagged as evidence",
+   "note": "★ SIGNATURE (brief). Warm party light on violet: fg = three big hands/necklines (left: a bride's hand with a ring, centre: a man's chest with a gold chain, right: a woman's neck with a necklace — StoryPerson waist-up crops, gold rims), mid = the people smiling/talking, bg = soft bokeh lights. 84.38 the last plain bar from S10 (carry) bursts into gold-ring-necklace pieces that FLY onto the three (ring slides on a finger, chain drops on a neck), ding ×3. «لابسين» 86.08 the pieces glow brighter; PAYOFF «دليل الجريمة» 86.52: red EVIDENCE TAGS on strings drop onto each piece (tag text «دليل», 44) + camera snaps 1.0→1.1 + Stamp-like thump; «ما يدرون» 87.86 the three keep laughing (talk/cheer poses) — unaware",
+   "beats": [
+    86.08,
+    86.52,
+    86.88,
+    87.86
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 88.38,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "mystery",
+   "note": "a stack of PLAIN gold bars on a counter; across it a black BUYER silhouette (businessman, no rim — unknown) behind a MysteryTile glow. «والأغرب؟» 88.38 a big gold «؟» pops over the buyer; «اشتروا» 90.34 a hand slides a money bag across the counter; «انصهر» 91.52 the bars slide toward the buyer",
+   "beats": [
+    89.7,
+    90.34,
+    91.52
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 91.96,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "flow": "plate",
+   "fallback": "the S2 drawn warehouse by day-dusk",
+   "spoken": "بحوالي 13 مليون جنيه",
+   "note": "PlateWorld natural bg/heathrow-warehouse.jpg again (same place = same plate), slow pull-back. The buyer steps into the light = a banker (cyan rim) in front of the SAME warehouse: «الشركة نفسها» 92.64 white NPill «الشركة نفسها» (52) over him; «انسرق منها» 93.38 a red dotted arrow loops from the warehouse to the bars; «رجعت اشترت» 94.04 he hands over a money bag and the bars ride back along a GREEN arrow closing the loop; «13 مليون» 96.06 CountNumber «13 مليون £» (120) lands gold + spoken words «بحوالي 13 مليون جنيه» under it",
+   "beats": [
+    92.64,
+    93.38,
+    94.04,
+    96.06
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 97.56,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "compare",
+   "note": "one gold bar centre on violet; two paper Receipts slap on either side: «دفعت» 97.84 the first (row «مدفوع» ✔); «مرتين» 98.66 the second + dashed bracket over both with a big gold «×2» (boom) + gold WordPop «مرتين» (120)",
+   "beats": [
+    97.84,
+    98.66
+   ],
+   "host": [
+    {
+     "at": 97.56,
+     "spot": "peekRight",
+     "pose": "shrug",
+     "why": "paid twice for the same gold"
+    },
+    {
+     "at": 99.25,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 99.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "twist",
+   "note": "the same bar on WarWorld (red, smoke, embers) fading in under it; «الحظ» 100.84 its gold glow sickens to dull red and a crack runs across the glow (low boom)",
+   "beats": [
+    100.45,
+    100.84
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 101.46,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "lineup",
+   "note": "WarWorld red: a row of 20 small faceless StoryPerson figures (mixed roles, grey-red rims) across the frame; «20 شخص» 102.90 red NPill «حوالي 20 شخص» (52) top; «علاقة بالقضية» 103.70 thin red strings draw from each figure to a CaseFile silhouette in the middle (thread board); «انقتلوا» 104.70 the figures fade to grey one after another (no violence, quiet thump); «على مر السنين» 105.48 blank calendar pages blow across (no numbers)",
+   "beats": [
+    102.9,
+    103.7,
+    104.7,
+    105.48
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 106.18,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "news",
+   "out": {
+    "kind": "fly"
+   },
+   "note": "Newspapers + PaperStorm on dark violet: «الصحافة» 107.02 two front pages slap in (headlines «ذهب هيثرو؟» and «لعنة؟»); «لعنة السرقة» 108.28 the third, biggest page slaps on top: headline «لعنة السرقة» in red; 108.86 CaseFile (shared) slaps over them: tab «هيثرو · 1983», art gold-bars, red stamp «لعنة السرقة» pressed at 108.86 (no LootMeter — no return number is spoken). OUT 109.10: the file flies up-left toward the stairs (fly)",
+   "beats": [
+    107.02,
+    108.28,
+    108.86
+   ]
+  }
+ ]
+}

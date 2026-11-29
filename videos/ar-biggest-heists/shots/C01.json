@@ -1,0 +1,328 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 0,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "flow": "object",
+   "fallback": "HeroObject draw: a code-drawn sandwich (two bread halves, salami + lettuce layers, a round BITE cut out of one corner, thick outline, highlight stripe)",
+   "note": "PAYOFF AT 0 s (no title): NightSky dark + a single cold spotlight cone from top; the bitten-sandwich (art) hangs centre-right (x≈1150, h≈440) on a small HoloRing, slow turn, crumbs floating. ≈0.80 «نصّه» (hand-timed) a gold Callout dot on the BITE; ≈1.10 «مأكول» two crumbs fall off + soft pop. Hold the tension: it looks harmless",
+   "beats": [
+    0.6,
+    1.15
+   ],
+   "host": [
+    {
+     "at": 0,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the strange first clue at once (the payoff image)"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 1.81,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "Sparkle clusters + small drawn cyan diamonds (rhombus, facets, thick outline) for loose-diamonds",
+   "note": "carry: the sandwich from S1 SLAMS down (drop, 0.25 s, thump + Flash 0.3) on «طيّح» 1.81 onto a line of 4 Robbers (shared Robber, red rim) standing on a dark vault floor (NightSky + GridFloor tinted cold blue); they topple like bowling pins away from it (staggered 0.08 s, eased). ≈2.75 «عصابة» red NPill «أخطر عصابة ألماس» (52 px) pops above them; ≈3.25 «ألماس» the loose-diamonds (art) spill out of their bag across the floor, glittering; ≈3.85 «العالم» camera punch-in 1.0→1.08 on the sandwich lying on top",
+   "beats": [
+    2.17,
+    2.55,
+    3.25,
+    3.85
+   ],
+   "host": [
+    {
+     "at": 2.55,
+     "pose": "react",
+     "why": "a sandwich took down a diamond gang"
+    }
+   ],
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.22
+   }
+  },
+  {
+   "id": "S3",
+   "start": 4.43,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "EmptyFrame (shared) alone on a deep red museum wall (gradient + faint panelling), one warm spotlight from above: ornate gold frame w≈620, empty=1, dark canvas with a faint glowing GHOST outline of a painting. ≈5.05 «فاضية» the ghost outline flickers once; ≈5.50 «معلّقة» the frame sways 1.5° and settles + its label plate (no text) catches the light; ≈6.95 «ثلاثين» grey NPill «أكثر من ثلاثين سنة» (48) pops under the frame while dust motes drift through the spotlight and a cobweb draws itself into the frame's corner. Slow push-in",
+   "beats": [
+    5.05,
+    5.5,
+    6.95
+   ],
+   "host": [
+    {
+     "at": 4.43,
+     "off": true,
+     "why": "the empty frame owns the screen"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 7.76,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "mystery",
+   "note": "pull back along the same wall: THREE EmptyFrames in a row (different sizes), each under its own spotlight. «لوحات» 8.30 each ghost outline lights up faint gold (left→right 0.12 s apart); «محد يدري» 9.00 a big gold «؟» (GlowText 140) pops inside each frame one by one (9.00, 9.28, 9.56); «وينها» 9.90 the spotlights dim slightly — the questions keep glowing",
+   "beats": [
+    8.3,
+    9,
+    9.56,
+    9.9
+   ],
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "S5",
+   "start": 10.34,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "HeroObject draw={documentArt('…')} — a sheet with scribble lines, no seal text",
+   "note": "the handwritten-order (art) on a dark desk under a green-shaded lamp (warm pool of light). «مكتوبة» 10.90 abstract ink lines write themselves across the sheet (scribble strokes, NO readable letters); «بخط اليد» 11.62 a signature scrawl draws at the bottom; «طلّعت» 12.00 the sheet lifts and glows gold (HeroObject finish); «مليار دولار» 12.60 gold NPill «مليار $» (64) pops beside it with RevealRing + cash shimmer",
+   "spoken": "مليار دولار",
+   "beats": [
+    10.9,
+    11.62,
+    12,
+    12.6
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 13.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "NightCity front tower as the bank (columns drawn) + StoryPropIcon money stacks; truck = a dark box truck drawn (cab + box, round wheels)",
+   "note": "night: the bank-building (library art) centre on NightCity, a cash-truck (art) at its door. «بنك مركزي» 13.84 the paper from S5 flies in and slips under the door (carry); «ليلة» 14.78 a thin crescent moon rises top-left, the bank windows go dark one by one; «وحدة» 15.24 the doors swing open and money bundles stream into the truck (FlyingBills along a curve, cash sound)",
+   "beats": [
+    13.84,
+    14.78,
+    15.24
+   ],
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "S7",
+   "start": 15.8,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "measure",
+   "note": "a code-drawn gold STOPWATCH (HeroObject draw: round gold case, crown button, white dial with 12 tick marks, no digits, one red hand) big centre on violet Rays. On «ونص ساعة» 15.80 gold NPill «نص ساعة» (56) pops under it and the red hand sweeps HALF a turn (12 → 6) fast with ticking 15.80→16.80; «كانت كافية» 17.19 the case flashes once (ding)",
+   "beats": [
+    16.4,
+    17.19
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 17.9,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "hourglass drawn (two glass bulbs, gold frame) + coinArt('₿', blue) small coins",
+   "spoken": "مليار ونص",
+   "note": "match from the stopwatch: the golden-hourglass (library art, ar 0.58, h≈520) centre-right; its TOP bulb is full of small glowing blue crypto-coin-blue coins. «يختفي» 18.21 the coins pour down the neck — and VANISH into blue sparkles instead of landing (the bottom stays empty); «مليار» 18.86 gold NPill «مليار ونص $» (64) pops beside it; «ونص» 19.44 the last coin vanishes, the empty glass glints (shimmer)",
+   "beats": [
+    18.21,
+    18.86,
+    19.44
+   ],
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "S9",
+   "start": 20,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "flash"
+   },
+   "note": "THE BOARD IS BORN: NightSky + GridFloor wide + StairGame with the board.json entries (videos/ar-biggest-heists/board.json, wrapped in stairCamT) — no step has arrived yet, so ADD 8 GHOST STEPS: dashed violet outlines of the 8 steps at the StairGame layout (rising RIGHT → LEFT), fading up from 20.00. summitAt 21.14 «سلّم»: the gold «؟» lands on the summit (riser built in). WordPop top (y≈150, 120 px): «سلّم» 21.14 · «أكبر» 21.52 gold · «السرقات» 22.06; «التاريخ» 22.72 sparkles burst along the dashed stairs",
+   "beats": [
+    21.14,
+    21.52,
+    22.06,
+    22.72
+   ],
+   "host": [
+    {
+     "at": 20,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the staircase we will climb"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 23.24,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "roadmap",
+   "drift": false,
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "same board, camera lower and closer on the bottom (right) steps. «درجة» 23.24 the first 4 ghost steps light up green one after another (0.1 s apart, tick each); «درجة» 23.94 the next 4 light up toward the summit; «وكل سرقة» 24.42 a small gold coin lands on the lowest step and HOPS up the stairs step by step, growing at every hop (coin → coin stack → money bag, popRef on each landing, coin ticks); «أكبر» 25.32 on the last hop the money bag reaches the foot of the summit and stops, dwarfed by the «؟» + gold WordPop «أكبر» (120) top",
+   "beats": [
+    23.24,
+    23.94,
+    24.42,
+    25.32
+   ],
+   "host": [
+    {
+     "at": 23.24,
+     "off": true,
+     "why": "the staircase owns the frame (summit fully visible)"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 26.54,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "signature": true,
+   "flow": "object",
+   "fallback": "each orbiter drawn: sandwich (S1 draw), EmptyFrame mini, documentArt(), the S7 stopwatch",
+   "idea": "the four teaser heists orbit the summit «؟» like moons, each wearing a «$» tag — the one at the centre refuses the dollar",
+   "note": "★ SIGNATURE (brief). The summit «؟» (MysteryBox gold, size≈300) big centre on violet Rays + Bokeh; the four teasers (bitten-sandwich · mini EmptyFrame · handwritten-order · the stopwatch, each h≈150 with its own glow and a small gold «$» tag) fly in from the 4 corners on «وبالأخير» 26.54 and settle into a tilted ORBIT around it (ellipse rx 560 ry 170, front ones bigger/brighter, back ones dimmer). «بنوصل» 27.42 the camera slowly pushes in. «ما تنحسب» 28.82: one «$» tag peels off an orbiter, flies at the «؟» and SHATTERS against it (red ✖ Mark + glass tick); «بالدولار» 29.36 the other three «$» tags dim to grey; «أصلاً» 29.90 the «؟» flares (Flash 0.35 + RevealRing tail) and the orbit speeds up",
+   "beats": [
+    27.42,
+    28.82,
+    29.36,
+    29.9
+   ],
+   "host": [
+    {
+     "at": 26.54,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at the summit «؟»"
+    },
+    {
+     "at": 28.82,
+     "pose": "think",
+     "why": "a theft you can't count in dollars?"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 30.32,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "mystery",
+   "note": "dark violet Rays + Bokeh; the summit «؟» (MysteryPillar, small) glows at left-centre (x≈760). AZTIKA big closeRight talks to the viewer. WordPop (y≈200, 120 px, right-aligned left of him): «بتضايقك» 31.30 gold · «أكثر» 31.92 · «منهم كلهم» 32.36; «كلهم» 32.68 the pillar pulses once (thump)",
+   "beats": [
+    31.3,
+    31.92,
+    32.68
+   ],
+   "host": [
+    {
+     "at": 30.32,
+     "spot": "closeRight",
+     "pose": "viewer",
+     "why": "«بتضايقك» — speaks to the viewer directly"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 33.1,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "list",
+   "flow": "object",
+   "fallback": "MoneyPile s=0.6 + a drawn manila price tag on a string",
+   "note": "THE NOTE (small, not a text card): a small yellow sticky note slaps top-left on «وملاحظة» 33.10 with a pin (NPill-size text «ملاحظة»); centre-left: the money-bundles (library art, h≈300) with a manila PRICE TAG hanging on a string (empty). «الأرقام» 34.18 the tag swings; «بقيمتها» 35.44 the tag fills with a gold small clock icon + «بقيمتها»; «وقت السرقة» 35.96 a red Stamp «وقت السرقة» (size 64) presses onto the tag",
+   "beats": [
+    34.18,
+    35.44,
+    35.96
+   ],
+   "host": [
+    {
+     "at": 33.78,
+     "pose": "list",
+     "why": "a small rule for the viewer"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 36.24,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "the stamped tag shrinks into a corner pin (top-left, small) — the rule stays pinned; dark gold Rays; «إلا إذا» 36.70 a small grey NPill «إلا إذا قلت غير كده» (40) pops next to the tag; «كده» 37.94 punch-in + OUT: StripeWipe into C02",
+   "beats": [
+    36.7,
+    37.94
+   ],
+   "host": [
+    {
+     "at": 36.7,
+     "pose": "sure",
+     "why": "a promise to the viewer"
+    },
+    {
+     "at": 38.05,
+     "off": true
+    }
+   ],
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.25
+   }
+  }
+ ]
+}

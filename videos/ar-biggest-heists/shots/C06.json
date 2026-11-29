@@ -1,0 +1,471 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 327,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "compare",
+   "in": {
+    "kind": "wipe"
+   },
+   "flow": "object",
+   "fallback": "Robber (shared) ×4 in Lineup frames",
+   "note": "BRIDGE. NightSky + GridFloor. A Lineup of 4 round frames (centre-right, x 820–1640, y 470), each holding a faceless suspect (Robber shared: balaclava, red rim) = the Louvre gang of C05, popping one by one 327.10→327.80. Gold NPill «اللوفر» above them on اللوفر 328.38; on عرفوا 328.82 a green ✔ slams on every frame in turn (0.12 s apart, dings) + green MarkPill ✔ «عرفوا مين» under the row (y 700); on سرق 329.74 the row slides right and dims (flyOut starts 329.9)",
+   "beats": [
+    328.38,
+    328.82,
+    329.74
+   ],
+   "host": [
+    {
+     "at": 328.5,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at the solved case"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 330.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "mystery",
+   "note": "the SECOND museum, unknown: code-drawn dark classical doorway (arch, two columns, closed double door) centre-right on NightSky with fog (CloudWorld low). White NPill «متحف ثاني» over the arch on متحف 330.36; grey→white NPill «أكثر من ثلاثين سنة» on ثلاثين 332.14 (y 230); on للحين 333.78 the door creaks open a crack — black inside; on مين دخل 334.70 a pitch-black human silhouette stands in the gap with a big gold «؟» (MysteryTile style, thump) — the open question of this case",
+   "beats": [
+    330.36,
+    332.14,
+    333.78,
+    334.7
+   ],
+   "host": [
+    {
+     "at": 333.78,
+     "pose": "think",
+     "why": "«ما يعرفون حتى مين دخل»"
+    },
+    {
+     "at": 335.1,
+     "off": true,
+     "why": "the story starts"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 335.26,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "dissolve"
+   },
+   "flow": "plate",
+   "fallback": "NightCity (moonlit, base 900) + a code-drawn arched palazzo facade",
+   "note": "PLACE & TIME. PlateWorld look=natural bg/gardner-courtyard (moonlit Venetian courtyard), slow camera from the floor up toward the glass roof (s 1.08 → 1.0, y drifting up), PlateFx dust. YearBadge top-right counts BACK from 2025, accelerating, lands «1990» on 1990 337.86; its place pill «بوسطن» pops on 335.26, its label pill «18 مارس» on مارس 337.16. On الساعة 338.36 a big moonlit clock face (code: cream dial, gold rim, NO digits, tick marks) fades up in the roof glass; its hands sweep to 1:20 on وحدة 339.82–340.46 (ticks) + white NPill «وحدة وثلث بالليل» on بالليل 340.86",
+   "beats": [
+    336.21,
+    337.16,
+    337.86,
+    338.36,
+    339.82,
+    340.86
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 341.28,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld dark + a code-drawn glass side door",
+   "note": "same plate (gardner-courtyard), camera lower-right on a side door with a glass panel (code-drawn over the plate, warm light inside). Two fake police (StoryPerson police: police hat + uniform, RED rim #FF5A6A = fakes) walk in from the right and stop at the door 341.28→342.3; red NPill «لبس شرطة» over them on شرطة 342.54. Gold NPill «متحف إيزابيلا ستيوارت غاردنر» top-centre on متحف 343.54. Behind the glass: the guard (StoryPerson man, cap, CYAN rim). On وبطريقة 345.34 the guard leans to the glass (think); on أقنعوا 346.30 a thought Bubble grows from his head with the police-hat icon + green ✔ (he believes them); on يفتح 347.54 the door swings open toward them (creak) and light spills out over the fakes",
+   "beats": [
+    342.54,
+    343.54,
+    345.34,
+    346.3,
+    347.54
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 348.14,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "count",
+   "flow": "plate",
+   "fallback": "RoomWorld red-tinted + empty-gold-frame art ×3 on the wall",
+   "note": "inside: PlateWorld bg/gardner-dutch-room very dark; the two fakes' flashlight cones sweep over the gold frames on the wall. On راحتهم 349.20 one fake leans back casually (idle) while the other lifts a frame off the wall. Right side: a glowing stopwatch ring (code: gold ring, a sweeping hand) — CountNumber «81» counts 349.98→351.62 (white → gold) inside it + white NPill «دقيقة داخل المتحف» on دقيقة 350.24 under it; on المتحف 352.12 the ring completes and the flashlights snap off",
+   "spoken": "81 دقيقة داخل المتحف",
+   "beats": [
+    349.2,
+    349.98,
+    350.24,
+    351.62,
+    352.12
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 352.68,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "flow": "object",
+   "fallback": "storm-painting: a code-drawn boat on dark green waves in a gold frame",
+   "note": "dark red damask wall (code), Bokeh. MassGrid of 13 small gold frames (5+5+3, each a dark canvas) pops in 353.28→354.0 + CountNumber «13» above them (gold) + white NPill «قطعة فنية» on قطعة 354.24. On لوحات 355.58 the grid dims and two big frames slide forward: RIGHT the storm-painting (art) with gold name pill «رامبرانت» on 356.34; LEFT a second frame with a code-drawn quiet painting (a lit window, two faceless figures by a keyboard instrument, soft blue/yellow) with gold name pill «فيرمير» on 357.02",
+   "spoken": "وطلعوا بـ13 قطعة فنية",
+   "beats": [
+    353.28,
+    354.24,
+    355.58,
+    356.34,
+    357.02
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 357.44,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "if storm-painting.png is missing: the S6 code-drawn storm painting (boat on dark green waves in a gold frame) via HeroObject draw",
+   "props": {
+    "at": 357.6,
+    "src": "ar-biggest-heists/el/storm-painting.png",
+    "ar": 0.8,
+    "value": "500 مليون $",
+    "countAt": 359.12,
+    "spoken": [
+     {
+      "w": "قيمتها",
+      "at": 357.44
+     },
+     {
+      "w": "اليوم",
+      "at": 358.08
+     },
+     {
+      "w": "تقريباً",
+      "at": 358.46
+     },
+     {
+      "w": "500",
+      "at": 359.12
+     },
+     {
+      "w": "مليون",
+      "at": 359.44,
+      "tone": "gold"
+     },
+     {
+      "w": "دولار",
+      "at": 360.36
+     }
+    ],
+    "label": {
+     "text": "اليوم",
+     "at": 358.08
+    }
+   },
+   "spoken": "قيمتها اليوم تقريباً 500 مليون دولار",
+   "note": "the stolen Rembrandt on gold rays; 500 مليون $ counts and lands gold on دولار 360.36",
+   "host": [
+    {
+     "at": 357.44,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the painting"
+    },
+    {
+     "at": 360.36,
+     "pose": "wow",
+     "why": "500 million lands"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 360.86,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "flow": "object",
+   "fallback": "CaseFile art slot: code-drawn storm painting",
+   "note": "BACK TO THE BOARD: render the BoardShot (night-templates, game stairs, entries @board, its own camera) — the empty-gold-frame takes step 5 «500 مليون $» on أكبر 361.50 (boom). Headline words «أكبر» 361.50 · «سرقة» 362.22 · «فنية» 362.58 (gold). On وما 363.66 the CaseFile (shared: place «بوسطن», year «1990», art storm-painting) drops and slaps onto step 5; on انحلّت 364.03 its red stamp «ما انحلّت» presses (Stamp)",
+   "beats": [
+    361.5,
+    362.58,
+    363.66,
+    364.03
+   ],
+   "host": [
+    {
+     "at": 361.9,
+     "pose": "point",
+     "why": "the frame takes step 5"
+    },
+    {
+     "at": 363.5,
+     "pose": "shrug",
+     "why": "«وما انحلّت للحين»"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 365.02,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline town (the past) + RoomWorld wall with gold frames",
+   "note": "the strangest part. PlateWorld bg/gardner-courtyard in a warm golden daylight grade (tint = the past). On أغرب 366.06 a gold sparkle burst + soft riser. On صاحبة 366.64 Isabella (StoryPerson woman, long gown, hair bun, GOLD rim) rises in centre-left + gold name pill «إيزابيلا ستيوارت غاردنر» over her on المتحف 367.34. On وصّت 368.14 she holds out a scroll (prop scroll) that unrolls big beside her (documentArt with a red wax seal, no letters); on يتغير 368.82 the seal presses (Stamp gold «ما يتغير فيه شيء», rot −6, size 80)",
+   "beats": [
+    366.06,
+    366.64,
+    367.34,
+    368.14,
+    368.82
+   ],
+   "host": [
+    {
+     "at": 365.02,
+     "spot": "peekRight",
+     "pose": "think",
+     "why": "«وهنا يجي أغرب شيء» — an aside"
+    },
+    {
+     "at": 366.5,
+     "off": true,
+     "why": "the story takes over"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 369.64,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "signature": true,
+   "in": {
+    "kind": "match"
+   },
+   "flow": "plate",
+   "fallback": "RoomWorld with red damask tint + EmptyFrame (shared) code-drawn",
+   "idea": "the stolen painting lifts out of its frame like a ghost, and the EMPTY gold frame is hung back in its place — it still hangs there today",
+   "note": "★ EMPTY FRAME. STAGING: fg = a brass stanchion + velvet rope (dark silhouette, bottom-left); mid = EmptyFrame (shared: src storm-painting, w≈560, label plate «رامبرانت») centred on the wall; bg = PlateWorld bg/gardner-dutch-room (red damask, lamp light), 2 more EmptyFrames dim on the wall left/right. CAMERA: starts medium on the frame (s 1.15) → pulls back + pans slightly left on 373.46 to show all three → slow push. 369.64 a worker (StoryPerson worker, cyan rim) walks in from the right carrying a new code-drawn landscape canvas toward the frame; on ثانية 371.22 red MarkPill ✖ «لوحات ثانية» and he walks back out. PAYOFF on الإطارات 372.32: the storm-painting LIFTS out of the frame (rises 70 px, dissolves into gold dust drifting up), the dark empty canvas + a faint ghost outline remain, the frame flashes gold on its edge (shimmer) — the frame STAYS. Gold NPill «الإطارات الفاضية» under it on الفاضية 372.80. On نفس 373.46 the two other empty frames light up one by one (lamp clicks). On معلّقة 374.94 white NPill «وللحين معلّقة»",
+   "beats": [
+    370.84,
+    371.22,
+    372.32,
+    372.8,
+    373.46,
+    374.32,
+    374.94
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 375.46,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: RoomWorld red tint + EmptyFrame. TODAY, same room (continues S10's camera, no cut feel). A visitor (StoryPerson man, CYAN rim, seen from behind, bottom-right foreground) walks in on تروح 375.46 and stops in front of the frame on توقف 376.68; gold NPill «اليوم» top-right on اليوم 376.32. CAMERA: from 376.68 pushes over his shoulder INTO the frame (s 1.0 → 2.1 by 379.0, ease.inOut); on إطار 377.70 a light sweep runs along the gold carving, on فخم 378.54 sparkles on its corners. NEAR-SILENCE 378.9–379.7 (no sounds). On وما فيه شيء 379.00 the frame fills the screen: only the dark canvas and the faint ghost outline; WordPop «وما فيه شيء» (شيء grey→white, size 120) on 379.00/379.24/379.57",
+   "beats": [
+    376.32,
+    376.68,
+    377.7,
+    378.54,
+    379
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 379.7,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "flow": "object",
+   "fallback": "MoneyPile (kit) for money-pile",
+   "note": "pull back from the empty frame (now small, top-left of the red wall) → a reward poster (code: cream paper, thick outline, gold header strip, pinned with a red pin) slaps onto the wall centre-right on مكافأة 380.84 with header «مكافأة»; CountNumber «10 ملايين $» counts 381.44→383.08 in the poster (white → gold); the money-pile (art) grows under it on دولار 382.42 + FlyingBills burst; on معلومة 383.26 a small white NPill «لأي معلومة» under the poster; on ترجّع 383.86 a gold dotted arrow draws from the poster to the empty frame (the paintings' way back)",
+   "spoken": "مكافأة 10 ملايين دولار",
+   "beats": [
+    380.84,
+    381.44,
+    382.42,
+    383.26,
+    383.86
+   ],
+   "host": [
+    {
+     "at": 379.7,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the reward"
+    },
+    {
+     "at": 381.6,
+     "pose": "point",
+     "why": "the 10 million"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 384.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "CaseFile art slot: code-drawn storm painting",
+   "note": "the silence. On 10 ملايين 384.70 the poster's «10 ملايين $» pulses once (tada) and the camera slowly pulls back. NEAR-SILENCE 385.5–386.8 (only the room tone). On ولا أحد 386.12 the money-pile dims grey and the bills stop fluttering; grey WordPop «ولا أحد تكلم» (تكلم white) at the bottom on 386.12/386.45/386.82. On تكلم 386.82 the CaseFile (from S8) slides in from the left beside the poster: its LootMeter shows the stolen bar full red «13 قطعة» and the back bar EMPTY with grey label «للحين ما رجع» (the meter fills to nothing, a soft thump)",
+   "beats": [
+    384.7,
+    386.12,
+    386.82
+   ],
+   "ok": "payoff hold: the silence after the reward IS the beat",
+   "host": [
+    {
+     "at": 386,
+     "pose": "shrug",
+     "why": "«ولا أحد تكلم»"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 387.28,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "timeline",
+   "in": {
+    "kind": "match"
+   },
+   "note": "OPEN LOOP. NightSky + GridFloor. A big tear-off calendar block (code, CalendarCard look: white page, red top band, thick outline) drops centre-left (x 760) on خلّك 387.58; its page shows «18» on 18 388.94 and «مارس» under it on مارس 390.24; a red pin stabs into it (thump) on 390.24 and a gold glow ring stays around it — remember this page (it stays to the end of the chapter's next shot)",
+   "beats": [
+    387.58,
+    388.94,
+    390.24
+   ],
+   "host": [
+    {
+     "at": 387.6,
+     "spot": "closeRight",
+     "pose": "viewer",
+     "why": "«خلّك فاكر» — talks to the viewer"
+    },
+    {
+     "at": 389.6,
+     "pose": "point",
+     "why": "points at the date"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 390.58,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "timeline",
+   "note": "the calendar keeps «18 مارس» on top while a small year strip under it («1990», spoken earlier) starts flipping forward: blank pages tear off and fly to the upper-right FAST, accelerating (paper flutter), on بعد 390.96; white NPill «بعد 13 سنة» on 13 391.26; on بالضبط 392.60 the flipping stops with a snap (the strip shows NO year — 2003 is spoken in C07); on نفس اليوم 393.32 the «18 مارس» page flashes gold + green ✔ MarkPill «نفس اليوم»",
+   "beats": [
+    390.96,
+    391.26,
+    392.6,
+    393.32
+   ],
+   "host": [
+    {
+     "at": 391.26,
+     "pose": "list",
+     "why": "counts 13 years"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 394.06,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "note": "back on the board (BoardShot stairs @board as the base layer, camera on steps 5–6): on سرقة 394.62 a BLACK silhouette of the next contender (cash-truck shape, solid black) rises on the empty step 6 (riser → boom); on أكبر 395.02 a gold bracket draws from step 5's frame to the silhouette; on بمرتين 395.52 gold «×2» slams on the bracket (GlowText 120, bigger boom, Flash 0.3)",
+   "beats": [
+    394.62,
+    395.02,
+    395.52
+   ],
+   "host": [
+    {
+     "at": 394.06,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at the next step"
+    },
+    {
+     "at": 395.6,
+     "pose": "wow",
+     "why": "«بمرتين»"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 396.22,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "twist",
+   "out": {
+    "kind": "wipe"
+   },
+   "flow": "object",
+   "fallback": "police-hat: StoryPerson hat police drawn alone; office-key: a code-drawn gold key",
+   "note": "NightSky. The police-hat (art) drops centre on اللص 397.00 (the disguise of this chapter); on يتنكّر 397.96 a red ✖ slams on it + red MarkPill ✖ «ما احتاج يتنكّر», it falls away. On لأنه 398.44 a tall dark silhouette (StoryPerson officer, beret, GOLD rim, face-less, no name yet) rises in the doorway of a grand building (code: columns, gold light from inside) holding up a big gold key (office-key art, glow); on صاحب 399.26 gold WordPop «صاحب البيت» (البيت gold) at the top 399.26/400.16. OUT: stripe wipe into Baghdad",
+   "beats": [
+    397,
+    397.96,
+    398.44,
+    399.26,
+    400.16
+   ],
+   "host": [
+    {
+     "at": 397.96,
+     "pose": "sure",
+     "why": "no disguise needed"
+    },
+    {
+     "at": 399.6,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

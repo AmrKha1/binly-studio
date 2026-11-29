@@ -1,0 +1,361 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 455.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BRIDGE + TEASE on the board: StairGame + stairCamT from videos/ar-biggest-heists/board.json, camera framed on step 6 (baghdad «مليار $», cash-truck). On صعب 457.09 a glowing gold horizontal 'ceiling' line draws across just above step 6's pill (thump) — the number that's hard to beat. On 2025 458.61 the camera tilts LEFT/UP to the EMPTY step-7 slot: a YearBadge «2025» pops above it. On أكبر 460.64 a MysteryTile «؟» (dark tile, gold ؟) pops on the empty step (riser from 459.8 → pop). The summit «؟» is visible far above.",
+   "beats": [
+    457.09,
+    458.61,
+    460.64
+   ],
+   "host": [
+    {
+     "at": 455.9,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the billion step — hard to beat"
+    },
+    {
+     "at": 458.61,
+     "pose": "higher",
+     "why": "points up: something bigger came"
+    },
+    {
+     "at": 461,
+     "off": true,
+     "why": "the lineup needs the frame"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 461,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "flow": "object",
+   "fallback": "Lineup icons drawn: a truck, a paper sheet with lines, a building with columns",
+   "note": "NightSky + GridFloor, Lineup of 3 round frames right → left with C07's tools: cash-truck (art) «شاحنات» → red ✖ slams on شاحنات 461.33; handwritten-order (art) «ورق» → ✖ on ورق 462.50; bank-building (library) «مبنى» → ✖ on مبنى 464.44 (thumps). Frames dim after their ✖.",
+   "beats": [
+    461.33,
+    462.5,
+    464.44
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 464.86,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "NightCity (blue/gold windows) + a code-drawn trading desk row of glowing monitors",
+   "note": "PlateWorld look natural bg/dubai-night.jpg, slow camera move right → left then PUSH toward the trading floor; PlateFx dust. On 21 465.29 a YearBadge «2025» with label pill «21 فبراير» pops top-right (year lands on 2025 466.46). On منصة 467.70 a glossy night-ui panel (crypto coin icon, no logo) pops over a tower: white NPill «منصة عملات رقمية»; on بايبت 469.82 a gold name pill «بايبت» (48 px) under it; on دبي 471.06 place pill «دبي». On روتينية 472.74 the camera has pushed to the foreground desks: two programmers (StoryPerson programmer, glasses, rim #7FD8FF) at glowing monitors, white pill «عملية روتينية»; on عملات 473.96 small coin icons start moving across their screens.",
+   "beats": [
+    465.29,
+    466.46,
+    467.7,
+    469.82,
+    471.06,
+    472.74,
+    473.96
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 474.58,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "code-drawn steel safe with white frost crystals + a hanging cable; trading wallet = night-ui panel with a green up-line",
+   "note": "ScienceWorld-dark (cyan grid) or NightSky: RIGHT = cold-wallet (art, HeroObject glow #9FE6FF, frost sparkles) pops on باردة 474.98 + cyan pill «محفظة باردة»; on مفصول 476.62 its plug pops OUT of a socket (spark, unplug click) + white pill «مفصول عن الإنترنت»; LEFT on لمحفظة 477.42 a glossy trading-wallet panel (glowing green chart line) pops + pill «محفظة للتداول»; on للتداول 478.54 a gold arrow draws right → left and a few coins slide along it (coin clinks); on سووها 479.68 three ghost copies of the transfer stack below with green ✔ each (ding ding ding, 0.25 s apart) + grey pill «مرات كثيرة» 480.40.",
+   "beats": [
+    474.98,
+    476.62,
+    477.42,
+    478.54,
+    479.68,
+    480.4
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 481.16,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "code-drawn red bug icon; Magnifier from kit/night-sci",
+   "note": "THE TURN: same transfer screen, close; on هالمرة 481.45 the picture freezes, a glitch, and colour bleeds to RED from the edges (glitch sound); on التحقيقات 482.27 a Magnifier slides over the screen + white pill «حسب التحقيقات»; on مزروعة 484.46 under the magnifier a red malware-file (library) is revealed sunk inside the code lines (alarm-light blink, alarm); on بيومين 485.16 a small CalendarCard tears TWO pages BACKWARD (no dates, pages blank) + red pill «قبل بيومين».",
+   "beats": [
+    481.45,
+    482.27,
+    484.46,
+    485.16
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 485.62,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "code-drawn server rack with blinking lights; malware = red file icon",
+   "note": "dark red room: two hackers (StoryPerson hacker, hood, rim #FF5A6A) at laptops LEFT; RIGHT a server-tower (library) with a cyan cable running off-screen right to the platform. On اخترقوا 486.54 a red glowing line shoots from their laptops into the server (glitch) and on خدمة 486.92 white pill «خدمة تعتمد عليها المنصة» over the server; on زرعوا 488.50 a malware-file (library) drops from their side into the server (thud) and on كود 489.64 it dissolves inside, code lines turn red; on لمحفظتهم 490.54 a red crosshair travels along the cyan cable to a small cold-wallet icon at the far right and LOCKS on it (lock click) + red pill «بالذات» 491.18.",
+   "beats": [
+    486.54,
+    486.92,
+    488.5,
+    489.64,
+    490.54
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 491.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "glowing-key = code-drawn gold key with circuit lines; cold-wallet = code-drawn frost safe",
+   "idea": "the employee sees a calm green 'normal transfer' on his monitor — the screen turns see-through and behind it the glowing key is sliding out of the frozen safe into a hacker's hand",
+   "note": "(not a ★ signature any more, but keep it as rich as briefed) ★ X-RAY SCREEN. fg: the employee's shoulder + cyan-rim hand on a mouse (over-shoulder, dark office); mid: his monitor, a calm night-ui transfer card «عملية عادية» + green ✔; bg (behind the monitor, hidden at first): the cold-wallet safe, a red tunnel of light running to the left, a gloved hacker hand (red rim). On عادية 492.56 the button «تأكيد» on the card glows (soft pulse). On الحقيقة 493.68 a bright scan-line sweeps down the monitor and it turns SEE-THROUGH (front UI ghosted 25 %), the hidden layer appears. On يسلّم 494.34 he clicks (click). PAYOFF on المفاتيح 494.68: the glowing-key (art) slides out of the safe and races down the red tunnel into the hacker's hand (whoosh, red flash). On وخلال 495.30 the safe door swings open and blue coins stream down the tunnel after the key (coin drain sound); on نص ساعة 496.34 a clock face pops top-right, its hand sweeps half a turn fast, pill «حوالي نص ساعة» (ticks). CAMERA: over-shoulder 1.0 → push THROUGH the monitor plane (1.0 → 1.35) between 493.68 and 494.9.",
+   "beats": [
+    492.56,
+    493.68,
+    494.34,
+    494.68,
+    495.3,
+    496.34
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 497.3,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "coinArt('◆','blue') draw",
+   "spoken": "ما قيمته مليار ونص دولار",
+   "note": "NEAR-SILENCE 497.3–498.0 (all sfx off, a low riser only). Big crypto-coin-blue (art) on Rays (cyan → gold) centre; the drained glass tube beside it empties to the last drop on مليار 498.06; on ونص 498.70 the gold label «مليار ونص $» PRESSES in big (150) under the coin — flash + boom + RevealRing (tail); spoken words under it «ما قيمته مليار ونص دولار» (white 56) on دولار 499.04. No ticking digits.",
+   "beats": [
+    498.06,
+    498.7,
+    499.04
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 499.48,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "entries": "@board",
+    "words": [
+     {
+      "w": "أكثر",
+      "at": 500.72
+     },
+     {
+      "w": "بنص",
+      "at": 503.04
+     },
+     {
+      "w": "مليار",
+      "at": 503.34,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the coin flies from S8 onto step 7 «مليار ونص $» on مليار 499.48 (bybit at = 499.48), one step above baghdad «مليار $»",
+   "host": [
+    {
+     "at": 499.48,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "the coin takes step 7"
+    },
+    {
+     "at": 501.46,
+     "pose": "react",
+     "why": "more than the Iraqi central bank"
+    },
+    {
+     "at": 503.82,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 503.82,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "RoomWorld at night (cosy, lamp): a hacker (StoryPerson hacker, hood, red rim) slouched on a sofa with a laptop, fluffy slippers, a mug steaming; on نص ساعة 504.08 a small clock icon + white pill «في نص ساعة» pops over him; on بيته 505.84 the camera pulls back OUT through his window — the house from outside at night, door shut, one lit window (soft whoosh)",
+   "beats": [
+    504.08,
+    505.84
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 506.2,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "lineup",
+   "note": "NightSky + GridFloor: 3 Robbers (shared/Robber, balaclava, red rim) in a row like a police lineup; on وراها 506.47 a white «؟» pops over them; on عصابة 507.30 a big red ✖ slams across + red MarkPill «مو عصابة» (buzzer), they fade dark",
+   "beats": [
+    506.47,
+    507.3
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 507.82,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "NightMap mode neon, region East Asia (bbox [[115,30],[140,45]]): glowing outlines. On آي 508.42 a white badge pill «إف بي آي» pops top-right; on كوريا 509.00 North Korea's outline glows RED (neon hum) + white pill «كوريا الشمالية» beside it; on دولة 509.88 the country FLOODS red from its centre (spread) and a gold NPill «دولة كاملة» stamps under it (stamp). ≤ 3.1 s on screen.",
+   "beats": [
+    508.42,
+    509,
+    509.88
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 510.9,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "flow": "object",
+   "fallback": "loot icons as HeroObject draws (coinArt, documentArt) + code-drawn diamond/crown/frame outlines",
+   "note": "a glowing BLOCK-CHAIN: 7 cyan cubes linked by bright links across the frame; two analysts (StoryPerson programmer, glasses, cyan rim) small at the bottom; on البلوكتشين 511.88 a Magnifier slides along the chain and the trail of the stolen coins lights RED cube by cube (ticks). On أكبر 513.60 the chain slides down and the crypto-coin-blue rises big centre while a row of small past loot icons (gold-bars, money-bundles, giant-diamond, empress-crown, empty-gold-frame — library/COMMON art) shrinks under it + gold NPill «أكبر سرقة معروفة»; on نوع 515.32 white pill «من أي نوع» (the icons dim one by one).",
+   "beats": [
+    511.88,
+    513.6,
+    515.1
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 516.12,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "chart",
+   "flow": "object",
+   "fallback": "coinArt('◆','blue') draw",
+   "note": "NightSky: a big glowing ring (4 quarter segments, grey) centre; on لحالها 516.96 the crypto-coin-blue pops in its middle; on ثلاث 518.12 three quarters fill crypto-blue clockwise one after another (shimmer) and on أرباع 518.42 gold NPill «ثلاث أرباع» pops beside the filled arc; on كوريا 519.40 white pill under the ring «اللي سرقته كوريا الشمالية من العملات الرقمية»; on 2025 521.48 grey pill «في 2025 كلها». The empty quarter stays grey (dim). No other numbers.",
+   "beats": [
+    516.96,
+    518.12,
+    518.42,
+    519.4,
+    521.48
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 523.08,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "the stairs (board.json StairGame + stairCamT) framed on step 7 (the coin), summit above out of frame. On وصلنا 524.92 a Bubble from AZTIKA's head (tx≈480, ty≈560) «خلاص، وصلنا؟» (reference #134). On دولة 525.56 step 7's pill pulses gold; on نص ساعة 527.58 small white pill «في نص ساعة» under it. On أكبر 528.49 the camera tilts UP the last gap to the SUMMIT «؟» (it pulses brighter, riser).",
+   "beats": [
+    524.92,
+    525.56,
+    527.58,
+    528.49
+   ],
+   "host": [
+    {
+     "at": 523.08,
+     "spot": "sideLeft",
+     "pose": "viewer",
+     "why": "«ممكن تقول» — speaks for the viewer"
+    },
+    {
+     "at": 524.92,
+     "pose": "sure",
+     "why": "«خلاص، وصلنا؟» arms crossed, done"
+    },
+    {
+     "at": 528.18,
+     "pose": "higher",
+     "why": "what's bigger? points up at the summit"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 529.47,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "mystery",
+   "out": {
+    "kind": "wipe"
+   },
+   "ok": "spinning digits under the «؟» never settle on a value — they break into «؟» (the uncountable theft)",
+   "note": "close on the summit «؟» (gold MysteryBox look on its top step, rays violet). On أخذت 531.48 a gold dollar bill flies up toward it and BOUNCES OFF, falling away; on دولار 532.04 red MarkPill ✖ «ولا دولار» (thud). On تحسب 533.16 a CountNumber row under the «؟» spins its digits wildly (blur, ticks) — never landing; on ما بتقدر 533.94 the digits crack, glitch and 534.36 shatter into ONE big gold «؟» (glitch thump). OUT: stripe wipe at 534.6.",
+   "beats": [
+    531.48,
+    532.04,
+    533.16,
+    533.94,
+    534.36
+   ],
+   "host": [
+    {
+     "at": 530,
+     "spot": "smallLeft",
+     "pose": "think",
+     "why": "steps aside small: the summit fills the frame"
+    },
+    {
+     "at": 533.94,
+     "pose": "shrug",
+     "why": "«ما بتقدر»"
+    },
+    {
+     "at": 534.6,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 // elsewhere. Owner's old one-liner was `ffmpeg -i in.mp4 -c copy -movflags +faststart out.mp4` (web-optimised only);
 // this does the whole YouTube spec (tools/cloud/youtube.mjs) and checks the result:
 //   node tools/youtube-export.mjs <in.mp4> [out.mp4] [--res 1080|1440] [--no-loud] [--copy]
-//   default: re-encode video to the spec (H.264 High, BT.709 tagged, CFR, closed GOP, CRF 12 + aq-mode 3) + audio mastered to
+//   default: re-encode video to the spec (H.264 High, BT.709 tagged, CFR, closed GOP, CRF 17 + aq-mode 3) + audio mastered to
 //            −14 LUFS / −1 dBTP (two-pass, linear) as AAC-LC 384k 48 kHz + faststart.
 //   --copy:  keep the video stream as it is (fast, only remux + audio + faststart — like the old one-liner, but checked).
 //   --no-loud: keep the audio level as it is.

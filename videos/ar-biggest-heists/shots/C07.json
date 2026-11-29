@@ -1,0 +1,355 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 400.3,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "timeline",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: NightCity pre-dawn blue (base 900) + bank-building (library) far. PLACE & TIME. PlateWorld bg/baghdad-bank-dawn, dark pre-dawn blue, far wide (s 1.12, slow drift). The SAME calendar block as C06 S14 (same look, same x 760) lands centre-left showing «18 مارس» on بغداد 400.46 + gold NPill «بغداد» over it; on 18 401.44 the page glows (it is the same day); YearBadge right of it counts FORWARD from 1990, accelerating, lands «2003» on 2003 402.64 (riser → pop)",
+   "beats": [
+    400.46,
+    401.44,
+    402.64
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 403.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "NightCity pre-dawn + WarWorld horizon glow + alarm-light (library) or a code-drawn siren",
+   "note": "same plate, the calendar + badge fly out up-left (flyOut 403.0); camera glides right along the empty street. A code-drawn clock face (same style as C06 S3, no digits) top-right, hands snap to 4:00 + white NPill «4 الفجر» on 4 404.32. On الحرب 405.26 the far horizon starts glowing RED (WarWorld-like gradient behind the skyline) + red NPill «الحرب»; on ساعات 406.22 grey NPill «خلال ساعات»; on يعرف 407.36 an alarm-light (art) on a pole starts rotating red (siren wail far, low); on القصف 407.90 two silent distant flashes on the horizon + red NPill «القصف جاي»",
+   "beats": [
+    404.32,
+    405.26,
+    406.22,
+    407.36,
+    407.9
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 408.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: bank-building (library) on NightCity + code-drawn dark box trucks. the plate's bank front centred (camera settles on the entrance columns). Gold NPill «البنك المركزي العراقي» above the entrance on البنك 408.83. Three cash-trucks (art, closed, headlights on) roll in from the left one behind the other (move(), eased) and stop in front of the steps: 1st on توقف 410.36, 2nd 410.88, 3rd on شاحنات 411.08 (brake hiss each), headlight beams on the road",
+   "beats": [
+    408.83,
+    410.36,
+    410.88,
+    411.08
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 411.7,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: NightCity pre-dawn + code-drawn truck cab. medium on the first truck (plate behind, blurred feel via darker grade). On وينزل 411.70 Qusay (StoryPerson officer: green uniform, beret, GOLD rim) steps down from the cab and walks to centre; gold name pill «قصي» over him on قصي 412.30, white pill «ابن صدام حسين» under it on صدام 413.08; on ورقة 414.42 he lifts a folded paper (prop document) — a gold glint on it (shimmer). NEAR-SILENCE 414.6–415.0",
+   "beats": [
+    412.3,
+    413.08,
+    414.42
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 415.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "signature": true,
+   "in": {
+    "kind": "match"
+   },
+   "flow": "object",
+   "fallback": "documentArt (kit/night-objects) enlarged, with code-drawn blue ink scribble lines",
+   "idea": "the whole heist is one handwritten page: the ink writes itself, the father's signature glows — and banknotes pour out of the paper",
+   "note": "★ THE HANDWRITTEN ORDER. STAGING: fg = Qusay's gold-rimmed hand holding the bottom edge (dark silhouette, bottom-right); mid = the handwritten-order (art) huge (h≈720), unfolding in a cone of warm light; bg = the dark bank façade, blue. CAMERA: starts close on the paper (s 1.1) → slow push toward the signature (bottom of the page) → pulls back on 418.04 as the money bursts. 415.02 the paper unfolds (paper rustle); on بخط 415.30 lines of blue ink WRITE themselves right-to-left across the page (scribble, no letters, a pen-scratch sound); on موقّعة 416.06 the signature scrawl draws itself at the bottom and on أبوه 416.94 it GLOWS gold (shimmer, RevealRing at the signature) + gold NPill «موقّعة من أبوه» beside it; on يأمر 417.28 the whole paper glows warmer; PAYOFF on يسلّمونه 418.04: banknotes pour OUT of the page toward the camera (FlyingBills from the paper, cash sound) + WordPop «يسلّمونه الفلوس» bottom (الفلوس gold) on 418.04/418.54",
+   "beats": [
+    415.3,
+    416.06,
+    416.94,
+    417.28,
+    418.04,
+    418.54
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 419.02,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "choice",
+   "note": "YOU at the counter: a bank counter (code: wooden counter with a brass grille) on the left half, NightSky window behind; a clerk (StoryPerson banker, CYAN rim) behind it, looking at the glowing paper that lies on the counter. On موظف 419.60 white NPill «موظف في البنك» over the clerk; on بتسوي 421.27 a big white «؟» Bubble over him; on ولا شيء 421.84 he raises both empty hands (up) and the bubble swaps to a red ✖ + red NPill «ولا شيء»",
+   "beats": [
+    419.6,
+    421.27,
+    421.84
+   ],
+   "host": [
+    {
+     "at": 419.02,
+     "spot": "closeRight",
+     "pose": "you",
+     "why": "«إذا كنت موظف» — puts the viewer in the clerk's place"
+    },
+    {
+     "at": 421.84,
+     "pose": "shrug",
+     "why": "«ولا شيء»"
+    },
+    {
+     "at": 422.6,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 422.71,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "flow": "object",
+   "fallback": "money-bundles (library) / MoneyPile for dollar-stack",
+   "note": "the loading: back of the first truck open (code-drawn cargo box) on the right, 3 bankers (cyan rim) in a chain pass dollar-stacks (art) into it from the bank door on the left (loop, 0.6 s per hand-off) from يحمّلون 422.71. CountNumber «900 مليون $» counts 423.72→425.36 top-centre (white → gold) as the stacks pile up; on فئة 426.18 one green bill (Bill, «100» on it) flips up big beside the count + white NPill «أوراق فئة 100» on 100 426.42; on 100 427.90 a second, smaller stack in a light-blue tint slides on top + white NPill «100 مليون باليورو» on باليورو 428.66",
+   "spoken": "حوالي 900 مليون دولار … وفوقها حوالي 100 مليون باليورو",
+   "beats": [
+    423.72,
+    425.36,
+    426.18,
+    426.42,
+    427.9,
+    428.66
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 429.14,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "reveal",
+   "in": {
+    "kind": "flash"
+   },
+   "flow": "object",
+   "fallback": "money-pile (library)",
+   "note": "the total: gold Rays, the two stacks merge into one big money-pile (art, HeroObject, gold glow) centre; GlowText «مليار $» SLAMS gold (size 170) on مليار 429.74 with Flash 0.5 + RevealRing (boom); grey spoken words under it «تقريباً مليار دولار» 429.14→430.18",
+   "spoken": "تقريباً مليار دولار",
+   "beats": [
+    429.74,
+    430.18
+   ],
+   "host": [
+    {
+     "at": 429.14,
+     "spot": "sideLeft",
+     "pose": "wow",
+     "why": "a billion lands"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 430.56,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "chart",
+   "flow": "object",
+   "fallback": "vault-door (library) — or a code-drawn round vault",
+   "note": "the country's reserve: a big round vault (vault-door art, open) on the right; inside, a glowing ring chart of money split in 4 quarters (code, gold). On ربع 431.38 one quarter turns RED and DRAINS (its gold flows out to the left as a stream of bills, coins sound) + gold NPill «ربع» on ربع; on احتياطي 431.68 white NPill «احتياطي البلد من العملة» under the vault; on البلد 432.16 the empty quarter slot goes dark (thump)",
+   "beats": [
+    431.38,
+    431.68,
+    432.16
+   ],
+   "host": [
+    {
+     "at": 431.38,
+     "pose": "point",
+     "why": "points at the drained quarter"
+    },
+    {
+     "at": 432.9,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 433.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: NightCity with a code-drawn sunrise glow + cash-truck as code boxes. back on the plate (baghdad-bank-dawn), wider: the three cash-trucks (art, backs closed, loaded) pull away to the right one after the other on ثلاث 433.33 / شاحنات 433.94 / 434.20 (engines, eased move()); on طلوع 434.74 the sun's first rim rises behind the skyline: the sky warms from blue to orange (SunsetWorld-like light, PlateFx rays) + white NPill «قبل طلوع الشمس» on الشمس 434.98; the street is empty again",
+   "beats": [
+    433.33,
+    433.94,
+    434.74,
+    434.98
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 435.48,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "game": "stairs",
+    "entries": "@board",
+    "words": [
+     {
+      "w": "أكبر",
+      "at": 436.48
+     },
+     {
+      "w": "سرقة",
+      "at": 437.02
+     },
+     {
+      "w": "بنك",
+      "at": 437.42,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the cash-truck takes step 6 «مليار $» on أكبر 436.48 (boom) — directly above C06's ×2 silhouette spot",
+   "host": [
+    {
+     "at": 435.48,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "the truck takes step 6"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 438.28,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "flow": "object",
+   "fallback": "dirt-wheelbarrow → a code-drawn tunnel arch; police-hat → StoryPerson police hat; combination-dial → a code-drawn padlock",
+   "note": "NightSky + GridFloor. White WordPop «ما أحد كسر شيء» top (شيء gold) on 439.16/439.45/439.78/440.04. Lineup of 3 round frames right → left (callbacks): «نفق» (dirt-wheelbarrow = C03's tunnel) ✖ on نفق 440.55 · «تنكّر» (police-hat = C06's fake police) ✖ on تنكّر 441.36 · «قفل» (combination-dial = C04's vault) ✖ on قفل 442.30 (thumps)",
+   "beats": [
+    439.16,
+    440.04,
+    440.55,
+    441.36,
+    442.3
+   ],
+   "host": [
+    {
+     "at": 438.28,
+     "pose": "think",
+     "why": "«والمفارقة؟»"
+    },
+    {
+     "at": 440.55,
+     "pose": "list",
+     "why": "counts what was NOT needed"
+    },
+    {
+     "at": 442.6,
+     "off": true,
+     "why": "story"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 442.72,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "DIRECTOR: NO painted plate in this shot (plate budget) — build it with: bank-building (library) on NightCity, big code-drawn double door. the plate (baghdad-bank-dawn), camera close on the MAIN entrance: the big double door swings wide open with warm gold light on دخل 443.32; Qusay (officer, beret, gold rim) walks straight in up the steps; gold NPill «الباب الرئيسي» over the door on الرئيسي 444.02; on والموظفين 444.62 three bankers (cyan rim) come out carrying dollar-stacks (art) and hand them past him toward the trucks; on حمّلوا 445.82 white NPill «هم اللي حمّلوا له»",
+   "beats": [
+    443.32,
+    444.02,
+    444.62,
+    445.82
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 446.36,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "count",
+   "flow": "object",
+   "fallback": "money-bundles (library)",
+   "note": "after the fall: dark ruined room (RoomWorld darkened, dust PlateFx); white NPill «بعد سقوط بغداد» top on سقوط 446.67; on القوات 447.58 two soldiers (StoryPerson soldier, army helmet, CYAN rim) walk in from the left with flashlight cones sweeping; on 650 449.46 the beams find stacked money-bundles (art) that glow GREEN + CountNumber «650 مليون $» counts 449.46→451.10 (white → green)",
+   "spoken": "حوالي 650 مليون دولار",
+   "beats": [
+    446.67,
+    447.58,
+    449.46,
+    451.1
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 451.22,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "out": {
+    "kind": "whoosh"
+   },
+   "flow": "object",
+   "fallback": "CaseFile art slot: money-bundles (library)",
+   "note": "CASE FILE: the CaseFile (shared: place «بغداد», year «2003», art cash-truck) drops centre on والباقي 451.22; its LootMeter (total «مليار») fills: green part «650 مليون» (found) at once, then the red part «350 مليون» on 350 452.66 with a red «؟» pulsing on it; on للحين 453.98 red Stamp «وينه؟» presses on the red part; on يعرف 455.20 the file flies up-left to the board (fly) → whoosh out",
+   "spoken": "والباقي، حوالي 350 مليون",
+   "beats": [
+    452.66,
+    453.98,
+    455.2
+   ],
+   "host": [
+    {
+     "at": 451.22,
+     "spot": "peekRight",
+     "pose": "doubt",
+     "why": "the rest — nobody knows where"
+    },
+    {
+     "at": 453.98,
+     "pose": "shrug",
+     "why": "«ما أحد يعرف وينه»"
+    },
+    {
+     "at": 455.6,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

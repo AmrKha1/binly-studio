@@ -1,0 +1,19 @@
+[
+ {"t": 591.34, "kind": "whoosh"},
+ {"t": 592.4, "kind": "tease"},
+ {"t": 601.3, "kind": "cash"},
+ {"t": 603.55, "kind": "tease"},
+ {"t": 604.85, "kind": "water", "dur": 0.5},
+ {"t": 607.82, "kind": "typing", "dur": 0.6},
+ {"t": 610.05, "kind": "swoosh"},
+ {"t": 611.7, "kind": "suspense"},
+ {"t": 612.95, "kind": "scribble", "dur": 0.6},
+ {"t": 615.93, "kind": "wrong"},
+ {"t": 617.6, "kind": "impact"},
+ {"t": 620.42, "kind": "fall"},
+ {"t": 622.1, "kind": "scratch"},
+ {"t": 624.5, "kind": "riser"},
+ {"t": 625.27, "kind": "impact"},
+ {"t": 625.99, "kind": "sparkle"},
+ {"t": 626.84, "kind": "ding"}
+]

@@ -379,7 +379,11 @@ Warnings (static holds, near-empty frames) mean "go look": check those times wit
 video** (first render + one fix round) unless something is clearly broken — collect every fix before re-rendering;
 use a partial render (`--from/--to`, `--scale 0.5`) to verify a single fix. Do not claim a check you did not do.
 
-**7b · THE HOOK SHORT → ⏸ STOP 4 (owner 2026-11-12)** — ONE vertical Short that makes viewers want the long video
+**7b · THE HOOK SHORT → ⏸ STOP 4 (owner 2026-11-12)** — **WHAT IT IS (owner 2026-11-29):** "hook Short" does NOT mean the
+video's opening. It is the BEST SELF-CONTAINED STORY of the long video — usually one whole mini-story/chapter (e.g. the
+Boston museum heist) — that a stranger can enjoy on its own and that leaves them wanting the full video. It STARTS RIGHT
+INSIDE that story with its context line (place + time: «بوسطن، 18 مارس 1990…»), never on a bridge line from the previous
+chapter, never on a title card: the viewer is in the story in the first second. ONE vertical Short that makes viewers want the long video
 (the owner: one very strong Short beats several). Score the long video's moments: **hooks in its first 2 s** (a question,
 a shocking number, a strange situation) · **stands alone** (no context needed) · **STOPS BEFORE THE ANSWER** (the payoff
 is in the long video — never spoil the reveal) · a strong picture on a phone · **length follows the story** (owner 2026-11-21: good context + a whole story beats a short clip — never cut a story to hit a length; a 66 s Short is fine). Recommend ONE (moment + its hook
@@ -396,7 +400,9 @@ this reminder.
 Run `node tools/upload-pack.mjs` → `videos/<slug>/youtube/` (description draft with clickable
 chapter timestamps — so give chapters viewer-friendly titles in chapters.json: curiosity, never spoilers ("The king's
 report", not "Doctors thought baths let the plague in"; a title must never give away an open loop or a reveal) — subtitles `captions.srt` with the exact
-script, image credits). Tell the user to paste the description and upload the .srt in YouTube Studio. Write `videos/<slug>/REPORT.md` (≤ 400 words: video path, chapters, style decisions,
+script, image credits). Then run `node tools/seo-pack.mjs` after upload-pack → `youtube/seo.md` (keyword research from
+YouTube autocomplete, 5 checked titles, SEO description, tags, 5 hashtags); improve its titles if you can and re-check
+yours with `--titles "a|b|c"`; fill its SOURCES lines. Tell the user to paste the description and upload the .srt in YouTube Studio. Write `videos/<slug>/REPORT.md` (≤ 400 words: video path, chapters, style decisions,
 QA results with numbers, render settings, honest limitations). Append 1–5 reusable lessons to
 `docs/LESSONS.md`. Register every reusable piece built for this video (shared components and good local helpers) in
 `docs/ASSETS.md` (one line each: name, what/dials, path, video). If a builder made a component worth reusing, note it under "Kit backlog" in LESSONS.md.

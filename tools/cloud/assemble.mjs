@@ -44,7 +44,7 @@ run(['-i', 'final/mix.wav', '-af',
   `loudnorm=I=${I}:TP=${TP}:LRA=${LRA}:measured_I=${m1.input_i}:measured_TP=${m1.input_tp}:measured_LRA=${m1.input_lra}:measured_thresh=${m1.input_thresh}:offset=${m1.target_offset}:linear=true:print_format=summary,aresample=48000`,
   '-c:a', 'pcm_s24le', 'final/master.wav']);
 // 4) the YOUTUBE MASTER (tools/cloud/youtube.mjs): one final encode from the near-lossless chunks to YouTube's upload
-//    spec (H.264 High, BT.709 tagged, CFR 60, closed GOP 0.5 s, CRF 12 VBR + aq-mode 3, AAC-LC 384k 48 kHz, faststart).
+//    spec (H.264 High, BT.709 tagged, CFR 60, closed GOP 0.5 s, CRF 17 VBR + aq-mode 3, AAC-LC 384k 48 kHz, faststart).
 //    res: 1080 (default) or 1440 (upscale test). Previews (scale < 1) use a fast preset.
 const res = Number(process.argv[5] || process.env.YT_RES || 1080);
 const preview = Number(process.env.SCALE || 1) < 1;

@@ -1,0 +1,467 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 179.3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "mystery",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "BRIDGE (re-hook). NightSky + GridFloor. A small TunnelSlice (shared, dig 1, lights on — the C03 callback) sits centre-right; grey NPill «النفق» pops over it on النفق 179.42; green ✔ MarkPill «فكرة ذكية» on ذكية 180.66. On أذكى 181.98 the tunnel sinks/dims and WordPop «خطة أذكى» (أذكى gold) pops top-right while a gold MysteryTile «؟» drops centre (x≈900). On تحفر 183.08 a red ✖ MarkPill «ما تحفر» slams beside the dimmed tunnel. Hands off: push into the «؟» tile (S2 match).",
+   "beats": [
+    180.66,
+    181.98,
+    183.08
+   ],
+   "host": [
+    {
+     "at": 180.6,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "«النفق فكرة ذكية» — weighing the last heist"
+    },
+    {
+     "at": 182.3,
+     "pose": "higher",
+     "why": "«خطة أذكى» — something smarter"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 183.88,
+   "template": "HeroShot",
+   "size": "medium",
+   "device": "rays",
+   "flow": "object",
+   "fallback": "HeroObject draw: a round steel vault door (bevelled rim, 6 bolts, spoked wheel) in the night-objects recipe",
+   "props": {
+    "at": 184.68,
+    "src": "ar-biggest-heists/el/vault-door.png",
+    "ar": 1.09,
+    "glow": "#7FD8FF",
+    "rays": "cyan",
+    "label": {
+     "text": "أقوى خزنة في العالم",
+     "at": 186.6,
+     "kind": "gold"
+    }
+   },
+   "note": "the vault door rises on cyan rays on الباب 184.68 (the «؟» tile of S1 becomes it); gold pill «أقوى خزنة في العالم» on أقوى 186.60",
+   "host": [
+    {
+     "at": 184.68,
+     "pose": "present",
+     "why": "presents the door"
+    },
+    {
+     "at": 186.6,
+     "pose": "wow",
+     "why": "«أقوى خزنة في العالم»"
+    },
+    {
+     "at": 188.2,
+     "off": true,
+     "why": "the Antwerp mini-story starts"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 188.31,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "NightCity (dusk, warm windows) + 3 drawn stepped-gable house fronts in the foreground",
+   "note": "PLACE & TIME. PlateWorld look natural bg/antwerp-district (dusk, cobbles, gables + grey security building), slow pan right→left + PlateFx dust. White NPill «أنتويرب» (48) pops top-right on أنتويرب 188.31, grey pill «بلجيكا» under it on بلجيكا 188.85. On ألماس 192.16 a stream of small glinting diamonds (sparkle glyphs, cyan glow) flows along the street INTO the grey security building (soft shimmer). On وتحت 192.98 the camera TILTS DOWN: the plate slides up, a dark earth band rises from below and a glowing cyan outline of a vault box appears underground beneath the building (beat on خزنة 194.70 = the hand-off: push into the outline → S4).",
+   "beats": [
+    188.85,
+    192.16,
+    192.98,
+    194.4
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 194.7,
+   "custom": true,
+   "idea": "a vault inside ten glowing security rings that light one by one — cameras, heat, radar — and a combination dial of 100 million combinations at the heart",
+   "mode": "diagram",
+   "size": "wide",
+   "device": "measure",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "plate",
+   "fallback": "no plate: NightSky + GridFloor wide, the vault-door on a glowing floor ring",
+   "note": "(not a ★ signature any more, but keep it as rich as briefed) ★ SecurityRings (shared). Background = bg/antwerp-vault (natural, darkened ~45%, cold blue). Centre: vault-door (library art) inside 10 concentric glowing rings. CAMERA: starts close on the door (1.3) and pulls back so all 10 rings fit by 200.16, then a slight push to the dial 201.18. On بعشر 195.84 gold NPill «10 طبقات أمان» pops top-right and the rings light ONE BY ONE outer → inner, every ≈0.43 s (195.84 → 200.16), each with a soft rising beep. Icons + white pills pop ON their rings on their words: cctv-camera (art) «كاميرات» 197.24 (camera beep) · a glowing thermometer «حساسات حرارية» 198.02 (hum) · a radar sweep that circles its ring «رادار» 199.40 (ping). PAYOFF وقفل 200.16: the last ring locks, the door's centre turns into the ComboDial (clunk) and it starts to spin; gold NPill «100 مليون احتمال» under it on 100 201.18. DONE WHEN a viewer would screenshot a glowing ten-ring fortress around one vault.",
+   "beats": [
+    195.84,
+    197.24,
+    198.02,
+    199.4,
+    200.16,
+    201.18
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 202.66,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "ComboDial from SecurityRings (code-drawn)",
+   "spoken": "100 مليون",
+   "note": "punch-in on the ComboDial (combination-dial art or the shared ComboDial) left of centre, rings faded behind. CountNumber «100 مليون» counts on 100 202.66 → lands gold 203.6 right of the dial (170 px), spoken words «100 مليون» under it. On تجرّب 204.29 the dial clicks one notch per second (tick + a tiny red ✖ flash per try, 3 tries visible). White pill «احتمال كل ثانية» on ثانية 205.34. On تحتاج 205.84 a CalendarCard drops beside the count and tears pages fast (from 0 to 3, label «سنين»), landing 3 on سنين 207.32 with gold pill «أكثر من ثلاث سنين» (pop on ثلاث 207.00).",
+   "beats": [
+    203.6,
+    204.29,
+    205.34,
+    205.84,
+    207
+   ],
+   "host": [
+    {
+     "at": 202.66,
+     "spot": "smallLeft",
+     "pose": "think",
+     "why": "does the maths with us: one try a second"
+    },
+    {
+     "at": 207,
+     "pose": "wow",
+     "why": "«أكثر من ثلاث سنين»"
+    },
+    {
+     "at": 207.6,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 207.72,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "NightSky + GridFloor; the ComboDial still spins big but dimmed on the left (x≈620). Notarbartolo (StoryPerson businessman, fedora, grey beard, briefcase, gold rim) walks in from the right on رجل 207.96 and stops at x≈1300 (move()). White pill «إيطالي» above him on إيطالي 208.40; gold name pill «ليوناردو نوتاربارتولو» (48) under him on ليوناردو 209.26. On جرّب 210.95 he tips his hat and turns his back on the dial — the dial STOPS dead (click); red ✖ MarkPill «ولا احتمال» beside the dial on احتمال 211.80.",
+   "beats": [
+    207.96,
+    208.4,
+    209.26,
+    210.95,
+    211.8
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 212.28,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "code-drawn brass key with a blank tag (HeroObject draw)",
+   "note": "RoomWorld as a warm office (window = dusk gables). On استأجر 212.28 the office-key (art) pops big centre and TURNS in an office-door lock (click) on مكتب 212.94 + white pill «مكتب داخل المبنى نفسه». Notarbartolo (same look) stands centre-right. On وصار 214.40 two merchants (businessman, cyan rim) walk in from the left; on التجار 215.40 Notarbartolo's rim turns CYAN like theirs (he blends in) + white pill «واحد من التجار». On سنين 216.18 the window flips day/night three times fast + white pill «سنين». On يدرس 217.00 he holds a clipboard on which a tiny drawing of the 10 rings draws itself (cyan lines).",
+   "beats": [
+    212.94,
+    214.4,
+    215.4,
+    216.18,
+    217
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 217.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "timeline",
+   "in": {
+    "kind": "dissolve"
+   },
+   "flow": "plate",
+   "fallback": "RoomWorld dimmed blue + a wall of code-drawn steel box doors + the vault-door art",
+   "note": "TIME JUMP (dissolve). PlateWorld natural bg/antwerp-vault (cold blue, walls of boxes, open round door), slow push toward the door. YearBadge top-right lands «2003» on 2003 219.30 with gold label pill «فبراير» (on فبراير 218.82). On فتحوا 219.66 the box doors on the plate (Claude overlay rectangles) flip open in a wave right → left; on الخزنة 220.47 warm gold light floods out of the round door. Two Robbers (shared, balaclava, red rim) step in with bags. Loot pops centre on its words: loose-diamonds (art, cyan glow) «ألماس» 221.16 · gold-bars (library) «ذهب» 221.88 · safe-deposit-box (art) «مجوهرات» 222.72 — each with a small white pill; the robbers sweep them into the bags.",
+   "beats": [
+    219.3,
+    219.66,
+    220.47,
+    221.16,
+    221.88,
+    222.72
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 223.54,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "giant-diamond is library art (always present)",
+   "spoken": "أكثر من 100 مليون دولار",
+   "props": {
+    "at": 223.7,
+    "src": "ar-biggest-heists/el/giant-diamond.png",
+    "ar": 1.18,
+    "glow": "#7FD8FF",
+    "rays": "gold",
+    "value": "100 مليون $",
+    "countAt": 225.64,
+    "label": {
+     "text": "أكثر من",
+     "at": 224.76,
+     "kind": "white"
+    },
+    "spoken": [
+     {
+      "w": "أكثر",
+      "at": 224.76
+     },
+     {
+      "w": "من",
+      "at": 225.42
+     },
+     {
+      "w": "100",
+      "at": 225.64
+     },
+     {
+      "w": "مليون",
+      "at": 225.9
+     },
+     {
+      "w": "دولار",
+      "at": 226.5,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the loot fuses into the giant diamond on gold rays; white «أكثر من» pill 224.76; CountNumber lands «100 مليون $» gold ≈226.5",
+   "host": [
+    {
+     "at": 223.54,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the loot"
+    },
+    {
+     "at": 226.5,
+     "pose": "wow",
+     "why": "more than 100 million lands"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 226.94,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "entries": "@board",
+    "words": [
+     {
+      "w": "سرقة",
+      "at": 227.68
+     },
+     {
+      "w": "القرن",
+      "at": 228.52,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the giant diamond flies from S9 onto step 3 «أكثر من 100 مليون $» — arrival at 226.94 (boom); WordPop «سرقة القرن»",
+   "ok": "board return 2.4 s: the step lands on its own number and the punchline (S11) follows at once",
+   "host": [
+    {
+     "at": 228.1,
+     "pose": "point",
+     "why": "points at the new step"
+    },
+    {
+     "at": 230.28,
+     "pose": "shrug",
+     "why": "«القرن كان عمره ثلاث سنين بس» — the joke"
+    },
+    {
+     "at": 231.4,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 229.35,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "rays",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "PUNCHLINE (cut). Gold Rays; a tiny birthday cupcake with THREE lit candles (HeroObject draw, night-objects recipe) pops small centre; the gold «سرقة القرن» words from the board shrink down onto it like a party hat on القرن 229.35; white pill «القرن عمره» on عمره 230.28, gold pill «3 سنين بس» on ثلاث 230.68; the candles flicker, a tiny party-horn toot on بس 231.24.",
+   "beats": [
+    230.28,
+    230.68,
+    231.24
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 231.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "HOW CAUGHT. A night forest (custom drawn: NightSky, moon, 3 layers of dark pine silhouettes, low fog drifting). WordPop top «كيف انمسكوا؟» (انمسكوا gold) on كيف 231.90 / انمسكوا 232.47, it fades on السرقة 233.35. On العصابة 234.68 a Robber (shared) walks in from the right carrying two black bin bags (move()); on الأغراض 236.00 he flings them down — rubbish spills (papers, cups) with a thud; white pill «غابة» on غابة 236.56, he hurries off.",
+   "beats": [
+    232.47,
+    233.35,
+    234.68,
+    236,
+    236.56
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 236.92,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "same forest, camera drifts left. The landowner (StoryPerson farmer, straw hat, cyan rim) walks in on الأرض 237.52, sees the pile on زبالة 238.32 (shock pose); on فزعل 239.50 he turns angry: three red anger strokes + a steam puff over his head (no text). On واتصل 240.08 a phone (prop phone) goes to his ear; on الشرطة 240.86 the police-hat (art, small) pops beside the phone with white pill «اتصل على الشرطة» (no invented quote); on يشتكي 241.24 blue/red police light starts flickering from the screen edge.",
+   "beats": [
+    237.52,
+    238.32,
+    239.5,
+    240.08,
+    240.86,
+    241.24
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 241.68,
+   "custom": true,
+   "signature": true,
+   "idea": "a half-eaten salami sandwich rises out of forest rubbish into a police flashlight beam like a crown jewel",
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "code-drawn baguette sandwich with salami + lettuce and a big round bite (HeroObject draw)",
+   "note": "★ THE SANDWICH. Close on the rubbish pile on the forest floor; police light from S13 flickering on the trees; one white flashlight beam sweeps the pile. Evidence lifts out of the pile one by one, each with a white pill: documentArt «أوراق» on أوراق 242.68 · a curling receipt strip «إيصالات» on إيصالات 243.36. NEAR-SILENCE 243.8–244.44 (everything dims, only wind). PAYOFF وساندويتش 244.44: the bitten-sandwich (art) rises from the pile INTO the beam, RevealRing gold + shimmer, the beam narrows onto it. White pill «ساندويتش سلامي» on سلامي 245.30; a gold Callout circles the bite «نصّه مأكول» on نصّه 245.82. CAMERA: slow push from the pile to the bite, ends tight on the bite at 246.6 (hand-off to the magnifier). DONE WHEN a viewer would screenshot a sandwich glowing like the stolen treasure.",
+   "beats": [
+    242.68,
+    243.36,
+    244.44,
+    245.3,
+    245.82
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 246.7,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "reveal",
+   "in": {
+    "kind": "match"
+   },
+   "note": "DNA. Magnifier (kit) over the bite; on والديين 246.70 a glowing cyan double helix spirals up out of the bite; cyan NPill «دي إن إيه» on اي 247.34. On طلع 248.56 the helix stretches into a glowing line to the right and a dark card with Notarbartolo's silhouette (fedora + beard, gold rim) slams in; gold name pill «نوتاربارتولو» on بارتولو 249.40 + green ✔ Mark (ding).",
+   "beats": [
+    247.34,
+    248.56,
+    249.4
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 250.16,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "note": "TEN vs ONE. Split stage on GridFloor: RIGHT = the 10 SecurityRings around the vault (shared, all lit), LEFT = the bitten-sandwich alone on a small glow. On عشر 250.16 the rings flare cyan + white pill «10 طبقات أمان»; on قدرت 251.64 they flicker and go GREY one after another, red ✖ MarkPill «ما قدرت توقفه» on توقفه 252.02. On وساندويتش 252.52 the sandwich pops BIG with gold glow + gold pill «ساندويتش واحد» (on واحد 253.16). On السجن 254.12 prison bars slam down over a small Notarbartolo figure under the sandwich (clang); red pill «10 سنين سجن» on عشر 254.58.",
+   "beats": [
+    251.64,
+    252.02,
+    252.52,
+    253.16,
+    254.12,
+    254.58
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 255.34,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "story",
+   "note": "THE CASE FILE. NightSky + GridFloor. CaseFile (shared) slides in centre (x≈900) on والألماس 255.34: tab «أنتويرب · 2003», art loose-diamonds, green stamp «انمسكوا» presses 255.6. LootMeter on للحين 256.00: stolen bar «أكثر من 100 مليون» full, back bar stays empty → red pill «ما رجع» on رجع 256.90. On أصلاً 257.47 Notarbartolo (fedora, beard) pops in at the right edge (x≈1550); on أقل 259.60 the file's «أكثر من 100 مليون» label wobbles (doubt); on 20 261.10 a Bubble from him «حوالي 20 مليون بس» (his claim, ✖-less) + grey pill.",
+   "beats": [
+    256,
+    256.9,
+    257.47,
+    259.6,
+    261.1
+   ],
+   "host": [
+    {
+     "at": 257.2,
+     "spot": "peekLeft",
+     "pose": "doubt",
+     "why": "«هو يقول أقل بكثير» — really?"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 262.12,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "choice",
+   "out": {
+    "kind": "fly"
+   },
+   "note": "WHO'S RIGHT? Two pills face each other: gold «أكثر من 100 مليون» (right) vs grey «20 مليون» (left); a big gold «؟» drops between them on الصادق 262.48 (thump); on يدري 263.82 both pills dim to grey. OUT: the CaseFile flies up-left off frame toward the board at 263.9.",
+   "beats": [
+    262.48,
+    263.3
+   ],
+   "ok": "1.9 s punchline closing the chapter",
+   "host": [
+    {
+     "at": 262.48,
+     "pose": "shrug",
+     "why": "«ما أحد يدري»"
+    },
+    {
+     "at": 263.95,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

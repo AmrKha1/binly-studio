@@ -1,1 +1,12 @@
-[]
+[
+ {"id":"C01","start":0,"end":38.1,"title":"سلّم السرقات","ref":"H"},
+ {"id":"C02","start":38.1,"end":109.3,"title":"شيء ما كان في الحسبة","ref":"2","in":{"kind":"wipe"}},
+ {"id":"C03","start":109.3,"end":179.3,"title":"محل عشب صناعي","ref":"4","in":{"kind":"match"}},
+ {"id":"C04","start":179.3,"end":264.0,"title":"عشر طبقات أمان","ref":"1","in":{"kind":"wipe"}},
+ {"id":"C05","start":264.0,"end":327.0,"title":"شاحنة تحت الشباك","ref":"1","in":{"kind":"match"}},
+ {"id":"C06","start":327.0,"end":400.3,"title":"إطارات فاضية","ref":"1","in":{"kind":"wipe"}},
+ {"id":"C07","start":400.3,"end":455.9,"title":"ورقة بخط اليد","ref":"3","in":{"kind":"wipe"}},
+ {"id":"C08","start":455.9,"end":534.7,"title":"نص ساعة","ref":"11","in":{"kind":"match"}},
+ {"id":"C09","start":534.7,"end":591.2,"title":"ما تنحسب بالدولار","ref":"6","in":{"kind":"wipe"}},
+ {"id":"C10","start":591.2,"end":640.03,"title":"السؤال من جديد","ref":"E","in":{"kind":"match"}}
+]

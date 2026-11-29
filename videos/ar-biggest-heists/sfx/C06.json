@@ -1,0 +1,21 @@
+[
+  {"t": 328.82, "kind": "correct"},
+  {"t": 332.14, "kind": "tease"},
+  {"t": 333.78, "kind": "door"},
+  {"t": 339.9, "kind": "clock"},
+  {"t": 345.34, "kind": "bell"},
+  {"t": 347.54, "kind": "door"},
+  {"t": 349.98, "kind": "clock"},
+  {"t": 350.9, "kind": "clock"},
+  {"t": 355.6, "kind": "swoosh"},
+  {"t": 366.64, "kind": "chime"},
+  {"t": 371.35, "kind": "wrong"},
+  {"t": 375.5, "kind": "footsteps", "dur": 1.2},
+  {"t": 382.42, "kind": "cash"},
+  {"t": 384.75, "kind": "suspense"},
+  {"t": 390.96, "kind": "paper", "dur": 1.6},
+  {"t": 396.7, "kind": "fall"},
+  {"t": 398.05, "kind": "wrong"},
+  {"t": 398.5, "kind": "rise"},
+  {"t": 399.3, "kind": "impact"}
+]

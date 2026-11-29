@@ -1,0 +1,1722 @@
+{
+ "slug": "medieval-bathing",
+ "lang": "en",
+ "made": "2026-11-28T23:23:31.061Z",
+ "requests": {
+  "sent": 0,
+  "cached": 80,
+  "failed": 0
+ },
+ "topicWord": "bath",
+ "spoiler": {
+  "chapters": [
+   "C04"
+  ],
+  "words": [
+   "collide",
+   "seen",
+   "scale",
+   "moved",
+   "terrifying",
+   "speed",
+   "killing",
+   "huge",
+   "share",
+   "population",
+   "estimate",
+   "vary",
+   "widely",
+   "catastrophe",
+   "unmistakable",
+   "trying",
+   "explanation",
+   "influential",
+   "poisoned",
+   "stupid",
+   "sicknes",
+   "clustered",
+   "foul",
+   "smelling",
+   "given",
+   "observe",
+   "sense",
+   "suspect",
+   "put",
+   "each",
+   "happen",
+   "combine",
+   "october",
+   "philip",
+   "sixth",
+   "france",
+   "faculty",
+   "university",
+   "pestilence",
+   "causing",
+   "survive",
+   "still",
+   "exist",
+   "written",
+   "advice",
+   "diet",
+   "sleep",
+   "emotional",
+   "section",
+   "exercise",
+   "warned",
+   "increase",
+   "vulnerability",
+   "evil",
+   "defense",
+   "therapeutic",
+   "desired",
+   "set",
+   "circumstance",
+   "abandon"
+  ]
+ },
+ "names": [
+  {
+   "word": "europe",
+   "from": "Europe",
+   "count": 10,
+   "spoiler": false
+  },
+  {
+   "word": "middle ages",
+   "from": "Middle Ages",
+   "count": 1,
+   "spoiler": false
+  },
+  {
+   "word": "dark ages",
+   "from": "Dark Ages",
+   "count": 1,
+   "spoiler": false
+  },
+  {
+   "word": "europeans",
+   "from": "Europeans",
+   "count": 2,
+   "spoiler": false
+  },
+  {
+   "word": "european",
+   "from": "European",
+   "count": 3,
+   "spoiler": false
+  },
+  {
+   "word": "paris",
+   "from": "Paris",
+   "count": 2,
+   "spoiler": false
+  },
+  {
+   "word": "black death",
+   "from": "Black Death",
+   "count": 3,
+   "spoiler": false
+  },
+  {
+   "word": "october",
+   "from": "October",
+   "count": 1,
+   "spoiler": true
+  },
+  {
+   "word": "king philip",
+   "from": "King Philip",
+   "count": 1,
+   "spoiler": true
+  },
+  {
+   "word": "france",
+   "from": "France",
+   "count": 1,
+   "spoiler": true
+  }
+ ],
+ "titles": [
+  {
+   "title": "Did Medieval People Really Never Bathe?",
+   "chars": 39,
+   "keywordNearStart": true,
+   "issues": [],
+   "score": 7,
+   "kind": "video title",
+   "recommended": true
+  }
+ ],
+ "descriptionFirstLines": [
+  "A hot bath was medicine.",
+  "And once you understand why, you'll understand something most people get completely wrong about how the Middle Ages actually thought."
+ ],
+ "description": "A hot bath was medicine.\nAnd once you understand why, you'll understand something most people get completely wrong about how the Middle Ages actually thought.\n\nIn this video: Did Medieval People Really Never Bathe?, story by story: A public square with water in it, Not hygiene, medicine, Not one simple wrong idea, So what killed the bathhouse?, Europe never stopped bathing, Back to the bath.\n\nChapters:\n0:00 The bath that could kill you\n1:00 A public square with water in it\n1:57 Not hygiene, medicine\n3:12 1348: the king's report\n5:00 Not one simple wrong idea\n6:22 So what killed the bathhouse?\n8:05 Europe never stopped bathing\n9:20 Back to the bath\n\nSources:\n• [Source 1: name — link]\n• [Source 2: name — link]\n• [Source 3: name — link]\n\nIf you enjoyed it, like and subscribe 🔔\n\n#bath #europe #middle_ages",
+ "descriptionIssues": [],
+ "tags": [
+  "Did Medieval People Really Never Bathe?",
+  "did medieval people bathe",
+  "middle ages in europe",
+  "black death",
+  "middle ages",
+  "europe",
+  "dark ages",
+  "bath",
+  "middle ages history",
+  "middle ages video",
+  "Did Medieval People Really Never Bathe",
+  "europeans",
+  "european",
+  "paris",
+  "A public square with water in it"
+ ],
+ "tagsChars": 288,
+ "hashtags": [
+  "#bath",
+  "#europe",
+  "#middle_ages",
+  "#dark_ages",
+  "#ODDESTORY"
+ ],
+ "keywords": [
+  {
+   "phrase": "did bathe da baby get deleted",
+   "score": 0.82,
+   "hits": 2,
+   "best": 0,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "main",
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did messi really bathe lamine yamal",
+   "score": 0.8,
+   "hits": 3,
+   "best": 0,
+   "relevance": 0.23,
+   "core": false,
+   "from": [
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did bathe the baby get deleted",
+   "score": 0.77,
+   "hits": 2,
+   "best": 0,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "main",
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did medieval people bathe",
+   "score": 0.75,
+   "hits": 1,
+   "best": 5,
+   "relevance": 1,
+   "core": true,
+   "from": [
+    "main"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did messi actually bathe lamine yamal",
+   "score": 0.74,
+   "hits": 3,
+   "best": 0,
+   "relevance": 0.23,
+   "core": false,
+   "from": [
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did messi bathing lamine yamal",
+   "score": 0.6,
+   "hits": 3,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "main",
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "bathroom european closet",
+   "score": 0.48,
+   "hits": 2,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "what did bathsheba look like",
+   "score": 0.43,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "main"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages",
+   "score": 0.37,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages",
+   "score": 0.37,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death",
+   "score": 0.37,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did cavemen bathe",
+   "score": 0.36,
+   "hits": 2,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "main",
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "king philip",
+   "score": 0.33,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "middle ages in europe",
+   "score": 0.3,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages history",
+   "score": 0.26,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris",
+   "score": 0.26,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.5,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october",
+   "score": 0.26,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.5,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "france",
+   "score": 0.26,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.5,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "king philip spain",
+   "score": 0.25,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "back to the bathroom",
+   "score": 0.24,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "go back to the bathroom",
+   "score": 0.22,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages music",
+   "score": 0.22,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages mmo",
+   "score": 0.22,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death candy",
+   "score": 0.22,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "king philip vi",
+   "score": 0.22,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "dark ages night 18",
+   "score": 0.2,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "king philip spain world cup",
+   "score": 0.2,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "return to the bathhouse and summarize with dijkstra",
+   "score": 0.19,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages video",
+   "score": 0.19,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0.9,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "did messi bathing yamal",
+   "score": 0.18,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "alphabet"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages music",
+   "score": 0.17,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death combo",
+   "score": 0.17,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death sour candy",
+   "score": 0.16,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages documentary",
+   "score": 0.15,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages level 12",
+   "score": 0.15,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death jjs",
+   "score": 0.15,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "back to back bathukamma songs",
+   "score": 0.14,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "king philip stronghold crusader",
+   "score": 0.14,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "back to wall bathtub installation",
+   "score": 0.12,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans in egypt",
+   "score": 0.12,
+   "hits": 1,
+   "best": 0,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans in america world cup",
+   "score": 0.12,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death movie",
+   "score": 0.12,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "france world cup song",
+   "score": 0.12,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "europeans in america",
+   "score": 0.11,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris jackson",
+   "score": 0.11,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october girl",
+   "score": 0.11,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "france vs spain",
+   "score": 0.11,
+   "hits": 1,
+   "best": 1,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "back to back bathroom plumbing",
+   "score": 0.1,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages movies",
+   "score": 0.1,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages 3 star tumore",
+   "score": 0.1,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages night 12",
+   "score": 0.1,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans react to america",
+   "score": 0.1,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans",
+   "score": 0.1,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0.5,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris vs arsenal",
+   "score": 0.1,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october war 1973",
+   "score": 0.1,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "king philip's war",
+   "score": 0.1,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "france vs england",
+   "score": 0.1,
+   "hits": 1,
+   "best": 2,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "europeans react to family guy",
+   "score": 0.08,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris vs barcelona",
+   "score": 0.08,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death jjs showcase",
+   "score": 0.08,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october revision math sec 1",
+   "score": 0.08,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "france vs morocco",
+   "score": 0.08,
+   "hits": 1,
+   "best": 3,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "back to back bathroom plumbing diagram",
+   "score": 0.07,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages wars",
+   "score": 0.07,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans set sail",
+   "score": 0.07,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "black death 2010",
+   "score": 0.07,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october song",
+   "score": 0.07,
+   "hits": 1,
+   "best": 4,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "dark ages revelations ost",
+   "score": 0.06,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "europeans explore the east",
+   "score": 0.06,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris paloma",
+   "score": 0.06,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october revision science sec 1",
+   "score": 0.06,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "king philippe of belgium",
+   "score": 0.06,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "king philip of spain coronation",
+   "score": 0.06,
+   "hits": 1,
+   "best": 7,
+   "relevance": 0.3,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "france vs senegal",
+   "score": 0.06,
+   "hits": 1,
+   "best": 5,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  },
+  {
+   "phrase": "back to back bathroom sinks clogged",
+   "score": 0.05,
+   "hits": 1,
+   "best": 8,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "chapter"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "middle ages songs",
+   "score": 0.05,
+   "hits": 1,
+   "best": 8,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "dark ages revelations",
+   "score": 0.05,
+   "hits": 1,
+   "best": 8,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "paris paloma labor",
+   "score": 0.05,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "black death showcase",
+   "score": 0.05,
+   "hits": 1,
+   "best": 8,
+   "relevance": 0.45,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": false
+  },
+  {
+   "phrase": "october girl مترجمة",
+   "score": 0.05,
+   "hits": 1,
+   "best": 6,
+   "relevance": 0,
+   "core": false,
+   "from": [
+    "name"
+   ],
+   "latin": true,
+   "spoiler": true
+  }
+ ],
+ "raw": [
+  {
+   "seed": "did medieval people really never bathe",
+   "kind": "main",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath",
+   "kind": "main",
+   "suggestions": [
+    "did bathe da baby get deleted",
+    "did bathe the baby get deleted",
+    "did messi bathing lamine yamal",
+    "what did bathsheba look like",
+    "did cavemen bathe",
+    "did medieval people bathe",
+    "how did bathsheba die"
+   ]
+  },
+  {
+   "seed": "the bath that could kill you",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "a public square with water in it",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "not hygiene medicine",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "1348: the king's report",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "not one simple wrong idea",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "so what killed the bathhouse",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "europe never stopped bathing",
+   "kind": "chapter",
+   "suggestions": []
+  },
+  {
+   "seed": "back to the bath",
+   "kind": "chapter",
+   "suggestions": [
+    "back to the bathroom",
+    "go back to the bathroom",
+    "return to the bathhouse and summarize with dijkstra",
+    "return to the bathroom of peril",
+    "back to back bathukamma songs",
+    "back to wall bathtub installation",
+    "back to back bathroom plumbing",
+    "back to back bathroom plumbing diagram",
+    "back to back bathroom sinks clogged",
+    "back to school bathroom restock"
+   ]
+  },
+  {
+   "seed": "bath europe",
+   "kind": "name",
+   "suggestions": [
+    "bathroom european closet"
+   ]
+  },
+  {
+   "seed": "middle ages",
+   "kind": "name",
+   "suggestions": [
+    "middle ages",
+    "middle ages music",
+    "middle ages in europe",
+    "middle ages history",
+    "middle ages documentary",
+    "middle ages video",
+    "middle ages movies",
+    "middle ages wars",
+    "middle ages songs",
+    "middle ages edit"
+   ]
+  },
+  {
+   "seed": "dark ages",
+   "kind": "name",
+   "suggestions": [
+    "dark ages",
+    "dark ages mmo",
+    "dark ages night 18",
+    "dark ages music",
+    "dark ages level 12",
+    "dark ages 3 star tumore",
+    "dark ages night 12",
+    "dark ages revelations ost",
+    "dark ages revelations",
+    "dark ages night 14"
+   ]
+  },
+  {
+   "seed": "europeans",
+   "kind": "name",
+   "suggestions": [
+    "europeans in egypt",
+    "europeans in america",
+    "europeans react to america",
+    "europeans react to family guy",
+    "europeans in america world cup",
+    "europeans explore the east",
+    "europeans",
+    "europeans set sail",
+    "europeans in usa",
+    "europeans try american food"
+   ]
+  },
+  {
+   "seed": "bath european",
+   "kind": "name",
+   "suggestions": [
+    "bathroom european closet"
+   ]
+  },
+  {
+   "seed": "paris",
+   "kind": "name",
+   "suggestions": [
+    "paris",
+    "paris jackson",
+    "paris vs arsenal",
+    "paris vs barcelona",
+    "parisienne walkways",
+    "paris paloma",
+    "paris paloma labor",
+    "paris hilton",
+    "paris ziad zaza",
+    "paris vlog"
+   ]
+  },
+  {
+   "seed": "black death",
+   "kind": "name",
+   "suggestions": [
+    "black death",
+    "black death candy",
+    "black death sour candy",
+    "black death combo",
+    "black death jjs",
+    "black death movie",
+    "black death jjs showcase",
+    "black death 2010",
+    "black death showcase",
+    "black death documentary"
+   ]
+  },
+  {
+   "seed": "october",
+   "kind": "name",
+   "suggestions": [
+    "october",
+    "october girl",
+    "october war 1973",
+    "october revision math sec 1",
+    "october song",
+    "october revision science sec 1",
+    "october girl مترجمة",
+    "october war",
+    "october revision math prep 2",
+    "october sky"
+   ]
+  },
+  {
+   "seed": "king philip",
+   "kind": "name",
+   "suggestions": [
+    "king philip spain",
+    "king philip",
+    "king philip spain world cup",
+    "king philip stronghold crusader",
+    "king philip vi",
+    "king philippe of belgium",
+    "king philip's war",
+    "king philip of spain coronation",
+    "king philip edit",
+    "king philip 2"
+   ]
+  },
+  {
+   "seed": "france",
+   "kind": "name",
+   "suggestions": [
+    "france",
+    "france vs spain",
+    "france vs england",
+    "france vs morocco",
+    "france world cup song",
+    "france vs senegal",
+    "france song",
+    "france football",
+    "france vs norway",
+    "france 2018 world cup song"
+   ]
+  },
+  {
+   "seed": "did bath a",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi actually bathe lamine yamal"
+   ]
+  },
+  {
+   "seed": "did bath b",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath c",
+   "kind": "alphabet",
+   "suggestions": [
+    "did cavemen bathe"
+   ]
+  },
+  {
+   "seed": "did bath d",
+   "kind": "alphabet",
+   "suggestions": [
+    "did bathe da baby get deleted"
+   ]
+  },
+  {
+   "seed": "did bath e",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath f",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath g",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath h",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath i",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath j",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath k",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath l",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi bathing lamine yamal",
+    "did messi really bathe lamine yamal",
+    "did messi actually bathe lamine yamal"
+   ]
+  },
+  {
+   "seed": "did bath m",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi bathing lamine yamal"
+   ]
+  },
+  {
+   "seed": "did bath n",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi really bathe lamine yamal",
+    "did messi actually bathe lamine yamal"
+   ]
+  },
+  {
+   "seed": "did bath o",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath p",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath q",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath r",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi really bathe lamine yamal"
+   ]
+  },
+  {
+   "seed": "did bath s",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath t",
+   "kind": "alphabet",
+   "suggestions": [
+    "did bathe the baby get deleted"
+   ]
+  },
+  {
+   "seed": "did bath u",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath v",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath w",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath x",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did bath y",
+   "kind": "alphabet",
+   "suggestions": [
+    "did messi bathing yamal"
+   ]
+  },
+  {
+   "seed": "did bath z",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe a",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe b",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe c",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe d",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe e",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe f",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe g",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe h",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe i",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe j",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe k",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe l",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe m",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe n",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe o",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe p",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe q",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe r",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe s",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe t",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe u",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe v",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe w",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe x",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe y",
+   "kind": "alphabet",
+   "suggestions": []
+  },
+  {
+   "seed": "did medieval people really never bathe z",
+   "kind": "alphabet",
+   "suggestions": []
+  }
+ ]
+}

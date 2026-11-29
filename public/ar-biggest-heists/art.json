@@ -1,0 +1,267 @@
+{
+ "heathrow-warehouse": {
+  "kind": "bg",
+  "file": "heathrow-warehouse.jpg",
+  "ar": 1.792
+ },
+ "melting-workshop": {
+  "kind": "bg",
+  "file": "melting-workshop.jpg",
+  "ar": 1.792
+ },
+ "fortaleza-street": {
+  "kind": "bg",
+  "file": "fortaleza-street.jpg",
+  "ar": 1.792
+ },
+ "fortaleza-tunnel": {
+  "kind": "bg",
+  "file": "fortaleza-tunnel.jpg",
+  "ar": 1.792
+ },
+ "antwerp-district": {
+  "kind": "bg",
+  "file": "antwerp-district.jpg",
+  "ar": 1.792
+ },
+ "antwerp-vault": {
+  "kind": "bg",
+  "file": "antwerp-vault.jpg",
+  "ar": 1.792
+ },
+ "louvre-morning": {
+  "kind": "bg",
+  "file": "louvre-morning.jpg",
+  "ar": 1.792
+ },
+ "louvre-gallery": {
+  "kind": "bg",
+  "file": "louvre-gallery.jpg",
+  "ar": 1.792
+ },
+ "gardner-courtyard": {
+  "kind": "bg",
+  "file": "gardner-courtyard.jpg",
+  "ar": 1.792
+ },
+ "gardner-dutch-room": {
+  "kind": "bg",
+  "file": "gardner-dutch-room.jpg",
+  "ar": 1.792
+ },
+ "baghdad-bank-dawn": {
+  "kind": "bg",
+  "file": "baghdad-bank-dawn.jpg",
+  "ar": 1.792
+ },
+ "dubai-night": {
+  "kind": "bg",
+  "file": "dubai-night.jpg",
+  "ar": 1.792
+ },
+ "iraq-museum-hall": {
+  "kind": "bg",
+  "file": "iraq-museum-hall.jpg",
+  "ar": 1.792
+ },
+ "gold-ring-necklace": {
+  "kind": "el",
+  "file": "gold-ring-necklace.png",
+  "ar": 1.162
+ },
+ "plain-gold-bar": {
+  "kind": "el",
+  "file": "plain-gold-bar.png",
+  "ar": 1.242
+ },
+ "artificial-grass-roll": {
+  "kind": "el",
+  "file": "artificial-grass-roll.png",
+  "ar": 1.082
+ },
+ "dirt-wheelbarrow": {
+  "kind": "el",
+  "file": "dirt-wheelbarrow.png",
+  "ar": 1.202
+ },
+ "cash-bales": {
+  "kind": "el",
+  "file": "cash-bales.png",
+  "ar": 0.92
+ },
+ "safe-deposit-box": {
+  "kind": "el",
+  "file": "safe-deposit-box.png",
+  "ar": 1.181
+ },
+ "combination-dial": {
+  "kind": "el",
+  "file": "combination-dial.png",
+  "ar": 0.997
+ },
+ "bitten-sandwich": {
+  "kind": "el",
+  "file": "bitten-sandwich.png",
+  "ar": 1.461
+ },
+ "cctv-camera": {
+  "kind": "el",
+  "file": "cctv-camera.png",
+  "ar": 1.224
+ },
+ "loose-diamonds": {
+  "kind": "el",
+  "file": "loose-diamonds.png",
+  "ar": 1.437
+ },
+ "office-key": {
+  "kind": "el",
+  "file": "office-key.png",
+  "ar": 1.159
+ },
+ "empress-crown": {
+  "kind": "el",
+  "file": "empress-crown.png",
+  "ar": 0.942
+ },
+ "royal-necklace": {
+  "kind": "el",
+  "file": "royal-necklace.png",
+  "ar": 0.987
+ },
+ "lift-truck": {
+  "kind": "el",
+  "file": "lift-truck.png",
+  "ar": 1.037
+ },
+ "escape-scooter": {
+  "kind": "el",
+  "file": "escape-scooter.png",
+  "ar": 0.961
+ },
+ "glass-showcase": {
+  "kind": "el",
+  "file": "glass-showcase.png",
+  "ar": 0.745
+ },
+ "broken-crown": {
+  "kind": "el",
+  "file": "broken-crown.png",
+  "ar": 1.137
+ },
+ "empty-gold-frame": {
+  "kind": "el",
+  "file": "empty-gold-frame.png",
+  "ar": 1.145
+ },
+ "storm-painting": {
+  "kind": "el",
+  "file": "storm-painting.png",
+  "ar": 1.232
+ },
+ "police-hat": {
+  "kind": "el",
+  "file": "police-hat.png",
+  "ar": 1.288
+ },
+ "handwritten-order": {
+  "kind": "el",
+  "file": "handwritten-order.png",
+  "ar": 0.936
+ },
+ "cash-truck": {
+  "kind": "el",
+  "file": "cash-truck.png",
+  "ar": 1.339
+ },
+ "dollar-stack": {
+  "kind": "el",
+  "file": "dollar-stack.png",
+  "ar": 1.113
+ },
+ "cold-wallet": {
+  "kind": "el",
+  "file": "cold-wallet.png",
+  "ar": 0.955
+ },
+ "glowing-key": {
+  "kind": "el",
+  "file": "glowing-key.png",
+  "ar": 0.973
+ },
+ "crypto-coin-blue": {
+  "kind": "el",
+  "file": "crypto-coin-blue.png",
+  "ar": 0.937
+ },
+ "cuneiform-tablet": {
+  "kind": "el",
+  "file": "cuneiform-tablet.png",
+  "ar": 0.987
+ },
+ "winged-bull": {
+  "kind": "el",
+  "file": "winged-bull.png",
+  "ar": 0.983
+ },
+ "warka-vase": {
+  "kind": "el",
+  "file": "warka-vase.png",
+  "ar": 0.651
+ },
+ "giant-diamond": {
+  "kind": "el",
+  "file": "giant-diamond.png",
+  "ar": 1.176
+ },
+ "vault-door": {
+  "kind": "el",
+  "file": "vault-door.png",
+  "ar": 1.091
+ },
+ "money-pile": {
+  "kind": "el",
+  "file": "money-pile.png",
+  "ar": 1.3
+ },
+ "money-bundles": {
+  "kind": "el",
+  "file": "money-bundles.png",
+  "ar": 0.965
+ },
+ "golden-hourglass": {
+  "kind": "el",
+  "file": "golden-hourglass.png",
+  "ar": 0.578
+ },
+ "bank-building": {
+  "kind": "el",
+  "file": "bank-building.png",
+  "ar": 1.035
+ },
+ "gold-bars": {
+  "kind": "el",
+  "file": "gold-bars.png",
+  "ar": 1.445
+ },
+ "mesopotamia-uruk": {
+  "kind": "bg",
+  "file": "mesopotamia-uruk.jpg",
+  "ar": 1.792
+ },
+ "server-tower": {
+  "kind": "el",
+  "file": "server-tower.png",
+  "ar": 0.722
+ },
+ "malware-file": {
+  "kind": "el",
+  "file": "malware-file.png",
+  "ar": 0.766
+ },
+ "crypto-vault": {
+  "kind": "el",
+  "file": "crypto-vault.png",
+  "ar": 1
+ }
+}

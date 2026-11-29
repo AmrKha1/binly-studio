@@ -1,0 +1,81 @@
+{
+ "game": "stairs",
+ "summitAt": 21.14,
+ "topLabel": "الأكبر",
+ "entries": [
+  {
+   "id": "heathrow",
+   "label": "26 مليون £",
+   "at": 59.1,
+   "src": "ar-biggest-heists/el/plain-gold-bar.png",
+   "ar": 1.242,
+   "glow": "#FFC928",
+   "value": 26
+  },
+  {
+   "id": "fortaleza",
+   "label": "70 مليون $",
+   "at": 177.3,
+   "src": "ar-biggest-heists/el/cash-bales.png",
+   "ar": 0.92,
+   "glow": "#9FE6FF",
+   "value": 70
+  },
+  {
+   "id": "antwerp",
+   "label": "أكثر من 100 مليون $",
+   "at": 226.94,
+   "src": "ar-biggest-heists/el/giant-diamond.png",
+   "ar": 1.176,
+   "glow": "#7FD8FF",
+   "value": 100
+  },
+  {
+   "id": "louvre",
+   "label": "100 مليون $",
+   "at": 305.72,
+   "src": "ar-biggest-heists/el/empress-crown.png",
+   "ar": 0.942,
+   "glow": "#FFC928",
+   "value": 101
+  },
+  {
+   "id": "gardner",
+   "label": "500 مليون $",
+   "at": 361.5,
+   "src": "ar-biggest-heists/el/empty-gold-frame.png",
+   "ar": 1.145,
+   "glow": "#FFC928",
+   "value": 500
+  },
+  {
+   "id": "baghdad",
+   "label": "مليار $",
+   "at": 436.48,
+   "src": "ar-biggest-heists/el/cash-truck.png",
+   "ar": 1.339,
+   "glow": "#7CE07C",
+   "value": 1000
+  },
+  {
+   "id": "bybit",
+   "label": "مليار ونص $",
+   "at": 499.48,
+   "src": "ar-biggest-heists/el/crypto-coin-blue.png",
+   "ar": 0.937,
+   "glow": "#7FD8FF",
+   "value": 1500
+  },
+  {
+   "id": "museum",
+   "label": "15 ألف قطعة",
+   "at": 625.25,
+   "src": "ar-biggest-heists/el/cuneiform-tablet.png",
+   "ar": 0.987,
+   "glow": "#FFC928",
+   "twist": true,
+   "value": 0
+  }
+ ],
+ "recapAt": 591.32
+}

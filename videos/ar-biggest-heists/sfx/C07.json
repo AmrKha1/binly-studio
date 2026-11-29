@@ -1,0 +1,100 @@
+[
+ {
+  "t": 405.26,
+  "kind": "low_drone",
+  "dur": 2.2
+ },
+ {
+  "t": 407.36,
+  "kind": "suspense"
+ },
+ {
+  "t": 407.9,
+  "kind": "thump"
+ },
+ {
+  "t": 408.22,
+  "kind": "thump",
+  "gain": 0.6
+ },
+ {
+  "t": 412.3,
+  "kind": "tease"
+ },
+ {
+  "t": 418.04,
+  "kind": "cash"
+ },
+ {
+  "t": 421.27,
+  "kind": "tease"
+ },
+ {
+  "t": 421.84,
+  "kind": "wrong"
+ },
+ {
+  "t": 422.71,
+  "kind": "footsteps",
+  "dur": 1.2,
+  "gain": 1
+ },
+ {
+  "t": 425.36,
+  "kind": "cash"
+ },
+ {
+  "t": 431.38,
+  "kind": "coins"
+ },
+ {
+  "t": 432.16,
+  "kind": "thump"
+ },
+ {
+  "t": 433.33,
+  "kind": "rumble",
+  "dur": 1.4,
+  "gain": 1
+ },
+ {
+  "t": 434.74,
+  "kind": "rise"
+ },
+ {
+  "t": 438.28,
+  "kind": "tease"
+ },
+ {
+  "t": 440.55,
+  "kind": "thump"
+ },
+ {
+  "t": 441.36,
+  "kind": "thump"
+ },
+ {
+  "t": 442.3,
+  "kind": "thump"
+ },
+ {
+  "t": 444.62,
+  "kind": "footsteps",
+  "dur": 1.2,
+  "gain": 1
+ },
+ {
+  "t": 445.82,
+  "kind": "scratch"
+ },
+ {
+  "t": 447.58,
+  "kind": "footsteps",
+  "dur": 1.2,
+  "gain": 1
+ },
+ {
+  "t": 449.46,
+  "kind": "correct"
+ }
+]

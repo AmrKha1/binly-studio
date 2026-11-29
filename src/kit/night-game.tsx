@@ -282,7 +282,7 @@ export type StairEntry = {
   src?: string; draw?: (h: number) => React.ReactNode; ar?: number; glow?: string; // its object (Flow image or Claude-drawn)
   twist?: boolean; // the entry that takes the SUMMIT (the rule changes)
 };
-type StairProps = {entries: StairEntry[]; x0?: number; base?: number; stepW?: number; stepH?: number; h0?: number; summitAt?: number; recapAt?: number; topLabel?: string; dir?: 1 | -1};
+type StairProps = {entries: StairEntry[]; pills?: boolean; x0?: number; base?: number; stepW?: number; stepH?: number; h0?: number; summitAt?: number; recapAt?: number; topLabel?: string; dir?: 1 | -1};
 const stairLayout = (o: StairProps) => {
   const {entries, x0, base = 836, stepW = 250, stepH = 62, h0 = 110} = o;
   const dir = o.dir ?? (isAr() ? -1 : 1);
@@ -297,7 +297,12 @@ export const stairCamT = (t: number, o: StairProps) => {
   const {plain, twist, steps, base} = stairLayout(o);
   // the host keeps his own space beside the board (reference): the stairs are framed in the screen area right of him —
   // sx = where the focus lands on screen (a step: a little right of centre · the whole staircase: the centre of 600–1880)
-  const focusOf = (i: number) => ({cx: steps[i].x, cy: base - steps[i].h - 120, z: 1.05, sx: 1040});
+  // zoom in on the newcomer as far as its price pill allows (pill top ≈ step top − object − 170 must stay ≥ 70 px on screen)
+  // → early steps come in big like the reference podium (≤ 1.45×), the tall ones stay ≈ 1 (phone rule: big hero objects)
+  const focusOf = (i: number) => {
+    const pillTop = base - steps[i].h - Math.min(200, (o.stepW ?? 250) * 0.8) - 170;
+    return {cx: steps[i].x, cy: base - steps[i].h - 120, z: Math.max(1.05, Math.min(1.45, (base - 70) / Math.max(1, base - pillTop))), sx: 1040};
+  };
   const all = (() => {
     const xs = steps.map((s) => s.x), w = Math.max(...xs) - Math.min(...xs) + 500;
     return {cx: (Math.max(...xs) + Math.min(...xs)) / 2, cy: base - steps[steps.length - 1].h / 2 - 60, z: Math.min(1, 1280 / w), sx: 1240};
@@ -334,7 +339,17 @@ export const StairGame: React.FC<{t: number; id: string} & StairProps> = (p) => 
     const top = base - s.h * grow;
     nodes.push(<Podium key={e.id} x={s.x} base={base} w={stepW - 18} h={Math.max(1, s.h * grow)} id={`${id}-${e.id}`} color={summit ? 'gold' : 'green'} />);
     nodes.push(<HeroObject key={e.id + 'o'} t={t} at={e.at + 0.25} src={e.src} draw={e.draw} ar={e.ar ?? 1} x={s.x} y={top - objH / 2 - 14} h={objH} glow={e.glow} id={`${id}-${e.id}-o`} sparkles={summit ? 7 : 4} />);
-    nodes.push(<NPill key={e.id + 'p'} text={e.label} x={s.x} y={top - objH - 52} size={summit ? 50 : e.id === champ ? 46 : 40} kind={e.id === champ ? 'gold' : 'white'} id={`${id}-${e.id}-p`} p={(el - 0.45) / 0.3} />);
+    // pills wider than a step (long spoken labels) must not collide: the champion gold, the runner-up white, older steps
+    // small grey (reference board) and every other older pill lifted one row so neighbours never overlap
+    const champI = plain.findIndex((x) => x.id === champ);
+    const rank = summit || champI < 0 ? 0 : Math.max(0, champI - i);
+    // older steps (2+ behind the champion) fade their pill out — the board stays readable as it grows (labels are long and
+    // the steps sit close); every pill comes back for the recap
+    const olderSince = plain[i + 2]?.at ?? Infinity;
+    const inRecap = p.recapAt !== undefined && t >= p.recapAt;
+    const pillO = summit || inRecap ? 1 : 1 - clamp01((t - olderSince) / 0.3);
+    const lift = inRecap && i % 2 === 1 ? 60 : 0;
+    if (p.pills !== false && pillO > 0.01) nodes.push(<g key={e.id + 'p'} opacity={pillO}><NPill text={e.label} x={s.x} y={top - objH - 52 - lift} size={summit ? 50 : rank === 0 ? 46 : rank === 1 ? 40 : 34} kind={rank === 0 && e.id === champ ? 'gold' : 'white'} id={`${id}-${e.id}-p`} p={(el - 0.45) / 0.3} /></g>);
     if (summit) {
       nodes.push(<RevealRing key={e.id + 'r'} t={t} at={e.at + 0.25} boom={false} x={s.x} y={top - objH / 2} r={objH * 1.4} />);
       if (topLabel && el > 0.7) {
