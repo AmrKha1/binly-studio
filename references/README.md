@@ -7,6 +7,7 @@ These are real videos the owner picked as the target. Read the STUDY.md files be
 |---|---|---|
 | `universe-claude/` | «وش أغلى شيء في الكون؟» — made 100 % with Claude Code, 14:47 | **THE model to match** — exact specs in `STYLE-BIBLE.md` · what the kit can/can't make yet: `GAP-CHECK.md` · how it is STRUCTURED (the recipe every AZTIKA video follows): `RECIPE.md` · its chapters by kind, to match a new script: `CHAPTERS.md` |
 | `empires-flow/` | «كيف سقطت أقوى 6 إمبراطوريات بالتاريخ؟» — Google Flow images, 15:35 | ideas to borrow (painted worlds, maps, chapter header) |
+| `thumbnails/` | 3 thumbnails the owner picked (2026-11-29): three panels, one giant icon + one giant word each, the last a mystery | **THE model for every AZTIKA thumbnail** — `thumbnails/README.md` |
 
 Each folder: `STUDY.md` (director's analysis) · `report.md` (pace/colour/sound numbers) · `overview/min-NN.jpg` (a frame
 every 3 s) · `shots/shots-NN.jpg` (every shot) · `shots.json` · `audio.json` · `timing/` (transcript) · `video.mp4`

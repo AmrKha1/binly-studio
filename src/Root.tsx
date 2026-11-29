@@ -7,6 +7,7 @@ import {GALLERY} from './gallery';
 import {VideoAudio} from './kit/audio';
 import {setLang} from './kit/lang';
 import {LayoutProbe} from './probe/LayoutProbe';
+import {Thumb3, TW as THUMB_W, TH as THUMB_H} from './thumb/Thumb3';
 import {Short, shortFrames, SW as SHORT_W, SH as SHORT_H, type ShortProps} from './short/Short';
 
 // Compositions:
@@ -95,6 +96,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Short" component={Short as unknown as React.FC<Record<string, unknown>>} durationInFrames={60} fps={FPS} width={SHORT_W} height={SHORT_H}
       defaultProps={{from: 0, to: 5, title: ['عنوان', 'الشورت'], words: [], freeze: 3.5} as unknown as Record<string, unknown>}
       calculateMetadata={({props}) => ({durationInFrames: shortFrames(props as unknown as ShortProps)})} />
+    {/* tools/thumb.mjs: the AZTIKA 3-panel thumbnail (references/thumbnails/README.md), 1280×720 still */}
+    <Composition id="Thumb3" component={Thumb3 as unknown as React.FC<Record<string, unknown>>} durationInFrames={1} fps={FPS} width={THUMB_W} height={THUMB_H}
+      defaultProps={{panels: []} as unknown as Record<string, unknown>} />
     <Composition id="LayoutProbe" component={LayoutProbe} durationInFrames={Math.max(1, Math.ceil(active.meta.duration * FPS))} fps={FPS} width={W} height={H} />
     <Composition
       id="Sheet"

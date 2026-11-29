@@ -61,3 +61,5 @@ Owner present (2026-11-28 evening). USAGE RUN (Arabic video #2): all Opus medium
 - REPORT.md, LESSONS (counter → 2), ASSETS, builders.md, MODEL-TEST done. OPEN: owner's answer "all Opus or Sonnet back?" ; owner confirms the title.
 - Short #1 DONE: output/ar-biggest-heists-short-1.mp4 — 1080×1920 60, 59.1 s, −14.11 LUFS / −1.46 dBTP, frames checked (start, middle, freeze on «وينه؟»). 1080p copy: owner stopped it (partial file left in output/, awaiting decision).
 - Owner: keep 1440p only → partial 1080p file deleted. Delivery complete.
+- Short #2 Louvre (owner's pick): 278.6–313.05, audioTo 312.70 (new short.mjs option: sound stops in the silence after «فرنسا», picture runs on to the crown close-up) → output/ar-biggest-heists-short-2.mp4, 37.9 s, −14.12 LUFS / −1.49 dBTP, frames + audio cut checked.
+- THUMBNAILS (owner style, references/thumbnails): Flow panels in public/ar-biggest-heists/thumb/ → youtube/thumbnail-A.jpg (crown 100 مليون · coin مليار ونص · Baghdad museum tablet, pixelated word) + thumbnail-B.jpg (crown · Baghdad cash truck مليار · coin مليار ونص). Owner rejected the Lamassu statue.

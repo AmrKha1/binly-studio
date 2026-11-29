@@ -1,0 +1,10 @@
+{
+ "file": "voiceover.wav",
+ "verdict": "WARN",
+ "fails": [],
+ "warnings": [
+  "Even delivery"
+ ],
+ "rule": "> 0.23 s → 0.19 s",
+ "checked": "2026-11-29T17:27:18.561Z"
+}

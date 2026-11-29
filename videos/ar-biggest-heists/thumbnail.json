@@ -1,0 +1,7 @@
+{
+ "panels": [
+  {"img": "ar-biggest-heists/thumb/louvre-crown.jpg", "full": true, "word": "100 مليون $", "fy": 0.55},
+  {"img": "ar-biggest-heists/thumb/bybit-coin.jpg", "full": true, "word": "مليار ونص $", "fy": 0.55},
+  {"img": "ar-biggest-heists/thumb/baghdad-tablet.jpg", "full": true, "word": "ذاكرة البشر", "mystery": true, "fy": 0.55}
+ ]
+}

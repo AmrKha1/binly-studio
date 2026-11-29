@@ -2,6 +2,7 @@
 // director recommends 1; if a second moment is truly as strong, he says so and the owner decides).
 //   node tools/short.mjs make   [--slug s] --from 12.4 --to 51.0 --title "سطر أبيض|السطر الذهبي" [--id 1] [--freeze 3.5]
 //   node tools/short.mjs preview [--slug s] [--id 1] [--at 2,10,20]     → .cache/short/ stills (local, no render)
+//   (short JSON extras: holdAt = picture holds an earlier long-video time; audioTo = sound stops here, picture runs to `to`)
 //   node tools/short.mjs render  [--slug s] [--id 1] [--master file.mp4]  → videos/<slug>/output/<slug>-short-<id>.mp4
 // The Short = src/short/Short.tsx: the hook title pinned on top, the long video's moment (sharp) over the same moment
 // blurred, word-by-word subtitles (the spoken word lights up gold), the red «الفيديو الكامل على القناة» pill pinned
