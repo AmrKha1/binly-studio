@@ -1,0 +1,340 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 513.76,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "PLACE & TIME (Caribbean smoke palette begins): NightMap mode paper, region bbox [[-84,2],[-66,16]] (Colombia's Caribbean coast + Panama). YearBadge top-right pops on سنة 513.76 and lands «1708» on 1708 514.21 (riser → pop, no from). On سواحل 515.99 the camera pushes toward the coast (scale 1 → 1.25); on كولومبيا 516.56 Colombia fills warm gold (spread from [-74,4.5]) + white pill «كولومبيا» (size 52) + a pulsing white pin on the sea off Cartagena [-75.6,10.3].",
+   "beats": [
+    514.21,
+    515.99,
+    516.56
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 517.08,
+   "custom": true,
+   "mode": "image",
+   "size": "medium",
+   "device": "rays",
+   "flow": "object",
+   "fallback": "warship (library) as the HeroObject",
+   "note": "THE SHIP: NightSky + Rays tone orange (dusk smoke). On سفينة 517.08 the San José = spanish-galleon (HeroObject, h≈480, glow gold, enter rise) rises from S1's pin (carry); on إسبانية 517.68 a pennant in Spain's colours (red|yellow|red, no crest) unfurls on its mast; on سان 518.58 gold NPill «سان خوسيه» (size 56) above it; on أسطول 519.55 four smaller galleons (same art darkened, h≈170) slide in behind it in a V = the fleet; on الكنوز 520.10 white pill «رأس أسطول الكنوز» under the ship.",
+   "beats": [
+    517.68,
+    518.58,
+    519.55,
+    520.1
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 520.54,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "THE CARGO + THE ROUTE: NightMap paper, region bbox [[-90,-25],[0,48]] (South America ↔ Atlantic ↔ Spain); a galleon icon (h≈90) at Cartagena. Cargo flies from inland South America [-72,-5] into the ship, a pill stacking beside it each time: on ذهب 521.34 a gold-bars icon + gold pill «ذهب»; on وفضة 521.88 a silver bar (code) + white pill «فضة»; on وزمرد 522.42 a green emerald (code gem, hero finish) + green pill «زمرد» (coin clink / shimmer each). On أمريكا 523.44 South America fills green (spread) + white pill «أمريكا الجنوبية». On ورايح 524.42 a dotted gold Route draws from Cartagena north-east across the Atlantic toward Spain [-6,37] (eased 524.4→525.4) and STOPS two-thirds of the way (its end fades = it never arrived); on لملك 525.26 a crown (royal-crown library, h≈110) glows on Spain + white pill «ملك إسبانيا» on إسبانيا 525.60.",
+   "beats": [
+    521.34,
+    521.88,
+    522.42,
+    523.44,
+    524.42,
+    525.26
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 526.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "flow": "plate",
+   "fallback": "WarWorld (smoke + embers) + warship (library) ×3 + code cannon flashes",
+   "spoken": "تقريبًا 600 شخص… نجا منهم عدد قليل بس",
+   "note": "PLATE caribbean-battle-1708 (look natural; slow push; PlateFx smoke + embers). On أسطول 526.41 three English warship overlays (warship library art, darkened; plain red|white pennants, no crosses) glide in from the left + white pill «أسطول إنجليزي»; on يعترضها 527.12 they cut across the San José's path (spanish-galleon overlay, right). On معركة 527.70 cannon flashes ripple along both lines (Flash 0.35 + 3 booms) + red pill «معركة»; on نصها 528.65 an orange flash hits the galleon amidships; on تغرق 529.48 it tilts and sinks into the smoky sea (2 s). On 600 531.04 the plate darkens to near black (0.6 s) and a quiet MassGrid of 600 soft-white dots (30 × 20, a 960 × 600 block) fills + white GlowText «تقريبًا 600 شخص» (size 90) — NO boom (one soft low thump); on نجا 531.88 the dots fade out wave by wave; on قليل 532.98 only a small scattered handful (≈ 10, no number on screen) stay lit, warm gold. No bodies, no faces.",
+   "beats": [
+    526.41,
+    527.12,
+    527.7,
+    528.65,
+    529.48,
+    531.04,
+    531.88,
+    532.98
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 533.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "THREE CENTURIES OF SEARCHING — the motif: the dark sea at night seen from above (code: navy water, slow swell lines) under the SearchBeam (shared, src top-left, dark 0.93) sweeping in long eased sweeps (keys 533.7 / 534.9 / 536.0 / 537.4). YearBadge top-right counts FORWARD from 1708, accelerating, landing «2015» on 2015 536.27; on قرون 534.04 white pill «ثلاث قرون» under the badge; on والكل 534.66 two thinner beams join from small ship-lamp icons on the horizon (everyone is looking, soft sonar ping). On كولومبيا 536.84 a Flag in Colombia's colours (yellow|blue|red horizontal) rises at the right edge + white pill «كولومبيا»; on لقيناها 538.64 the main beam stops and FINDS: find {at 538.64, r 140} glint + sparkle burst, the galleon's dark outline lights faintly through the water + a Bubble from the flag «لقيناها!» (size 70).",
+   "beats": [
+    534.04,
+    534.66,
+    536.27,
+    536.84,
+    538.64
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 539.48,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "measure",
+   "flow": "plate",
+   "fallback": "NightSky deep navy + code seabed + spanish-galleon art tilted as the wreck + a code ROV with two light cones",
+   "note": "THE DESCENT: PLATE deep-sea-wreck (look natural; camera starts HIGH on the plate in dark water and DESCENDS to frame the wreck, eased 539.5→541.2; PlateFx dust = floating particles). A deep-sea-rov (art, h≈150) sinks with the camera, two headlight cones on (low hum + sonar ping). A vertical Measure on the left from a surface line (top) down to the seabed draws 539.8→540.9, gold label «أكثر من 600 متر» (size 54) on 600 540.90. On طيب 541.78 the ROV turns toward the wreck; on وش 542.36 its lights fall into the open hull — glints inside (shimmer) + WordPop «وش فيها؟» top (فيها gold, size 110) at 542.36 / 542.66; on أوراق 543.18 court-papers (art, h≈380) slide in from the right foreground (paper swish) + white pill «أوراق إحدى القضايا» on القضايا 543.94.",
+   "beats": [
+    539.8,
+    540.9,
+    541.78,
+    542.36,
+    543.18,
+    543.94
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 545.2,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "count",
+   "flow": "object",
+   "fallback": "documentArt (kit) for the papers; coinArt gold coins; a code chest of green gems",
+   "spoken": "116 صندوق زمرد، و30 مليون عملة ذهب",
+   "note": "WHAT THE PAPERS SAY: the court-papers (art) fill the left half (h≈700, slight tilt, deep-navy stage); two lines on the page glow and their items burst OUT to the right. Line 1 on 116 545.20 → emerald-chest (HeroObject, h≈280, glow green) pops right-top + CountNumber «116» (size 130, at 545.2, dur 0.9) + white pill «صندوق زمرد» on زمرد 546.52. Line 2 on و30 546.96 → gold-doubloon coins rain (CoinRain with the art or coinArt, 0.9 s) into a pile right-bottom + CountNumber «30 مليون» (size 120, at 546.96, dur 1.5) + gold pill «عملة ذهب» on عملة 548.50.",
+   "beats": [
+    545.94,
+    546.52,
+    546.96,
+    548.5
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 549.4,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "game": "podium",
+    "entries": "@board",
+    "words": [
+     {
+      "w": "من",
+      "at": 550.6
+     },
+     {
+      "w": "17",
+      "at": 551
+     },
+     {
+      "w": "لين",
+      "at": 551.28
+     },
+     {
+      "w": "20",
+      "at": 552.06
+     },
+     {
+      "w": "مليار",
+      "at": 552.28,
+      "tone": "gold"
+     },
+     {
+      "w": "دولار",
+      "at": 553.12
+     }
+    ]
+   },
+   "note": "the coins of S7 fly onto the board; the galleon silhouette (mystery since C07) rises to the top podium at 550.6 — a giant jump, the others shrink (no ×N: no multiple is spoken)",
+   "host": [
+    {
+     "at": 549.4,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "back on the board: points at the silhouette"
+    },
+    {
+     "at": 551,
+     "pose": "wow",
+     "why": "the giant jump"
+    },
+    {
+     "at": 553.45,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 553.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "news",
+   "note": "NOVEMBER 2025: a dark museum stage (NightSky deep navy + a Spotlight from the top + a low glowing plinth). YearBadge top-right with label «نوفمبر» (replaces «سنة») pops on نوفمبر 553.87 and lands «2025» on 554.42; on كولومبيا 554.88 a Flag in Colombia's colours rises beside the plinth + white pill «كولومبيا»; on تعرض 556.30 a glass display case rises onto the plinth (glass edges + a light sweep) with a velvet cushion; three gold-doubloon coins (art, h≈130) pop onto the cushion 556.66 / 556.95 / 557.18 (clink ×3, sparkle) + gold pill «أول عملات ذهب» on عملات 557.18; on طلعت 558.00 a thin dotted line runs from the case down to a tiny dark galleon icon at the bottom edge (= from the wreck).",
+   "beats": [
+    553.87,
+    554.42,
+    554.88,
+    556.3,
+    557.18,
+    558
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 558.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "choice",
+   "note": "THE EXPECTATION → «لا». The claim stage is born (the S11–S15 world, see S11): deep-navy night stage, a soft seabed glow on the floor (sand, a few swaying weeds, rising bubbles), the treasure-chest-open (HeroObject, h≈330, glow gold, full of emeralds + gold) on a small rock at centre. On خلاص 559.72 the camera pushes in; on يطلعونها 560.36 a crane hook + cable lowers from the top and lifts the chest 120 px (eased); on ويتقاسمونها 561.18 four dashed gold cut-lines slice the glowing chest into 4 equal shares (each share's glow pulses). On لا 562.00 (Flash 0.4): the cut-lines SHATTER into sparks, the cable SNAPS, the chest drops back onto the rock (thud) + a big red ✖ (Mark) slams beside it.",
+   "beats": [
+    559.72,
+    560.36,
+    561.18,
+    562
+   ],
+   "host": [
+    {
+     "at": 558.68,
+     "spot": "closeRight",
+     "pose": "you",
+     "why": "«تتوقع» — talks to the viewer"
+    },
+    {
+     "at": 562,
+     "pose": "doubt",
+     "why": "«لا»"
+    },
+    {
+     "at": 562.3,
+     "off": true
+    }
+   ],
+   "drift": false
+  },
+  {
+   "id": "S11",
+   "start": 562.28,
+   "custom": true,
+   "signature": true,
+   "mode": "character",
+   "size": "close",
+   "device": "compare",
+   "in": {
+    "kind": "dissolve"
+   },
+   "idea": "a four-way tug-of-war on the San José chest: four claimants each grab a chain and pull — it never moves, a padlock snaps shut: found, and nobody can touch it",
+   "note": "★ SIGNATURE — FOUR CLAIMS. S10–S15 are ONE world: build a single ClaimCircle({t, cam}) in C08.custom.tsx; each shot = a camera framing (joins match, settle ≈ 0.08, so it reads as the camera travelling). WORLD at cam s 1: the S10 chest at (960,560) on its rock; four claimant spots, each with a heavy iron chain from the chest's side to its hands (chains lie slack until grabbed): RIGHT-FRONT (1560,930) Colombia · LEFT-FRONT (360,930) Spain · RIGHT-BACK (1420,600, s 0.75) the US company · LEFT-BACK (500,600, s 0.75) the descendants. STAGING: fg = this shot's claimant (big, rim-lit); mid = chest + chains; bg = the others dim in the dark. S11 CAMERA: close on RIGHT-FRONT (s 1.5, centred ≈ (1380,700)), the chest in the left third. ACTION: on كولومبيا 562.28 the Colombia claimant (StoryPerson politician, suit, GOLD rim) rises in + a Flag in Colombia's colours on a pole beside him + white pill «كولومبيا»; on هذا 563.30 he GRABS his chain and pulls — chain snaps taut (clank), the chest jerks 15 px toward him; on تراث 563.71 Bubble «هذا تراث» / «وممنوع ينباع» (size 64, tail to his head); on ينباع 565.12 the bubble gets a red ✖ badge.",
+   "beats": [
+    563.3,
+    563.71,
+    565.12
+   ],
+   "drift": false
+  },
+  {
+   "id": "S12",
+   "start": 565.48,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "compare",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "ClaimCircle, camera glides to LEFT-FRONT (s 1.5, centred ≈ (540,700)). On إسبانيا 565.48 Spain's claimant (StoryPerson officer, navy uniform + hat 'bicorne' + medals, rim '#FF7A59') rises in + a Flag in Spain's colours (red|yellow|red, no crest) + white pill «إسبانيا»; on السفينة 566.58 he grabs his chain and pulls (clank) — the chest jerks back toward him; on سفينتي 567.32 Bubble «السفينة سفينتي».",
+   "beats": [
+    566.58,
+    567.32
+   ],
+   "drift": false
+  },
+  {
+   "id": "S13",
+   "start": 567.84,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "ClaimCircle, camera glides up to RIGHT-BACK (s 1.25, centred ≈ (1250,560)); Colombia still pulling, bottom-right. On شركة 567.84 the US company (StoryPerson businessman + briefcase, CYAN rim) pops in + white pill «شركة أمريكية» (no flag — a company; a small glowing sonar-screen icon at his feet = he found it); on أنا 569.32 he grabs his chain (clank); on لقيتها 569.69 Bubble «أنا لقيتها قبلكم»; on وتطالب 570.66 he lifts the briefcase; on بعشرة 571.23 a gold pill «عشرة مليار» swings from it (cash sound).",
+   "beats": [
+    569.32,
+    569.69,
+    570.66,
+    571.23
+   ],
+   "drift": false
+  },
+  {
+   "id": "S14",
+   "start": 572.24,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "compare",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "ClaimCircle, camera glides to LEFT-BACK (s 1.25, centred ≈ (640,560)). On وأحفاد 572.24 two descendants rise in together (StoryPerson man + hat 'feather' headband; woman + long hair + a bright patterned dress; both GREEN rim '#7CE07C', s 0.75); white pill «أحفاد السكان الأصليين» on الأصليين 573.38 grows to «أحفاد السكان الأصليين والأفارقة» on والأفارقة 574.16 (size 48); on هالذهب 575.32 both grab ONE chain together (clank); on أجدادنا 576.10 Bubble «هالذهب أجدادنا» / «هم اللي طلعوه» with a pickaxe icon; on المناجم 577.60 a faint mine-entrance silhouette (code timber arch) glows amber behind them for a moment.",
+   "beats": [
+    573.38,
+    574.16,
+    575.32,
+    576.1,
+    577.6
+   ],
+   "drift": false
+  },
+  {
+   "id": "S15",
+   "start": 578.14,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "twist",
+   "out": {
+    "kind": "fly"
+   },
+   "note": "★ PAYOFF (same world): camera PULLS BACK to the full circle (s 1.0, eased 578.1→579.0): four claimants pulling, four chains taut, the chest trembles in the middle and never moves (jitter ±4 px, chains vibrate). On 20 578.72 gold NPill «20 مليار» over the chest; on لقيناها 579.62 a SearchBeam pool (shared, src top) lands on the chest (find glint) + cyan pill «لقيناها»; on وينها 581.32 a gold target reticle snaps onto the chest + white pill «بالضبط» on 581.70. NEAR-SILENCE 581.9–582.2. On ومحد 582.22 the chained-padlock (art, h≈220) SLAMS onto the front of the chest where the four chains meet (lock clunk + Flash 0.3 + low boom) — locked; on يلمسها 583.14 the four claimants' hands slip off (chains slack, still locked). On ضايعة 583.62 the LostTag (shared/LostTag: title «سان خوسيه», art spanish-galleon, year «1708», s 0.6) swings down from top-right beside the chest with a red stamp «ضايعة» (583.62); on قدامنا 584.62 a cyan stamp «لقيناها… بس» presses over it (restamp). OUT ≈ 585.0: punch-in on the tag, the claimants fly out, the tag flies up-left toward the board's champion spot (whoosh) → C09 opens on the board with this tag on the San José podium.",
+   "beats": [
+    578.72,
+    579.62,
+    581.32,
+    582.22,
+    583.14,
+    583.62,
+    584.62
+   ],
+   "drift": false,
+   "in": {
+    "kind": "dissolve"
+   }
+  }
+ ]
+}

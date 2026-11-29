@@ -1,0 +1,335 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 585.26,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "BACK ON THE BOARD (PodiumGame from videos/ar-lost-treasures/board.json via boardCamT, GridFloor wide): San José (spanish-galleon) is the champion beside AZTIKA, its LostTag (exactly as C08 left it) hanging from the podium. C08's last frame (the galleon) matches into its podium. On 20 586.30 the San José pill «من 17 لين 20 مليار $» pulses gold (glow swell, pop sfx). On أكيد 587.85 AZTIKA crosses his arms (sure) and a Bubble from him (size 64, tail to his mouth) «أكيد هذا أكبر شي ضاع!» pops; on أكبر 588.22 the word «أكبر» in the bubble turns gold (the reference's «خلاص وصلنا؟» bubble, 9:46). Camera: slow push 1.0 → 1.06 on the champion.",
+   "beats": [
+    586.3,
+    587.85,
+    588.22
+   ],
+   "host": [
+    {
+     "at": 585.26,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "back on the board beside the San José champion"
+    },
+    {
+     "at": 587.85,
+     "pose": "sure",
+     "why": "«أكيد هذا أكبر شي ضاع» — arms crossed"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 589.04,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "note": "«بس تذكر هاولز؟ ترى هو مو لحاله» — same board, custom camera keys: on تذكر 589.30 the camera glides (eased, 0.7 s) right along the row to Howells' podium (hard-drive, «620 مليون $»). On هاولز 589.70 his LostTag (exactly as C05 built it: same title + its stamp) swings forward big (LostTag s 0.8, x≈1250 y≈520, kicked swing). On مو 590.44 behind it in the dark, MANY small LostTags + tiny hard-drives pop in rows (MassGrid ≈ 6×4, grey-brown, each with a tiny red stamp, 0.6 s stagger, popRef) — 'he's not alone'. On لحاله 590.80 camera pulls back 1.0 → 0.9 and, over the champion spot, the bitcoin MYSTERY silhouette (black bitcoin-pile shape, «؟») pops and hovers (board mystery — see report: bitcoin mystery 590.80).",
+   "beats": [
+    589.7,
+    590.44,
+    590.8
+   ],
+   "host": [
+    {
+     "at": 589.7,
+     "pose": "point",
+     "why": "points at Howells' tag"
+    },
+    {
+     "at": 591.2,
+     "off": true
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S3",
+   "start": 591.24,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "Night-ui CYAN world (ScienceWorld teal grid + cyan bokeh): an analyst (StoryPerson programmer, glasses, cyan rim) at a desk with three glowing screens (kit night-ui panels, x 900–1500): on شركة 591.24 the screens switch on (click) showing scrolling cyan bars + a chain of linked blocks (no letters); on اسمها 592.60 the analyst turns to them (pose point); on تشيناليسز 593.04 name pill «تشيناليسيس» (NPill cyan, 52 px) pops above the screens; on قدّرت 593.80 a big cyan magnifier sweeps across the middle screen (Magnifier, zoomTone cyan) — 'they estimated'. Camera slow push to the middle screen (it becomes S4).",
+   "beats": [
+    592.6,
+    593.04,
+    593.8
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 594.64,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "count",
+   "spoken": "بين مليونين و300 ألف، و3 ملايين و700 ألف بيتكوين ضاعت للأبد",
+   "note": "Push THROUGH the middle screen into a field of coins: MassGrid of glowing gold ₿ coins (coinArt('₿'), w 1500 h 620, y≈600). On مليونين 594.88 the first wave fills the grid's lower half (dur 1.2 s); white NPill (56) top-centre «بين مليونين و300 ألف» lands on ألف 596.16. On و3 596.58 the second wave fills the rest up to the top (dur 2.2 s); second pill under the first «و3 ملايين و700 ألف» on ألف 598.78 (gold). On ضاعت 599.88 every coin goes DARK GREY from the edges inwards (0.5 s sweep, glitch sfx); on للأبد 600.34 red Stamp «ضاعت للأبد» (size 120) presses at centre. Pills stay readable above the grid (never over the stamp).",
+   "beats": [
+    594.88,
+    596.16,
+    596.58,
+    598.78,
+    599.88,
+    600.34
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 600.82,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "list",
+   "flow": "object",
+   "fallback": "glowing-key / chained-padlock / hard-drive + trash-bag from the library; else kit StoryPropIcon + driveArt()",
+   "note": "THREE CAUSES, one tile each (three glossy dark tiles, right → left: x 1500 / 960 / 420, y 520, 460×460), each acts its sentence, label NPill white (52) under each with the spoken words. TILE 1 on ناس 600.82 pops: a glowing-key beside a lit candle; on ماتوا 601.18 the candle flame gutters; on مفاتيحهم 602.62 the flame goes out (soft puff) and the key fades to grey; pill «ناس ماتوا ومحد يعرف مفاتيحهم» (2 lines). TILE 2 on ناس 603.30: chained-padlock with a password field «●●●●» typing under it; on السر 604.56 the field shakes + red ✖ (buzzer); pill «ناس نسوا كلمة السر». TILE 3 on وناس 604.94: a hard-drive; on رموا 605.21 it arcs (move(), eased) into a trash-bag/bin; on أجهزتهم 605.66 the bin lid claps shut (clank); pill «ناس رموا أجهزتهم». No death imagery.",
+   "beats": [
+    601.18,
+    602.62,
+    603.3,
+    604.56,
+    604.94,
+    605.21,
+    605.66
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 606.28,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "chart",
+   "note": "ALL THE BITCOIN AS ONE GIANT COIN (coinArt('₿', gold), HeroObject draw, h 640, centre x 1100) — the tiles fly out, the coin pops on يعني 606.28. It is a PIE: on 11 607.34 a dark grey wedge cracks out of the coin from 12 o'clock (11 % of the circle, crack sfx); on 18% 608.10 the wedge grows to 18 % (ease.out 0.5 s); pill (white 56, left of the coin, x≈420 y≈420) «من 11 لين 18%» lands on 18% (the % number exactly as spoken). On كل 609.44 the rest of the coin flares gold (light sweep) + pill under it «كل البيتكوين اللي ممكن ينوجد» (48); on العالم 611.62 the camera eases back and the grey wedge lifts slightly out of the coin (separating) — it becomes S7.",
+   "beats": [
+    607.34,
+    608.1,
+    609.44,
+    611.62
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 612,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "count",
+   "spoken": "حوالي مليون بيتكوين",
+   "note": "Push into the grey wedge (match): inside it, a darker CHUNK of grey coins (bitcoin-pile, desaturated) breaks off on ضمنها 612.28 and floats to centre; on حوالي 612.80 / مليون 613.32 white pill (56) «حوالي مليون بيتكوين» pops under it; on يُعتقد 614.46 a dashed cyan line runs from the chunk to the right edge with a small «؟» at its end; on لمخترع 615.28 the chunk slides right along the line (move(), 0.9 s) — following it to its owner (S8).",
+   "beats": [
+    612.8,
+    613.32,
+    614.46,
+    615.28
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 616.6,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "SATOSHI IN THE DARK — SearchBeam over a black room (dark 0.95, lamp src top-right {2080,-220}). The beam switches on at 616.70 and sweeps right → left; on ساتوشي 616.60/ناكاموتو 617.24 it lands on a faceless figure (StoryPerson hacker, hood up, GREY rim, a «؟» on the chest, x 1060) — name pill «ساتوشي ناكاموتو» (white 52) above. On محد 618.62 the beam pushes onto the hood: only darkness inside; on وجهه 619.26 a big gold «؟» (GlowText 150) pops where a face would be. On واختفى 619.72 the figure dissolves into falling grey dots (the hood last) — the beam lingers on the empty spot; on سنين 620.46 calendar pages (blank, no numbers) flutter past through the light. AZTIKA off.",
+   "beats": [
+    617.24,
+    618.62,
+    619.26,
+    619.72,
+    620.46
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 621,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "HIS FROZEN WALLET: in the spot where he stood, a glossy cold-wallet (driveArt() styled as a small vault box with a ₿ coin face, glow cyan, h 380, x 960) under the beam. On ما 621.78 frost/ice crystals creep over it from the corners (white-cyan, 0.8 s; crackle) and a small clock beside it (kit-style dial, no digits) STOPS its hand on تحركت 621.90. On والشركة 622.50 the analyst's cyan screen from S3 slides in small at the top-right (x 1550 y 280) pointing at the wallet. On ضايعة 623.64 a LostTag (s 0.7, title «بيتكوين ضايعة», art bitcoin-coin) swings in on its string at x≈560 and a RED stamp «ضايعة» presses on it (stamp sfx).",
+   "beats": [
+    621.78,
+    622.5,
+    623.64
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 624.08,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "library bitcoin-pile; else MoneyPile with coinArt('₿') coins",
+   "spoken": "بين 180 و285 مليار دولار",
+   "note": "THE PRICE (HeroShot-like, custom for the range): gold Rays + Bokeh; on لو 624.08 the frozen wallet thaws and bursts into a bitcoin-pile HeroObject (h 460, x 600, glow #FFB13D, enter rise) + RevealRing (no tail). On بسعر 624.88 a small cyan pill «بسعر اليوم» (48) beside the pile. On 180 626.94 CountNumber «180» (white, size 150, x 1300 y 420) counts and lands; on و285 627.52 a second CountNumber «285» (size 170) counts below it and lands GOLD at 628.9; on مليار 629.24 under them WordPop «بين 180 و285 مليار دولار» («مليار» gold, size 80, y 760); دولار 630.12 completes it. Riser 629.6 → the board.",
+   "beats": [
+    624.88,
+    626.94,
+    627.52,
+    629.24,
+    630.12
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 630.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "BACK TO THE BOARD — the pile flies (carry) onto the bitcoin mystery spot: on أكبر 630.86 its podium rises far above San José (board entry — see report: at 630.86), boom + RevealRing; label pill «بين 180 و285 مليار $». The «بيتكوين ضايعة» tag clips onto the podium (LostTag fly, 631.3). On سان 631.82 San José's podium flashes once (white glow) — the comparison; on أضعاف 632.40 the dashed ×N bracket + big gold «أضعاف» (board times) slams between them (bigger boom).",
+   "beats": [
+    630.86,
+    631.82,
+    632.4
+   ],
+   "host": [
+    {
+     "at": 630.6,
+     "spot": "smallLeft",
+     "pose": "wow",
+     "why": "the new podium towers over San José (small, so the board reads clean)"
+    },
+    {
+     "at": 632.4,
+     "pose": "higher",
+     "why": "points up at «أضعاف»"
+    },
+    {
+     "at": 632.9,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 632.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "lineup",
+   "signature": false,
+   "flow": "object",
+   "fallback": "deep-sea-rov / judge-gavel art; map = kit StoryPropIcon 'map' as a HeroObject draw",
+   "idea": "the whole treasure-hunt kit — a submarine, a map, a court — is struck out one by one; all you would need is a tiny line of digits, and every character turns into a dot nobody knows",
+   "note": "(not a ★ signature any more — keep the brief detail) ★ KEY STRING. See brief S12. Dark violet stage + GridFloor. Three HeroObjects pop big (h 300) in a row, right → left x 1500 / 960 / 420: deep-sea-rov on غواصة 633.76 → red ✖ slams over it at 634.10 · a rolled treasure map (StoryPropIcon map) on خريطة 634.64 → ✖ 634.95 · judge-gavel on محكمة 635.64 → ✖ 635.95 (buzzer each). On كل 636.32 / تحتاجه 636.56 the three crossed objects fall away (flyOut down) and the light shrinks to ONE small cyan capsule at centre — tiny next to where the submarine was. On كم 637.46 the KeyString (count 24, one row, tone cyan, size 64, speed 26) types on: digits + ● (typing sfx); on ورقم 638.22 it completes and glows bright, the camera pushes 1.0 → 1.3 on it. PAYOFF on محد 638.92: every character FLIPS to a ● dot, right → left in a 0.3 s ripple (glitch); on يعرفها 639.26 a gold «؟» (GlowText 170) presses over the capsule and the capsule's glow dies to grey (KeyString grey).",
+   "beats": [
+    633.76,
+    634.64,
+    635.64,
+    636.56,
+    637.46,
+    638.22,
+    638.92,
+    639.26
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 639.76,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "ok": "8.0 s on the board with a beat every ≤ 1.6 s (bubble · pill · word · mystery · tilt)",
+   "note": "«خلاص، وصلنا» — the board, bitcoin champion beside AZTIKA. On خلاص 640.86 AZTIKA (sure) and a Bubble «خلاص، وصلنا!» pops from him (ref 9:46). On 285 642.36 the bitcoin pill pulses gold + its podium glows. On أغلى 644.63 WordPop under the board (y 960, size 96) «ما في أغلى من كذا» («أغلى» gold). On بس 645.58 the bubble shrinks back into AZTIKA; on أغلى 645.80 the bitcoin champion steps aside and the BAGHDAD MYSTERY silhouette (black closed-manuscript shape, «؟») pops into the top spot, hovering higher than everything (board mystery — see report: 645.80); on كلها 647.32 the camera tilts up to it.",
+   "beats": [
+    640.86,
+    642.36,
+    644.63,
+    645.8,
+    647.32
+   ],
+   "host": [
+    {
+     "at": 639.76,
+     "spot": "smallLeft",
+     "pose": "sure",
+     "why": "«خلاص، وصلنا» — he's sure it's over (small, so the board reads clean)"
+    },
+    {
+     "at": 642.36,
+     "pose": "present",
+     "why": "presents the 285 مليار champion"
+    },
+    {
+     "at": 645.8,
+     "pose": "react",
+     "why": "a black silhouette rises above the champion"
+    },
+    {
+     "at": 647.6,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 647.76,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "flow": "object",
+   "fallback": "gold-bars (library) / yellow-diamond / bitcoin-coin (library) — else coinArt('₿')",
+   "note": "«مو ذهب، ولا ألماس، ولا بيتكوين» — kit Lineup, three round frames (r 150, right → left): gold-bars on مو 647.76, label «ذهب» → red ✖ slams on ذهب 648.12 · yellow-diamond label «ألماس» → ✖ on ألماس 648.96 · bitcoin-coin label «بيتكوين» → ✖ on بيتكوين 650.09 (thump each, kit). Dark violet stage, the black silhouette's «؟» faint behind them (top-centre, 30 %).",
+   "beats": [
+    648.12,
+    648.96,
+    650.09
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 650.7,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "NightMap neon, region bbox [[-125,0],[65,62]] (Americas → Europe → Middle East), all countries faintly lit cyan. On أمريكا 651.54 the USA glows white, then its light goes OUT (power-down); on أوروبا 652.42 Europe glows, then goes out. NEAR-SILENCE 652.88–653.94 (no sfx). On ضاع 652.88 the camera FLIES east over the dark map (camAt keys, ease.inOut, 1.0 s) and pushes in on Iraq; on منا 653.66 the Arabian Peninsula + the Gulf warm faintly gold ('near us'). PAYOFF on بغداد 654.22: a gold pin + glow pulse on Baghdad (nightProj lon 44.4 lat 33.3), pill «بغداد» (gold 56) and the black closed-manuscript silhouette with «؟» rises over the pin (deep boom + shimmer). Exit: StripeWipe (C10 enters with wipe).",
+   "beats": [
+    651.54,
+    652.42,
+    652.88,
+    653.66,
+    654.22
+   ]
+  }
+ ]
+}

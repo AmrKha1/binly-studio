@@ -1,0 +1,139 @@
+[
+ {
+  "t": 714.36,
+  "kind": "swish",
+  "gain": 1
+ },
+ {
+  "t": 716.6,
+  "kind": "correct",
+  "gain": 1
+ },
+ {
+  "t": 716.91,
+  "kind": "swish",
+  "gain": 1
+ },
+ {
+  "t": 719.2,
+  "kind": "correct",
+  "gain": 1
+ },
+ {
+  "t": 719.72,
+  "kind": "swish",
+  "gain": 1
+ },
+ {
+  "t": 721.8,
+  "kind": "ping",
+  "gain": 1
+ },
+ {
+  "t": 722.58,
+  "kind": "swish",
+  "gain": 1
+ },
+ {
+  "t": 724.42,
+  "kind": "tease",
+  "gain": 1
+ },
+ {
+  "t": 727.3,
+  "kind": "water",
+  "dur": 6.4,
+  "gain": 0.5
+ },
+ {
+  "t": 727.45,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 728.36,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 729.62,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 732.4,
+  "kind": "clock",
+  "gain": 1
+ },
+ {
+  "t": 733.5,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 734.9,
+  "kind": "drip",
+  "gain": 1
+ },
+ {
+  "t": 735.5,
+  "kind": "click",
+  "gain": 1
+ },
+ {
+  "t": 736.08,
+  "kind": "wrong",
+  "gain": 1
+ },
+ {
+  "t": 737.12,
+  "kind": "splash",
+  "gain": 1
+ },
+ {
+  "t": 737.75,
+  "kind": "wrong",
+  "gain": 1
+ },
+ {
+  "t": 738.53,
+  "kind": "impact",
+  "gain": 0.8
+ },
+ {
+  "t": 738.92,
+  "kind": "wrong",
+  "gain": 1
+ },
+ {
+  "t": 742.2,
+  "kind": "cash",
+  "gain": 1
+ },
+ {
+  "t": 744.58,
+  "kind": "ding",
+  "gain": 1
+ },
+ {
+  "t": 751,
+  "kind": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 756.7,
+  "kind": "drip",
+  "gain": 1
+ },
+ {
+  "t": 757.06,
+  "kind": "tease",
+  "gain": 1
+ },
+ {
+  "t": 758.2,
+  "kind": "low_drone",
+  "dur": 1.4,
+  "gain": 0.5
+ }
+]

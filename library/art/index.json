@@ -700,15 +700,15 @@
  "judge-gavel": {
   "kind": "el",
   "tags": [
-   "space",
-   "bank",
-   "money",
+   "lost",
+   "deep",
+   "court",
    "night"
   ],
   "file": "el/judge-gavel.png",
-  "w": 710,
-  "h": 626,
-  "from": "ar-costly-mistakes"
+  "w": 755,
+  "h": 616,
+  "from": "ar-lost-treasures"
  },
  "server-tower": {
   "kind": "el",
@@ -1603,5 +1603,557 @@
   "w": 2752,
   "h": 1536,
   "from": "ar-biggest-heists"
+ },
+ "antique-market": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/antique-market.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "scrap-gold-shop": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/scrap-gold-shop.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "battlefield-dusk": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/battlefield-dusk.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "habsburg-palace": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/habsburg-palace.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "amber-room": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/amber-room.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "konigsberg-burning": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/konigsberg-burning.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "wales-landfill": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/wales-landfill.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "taj-mahal-dawn": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/taj-mahal-dawn.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "mughal-throne-hall": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/mughal-throne-hall.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "khorfakkan-1507": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/khorfakkan-1507.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "malacca-palace": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/malacca-palace.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "sumatra-storm": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/sumatra-storm.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "caribbean-battle-1708": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/caribbean-battle-1708.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "deep-sea-wreck": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/deep-sea-wreck.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "house-of-wisdom": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/house-of-wisdom.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "tigris-1258": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/tigris-1258.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-lost-treasures"
+ },
+ "imperial-golden-egg": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/imperial-golden-egg.png",
+  "w": 405,
+  "h": 654,
+  "from": "ar-lost-treasures"
+ },
+ "scrap-gold-jewelry": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/scrap-gold-jewelry.png",
+  "w": 745,
+  "h": 445,
+  "from": "ar-lost-treasures"
+ },
+ "yellow-diamond": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/yellow-diamond.png",
+  "w": 670,
+  "h": 538,
+  "from": "ar-lost-treasures"
+ },
+ "cardboard-suitcase": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/cardboard-suitcase.png",
+  "w": 712,
+  "h": 646,
+  "from": "ar-lost-treasures"
+ },
+ "jewel-casket": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/jewel-casket.png",
+  "w": 681,
+  "h": 664,
+  "from": "ar-lost-treasures"
+ },
+ "jeweller-scale": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "egg",
+   "diamond",
+   "night"
+  ],
+  "file": "el/jeweller-scale.png",
+  "w": 634,
+  "h": 672,
+  "from": "ar-lost-treasures"
+ },
+ "amber-panel": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/amber-panel.png",
+  "w": 490,
+  "h": 690,
+  "from": "ar-lost-treasures"
+ },
+ "wooden-crate": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/wooden-crate.png",
+  "w": 652,
+  "h": 638,
+  "from": "ar-lost-treasures"
+ },
+ "wallpaper-roll": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/wallpaper-roll.png",
+  "w": 722,
+  "h": 609,
+  "from": "ar-lost-treasures"
+ },
+ "peacock-throne": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/peacock-throne.png",
+  "w": 610,
+  "h": 761,
+  "from": "ar-lost-treasures"
+ },
+ "taj-mahal": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/taj-mahal.png",
+  "w": 900,
+  "h": 629,
+  "from": "ar-lost-treasures"
+ },
+ "loose-gems": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "amber",
+   "throne",
+   "night"
+  ],
+  "file": "el/loose-gems.png",
+  "w": 651,
+  "h": 514,
+  "from": "ar-lost-treasures",
+  "check": [
+   "SPECKS (9 loose bits)"
+  ],
+  "approved": "2026-11-29"
+ },
+ "portuguese-carrack": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/portuguese-carrack.png",
+  "w": 792,
+  "h": 688,
+  "from": "ar-lost-treasures"
+ },
+ "wooden-raft": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/wooden-raft.png",
+  "w": 752,
+  "h": 485,
+  "from": "ar-lost-treasures"
+ },
+ "treasure-chest-open": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/treasure-chest-open.png",
+  "w": 591,
+  "h": 626,
+  "from": "ar-lost-treasures"
+ },
+ "spanish-galleon": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/spanish-galleon.png",
+  "w": 809,
+  "h": 712,
+  "from": "ar-lost-treasures"
+ },
+ "emerald-chest": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/emerald-chest.png",
+  "w": 580,
+  "h": 613,
+  "from": "ar-lost-treasures"
+ },
+ "gold-doubloon": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "sea",
+   "ship",
+   "night"
+  ],
+  "file": "el/gold-doubloon.png",
+  "w": 493,
+  "h": 518,
+  "from": "ar-lost-treasures"
+ },
+ "deep-sea-rov": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "deep",
+   "court",
+   "night"
+  ],
+  "file": "el/deep-sea-rov.png",
+  "w": 876,
+  "h": 653,
+  "from": "ar-lost-treasures"
+ },
+ "brass-diving-helmet": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "deep",
+   "court",
+   "night"
+  ],
+  "file": "el/brass-diving-helmet.png",
+  "w": 602,
+  "h": 703,
+  "from": "ar-lost-treasures"
+ },
+ "yellow-excavator": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "deep",
+   "court",
+   "night"
+  ],
+  "file": "el/yellow-excavator.png",
+  "w": 801,
+  "h": 722,
+  "from": "ar-lost-treasures"
+ },
+ "chained-padlock": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "deep",
+   "court",
+   "night"
+  ],
+  "file": "el/chained-padlock.png",
+  "w": 621,
+  "h": 634,
+  "from": "ar-lost-treasures"
+ },
+ "court-papers": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "deep",
+   "court",
+   "night"
+  ],
+  "file": "el/court-papers.png",
+  "w": 737,
+  "h": 634,
+  "from": "ar-lost-treasures"
+ },
+ "closed-manuscript": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/closed-manuscript.png",
+  "w": 778,
+  "h": 676,
+  "from": "ar-lost-treasures"
+ },
+ "brass-astrolabe": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/brass-astrolabe.png",
+  "w": 575,
+  "h": 736,
+  "from": "ar-lost-treasures"
+ },
+ "reed-pen-inkwell": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/reed-pen-inkwell.png",
+  "w": 777,
+  "h": 588,
+  "from": "ar-lost-treasures"
+ },
+ "book-stack-ancient": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/book-stack-ancient.png",
+  "w": 685,
+  "h": 745,
+  "from": "ar-lost-treasures"
+ },
+ "brass-oil-lamp": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/brass-oil-lamp.png",
+  "w": 829,
+  "h": 580,
+  "from": "ar-lost-treasures"
+ },
+ "burning-book": {
+  "kind": "el",
+  "tags": [
+   "lost",
+   "baghdad",
+   "wisdom",
+   "night"
+  ],
+  "file": "el/burning-book.png",
+  "w": 736,
+  "h": 789,
+  "from": "ar-lost-treasures"
+ },
+ "delhi-1739": {
+  "kind": "bg",
+  "tags": [
+   "lost",
+   "night"
+  ],
+  "file": "bg/delhi-1739.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "manual"
  }
 }

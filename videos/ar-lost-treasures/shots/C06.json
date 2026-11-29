@@ -1,0 +1,310 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 363.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "BRIDGE on the night stage (violet, GridFloor). Left: the hard-drive-blank (h 200) on a small gold ring at x 700; «بغلطة» 364.70 red NPill «بغلطة» (48) under it (wrong). «ثروات» 365.46 right: an open jewel-casket (art, h 280) glowing at x 1320 (sparkle); «أحد جا…» 366.76 a tall DARK silhouette rises from the right edge behind the casket (Nader Shah silhouette: sultan + tall black kolah, RED rim, no face), looming; «وأخذها» 367.50 he draws a curved sabre (code-drawn); «بالسيف» 368.20 he SLASHES — a bright white-gold slash streak cuts diagonally across the WHOLE frame (top-right → bottom-left), the frame splits along it and the two halves slide apart (0.4 s, eased) onto India (S2). No blood, nobody hit",
+   "beats": [
+    364.7,
+    365.46,
+    366.76,
+    367.5,
+    368.2
+   ],
+   "host": [
+    {
+     "at": 363.92,
+     "spot": "smallLeft",
+     "pose": "present",
+     "why": "Howells lost his fortune by mistake"
+    },
+    {
+     "at": 367.5,
+     "pose": "scared",
+     "why": "someone came with a sword"
+    },
+    {
+     "at": 368.4,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 368.62,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "in": {
+    "kind": "cut"
+   },
+   "fallback": "SunsetWorld (pink dawn) + a drawn white domed mausoleum with four minarets (or the taj-mahal art, h 520) + a long pool",
+   "note": "PlateWorld natural bg/taj-mahal-dawn.jpg (revealed by S1's slash split), slow push toward the Taj + PlateFx rays (soft dawn) + a few birds. «الهند» 368.62 white NPill «الهند» (52) top-right; «القرن السابع عشر» 369.62 gold NPill «القرن السابع عشر» (52) under it (words, no digits); «الإمبراطور» 370.96 Shah Jahan (shared MughalEmperor wrapper: sultan + jewelled turban with a feather + long beard, GOLD rim) walks in on the foreground terrace from the left to x 520; «شاه جهان» 372.42 name pill «شاه جهان» (48) over him; «بنى تاج محل» 374.08 he turns and presents the Taj (present pose) — the Taj glints + white NPill «تاج محل» (48) above the dome",
+   "beats": [
+    369.62,
+    370.96,
+    372.42,
+    374.08
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 374.92,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close, waist-up on Shah Jahan (gold rim) on violet + soft gold Rays. «قرر» 375.88 he lifts a finger (idea); «كرسي» 376.76 a thought Bubble grows from his head with a plain wooden chair inside (code-drawn, brown, simple); «بس مو أي كرسي» 377.42 a red ✖ Mark slams on the plain chair, the bubble's rim turns gold and sparkles burst",
+   "beats": [
+    375.88,
+    376.76,
+    377.42
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 378.16,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "reveal",
+   "flow": "plate",
+   "in": {
+    "kind": "flash"
+   },
+   "fallback": "RoomWorld dark + drawn white marble arches with hanging lamps + a stepped dais",
+   "note": "THE REVEAL: PlateWorld natural bg/mughal-throne-hall.jpg, slow push toward the empty dais (centre) + PlateFx rays. «عرش» 378.16 Flash + the peacock-throne art (ar 0.802, h 540) RISES onto the dais (x 960 y 600) with RevealRing (no tail) + gold Rays through the central arch; «ذهب» 379.28 Callout «ذهب» (gold, 48) from its gilded arm; «جواهر» 379.68 Callout «جواهر» (white, 48) from the big red gem + gems twinkle; «طاووسين» 380.97 Callout «طاووسين» (white, 48) from the two peacocks on its back; «يطالعون في بعض» 382.16 a small gold dotted arc links the two peacock heads (each gives a tiny nod); «عرش الطاووس» 383.74 WordPop «عرش الطاووس» (120, «الطاووس» gold) top",
+   "beats": [
+    379.28,
+    379.68,
+    380.97,
+    382.16,
+    383.74
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 384.8,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "note": "violet night stage. Left x 700: the throne as a dashed gold BLUEPRINT outline (its silhouette) that FILLS with the real art from bottom to top as the years pass (clip reveal 385.29 → 387.08); right x 1350: CalendarCard (label «سنين», from 0 to 7, dur 1.2) starts at 385.29 and lands on 7 at 386.48; «7 سنين» 386.10 green NPill «تقريبًا 7 سنين» (52) under the card; «يخلص» 387.08 the throne is complete — glint",
+   "beats": [
+    385.29,
+    386.1,
+    387.08
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 387.66,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "signature": true,
+   "idea": "two whole Taj Mahals melt into rivers of white marble and gold that pour into a mould — and come out as ONE chair; a tiny emperor sits down on it",
+   "note": "★ SIGNATURE (DIRECTOR REWRITE — NOT a balance scale: ar-costly-mistakes already balanced pizzas on a scale; NightScale is NOT used here). STAGING: violet night + slow gold Rays + GridFloor wide; centre-left: an empty dashed gold OUTLINE of the throne (a mould) on a low glowing plinth at x≈1150, y floor; AZTIKA off. «والتكلفة؟» 387.66: the outline pops in, a soft «؟» pill over it. «ضعف» 389.86: one taj-mahal (art, ar 1.431, h≈300) rises from the floor at the right (x≈1550). «بناء تاج محل»: a SECOND identical Taj Mahal pops in beside it (x≈1750, slightly behind) + gold NPill «×2» between them. «يعني تاج محل… مرتين» (391.2→392.6): BOTH Taj Mahals MELT from the top down into two glowing streams of white marble + gold (curved ribbons with sparkles, like poured metal) that arc left into the mould; the outline fills from the bottom up with the real peacock-throne art (clip reveal) as the buildings shrink to nothing. «عشان تقعد» (~393.5): a tiny faceless Shah Jahan (MughalEmperor wrapper) walks in and SITS on it — a small cushion puff + a comic thump; gold pill «عشان تقعد» pops under. Camera: wide push 1.0 → 1.08 toward the throne during the pour. Sounds: two rises (thump) on the Taj Mahals, a long pour/sizzle hiss during the melt, sparkle when the throne completes, a soft comic boing on the sit. DONE WHEN: a viewer sees two whole Taj Mahals become ONE chair.",
+   "beats": [
+    388.54,
+    389.86,
+    390.68,
+    391.57,
+    392.4,
+    393.38
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 394.22,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "props": {
+    "game": "podium",
+    "entries": "@board",
+    "words": [
+     {
+      "w": "تقريبًا",
+      "at": 396.06
+     },
+     {
+      "w": "قرن",
+      "at": 396.68
+     },
+     {
+      "w": "كامل",
+      "at": 397.1,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "the throne flies from S6 onto the top podium: throne at 394.40 (BOARD CHANGE asked: 389.86 → 394.40), the drive steps aside, boom, gold pill «ضعف تاج محل»; it sits on top «تقريبًا قرن كامل»",
+   "host": [
+    {
+     "at": 394.3,
+     "spot": "sideLeft",
+     "pose": "shrug",
+     "why": "the throne takes the board (moved off S6: the signature stays clear)"
+    },
+    {
+     "at": 395.85,
+     "pose": "point",
+     "why": "the throne takes the top podium"
+    },
+    {
+     "at": 397.6,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 397.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "timeline",
+   "flow": "plate",
+   "fallback": "the S4 fallback hall with the throne on the dais",
+   "ok": "2.3 s: returns to S4's plate (same place) as a time-lapse bridge into Nader Shah",
+   "note": "mughal-throne-hall plate again, the throne on its dais (as S4), closer (s 1.25). YearBadge «1739» (label «سنة», from 1640, forward, ACCELERATING — a century passing: 1640 → 1660 → 1690 → 1720 → 1735 → 1739) top-centre at 397.97, lands 398.64; the light through the arches cycles dawn → dusk twice (time-lapse); 399.40 the sky beyond the arches turns RED (threat, low rumble)",
+   "beats": [
+    398.64,
+    399.4
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 400,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "flash"
+   },
+   "note": "WarWorld (red, smoke, embers). «نادر شاه» 400.00 Nader Shah (shared PersianShah wrapper: sultan + tall black kolah + RED rim, curved sabre at his belt) rises big at x 1350; name pill «نادر شاه» (48) at 400.68; «حاكم فارس» 401.28 white NPill «حاكم فارس» (44) under it; «يهزم جيش المغول» 402.32 left: a row of four green Mughal banners on poles topple one after another (thump each, 402.32 → 403.08) + red NPill «جيش المغول» (48) — no bodies, no blood",
+   "beats": [
+    400.68,
+    401.28,
+    402.32,
+    403.08
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 403.88,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "bg/delhi-1739.jpg is MISSING at planning → SunsetWorld skyline city (red-orange sky) + a drawn layer of Mughal domes, minarets and a big city gate + PlateFx smoke",
+   "note": "PlateWorld natural bg/delhi-1739.jpg (or the fallback — say which in the report), slow push + PlateFx smoke + embers. «دلهي» 404.66 white NPill «دلهي» (52) top; «وينهبها» 405.08 Persian soldiers (tall black hats, RED rim) stream out of the city gate carrying chests and sacks (walk), coins spill; «بالعرش» 406.26 four soldiers carry the peacock-throne (h 300) on two poles across the foreground right → left; «غنيمة» 406.68 red NPill «غنيمة» (52) riding above it; «وبعدها بثمان سنين» 407.70 the sky darkens to night (time passes) + white NPill «بعدها بثمان سنين» (48) top — no year number",
+   "beats": [
+    405.08,
+    406.26,
+    406.68,
+    407.7
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 409.28,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close on Nader Shah (red rim, waist-up) in a dark tent lit by one lantern; three officers' shadows (soldier silhouettes, grey rim) close in from both sides at 409.84; «ضباطه» 410.24 the lantern goes OUT — in the dark his tall black hat falls and rolls across the floor into a sliver of light (thump; no blow shown, no blood); «والدنيا تخرب» 410.86 the screen shakes, red embers + smoke surge (WarWorld fades up)",
+   "beats": [
+    409.84,
+    410.24,
+    410.86,
+    411.62
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 412.23,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "dark stage (NightSky dim + GridFloor): the peacock-throne alone (h 440) caught in a SearchBeam pool (dark 0.9) centre; «والعرش» 412.23 the beam holds on it (sparkle); «يختفي» 412.84 the pool CLOSES (beam off, 0.3 s) — darkness, the throne is gone (near-silence to 413.60, one soft low thump)",
+   "beats": [
+    412.84
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 413.76,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "the beam clicks back on («وأغلب» 413.76): only a dashed gold outline of the throne; «المؤرخين» 414.34 three small faceless scholars (oldMan + turban + book, white rim) peek in at the left edge, heads tilted; «انفك» 415.80 the outline SNAPS into pieces (arms, back, the two peacocks) that drift apart; «وجواهره تفرقت» 416.32 gems burst out of the pieces and fly off in all directions (loose-diamonds library art pieces + code-drawn red/green gems, 20+, sparkle trails); «قطعة» 417.72 and «قطعة» 418.20 the last two gems pop away one by one — empty dark",
+   "beats": [
+    414.34,
+    415.8,
+    416.32,
+    417.72,
+    418.2
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 418.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "flow": "plate",
+   "in": {
+    "kind": "match"
+   },
+   "fallback": "the S2 fallback, brighter",
+   "note": "taj-mahal-dawn plate again, graded to bright warm DAY, slow push. «والمفارقة؟» 418.56 a gold «؟» (120) pops top, then floats off; «للحين واقف» 420.34 green ✔ MarkPill «للحين واقف» (52) beside the Taj; «والسياح» 421.16 StoryCrowd of tourists (n 9, s 0.8) fills the foreground terrace; «يتصورون» 421.98 phones up, three camera flashes pop along the crowd; «كل يوم» 423.06 white NPill «كل يوم» (48)",
+   "beats": [
+    420.34,
+    421.16,
+    421.98,
+    423.06
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 423.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "flow": "plate",
+   "out": {
+    "kind": "fly"
+   },
+   "fallback": "the S2 and S4 fallbacks side by side",
+   "ok": "3.8 s: both halves reuse plates already held in S4 and S14",
+   "note": "SPLIT SCREEN: a vertical gold divider slides in at 423.56; RIGHT half = the S14 Taj with tourists (squeezed, flashes continue); LEFT half = the mughal-throne-hall plate with the EMPTY dais, dim and dusty (one shaft of light, PlateFx dust). «كلّف ضعفه» 424.40 a dashed throne outline flickers on the empty dais and fades; «ما بقى منه» 425.18 the light shaft narrows on the bare dais; «ولا رجل كرسي» 426.56 red ✖ MarkPill «ولا رجل كرسي» (52) under the dais; 426.92 LostTag (s 0.45, title «عرش الطاووس», year «1739», art peacock-throne, stamps [{«ضاع ✖», red, 426.95}]) drops in the left half. OUT 427.15 fly (punch-in on the empty dais, the rest flies out)",
+   "beats": [
+    424.4,
+    425.18,
+    426.56,
+    426.92
+   ]
+  }
+ ]
+}

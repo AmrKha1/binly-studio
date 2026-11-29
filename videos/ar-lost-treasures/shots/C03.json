@@ -1,0 +1,429 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 113.32,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "BACK TO THE BOARD (the BoardShot board: PodiumGame + boardCamT, entries from board.json, own camera). The egg on its podium «33 مليون $». «وهالشي» 113.32 the egg's LostTag (shared, s≈0.55, title «بيضة ذهب», egg art, red stamp «ضايعة» already on) swings in from the top and CLIPS to the egg's podium (fly → landing swing, thump) by 113.80; «ثروة» 115.48 restamp green «رجعت ✔»; «مو جديد أبد» 117.06 the egg steps aside and a black DIAMOND silhouette pops into the champion spot and hovers (board.json diamond mystery — requested 117.06)",
+   "beats": [
+    113.8,
+    115.48,
+    117.06
+   ],
+   "host": [
+    {
+     "at": 113.32,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "the egg's tag — it came back"
+    },
+    {
+     "at": 115.48,
+     "pose": "point",
+     "why": "the tag stamped رجعت"
+    },
+    {
+     "at": 117.46,
+     "pose": "think",
+     "why": "a mystery silhouette arrives"
+    },
+    {
+     "at": 118,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 118.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "WarWorld (embers off, grey-orange) as a misty field + SunsetWorld low sun; drawn banner + helmet",
+   "note": "PlateWorld natural bg/battlefield-dusk.jpg (medieval mist, red-orange dusk; slow push) + PlateFx smoke. «قصة قديمة» 118.47 grey NPill «قصة قديمة» (48) top-right; «قبل قرون» 120.08 white NPill «قبل قرون» (48) under it; «معركة بأوروبا» 120.91 far knight silhouettes clash in the smoke (two sword glints + far clash); «انقتل دوق» 121.94 a tall plain red-gold banner (no emblem) tips and falls in a slow arc into the mud; an empty knight's helmet rolls to rest beside it (no body, no blood) + white NPill «دوق» (48)",
+   "beats": [
+    118.47,
+    120.08,
+    120.91,
+    121.94
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 122.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 fallback field",
+   "note": "same plate, camera lower toward the helmet (s 1.15). «وجا واحد» 123.12 a dark figure walks in from the right through the smoke (walk); «يقولون جندي» 124.12 he splits into TWO semi-transparent versions side by side: a soldier (helmet) with white NPill «جندي؟» (48); «ويقولون فلاح» 125.34 the other a farmer (straw hat) with «فلاح؟» (48), a gold «؟» between them; «ولقى» 125.80 the two merge into one (gold rim) bending down; «حجر أصفر» 126.90 a yellow stone glints in the mud by the helmet (sparkle) + gold NPill «حجر أصفر» (48)",
+   "beats": [
+    123.12,
+    124.12,
+    125.34,
+    125.8,
+    126.9
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 127.72,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "signature": false,
+   "idea": "two copper coins clink into a finder's palm — and as the 'glass' stone slides into the buyer's hand, its true diamond glow flashes through his fingers",
+   "flow": "object",
+   "fallback": "yellow-diamond missing → HeroObject draw: faceted yellow gem (desaturated while 'glass')",
+   "note": "(not a ★ signature any more — keep the brief detail) ★ SIGNATURE (brief). CLOSE over a merchant's wooden table (warm lamp, dark tavern wall). fg = the finder's open palm (gold rim) holding the yellow stone — dull and dusty (yellow-diamond art desaturated 70 %, h≈170); mid = the merchant's hand (cyan rim) + a coin purse; bg = dark wall. Camera 1.0→1.12 slow push. «حسبه» 127.72 he lifts it to the lamp — «قزاز» 128.26 it stays dull + grey NPill «قزاز» (52) (cheap glass tink); «وباعه» 128.68 the merchant's hand opens over his palm; PAYOFF «بفرنكين» 129.38: TWO small copper coins (code-drawn, h≈70) drop — clink 129.38, clink 129.60 — gold NPill «فرنكين» (56), camera snaps +0.05; in the same instant the stone slides into the merchant's fist and its TRUE glow bursts between his fingers (yellow rays + sparkle, Flash 0.25) — the viewer sees what the finder didn't",
+   "beats": [
+    128.26,
+    128.68,
+    129.38,
+    129.6
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 129.96,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "reveal",
+   "in": {
+    "kind": "flash"
+   },
+   "flow": "object",
+   "fallback": "props.art → a custom shot with the faceted yellow gem draw if yellow-diamond is missing",
+   "props": {
+    "at": 130.82,
+    "src": "ar-lost-treasures/el/yellow-diamond.png",
+    "ar": 1.245,
+    "glow": "#FFE066",
+    "h": 400,
+    "spoken": [
+     {
+      "w": "الألماسة",
+      "at": 131.04
+     },
+     {
+      "w": "الفلورنسية",
+      "at": 131.7,
+      "tone": "gold"
+     }
+    ]
+   },
+   "note": "«هالقزاز» the 'glass' becomes the Florentine diamond on gold rays (the chapter's big reveal)",
+   "host": [
+    {
+     "at": 129.96,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "the glass is revealed"
+    },
+    {
+     "at": 131.7,
+     "pose": "wow",
+     "why": "the Florentine diamond"
+    }
+   ],
+   "ok": "the diamond joins the board at 195.04 where its label «ولا أحد يعرف» is spoken (63 s later); its silhouette already waits on the board since 117.06"
+  },
+  {
+   "id": "S6",
+   "start": 132.42,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "measure",
+   "note": "same gold rays; the diamond (h≈360) shifts to x≈1050 (keep x < 700 free for AZTIKA). «137» 132.42 CountNumber «137» (size 140, dur 1.2) top-right (x≈1560, y≈300) + white NPill «قيراط» (52) under it at 133.68; «أصفر» 134.62 Callout from the diamond → gold pill «لونها أصفر» (48); «وحجمها» 135.36 a white golf ball (code-drawn, dimples, h≈170) rolls in beside the diamond (x≈1380); «قد كرة القولف» 137.06 a Measure bracket spans both + white NPill «قد كرة القولف» (48)",
+   "beats": [
+    133.68,
+    134.62,
+    135.36,
+    137.06
+   ],
+   "host": [
+    {
+     "at": 133.68,
+     "pose": "point",
+     "why": "137 carats"
+    },
+    {
+     "at": 137.06,
+     "pose": "react",
+     "why": "as big as a golf ball"
+    },
+    {
+     "at": 137.8,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 137.92,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "NightMap paper, region bbox [[-10,36],[25,56]] (Europe). «ولفّت» 138.58 the yellow diamond (small, h≈90, glowing) appears over Italy; «أقوى عائلات» 139.42 three small gold crowns pop over three countries (NO name labels — none spoken) and the diamond HOPS crown to crown on dotted arcs (139.42 → 140.00 → 140.58, tick each); «استقرت» 140.97 it lands on Austria, which fills gold (spread); «هابسبورغ» 142.44 gold NPill «عائلة هابسبورغ» (52); «النمسا» 143.76 white NPill «النمسا» (48) on Austria",
+   "beats": [
+    138.58,
+    139.42,
+    140.58,
+    140.97,
+    142.44,
+    143.76
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 144.44,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "timeline",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline city, cold grey grade + PlateFx snow, a drawn palace gate",
+   "note": "PlateWorld natural bg/habsburg-palace.jpg (Vienna winter grey, slow push) + PlateFx snow. «1918» 144.76 YearBadge «1918» (from 1860, counting FORWARD, accelerating; size 120, label «سنة») top-right; «تطيح» 147.12 a big plain black-gold banner (no emblem) over the gate tears and falls (cloth whoosh + low boom), the windows go dark; «والإمبراطور» 147.54 the emperor (officer + medals, gold rim) walks out of the gate to the left carrying a jewel-casket (art, h≈110)",
+   "beats": [
+    144.76,
+    147.12,
+    147.54
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 148.56,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "note": "NightMap paper, bbox [[5,45],[17,49.5]] (Austria gold from S7 + Switzerland). «لسويسرا» 148.98 a dotted red Route draws west from Vienna to Switzerland, the jewel-casket icon (h≈90) travels along it (move()); white NPill «سويسرا» (48) at 149.56; «مجوهرات العائلة» 150.24 the casket lid pops open — gems sparkle + gold NPill «مجوهرات العائلة» (48)",
+   "beats": [
+    148.98,
+    149.56,
+    150.24
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 151.38,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "news",
+   "note": "Newspapers + PaperStorm on dark violet. «وبعدها بكم سنة» 151.38 grey pages tumble; «الجرايد» 152.66 front page 1 slaps («أين الألماسة؟»); «تكتب» 153.26 page 2 («لغز الألماسة»); «اختفت» 154.74 page 3, the biggest, on top: headline «الألماسة اختفت» in red",
+   "beats": [
+    152.66,
+    153.26,
+    154.74
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 155.26,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "note": "CloudWorld (fog of history). CalendarCard centre-right (from 1 to 100, dur 2.0, label «سنة») tears years fast from 155.26; «كاملة» 156.68 gold NPill «100 سنة كاملة» (56); «والناس» 157.22 a StoryCrowd (grey rims) along the bottom; «نظريات» 158.18 thought bubbles with a gold «؟» pop over five heads",
+   "beats": [
+    156.68,
+    157.22,
+    158.18
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 158.78,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "list",
+   "note": "the fog stays; three THEORY rows (IconList style, white, right-aligned at x≈1500): «انسرقت» 158.78 row 1 with a thief-mask icon; «انقصّت» 160.10 row 2 with a scissors icon; «انباعت قطع» 161.02 row 3 with a broken-gem-pieces icon — each row ends with a small gold «؟» (a theory, not a fact)",
+   "beats": [
+    160.1,
+    161.02
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 162.06,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "timeline",
+   "note": "the rows slide up-left and shrink. «نوفمبر» 162.31 a YearBadge with label «نوفمبر» counts FORWARD fast (accelerating) from 1925 to «2025», landing at 163.04; at 163.04 a red line strikes through each theory row (0.1 s apart, thump ×3) — all wrong",
+   "beats": [
+    162.31,
+    163.04
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 163.52,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "a press conference at night: two descendants (man + woman in suits, gold rims) behind a lectern with 3 microphones. «أحفاد العائلة» 164.51 white NPill «أحفاد العائلة» (48) over them; «للإعلام» 165.68 camera flashes burst (shutter clicks); «ترى الألماسة» 166.72 Bubble from the man: «ترى الألماسة» / «ما ضاعت أصلًا» (64), ✔ mark at 168.12 (ding)",
+   "beats": [
+    164.51,
+    165.68,
+    166.72,
+    168.12
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 168.46,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "WarWorld (dark red night, smoke; far searchlight beams sweep the sky): Empress Zita (woman + gown + small hat, gold rim) hurries right → left (walk) carrying the jewel-casket from S9; far behind on a ridge, grey soldier silhouettes (grey helmets, RED rim, NO symbols). «زيتا» 170.02 gold NPill «الإمبراطورة زيتا» (48) over her; «هاربة» 170.82 the far beams swing toward her, she ducks and hurries on; «الحرب العالمية الثانية» 172.14 red NPill «الحرب العالمية الثانية» (48) top",
+   "beats": [
+    170.02,
+    170.82,
+    172.14
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 173.42,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "the C01 drawn cardboard case; jewels = GoldMelt ringArt / necklaceArt + small drawn gems",
+   "note": "CLOSE, a dark room lit by one candle: an open cardboard-suitcase (art, h≈380) on a table. «حطت الألماسة» 173.73 the yellow diamond drops in (glint, soft thud on cloth); «باقي المجوهرات» 175.12 a necklace, a brooch and a tiara drop in after it (3 tinks); «شنطة» 175.90 the lid flaps closed; «كرتون» 176.20 the latch clicks + gold NPill «شنطة كرتون» (52)",
+   "beats": [
+    173.73,
+    175.12,
+    175.9,
+    176.2
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 176.64,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "NightMap neon, bbox [[-100,20],[20,62]] (North Atlantic). «وطلعت» 176.64 the suitcase icon (h≈80) lifts off Europe; «لأمريكا» 177.50 a dotted gold Route arcs across the ocean to the USA + white NPill «أمريكا» (48); «لكندا» 178.80 the route bends north into Canada, a pin drops + white NPill «كندا» (48)",
+   "beats": [
+    177.5,
+    178.8
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 179.24,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "drawn round steel vault door (bolts, spoke wheel, thick outline)",
+   "note": "inside a bank at night: the vault-door (library art, h≈620) open. «خزنة بنك» 180.42 the suitcase slides into the vault (move()), the door swings shut — heavy CLUNK, the wheel spins and locks; «والعائلة» 181.14 three family silhouettes (gold rims) in front of the door turn and walk away, the lights dim; «سكتت» 181.86 all ambience cuts (silence 181.86–182.32)",
+   "beats": [
+    180.42,
+    181.14,
+    181.86
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 182.32,
+   "custom": true,
+   "mode": "text",
+   "size": "medium",
+   "device": "quote",
+   "ok": "a real quote — the descendant's own words, and the mechanism (fewer who know → a brighter lock) plays under it",
+   "note": "the closed vault door behind, dimmed. «وأحد الأحفاد» 182.65 a descendant (man in a suit, gold rim) at left (x≈380); «اختصرها» 183.40 QuoteCard (lines «كل ما قلّ اللي يعرفون،» / «زاد الأمان.», source «أحد الأحفاد», w 1200, size 70) fades up at x≈1150, y≈380 (never popped); «اللي يعرفون» 185.56 under the card a row of 6 small glowing figure-dots — 4 fade out, 2 stay; «زاد الأمان» 186.22 a gold padlock glow on the vault door swells (shimmer)",
+   "beats": [
+    182.65,
+    183.4,
+    185.56,
+    186.22
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 187.28,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "signature": false,
+   "idea": "inside the silent bank vault the searchlight finds a battered cardboard suitcase — the lid lifts and the yellow diamond floods the whole vault with gold light",
+   "flow": "object",
+   "fallback": "the C01 drawn cardboard case; vault walls drawn (steel deposit-box grid)",
+   "note": "(not a ★ signature any more — keep the brief detail) ★ SIGNATURE (brief). Inside the vault: fg = a strip of steel shelf edge; mid = rows of deposit boxes (drawn steel grid) and the floor; bg = the door's light blade. «يعني» 187.28 SearchBeam clicks on (lamp = the door gap, top-right) and sweeps the shelves (swish); «القرن العشرين» 189.26 a second sweep lower; «ما كانت ضايعة» 189.78 FIND: the battered cardboard-suitcase on the floor (glint, stays lit); «سر عائلي» 191.58 gold NPill «سر عائلي» (52) above it; NEAR-SILENCE 192.40–193.02; PAYOFF «شنطة كرتون» 193.02: the lid swings open — the yellow diamond blazes up and its gold light floods the whole vault (SearchBeam reveal), RevealRing tail + Flash 0.3 + WordPop «شنطة كرتون» (130, gold «كرتون») top; camera pushes 1.0→1.15",
+   "beats": [
+    189.26,
+    189.78,
+    191.58,
+    193.02
+   ]
+  },
+  {
+   "id": "S21",
+   "start": 194.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "the diamond flies from the suitcase onto the board (carry). The home board (PodiumGame + boardCamT, board.json): the black diamond silhouette hovering since 117.06. «اليوم؟» 194.68 a gold «؟» pulses over it; «ولا أحد يعرف» 195.04 its podium rises and the diamond pops in place with pill «ولا أحد يعرف» (board.json diamond at 195.04); «لأن العائلة» 195.94 the diamond's LostTag (s≈0.55, title «ألماسة», yellow-diamond art, stamp green «رجعت ✔») swings in and clips to its podium; «ما راح نبيعها» 197.24 red Stamp «ما راح نبيعها» (64, rot -8) presses on the podium front; OUT 198.2 StripeWipe into C04",
+   "beats": [
+    194.68,
+    195.04,
+    195.94,
+    197.24
+   ],
+   "host": [
+    {
+     "at": 194.2,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "how much is it worth today?"
+    },
+    {
+     "at": 195.75,
+     "pose": "shrug",
+     "why": "nobody knows"
+    },
+    {
+     "at": 197.66,
+     "pose": "sure",
+     "why": "the family won't sell"
+    },
+    {
+     "at": 198.3,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

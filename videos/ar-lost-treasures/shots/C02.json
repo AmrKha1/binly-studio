@@ -1,0 +1,126 @@
+{
+ "shots": [
+  {
+   "id": "S1", "start": 43.08, "custom": true, "mode": "map", "size": "wide", "device": "map",
+   "in": {"kind": "wipe"},
+   "note": "PLACE: NightMap mode neon, region bbox [[-125,24],[-66,50]] (USA), outline draws on cyan from 43.10; «أمريكا» 43.35 white NPill «أمريكا» (52) centre; «رجال» 44.29 a gold pin drops mid-country + a small gold-rim figure with a cap (the scrap-gold man) pops over it; slow push toward the pin (the next shot dives in)",
+   "beats": [43.35, 44.29]
+  },
+  {
+   "id": "S2", "start": 44.72, "custom": true, "mode": "scene", "size": "medium", "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld dark (no window) + a drawn wooden counter; furnace = GoldMelt",
+   "note": "PlateWorld natural bg/scrap-gold-shop.jpg (slow push left) + PlateFx dust. The SCRAP-GOLD MAN (StoryPerson worker + cap + leather apron, gold rim; never named) behind his counter (x≈1250); a jeweller-scale (art, h≈240) on the counter; GoldMelt (s≈0.6, fire on) at left (x≈560). «بسيطة» 45.10 he taps the scale. «ذهب قديم» 46.46 a handful of scrap-gold-jewelry (art) slides onto the counter (jingle) + white NPill «ذهب قديم» (48); «يصهره» 47.24 the jewelry arcs into GoldMelt's crucible (dropAt 47.24, meltAt 47.6 — fire roar); «ويبيعه بالوزن» 48.06 a small plain gold bar (goldBarArt) lands on the scale pan, the pan dips + gold NPill «بالوزن» (48)",
+   "beats": [45.1, 45.78, 46.46, 47.24, 48.06]
+  },
+  {
+   "id": "S3", "start": 49.02, "custom": true, "mode": "scene", "size": "wide", "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld (town skyline, dusk) + drawn stall tables with old objects (lamp, teapot, clock, frames) and string lights",
+   "note": "PlateWorld natural bg/antique-market.jpg (dusk flea market, slow pan right→left) + PlateFx dust. «ويوم من الأيام» 49.27 the man walks in from the right (walk, move()); «سوق أنتيكات» 50.54 white NPill «سوق أنتيكات» (48) top; «ويشوف» 51.60 a WARM SearchBeam (color '#FFE3A8', dark 0.55 — dusk, not black) sweeps across the cluttered stall (swish); «بيضة» 52.28 FIND: the small gold egg (imperial-golden-egg, h≈150, among junk: an old lamp, a teapot, a clock) glints (sparkle); «صغيرة» 52.96 the man stops and turns to it (think); the seller (oldMan, cyan rim) behind the stall",
+   "beats": [49.27, 50.54, 51.6, 52.28, 52.96]
+  },
+  {
+   "id": "S4", "start": 54.08, "custom": true, "mode": "scene", "size": "close", "device": "story",
+   "flow": "object",
+   "fallback": "the C01 eggArt draw with a separate lid",
+   "note": "match-cut CLOSE: the egg big (h≈520) on a faded velvet cloth, warm lamp light, dark bg. «ثلاث رجول» 54.08 three Callouts (dot → line) to its three small legs + one gold pill «ثلاث رجول» (48); «فتحتها» 55.06 the egg's top half (art clipped at ≈45 % height) swings open on a hinge (soft creak); «داخلها» 56.18 a small gold clock (code-drawn: white dial, two black hands, gold bezel, h≈140) rises out and ticks; «ساعة» 56.60 white NPill «ساعة» (48)",
+   "beats": [55.06, 56.18, 56.6]
+  },
+  {
+   "id": "S5", "start": 56.94, "custom": true, "mode": "scene", "size": "medium", "device": "story",
+   "flow": "plate",
+   "fallback": "the S3 fallback stall",
+   "ok": "same plate as S3 (carried, closer crop) — the market is on screen 8.3 s in total",
+   "note": "back on bg/antique-market.jpg, closer crop (s≈1.25) on the stall: the man (left) and the seller (right), the egg between them. «سأل عن السعر» 57.31 a small Bubble from the man with a gold «؟» (icon only); «تقريبًا 14 ألف» 58.88 a manila price tag on a string swings from the egg + gold NPill «تقريبًا 14 ألف $» (52) over it; «دولار» 59.76 till ding",
+   "beats": [57.31, 58.88, 59.76]
+  },
+  {
+   "id": "S6", "start": 60.14, "custom": true, "mode": "character", "size": "close", "device": "story",
+   "note": "CLOSE on the man (waist-up, warm light, dark violet bg). «وحسبها» 60.14 a big THOUGHT cloud grows from his head (small trailing circles); inside, right → left: «يشتريها» 61.50 the egg pops in; «يصهرها» 62.26 it drops into a mini crucible (orange glow, hiss) and melts into a small plain gold bar; «بربح» 63.96 a green arrow draws; «500» 64.48 green NPill «ربح يمكن 500 $» (52) pops (cash ching); «واشتراها» 65.66 the cloud shrinks back into his head, he slaps cash on the counter and grabs the egg (cheer) + green MarkPill ✔ (ding)",
+   "beats": [61.5, 62.26, 63.96, 64.48, 65.66]
+  },
+  {
+   "id": "S7", "start": 66.32, "custom": true, "mode": "scene", "size": "medium", "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 fallback workshop, darker, furnace glow stronger",
+   "note": "bg/scrap-gold-shop.jpg again (graded to NIGHT: darker, furnace glow stronger) + PlateFx embers. Echo of the hook: the egg held in iron tongs over GoldMelt's crucible. «قبل لا يحطها» 66.65 the tongs lower it toward the glow; «النار» 67.56 the flames flare (roar); «دخل يدور» 67.96 the tongs stop — the man turns to a Laptop (night-ui, w≈520) on the counter at right; «في النت» 69.32 a SearchBox types «بيضة ذهب ساعة» (typing); «وطلع» 69.76 three result rows flicker in",
+   "beats": [66.65, 67.56, 67.96, 69.32, 69.76]
+  },
+  {
+   "id": "S8", "start": 70.48, "custom": true, "mode": "data", "size": "close", "device": "news",
+   "note": "PUSH INTO the laptop: the screen fills ~70 % of the frame (Laptop w≈1400): an ARTICLE panel (dark glossy) — a big photo frame on the right with an OLD PHOTO of the egg (egg art desaturated, blue-grey grade, film grain, h≈380), grey headline bars on the left. «مقال» 70.48 the article scrolls up into place; «بيضة ضايعة» 71.50 red NPill «بيضة ضايعة» (52) pops as its headline; «قياصرة روسيا» 72.56 a small gold crown icon + white NPill «قياصرة روسيا» (48)",
+   "beats": [71.5, 72.56]
+  },
+  {
+   "id": "S9", "start": 73.54, "custom": true, "mode": "scene", "size": "close", "device": "reveal", "signature": true,
+   "idea": "the egg hanging in tongs over the furnace and the old photo on the laptop slide together and lock line for line — «نفس البيضة»",
+   "note": "★ SIGNATURE (brief). SPLIT frame: left half = the real egg in the tongs over the crucible (warm orange, embers), right half = the laptop photo (cold blue-grey), a thin gold seam between. NEAR-SILENCE 73.0–73.54. «ونفس» 73.54 slow push on both; «الصورة» 74.22 the photo's egg OUTLINE lifts off the screen as a glowing cyan line drawing and glides left (move(), 0.6 s) onto the real egg; «نفس» 74.68 the outlines lock — legs, bands, lid line flash in sequence (3 small dings); PAYOFF «البيضة» 75.36: Flash + RevealRing (gold), the seam vanishes, the real egg rises out of the tongs glowing gold + WordPop «نفس البيضة» (130, gold «البيضة», top)",
+   "beats": [74.22, 74.68, 75.36]
+  },
+  {
+   "id": "S10", "start": 75.84, "template": "HeroShot", "size": "close", "device": "reveal",
+   "in": {"kind": "match"},
+   "flow": "object", "fallback": "custom shot with the C01 eggArt draw if the art is missing",
+   "props": {"at": 75.9, "src": "ar-lost-treasures/el/imperial-golden-egg.png", "ar": 1, "glow": "#FFC928", "h": 440, "spoken": [{"w": "البيضة", "at": 76.11}, {"w": "الإمبراطورية", "at": 76.74, "tone": "gold"}, {"w": "الثالثة", "at": 77.48}]},
+   "note": "the rising egg from S9 settles on gold rays — the junk becomes an imperial treasure",
+   "host": [{"at": 75.84, "spot": "sideLeft", "pose": "wow", "why": "the junk egg is imperial"}, {"at": 78.0, "off": true}]
+  },
+  {
+   "id": "S11", "start": 78.08, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "RoomWorld as a jeweller's workshop (warm lamp, Russian-gold tint): Fabergé (StoryPerson man + beret + apron, gold rim) at a workbench (x≈1150) polishing the egg (h≈200) with a tiny brush. «صنعها» 78.52 sparkles fly off the egg; «فابيرجي» 79.36 white NPill «فابرجيه» (48) above him; «هدية» 80.70 a red ribbon bow pops onto the egg (pop)",
+   "beats": [78.52, 79.36, 80.7]
+  },
+  {
+   "id": "S12", "start": 81.26, "custom": true, "mode": "scene", "size": "wide", "device": "story",
+   "note": "a palace room (RoomWorld, gold wallpaper tint, tall window): «قيصر روسيا» 81.64 the Tsar (king: crown + big beard + military coat with sash, gold rim) steps in at right with the egg (walk 0.6 s); «ألكسندر الثالث» 82.12 white NPill «قيصر روسيا ألكسندر الثالث» (48) above him; «لزوجته» 83.30 the empress (queen, gold rim) at left — he hands her the egg (it hops across, move()), a gold sparkle burst; «1887» 84.44 YearBadge «1887» (from 1900 counting BACK, size 110, label «سنة») top-right",
+   "beats": [81.64, 82.12, 83.3, 84.44]
+  },
+  {
+   "id": "S13", "start": 85.64, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "LabWorld (beige light lab): two experts (scientist + oldMan with glasses, cyan rims) lean over the egg on a stand; a Magnifier glides over it (inside: enamel + gold detail). «أكدوا» 86.98 they nod; «أصلية» 87.68 green MarkPill «أصلية» ✔ top-right (ding)",
+   "beats": [86.98, 87.68]
+  },
+  {
+   "id": "S14", "start": 88.1, "template": "HeroShot", "size": "close", "device": "count",
+   "flow": "object", "fallback": "custom shot with the C01 eggArt draw if the art is missing",
+   "spoken": "تقريبًا 33 مليون دولار",
+   "props": {"at": 88.1, "src": "ar-lost-treasures/el/imperial-golden-egg.png", "ar": 1, "glow": "#FFC928", "h": 360, "label": {"text": "قيمتها", "at": 88.3, "kind": "white"}, "value": "33 مليون $", "countAt": 88.86, "spoken": [{"w": "تقريبًا", "at": 88.86}, {"w": "33", "at": 89.34}, {"w": "مليون", "at": 89.76, "tone": "gold"}, {"w": "دولار", "at": 90.48}]},
+   "note": "near-silence 88.10–88.86 (no ambience) — the count lands gold on «دولار» 90.50 (boom built in)",
+   "host": [{"at": 88.1, "spot": "sideLeft", "pose": "present", "why": "presents the egg's value"}, {"at": 90.48, "pose": "wow", "why": "33 million lands"}]
+  },
+  {
+   "id": "S15", "start": 90.9, "custom": true, "mode": "diagram", "size": "medium", "device": "compare",
+   "note": "the scale OVER the furnace: dark violet, orange furnace glow + embers rising from the bottom edge (GoldMelt crucible small at the scale's foot, fire on). NightScale (shared) x≈1180, y≈930, s≈0.82, pops at 90.90 (keep x < 700 free for AZTIKA). «بيصهر» 92.02 the egg (h≈200) drops onto the RIGHT pan (thump); «33 مليون» 92.54 pill under it «33 مليون $» (gold) — tilt +16 (right pan down hard); «عشان يربح» 93.74 a tiny plain gold bar (goldBarArt, h≈55) drops onto the LEFT pan; «500» 94.58 grey pill «500 $» under it — the beam barely wobbles (tilt +15): the absurd balance",
+   "beats": [92.02, 92.54, 93.74, 94.58],
+   "host": [{"at": 92.54, "pose": "point", "why": "points at the egg's pan"}, {"at": 94.58, "pose": "skeptical", "why": "melting 33 million to make 500"}]
+  },
+  {
+   "id": "S16", "start": 94.8, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "the scrap-gold man centre-right (x≈1150) in his dark shop doorway. «انرعب» 95.98 he jolts (shock) and shrinks back; «الناس تعرف» 96.96 a ring of faceless silhouettes (StoryCrowd, grey rims) fades in around him, phone screens light up and 3 camera FLASHES pop at him (shutter clicks); «غني» 98.04 a gold MoneyPile (s≈0.4) pops behind him + green NPill «صار غني» (48)",
+   "beats": [95.98, 96.96, 98.04],
+   "host": [{"at": 95.7, "off": true}]
+  },
+  {
+   "id": "S17", "start": 98.36, "custom": true, "mode": "character", "size": "close", "device": "story",
+   "note": "CLOSE on him (waist-up, low warm light): «لدرجة» 98.36 he pulls his cap down and his collar up; «رافض» 99.90 an empty white name pill frame slides in above his head; «اسمه» 100.58 a big gold «؟» presses into it (stamp) — the name stays hidden",
+   "beats": [99.9, 100.58]
+  },
+  {
+   "id": "S18", "start": 100.96, "custom": true, "mode": "data", "size": "wide", "device": "count",
+   "note": "violet night stage + GridFloor: Fabergé (beret, small) at left (x≈360) — «وفابيرجي» 100.96 white NPill «فابرجيه» (48); «سوى» 101.84 MassGrid of 50 small gold eggs (5 rows × 10, egg art or eggArt, each h≈70) fills right → left over 1.2 s (sound built in); «50» 103.20 gold NPill «50 بيضة بس» (56) top",
+   "beats": [101.84, 103.2]
+  },
+  {
+   "id": "S19", "start": 104.32, "custom": true, "mode": "data", "size": "medium", "device": "count",
+   "note": "same grid, the world turns red (WarWorld fades in under it: smoke + embers). «الثورة الروسية» 104.66 red NPill «الثورة الروسية» (52) top; «ضاع» 106.04 about a dozen eggs shake and go grey; «7» 107.48 camera pushes in — 7 of them stay BLACK silhouettes with a gold «؟» each (the rest light up gold again) + gold NPill «7 بيضات» (56) 107.72; «محد يعرف وينها» 108.46 white NPill «محد يعرف وينها» (48)",
+   "beats": [104.66, 106.04, 107.48, 108.46]
+  },
+  {
+   "id": "S20", "start": 109.2, "custom": true, "mode": "scene", "size": "medium", "device": "story",
+   "out": {"kind": "fly"},
+   "note": "RoomWorld living room (warm lamp, sofa, TV glow, a wall shelf with a vase, empty photo frames, a clock). «ممكن وحدة منها» 109.80 one black «؟» egg from the grid flies in (carry) and lands on the shelf — it turns gold among the knick-knacks; «زينة» 111.32 a lamp sparkle catches it; «ومحد منتبه» 112.28 a family (man, woman, child; gold rims) on the sofa watches TV, backs to the shelf — the egg glints once, nobody turns; slow push on the egg. OUT 113.0: punch-in on the egg, the rest flies out (fly) → C03 opens on the board",
+   "beats": [109.8, 111.32, 112.28]
+  }
+ ]
+}

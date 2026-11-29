@@ -1,0 +1,307 @@
+{
+ "antique-market": {
+  "kind": "bg",
+  "file": "antique-market.jpg",
+  "ar": 1.792
+ },
+ "scrap-gold-shop": {
+  "kind": "bg",
+  "file": "scrap-gold-shop.jpg",
+  "ar": 1.792
+ },
+ "battlefield-dusk": {
+  "kind": "bg",
+  "file": "battlefield-dusk.jpg",
+  "ar": 1.792
+ },
+ "habsburg-palace": {
+  "kind": "bg",
+  "file": "habsburg-palace.jpg",
+  "ar": 1.792
+ },
+ "amber-room": {
+  "kind": "bg",
+  "file": "amber-room.jpg",
+  "ar": 1.792
+ },
+ "konigsberg-burning": {
+  "kind": "bg",
+  "file": "konigsberg-burning.jpg",
+  "ar": 1.792
+ },
+ "wales-landfill": {
+  "kind": "bg",
+  "file": "wales-landfill.jpg",
+  "ar": 1.792
+ },
+ "taj-mahal-dawn": {
+  "kind": "bg",
+  "file": "taj-mahal-dawn.jpg",
+  "ar": 1.792
+ },
+ "mughal-throne-hall": {
+  "kind": "bg",
+  "file": "mughal-throne-hall.jpg",
+  "ar": 1.792
+ },
+ "khorfakkan-1507": {
+  "kind": "bg",
+  "file": "khorfakkan-1507.jpg",
+  "ar": 1.792
+ },
+ "malacca-palace": {
+  "kind": "bg",
+  "file": "malacca-palace.jpg",
+  "ar": 1.792
+ },
+ "sumatra-storm": {
+  "kind": "bg",
+  "file": "sumatra-storm.jpg",
+  "ar": 1.792
+ },
+ "caribbean-battle-1708": {
+  "kind": "bg",
+  "file": "caribbean-battle-1708.jpg",
+  "ar": 1.792
+ },
+ "deep-sea-wreck": {
+  "kind": "bg",
+  "file": "deep-sea-wreck.jpg",
+  "ar": 1.792
+ },
+ "house-of-wisdom": {
+  "kind": "bg",
+  "file": "house-of-wisdom.jpg",
+  "ar": 1.792
+ },
+ "tigris-1258": {
+  "kind": "bg",
+  "file": "tigris-1258.jpg",
+  "ar": 1.792
+ },
+ "imperial-golden-egg": {
+  "kind": "el",
+  "file": "imperial-golden-egg.png",
+  "ar": 0.619
+ },
+ "scrap-gold-jewelry": {
+  "kind": "el",
+  "file": "scrap-gold-jewelry.png",
+  "ar": 1.674
+ },
+ "yellow-diamond": {
+  "kind": "el",
+  "file": "yellow-diamond.png",
+  "ar": 1.245
+ },
+ "cardboard-suitcase": {
+  "kind": "el",
+  "file": "cardboard-suitcase.png",
+  "ar": 1.102
+ },
+ "jewel-casket": {
+  "kind": "el",
+  "file": "jewel-casket.png",
+  "ar": 1.026
+ },
+ "jeweller-scale": {
+  "kind": "el",
+  "file": "jeweller-scale.png",
+  "ar": 0.943
+ },
+ "amber-panel": {
+  "kind": "el",
+  "file": "amber-panel.png",
+  "ar": 0.71
+ },
+ "wooden-crate": {
+  "kind": "el",
+  "file": "wooden-crate.png",
+  "ar": 1.022
+ },
+ "wallpaper-roll": {
+  "kind": "el",
+  "file": "wallpaper-roll.png",
+  "ar": 1.186
+ },
+ "peacock-throne": {
+  "kind": "el",
+  "file": "peacock-throne.png",
+  "ar": 0.802
+ },
+ "taj-mahal": {
+  "kind": "el",
+  "file": "taj-mahal.png",
+  "ar": 1.431
+ },
+ "portuguese-carrack": {
+  "kind": "el",
+  "file": "portuguese-carrack.png",
+  "ar": 1.151
+ },
+ "wooden-raft": {
+  "kind": "el",
+  "file": "wooden-raft.png",
+  "ar": 1.551
+ },
+ "treasure-chest-open": {
+  "kind": "el",
+  "file": "treasure-chest-open.png",
+  "ar": 0.944
+ },
+ "spanish-galleon": {
+  "kind": "el",
+  "file": "spanish-galleon.png",
+  "ar": 1.136
+ },
+ "emerald-chest": {
+  "kind": "el",
+  "file": "emerald-chest.png",
+  "ar": 0.946
+ },
+ "gold-doubloon": {
+  "kind": "el",
+  "file": "gold-doubloon.png",
+  "ar": 0.952
+ },
+ "deep-sea-rov": {
+  "kind": "el",
+  "file": "deep-sea-rov.png",
+  "ar": 1.342
+ },
+ "brass-diving-helmet": {
+  "kind": "el",
+  "file": "brass-diving-helmet.png",
+  "ar": 0.856
+ },
+ "yellow-excavator": {
+  "kind": "el",
+  "file": "yellow-excavator.png",
+  "ar": 1.109
+ },
+ "judge-gavel": {
+  "kind": "el",
+  "file": "judge-gavel.png",
+  "ar": 1.226
+ },
+ "chained-padlock": {
+  "kind": "el",
+  "file": "chained-padlock.png",
+  "ar": 0.979
+ },
+ "court-papers": {
+  "kind": "el",
+  "file": "court-papers.png",
+  "ar": 1.162
+ },
+ "closed-manuscript": {
+  "kind": "el",
+  "file": "closed-manuscript.png",
+  "ar": 1.151
+ },
+ "brass-astrolabe": {
+  "kind": "el",
+  "file": "brass-astrolabe.png",
+  "ar": 0.781
+ },
+ "reed-pen-inkwell": {
+  "kind": "el",
+  "file": "reed-pen-inkwell.png",
+  "ar": 1.321
+ },
+ "book-stack-ancient": {
+  "kind": "el",
+  "file": "book-stack-ancient.png",
+  "ar": 0.919
+ },
+ "brass-oil-lamp": {
+  "kind": "el",
+  "file": "brass-oil-lamp.png",
+  "ar": 1.429
+ },
+ "burning-book": {
+  "kind": "el",
+  "file": "burning-book.png",
+  "ar": 0.933
+ },
+ "loose-gems": {
+  "kind": "el",
+  "file": "loose-gems.png",
+  "ar": 1.267
+ },
+ "hard-drive": {
+  "kind": "el",
+  "file": "hard-drive.png",
+  "ar": 1.215
+ },
+ "trash-bag": {
+  "kind": "el",
+  "file": "trash-bag.png",
+  "ar": 0.931
+ },
+ "bitcoin-coin": {
+  "kind": "el",
+  "file": "bitcoin-coin.png",
+  "ar": 0.981
+ },
+ "bitcoin-pile": {
+  "kind": "el",
+  "file": "bitcoin-pile.png",
+  "ar": 1.391
+ },
+ "landfill-tile": {
+  "kind": "el",
+  "file": "landfill-tile.png",
+  "ar": 1.209
+ },
+ "melting-crucible": {
+  "kind": "el",
+  "file": "melting-crucible.png",
+  "ar": 0.987
+ },
+ "old-book": {
+  "kind": "el",
+  "file": "old-book.png",
+  "ar": 1.132
+ },
+ "loose-diamonds": {
+  "kind": "el",
+  "file": "loose-diamonds.png",
+  "ar": 1.437
+ },
+ "glowing-key": {
+  "kind": "el",
+  "file": "glowing-key.png",
+  "ar": 0.973
+ },
+ "gold-bars": {
+  "kind": "el",
+  "file": "gold-bars.png",
+  "ar": 1.445
+ },
+ "money-pile": {
+  "kind": "el",
+  "file": "money-pile.png",
+  "ar": 1.3
+ },
+ "vault-door": {
+  "kind": "el",
+  "file": "vault-door.png",
+  "ar": 1.091
+ },
+ "cold-wallet": {
+  "kind": "el",
+  "file": "cold-wallet.png",
+  "ar": 0.955
+ },
+ "delhi-1739": {
+  "kind": "bg",
+  "file": "delhi-1739.jpg",
+  "ar": 1.792
+ },
+ "hard-drive-blank": {
+  "kind": "el",
+  "file": "hard-drive-blank.png",
+  "ar": 1.172
+ }
+}

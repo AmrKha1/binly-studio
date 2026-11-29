@@ -3,10 +3,30 @@ import React from 'react';
 import {Chapters, ChapterDef, VideoModule} from '../../kit/video';
 import {Stage} from '../../kit/stage';
 import META from '../../../videos/ar-lost-treasures/video.json';
-
+import {C01} from './chapters/C01';
+import {C02} from './chapters/C02';
+import {C03} from './chapters/C03';
+import {C04} from './chapters/C04';
+import {C05} from './chapters/C05';
+import {C06} from './chapters/C06';
+import {C07} from './chapters/C07';
+import {C08} from './chapters/C08';
+import {C09} from './chapters/C09';
+import {C10} from './chapters/C10';
+import {C11} from './chapters/C11';
 
 export const CHAPTERS: ChapterDef[] = [
-
+  {id: 'C01', start: 0, end: 43.08, C: C01},
+  {id: 'C02', start: 43.08, end: 113.32, C: C02, in: {"kind":"wipe"}},
+  {id: 'C03', start: 113.32, end: 198.44, C: C03, in: {"kind":"match"}},
+  {id: 'C04', start: 198.44, end: 282.74, C: C04, in: {"kind":"wipe"}},
+  {id: 'C05', start: 282.74, end: 363.3, C: C05, in: {"kind":"match"}},
+  {id: 'C06', start: 363.3, end: 427.34, C: C06, in: {"kind":"wipe"}},
+  {id: 'C07', start: 427.34, end: 513.76, C: C07, in: {"kind":"wipe"}},
+  {id: 'C08', start: 513.76, end: 585.26, C: C08, in: {"kind":"wipe"}},
+  {id: 'C09', start: 585.26, end: 654.68, C: C09, in: {"kind":"match"}},
+  {id: 'C10', start: 654.68, end: 713.22, C: C10, in: {"kind":"dissolve"}},
+  {id: 'C11', start: 713.22, end: 764.94, C: C11, in: {"kind":"match"}},
 ];
 
 const Video: React.FC<{t: number}> = ({t}) => (CHAPTERS.length ? <Chapters t={t} chapters={CHAPTERS} /> : <Stage />);

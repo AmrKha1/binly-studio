@@ -1,4 +1,4 @@
-// PODIUM GAME — the model video's spine (references/universe-claude: 1:34, 2:31, 2:41, 4:04, 6:22, 6:31, 14:03).
+﻿// PODIUM GAME — the model video's spine (references/universe-claude: 1:34, 2:31, 2:41, 4:04, 6:22, 6:31, 14:03).
 // One question ("what is the most expensive thing?") becomes a competition on the night stage: every contender gets a
 // glowing podium, the tallest = the champion, the newest champion stands next to AZTIKA, older ones step right, shrink
 // and slide out. Give the DATA, the game does the rest:
@@ -11,7 +11,7 @@ import React from 'react';
 import {Img, staticFile} from 'remotion';
 import {clamp01, ease, lerp, popRef, spring} from './anim';
 import {H, W} from './theme';
-import {GlowText, N, NPill, Podium, RevealRing, Sparkle} from './night';
+import {GlowText, N, NPill, Podium, RevealRing, Sparkle, textWidth} from './night';
 import {cueSfx} from './sfx';
 import {Flash, HeroObject} from './night-fx';
 import {isAr} from './lang';
@@ -129,6 +129,44 @@ export const PodiumGame: React.FC<{t: number; id: string; entries: Contender[]; 
   const vmax = cur ? Math.max(...order.filter((c) => (c.mystery ?? c.at) <= t || (recapAt !== undefined && t >= recapAt)).map((c) => c.value)) : 1;
   const nodes: React.ReactNode[] = [];
   const over: React.ReactNode[] = [];
+  // PILL LAYOUT (ar-lost-treasures 2026-11-29): long spoken labels (ranges) are wider than a slot. Place the pills in rank
+  // order (champion first, where it belongs); any pill that would touch an already placed one moves UP above it. Older
+  // contenders (rank ≥ 3) hide their pill until the recap row.
+  const recapOn = recapAt !== undefined && t >= recapAt;
+  const pillY = new Map<string, number>();
+  {
+    const placed: {x: number; y: number; w: number; h: number}[] = [];
+    const vis = order
+      .filter((c) => t >= c.at)
+      .map((c) => ({c, s: slotOf(c.id)}))
+      // the recap row keeps only the top 3 pills too: 9 long spoken labels in one row became an unreadable stack
+      .filter((v): v is {c: Contender; s: Slot} => !!v.s && v.s.o > 0.01 && v.s.rank < 3)
+      .sort((a, b) => a.s.rank - b.s.rank);
+    // objects are obstacles too: a tall champion's object must never sit on a neighbour's pill
+    for (const c of order) {
+      if (t < c.at) continue;
+      const s = slotOf(c.id);
+      if (!s || s.o <= 0.01) continue;
+      const g = ease.out(clamp01((t - c.at) / 0.5));
+      const oh = Math.max(40, Math.min(230, 38 + 0.62 * s.h));
+      placed.push({x: s.x, y: base - s.h * g - oh / 2 - 12, w: oh * (c.ar ?? 1), h: oh});
+    }
+    for (const {c, s} of vis) {
+      const grow = ease.out(clamp01((t - c.at) / 0.5));
+      const oh = Math.max(40, Math.min(230, 38 + 0.62 * s.h));
+      const size = s.rank === 0 ? 46 : 36;
+      const w = textWidth(c.label, size) + size * 1.3;
+      const h = size * 1.55;
+      let y = base - s.h * grow - oh - 52;
+      for (let guard = 0; guard < 6; guard++) {
+        const hit = placed.find((p) => Math.abs(p.x - s.x) < (p.w + w) / 2 + 14 && Math.abs(p.y - y) < (p.h + h) / 2 + 8);
+        if (!hit) break;
+        y = hit.y - (hit.h + h) / 2 - 10;
+      }
+      placed.push({x: s.x, y, w, h});
+      pillY.set(c.id, y);
+    }
+  }
   for (const c of order) {
     // mystery silhouette before it lands: hovering where the champion will stand
     // (MOTION.md §3, 1:34: the old champion slides aside FIRST, the silhouette pops into the empty space, and it is replaced
@@ -175,7 +213,11 @@ export const PodiumGame: React.FC<{t: number; id: string; entries: Contender[]; 
             <ObjectArt c={c} h={oh} />
           </g>
         )}
-        <NPill text={c.label} x={s.x} y={top - oh - 52 + bob} size={champ ? 46 : rel < 0.06 ? 28 : 36} kind={pillKind(s.rank, rel)} id={`${id}-${c.id}-p`} p={pillP} />
+        {/* long spoken labels (ranges) are wider than a slot: odd ranks lift their pill one row up so neighbours never
+            touch, and older contenders (rank ≥ 3) fade their pill out until the recap row (ar-lost-treasures, 2026-11-29) */}
+        {pillY.has(c.id) && (
+          <NPill text={c.label} x={s.x} y={(pillY.get(c.id) ?? top - oh - 52) + bob} size={champ ? 46 : 36} kind={pillKind(s.rank, rel)} id={`${id}-${c.id}-p`} p={pillP} />
+        )}
       </g>
     );
     over.push(<RevealRing key={c.id + '__r'} boom={false} t={t} at={c.at + 0.2} x={s.x} y={top - oh / 2} r={Math.max(180, oh * 1.3)} />);

@@ -1,0 +1,94 @@
+{
+ "shots": [
+  {"id": "S1", "start": 282.74, "custom": true, "mode": "scene", "size": "medium", "device": "list", "in": {"kind": "match"},
+   "note": "BRIDGE on the night stage (NightSky + GridFloor). «شفناه» 283.36 three empty glowing gold floor rings appear at x 1600 / 1250 / 900 (y 760); WordPop «أشياء تقدر تلمسها» (100, «تلمسها» gold) top at 284.42 / 284.80 / 285.14; «ذهب» 285.64 imperial-golden-egg (ar 0.619, h 300) pops on the RIGHT ring + white NPill «ذهب» (48) under it; «ألماس» 286.48 yellow-diamond (ar 1.245, h 190) on the middle ring + «ألماس»; «كهرمان» 287.38 amber-panel (ar 0.71, h 300) on the left ring + «كهرمان». Each = small RevealRing (boom false)",
+   "beats": [283.36, 285.14, 285.64, 286.48, 287.38],
+   "host": [{"at": 282.74, "spot": "sideLeft", "pose": "present", "why": "everything we have seen so far"}, {"at": 285.64, "pose": "point", "why": "names the three things you can touch"}]},
+
+  {"id": "S2", "start": 288.24, "custom": true, "mode": "scene", "size": "close", "device": "mystery", "in": {"kind": "cut"}, "drift": false,
+   "note": "same stage. «بعده» 288.65 the three things drain to dashed white outlines (solid → outline) while the camera pans left and pushes in on a 4th EMPTY ring at x 980; NEAR-SILENCE 288.90–289.28; «ما له شكل» 289.61 from the ring rises a SHAPELESS cyan glow — a soft drifting mist of light, no edges, tiny digits and ● dots swirling inside (the 'information' motif) — with a gold «؟» (150) floating in it; WordPop «ما له شكل أصلًا» (110, «شكل» gold) top at 289.28 / 289.61 / 290.18",
+   "beats": [288.65, 289.61, 290.18],
+   "host": [{"at": 289.28, "pose": "think", "why": "the next one has no shape"}, {"at": 290.5, "off": true}]},
+
+  {"id": "S3", "start": 290.62, "custom": true, "mode": "map", "size": "wide", "device": "map", "in": {"kind": "wipe"},
+   "note": "TIME JUMP (the chapter's one stripe wipe). NightMap neon, region bbox [[-11,49.5],[2.5,59.5]] (Britain), the island outline draws on cyan from 290.70 + PlateFx rain (light) over the map. YearBadge «2013» (from 2025, counting BACK, label «صيف») top-right at 290.97; «ويلز» 292.66 a gold pin on Wales (3.8W 52.3N) + a soft green pulse ring + white NPill «ويلز» (52); «ببريطانيا» 293.16 white NPill «بريطانيا» (44) over England",
+   "beats": [290.97, 292.66, 293.16]},
+
+  {"id": "S4", "start": 293.92, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "RoomWorld at NIGHT (window with rain — PlateFx rain clipped to the window, grey-green Welsh night outside); a desk with an old monitor + computer tower. James Howells (StoryPerson man, outfit hoodie, glasses, GOLD rim) at x 1000. «مهندس كمبيوتر» 293.92 the monitor lights cyan + white NPill «مهندس كمبيوتر» (44) beside the screen; «جيمس هاولز» 295.38 name pill «جيمس هاولز» (48) over him; «يرتب مكتبه» 296.24 he tidies — papers stack, a mug slides, a cable coils (small pops); «هاردين» 297.51 the desk drawer slides open (thump): two IDENTICAL hard drives (hard-drive-blank, ar 1.17, h 140); «قديمين» 298.52 both glint once",
+   "beats": [295.38, 296.24, 297.51, 298.52]},
+
+  {"id": "S5", "start": 299.48, "custom": true, "mode": "character", "size": "close", "device": "story",
+   "note": "CLOSE, top-down on the desk: a quick tidy rhythm — his round gold-rim hands toss junk (a cable, a paper ball, a broken mouse) in arcs into an open black trash-bag (library trash-bag, ar 0.93, h 360) at the right, one toss per ~0.4 s from 299.48. «لحظة غلط» 300.32 one of the two drives is tossed too — FREEZE in mid-air (slow-mo 0.6 s, everything stops, heartbeat) + red NPill «الغلط» (52) pops beside the frozen drive at 301.66; «راح» 302.08 time resumes — it drops into the bag (thud + rustle); «الزبالة» 303.00 the bag ties itself shut (twist + pop). Not a shell game (ar-costly-mistakes did that)",
+   "beats": [300.32, 301.66, 302.08, 303.0]},
+
+  {"id": "S6", "start": 303.56, "custom": true, "mode": "scene", "size": "wide", "device": "story", "flow": "plate", "in": {"kind": "match"},
+   "fallback": "night sky + PlateFx rain + a drawn rubbish mound (dark strata, bin bags) and a yellow bulldozer",
+   "ok": "2.4 s: the bag's landing; the same landfill plate returns in S13 (4.2 s) and is the chapter's place",
+   "note": "PlateWorld natural bg/wales-landfill.jpg, PlateFx rain, slow push toward the right mound. «وانشال» 303.56 the tied bag (carried from S5) tumbles in from the top-left in an arc and lands on the right mound near the bulldozer (thump); 3 drawn gulls lift off; «للمكب» 304.22 the bulldozer pushes a wave of rubbish over it (rumble) — the bag is gone; «وش كان فيه؟» 305.04 a gold «؟» (140) pops over the spot; NEAR-SILENCE 305.50–305.96 (rain only)",
+   "beats": [304.22, 305.04]},
+
+  {"id": "S7", "start": 305.96, "custom": true, "mode": "scene", "size": "close", "device": "rays", "in": {"kind": "flash"},
+   "note": "FLASH. glowing-key (library art, ar 0.97, h 440) — a big old metal key — on gold Rays + RevealRing; WordPop «مفتاح» (150, gold) top at 305.96 (impact); «مو مفتاح حديد» 306.73 the key turns dull grey + a red ✖ Mark slams on it + white NPill «مو مفتاح حديد» (48); «مفتاح رقمي» 307.86 the key DISSOLVES from the tip into a stream of cyan digits and ● dots that pull together into the KeyString capsule (carry into S8) + cyan NPill «مفتاح رقمي» (52)",
+   "beats": [306.73, 307.86]},
+
+  {"id": "S8", "start": 308.86, "custom": true, "mode": "data", "size": "close", "device": "count", "spoken": "51 حرف ورقم",
+   "note": "KeyString (shared) x 960 y 450 (count 51, seed 7, size 60, tone cyan, at 308.86) on cyan Rays: typing starts on «سطر واحد» (51 characters, digits and ● only, 2–3 rows, done ≈ 310.5); «51» 309.80 its counter pill «51»; «حرف ورقم» 310.24 label «51 حرف ورقم» (52, gold) under it; «يفتح محفظة» 311.26 a code-drawn dark glass wallet (rounded glossy card, a round keyhole lock, cyan rim, h 260) slides up under the capsule and the string slots into the lock (click)",
+   "beats": [309.8, 310.24, 311.26]},
+
+  {"id": "S9", "start": 312.14, "custom": true, "mode": "data", "size": "medium", "device": "count",
+   "note": "the wallet OPENS on «محفظة» 312.14 (ding): bitcoin-coin art (library, ar 0.98, h 110, the ₿ symbol only) bursts up out of it in a fountain and piles on both sides (coins); «8000» 312.84 gold NPill «8000 بيتكوين» (64) slams above (cash); 313.54 the pile settles, coins glint one by one",
+   "beats": [312.84, 313.54]},
+
+  {"id": "S10", "start": 314.36, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "Howells (gold rim) in the same room, dim, beside a big old computer tower with glowing cyan vents. «هو بنفسه» 314.36 he pats the tower; «طلّعها بالتعدين» 315.26 a small gold pickaxe (StoryPropIcon pickaxe) taps the tower — each tap (315.68 / 316.22 / 316.76) pops one bitcoin-coin out onto a growing pile (tick) + white NPill «بالتعدين» (48) at 315.68; «بدايات» 316.36 cyan NPill «بدايات بيتكوين» (44) top; «تقريبًا مليون دولار» 318.46 gold NPill «تقريبًا مليون دولار» (60) over the pile (cash)",
+   "beats": [315.26, 315.68, 316.36, 318.46]},
+
+  {"id": "S11", "start": 319.66, "custom": true, "mode": "scene", "size": "wide", "device": "story", "signature": true,
+   "idea": "the 51-character key — a fortune of glowing digits — is swallowed by a black bin bag that sinks down through a cut-away landfill while the host shrugs «مو نهاية العالم»",
+   "note": "★ SIGNATURE (brief). STAGING: fg = the KeyString capsule (cyan, typed full at once) top-centre above the coin pile from S10; mid = LandfillSlice (reused, x 900 y 990 w 1250 h 560, rain, birds, NO fence, NO search zone) — the cut-away mound; bg = rainy night sky. CAMERA: medium on the capsule → tilts DOWN following the bag (camAt ease.inOut 319.9 → 321.2, ~300 px) → settles wide on the slice. «مبلغ كبير» 319.66 the coin pile is sucked into the capsule (coins fly in, whoosh); «بس» 320.64 an open black trash-bag (art) drops in under it; «مو نهاية العالم» 320.85 the KeyString FLIES into the bag (fly → the bag mouth, s 0.04) — the bag ties shut, falls onto the mound and SINKS down through the strata (moveTo eased, rubbish closes over it), leaving a faint cyan glow deep inside (LandfillSlice driveAt 321.40); «بيتكوين ما وقف» 321.88 the buried glow pulses brighter and a green ▲ rises from it (rise). Slice x 275–1525 keeps AZTIKA's peek (bottom-right) clear. DONE WHEN a viewer would screenshot a fortune of glowing digits vanishing into a bin bag",
+   "beats": [320.64, 320.85, 321.4, 321.88],
+   "host": [{"at": 320.85, "spot": "peekRight", "pose": "shrug", "why": "a big sum, but not the end of the world"}, {"at": 323.6, "off": true}]},
+
+  {"id": "S12", "start": 323.96, "custom": true, "mode": "character", "size": "close", "device": "chart",
+   "note": "close: Howells (gold rim, waist-up) in the dark room lit only by a laptop (kit Laptop, w 700, x 1200); on its screen a code-drawn green trend line on a dark chart — NO digits, no axis numbers, no names — climbing; «يطلع» 325.60 and «ويطلع» 326.18 the line jumps up twice, a green ▲ pops each time; «يطالع في الأرقام» 327.78 push-in on his head turned to the screen, green glow on his rim, rows of ● dots scroll on the screen (no real numbers). Bitcoin's price is NEVER shown",
+   "beats": [325.6, 326.18, 327.78]},
+
+  {"id": "S13", "start": 328.28, "custom": true, "mode": "scene", "size": "wide", "device": "measure", "flow": "plate",
+   "fallback": "the S6 fallback mound + a drawn row of lit houses on a far hill",
+   "note": "wales-landfill plate again (rain), slow push. «يعرف إن ثروته» 329.76 a cyan glow pulses deep under the right mound (sparkle); «مدفونة» 330.18 white NPill «مدفونة» (48) over the glow; «على بعد كم كيلو» 331.16 a gold Measure line draws from the row of lit houses on the far hill (x 560 y 380) to the glow (x 1500 y 560), label «على بعد كم كيلو» (48) — no number; «بيته» 332.02 one house window glows gold + white NPill «بيته» (44)",
+   "beats": [329.76, 330.18, 331.16, 332.02]},
+
+  {"id": "S14", "start": 332.44, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "note": "a council hall / court (code-drawn: wood panelling, a high bench, warm lamps). Howells (gold rim) at x 620 pleads toward the bench (up pose, hands together); white NPill «البلدية» (48) over the bench at 333.06; «ورفع قضية» 333.46 court-papers art (ar 1.162, h 200) slaps onto the bench + NPill «قضية» (44); «يناير 2025» 335.22 YearBadge «2025» (from 2013, forward, accelerating, label «يناير») top-right; «المحكمة» 336.12 a judge (judge role, white rim) at the bench raises the judge-gavel (art, ar 1.226, h 160); «رفضت» 337.60 the gavel BANGS + red Stamp «رفضت» (110) on the papers",
+   "beats": [333.06, 333.46, 335.22, 336.12, 337.6]},
+
+  {"id": "S15", "start": 338.36, "custom": true, "mode": "character", "size": "close", "device": "story",
+   "note": "close on Howells (waist-up, gold rim) on violet with rain streaks behind; «خلاص» 338.92 he slams a fist down (up pose); «بشتري» 339.60 a Bubble from him: «بشتري المكب كامل!» (64) with the landfill-tile art (library, ar 1.21, h 120) as its icon",
+   "beats": [338.92, 339.6]},
+
+  {"id": "S16", "start": 340.88, "custom": true, "mode": "diagram", "size": "wide", "device": "measure",
+   "spoken": "أكثر من مليون و400 ألف طن زبالة",
+   "note": "LandfillSlice (reuse, x 960 y 990 w 1500 h 640, rain, birds) rises in at 340.88 (thump); a gold Measure bracket up its right side; «مليون» 342.94 gold NPill «أكثر من مليون و400 ألف طن» (60) top (boom) — exactly as said; «طن» 344.68 the drive's tiny glow deep inside (driveAt 344.68) + white NPill «الهارد ديسك» (44) pointing to it",
+   "beats": [342.94, 344.68]},
+
+  {"id": "S17", "start": 345.66, "custom": true, "mode": "data", "size": "medium", "device": "count",
+   "spoken": "تقريبًا واحد من 900 مليون",
+   "note": "a waste expert (engineer + hardhat + clipboard, white rim) at x 380 on violet; «نفايات» 345.91 cyan NPill «خبير نفايات» (44) over him; «حسبها» 346.64 he scribbles on the clipboard; «فرصته» 348.02 a MassGrid of tiny grey dots (≈ 60×34) fills the right two-thirds and the camera pulls back as more dots tile in past the frame edges (endless); «واحد» 349.96 ONE dot turns gold and glows + a small Magnifier ring settles over it (ding); «900 مليون» 350.58 gold NPill «تقريبًا واحد من 900 مليون» (60) top (thump)",
+   "beats": [345.91, 346.64, 348.02, 349.96, 350.58]},
+
+  {"id": "S18", "start": 351.54, "template": "HeroShot", "size": "close", "device": "count", "in": {"kind": "match"},
+   "spoken": "تقريبًا 620 مليون دولار",
+   "props": {"at": 351.7, "src": "ar-lost-treasures/el/hard-drive-blank.png", "ar": 1.17, "glow": "#7FD8FF", "h": 360, "rays": "cyan",
+    "label": {"text": "وقت تسجيل هالحلقة", "at": 354.18, "kind": "white"},
+    "value": "620 مليون $", "countAt": 355.0,
+    "spoken": [{"w": "تقريبًا", "at": 355.0}, {"w": "620", "at": 355.6, "tone": "gold"}, {"w": "مليون", "at": 356.66}, {"w": "دولار", "at": 357.0}]},
+   "note": "REVEAL: the drive on cyan rays; label «وقت تسجيل هالحلقة»; the count lands ≈ 356.64. (Needs `node tools/art.mjs use ar-lost-treasures hard-drive-blank`)",
+   "host": [{"at": 351.54, "spot": "sideLeft", "pose": "present", "why": "what is it worth now?"}, {"at": 355.6, "pose": "wow", "why": "620 million"}]},
+
+  {"id": "S19", "start": 357.44, "custom": true, "mode": "scene", "size": "wide", "device": "stage", "in": {"kind": "match"}, "drift": false, "out": {"kind": "fly"},
+   "note": "BOARD ROUND = BoardShot inside (NightSky + boardCamT GridFloor wide + PodiumGame entries @board) + overlays. The drive flies in from S18 (carry) onto the top podium: howells at 357.60 (BOARD CHANGE asked: 355.6 → 357.60), the amber steps aside, boom, gold pill «620 مليون $». «ما يثبت» 358.68 beside its pill small arrows flick in turn — green ▲ / red ▼ / green ▲ (tick each, 358.68 / 359.24 / 359.86 / 360.34) and a cyan pulse ring breathes on the drive — the label NEVER shows another number; «ثروته تتحرك» 361.16 the arrows flick faster; «وهي مدفونة» 362.18 LostTag (s 0.5, title «جيمس هاولز», year «2013», art hard-drive-blank, stamps [{«ضايع», red, 362.18}, {«يمكن…», gold, 362.62}]) drops at x 1060 y 360, then flies onto the drive's podium front (fly at 362.85 → x 760 y 720 s 0.3). OUT 363.20 fly",
+   "beats": [357.6, 358.68, 359.24, 360.34, 361.16, 362.18, 362.62],
+   "host": [{"at": 357.6, "pose": "point", "why": "the drive takes the top podium"}, {"at": 359.86, "pose": "shrug", "why": "the number never stays still"}, {"at": 362.18, "pose": "sad", "why": "…and it is buried"}, {"at": 363.2, "off": true}]}
+ ]
+}

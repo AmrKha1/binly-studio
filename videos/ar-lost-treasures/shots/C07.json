@@ -1,0 +1,421 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 427.34,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "mystery",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "BRIDGE on the night stage (NightSky + GridFloor; horizon glow shifts from C06's marble pink to Gulf orange). LEFT third: Nader Shah (reuse C06's Persian-king wrapper if src/videos/ar-lost-treasures/shared has one; else StoryPerson sultan + hat 'top' tinted black = the tall kolah, RED rim) standing on a gold heap (gold-bars + loose-gems art; fallback coinArt heap), grey pill «نادر شاه» over him at once. On نهب 428.18 gems arc into his heap (coin clinks); on ومات 429.08 he turns grey and sinks away behind the heap (fade 0.6 s, no body) — the heap stays. On بس 429.58 the camera glides right (eased 0.8 s); on ثاني 430.48 a SOLID BLACK silhouette of a captain (Albuquerque's shape: morion helmet + long beard outline) pops in on the right with a gold «؟» on his chest (riser → pop, like a mystery); on جمع 430.88 loot flies in from off-screen into a second heap at his feet. On والبحر 432.02 dark water (code wave band, deep navy, foam line) rises from the bottom of the frame and on خلاه 432.84 swallows the second heap (splash) — only the silhouette's «؟» glints above the water.",
+   "beats": [
+    428.18,
+    429.08,
+    429.58,
+    430.48,
+    430.88,
+    432.02,
+    432.84
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 433.84,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "«القصة تقرب لنا»: NightMap mode paper, region bbox [[-12,-36],[78,44]] (Portugal → Africa → Arabia → India); the water of S1 dissolves into the map's sea. On تقرب 434.68 the camera FLIES toward the Gulf (ease.inOut 0.9 s, scale 1 → 1.9 centred on nightProj(56,24)); on لنا 435.06 the Arabian Peninsula (Oman, UAE, Saudi Arabia, Yemen, Qatar, Bahrain, Kuwait) lights warm gold (spread from [56,24]) — home. On 1507 435.99 YearBadge top-right lands «1507» (pops on سنة 435.54, no from). On أسطول 437.22 the camera pulls back to scale 1.15 while a Flag in Portugal's colours (green|red, no crest) rises on Lisbon [-9.1,38.7] + white pill «البرتغال»; three small carrack icons (portuguese-carrack h≈60) ride a dotted red Route drawn on 437.3→439.4 (eased): Lisbon → [-17,14.7] → [8,-6] → Cape [18.5,-34.4] → [40,-22] → [51,-2] → Socotra [53.8,12.5] → Ras al Hadd [59.8,22.4]. On عُمان 439.52 Oman fills stronger orange + white pill «عُمان»; on الخليج 439.98 white pill «الخليج» on the Gulf water [52,26.5].",
+   "beats": [
+    434.68,
+    435.06,
+    435.99,
+    437.22,
+    439.52,
+    439.98
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 440.46,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "THE CAPTAIN: medium-close on a carrack deck at sunset (code: rail, ropes, mast silhouette; sky orange → purple). Afonso de Albuquerque = NEW wrapper shared/Albuquerque.tsx (report it): StoryPerson explorer + long white beard + a steel MORION helmet (crested, curved brim, kit drawing language; fallback hat 'tricorn') + dark cape, RED rim. On قائده 440.46 he rises in (riseSoft) facing the coast (screen left); gold name pill «أفونسو دي ألبوكيرك» (size 52) on أفونسو 441.64; on كيرك 442.78 he raises his sword toward the coast (pose point, prop sword) + a gold glint runs along the blade.",
+   "beats": [
+    441.64,
+    442.78
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 443.1,
+   "custom": true,
+   "signature": false,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "idea": "the raid map: a dotted route hits our own coast town after town — each pin burns red the moment he strikes",
+   "note": "(not a ★ signature any more — keep the brief detail) ★ SIGNATURE — THE RAID MAP. NightMap mode paper, region bbox [[54.3,21.9],[60.4,27.6]] (Oman + UAE + the Strait of Hormuz + Iran's shore); sea = deep teal wash warmed by a sunset glow top-right; Oman + UAE warm sand, Iran/Saudi dimmer. STAGING: fg = 3 carrack icons (portuguese-carrack h≈90) at the route head with a faint red glow; mid = the coast with 4 town pins (white dot + ring) + white pills (size 50, on the land side, never on the route), placed with nightProj: «قريات» [58.92,23.26] · «مسقط» [58.59,23.61] · «خورفكان» [56.35,25.34] · «هرمز» [56.46,27.08]; bg = paper texture + vignette. All 4 pins pop white on يضرب 443.10 (the targets first). CAMERA: framed on the south-east coast (scale 1.35) → glides north-west with the route head → frames Khor Fakkan (scale 1.5) by 445.9. ACTION: the dotted red Route draws from the open sea [60.0,22.6] → Qurayyat → Muscat → offshore along the Batinah coast [57.4,24.3] → Khor Fakkan. Each STRIKE = the head reaches the pin → 3 cannon flashes from the ships, a red burst ring, a smoke column rising (code smoke), the pill turns RED, far cannon boom: قريات 443.48 · مسقط 444.28 · خورفكان 445.64. PAYOFF 445.64: a chain of burning red pins along our coast. Hormuz stays white for S6. DONE WHEN a viewer would screenshot the burning coastline.",
+   "beats": [
+    443.48,
+    444.28,
+    444.9,
+    445.64
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 446.22,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "quote",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline town + code-drawn brown mountains behind + code dhows on the water",
+   "note": "PLATE khorfakkan-1507 (PlateWorld look natural; slow push 1.05 → 1.15 toward the harbour; PlateFx dust / warm haze). The carrack's prow (portuguese-carrack art, h≈460, cropped) glides in from the bottom-right foreground 446.3→447.3 with Albuquerque (shared/Albuquerque, s 0.6, red rim) at the bow; on وصفها 447.34 he points at the town. On بلد 448.00 a Bubble from him (tail to his head, size 64): «بلد كبير فيه» / «تجار أغنياء» — his own description. On تجار 449.02 three merchants (StoryPerson arabMan, CYAN rim, s 0.6) by the water, their gold sacks glint (shimmer). On وينهبها 449.90: the bubble shrinks back into him, the ship's guns flash ×2 (Flash 0.35, boom), the town's light turns red-orange + smoke PlateFx, the gold sacks fly in arcs from the merchants into the ship (eased), the merchants' hands go up (pose shock).",
+   "beats": [
+    447.34,
+    448,
+    449.02,
+    449.9
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 450.6,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "note": "back on the S4 raid map (same world: 3 red pins still smoking). On وبعدها 450.60 the route resumes from Khor Fakkan round the Musandam tip [56.4,26.4] to Hormuz; on هرمز 451.50 the 4th pin burns RED (boom, smoke) — the whole coast is red. On السفن 452.23 the camera pushes onto the 3 carrack icons at the route head (×1.8, eased 0.8 s); on معه 453.18 the middle ship gets a gold glow ring + a gold «؟» pill over it (shimmer) = this one.",
+   "beats": [
+    451.5,
+    452.23,
+    453.18
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 454.04,
+   "custom": true,
+   "mode": "image",
+   "size": "medium",
+   "device": "rays",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "object",
+   "fallback": "warship (library) as the HeroObject",
+   "note": "THE SHIP: NightSky + Rays tone orange; the marked ship of S6 flies in (carry) and grows into a HeroObject portuguese-carrack (h≈520, glow gold, enter zoom, RevealRing ~454.2). On فلور 455.08 gold NPill «فلور دي لا مار» (size 56) above it; on زهرة 456.31 a glowing 8-petal flower (code, pink-gold, hero finish) BLOOMS on the main sail (petals open 0.4 s, shimmer) + white NPill «زهرة البحر» under the ship on البحر 456.90; a few petals start drifting.",
+   "beats": [
+    455.08,
+    456.31,
+    456.9
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 457.34,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "THE TURN: camera pushes from S7 onto the hull + flower sail (ship framed left of centre). On رومانسي 457.65 petals swirl around the hull with a soft pink glow + tiny light hearts (sweet, ironic); on لسفينة 458.86 a row of gun ports SNAPS open and cannons slide out (3 thuds, 0.08 s apart); on غزو 459.38 they FIRE: Flash 0.5 + boom, smoke bursts, the petals scatter and burn out, a red Stamp «غزو» presses on the hull (size 130, rot -8).",
+   "beats": [
+    457.65,
+    458.86,
+    459.38
+   ],
+   "host": [
+    {
+     "at": 457.34,
+     "spot": "peekRight",
+     "pose": "doubt",
+     "why": "«اسم رومانسي جدًا…» — the ironic aside"
+    },
+    {
+     "at": 459.38,
+     "pose": "shrug",
+     "why": "«لسفينة غزو»"
+    },
+    {
+     "at": 459.62,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 459.7,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "FOUR YEARS LATER: NightMap paper, region bbox [[44,-9],[108,30]] (Arabia → India → the Malay peninsula); S4's 4 red pins tiny top-left. CalendarCard top-right (x 1600, y 230) flips from 0 to 4 on بأربع 459.97 (dur 0.6) with label «سنين» + white pill «بعدها بأربع سنين» under it — NO year on screen (1511 is never said). On البوكارك 461.06 the dotted red Route continues from Hormuz across the Arabian Sea, past India's west coast [73.8,15.5], round Sri Lanka [80.5,5.8] to Malacca [102.25,2.19], the 3 ship icons riding it (eased 461.1→462.1); on يحتل 461.82 a Flag in Portugal's colours rises on Malacca; on ملقا 462.20 a pin + white pill «ملقا»; on ماليزيا 462.78 Malaysia fills CYAN (spread from Malacca) + cyan pill «ماليزيا».",
+   "beats": [
+    459.97,
+    461.06,
+    461.82,
+    462.2,
+    462.78
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 463.36,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline town + royal-palace (library) as the palace",
+   "note": "PLATE malacca-palace (look natural; slow push 1.05 → 1.2 toward the palace; PlateFx dust in warm light). The sultan (StoryPerson sultan, CYAN rim, s 0.8) rises on the palace steps 463.5. On سلطنة 464.28 white pill «سلطنة إسلامية» top-right; on غنية 465.30 gold pill «غنية جدًا» under it. On وقصر 466.57 a warm light burst opens from the palace doorway; on ذهب 467.82 gold light pours out + treasure-chest-open (art, h≈260) glints in the doorway (shimmer); on جواهر 468.26 loose-gems (art) sparkle up around it (sparkles ×6).",
+   "beats": [
+    464.28,
+    465.3,
+    466.57,
+    467.82,
+    468.26
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 469.08,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "warship (library); treasure = gold-bars (library) + coinArt heap",
+   "note": "THE LOADING: a dusk harbour (code: dark teal water band with ripples, a wooden quay on the left; far behind a dark blurred palace silhouette). The Flor de la Mar (portuguese-carrack, h≈520, side view, the flower still on its sail) floats right of centre with a white waterline mark on the hull. On يحمّل 469.48 the treasure arcs in from the quay one by one into the ship: treasure-chest-open 469.5 · gold-bars 469.9 · loose-gems 470.3 · a second chest 470.6 (thump + clink each); with each one the ship SINKS a step lower (the waterline mark goes under in 4 steps). On نفس 471.02 gold pill «نفس السفينة» over the ship.",
+   "beats": [
+    469.48,
+    469.86,
+    470.36,
+    471.02
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 471.88,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "THE WARNING (same harbour world, close on the hull at the quay): on المشكلة 471.88 cracks draw across the planks + water drips from a seam; on قديمة 473.42 red pill «قديمة وتعبانة» (on وتعبانة 473.88 a plank pops loose, creak). On وقباطنته 474.52 two captains (StoryPerson sailor, RED rim — his own men) step in from the left; on نصحوه 475.46 two Bubbles «لا تطلع فيها» with a red ✖ badge (mark cross), one per captain at 475.46 / 475.80. On أصر 476.86 Albuquerque (shared/Albuquerque) walks in from the right between them and turns to the ship; the bubbles shrink back into the captains + red NPill «أصر» over him (thump).",
+   "beats": [
+    472.6,
+    473.42,
+    474.52,
+    475.46,
+    476.86
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 477.38,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "CloudWorld darkened + PlateFx rain + code waves + lightning flashes",
+   "note": "PLATE sumatra-storm (look natural; hand-held sway + slow push; PlateFx rain heavy). The Flor de la Mar (carrack overlay, h≈380) sails in from the right on طلعوا 478.00 (eased). On عاصفة 479.10 lightning: Flash 0.4 blue-white + thunder, code waves rise in front of the hull, the ship rocks ±8°; on سومطرة 480.88 white pill «سومطرة» top-left; on تتكسر 482.20 the ship strikes the reef (dark rocks in front): a jolt, the hull SPLITS into two halves that tilt apart (wood crack + boom), the flower sail tears; on الشعاب 482.94 white pill «الشعاب» by the rocks.",
+   "beats": [
+    478,
+    479.1,
+    480.88,
+    482.2,
+    482.94
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 483.38,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "spoken": "أكثر من 400 شخص ماتوا",
+   "note": "QUIET: the storm fades to near black (rain bed + one far lightning glow only). White GlowText «أكثر من 400 شخص» (size 90) top on أكثر 483.38; MassGrid of 400 small soft-white dots (20 × 20, r 9, a 900 × 620 block, centre) fills on 400 484.20 in 0.6 s — NO boom (one soft low thump); on ماتوا 485.30 the dots dim to grey in waves and most fade out (0.8 s). No bodies, no faces.",
+   "beats": [
+    484.2,
+    485.3
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 485.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "wooden-raft → code planks + rope; chest → coinArt heap in a code box",
+   "note": "THE RAFT, then the treasure: calm black sea after the storm (code: dark navy swell, a faint grey dawn line, light rain). Albuquerque (shared/Albuquerque) sits on the wooden-raft (art, h≈300) bobbing centre; on نجى 486.50 he lifts his head (alive); on طوف 487.35 white pill «طوف خشب»; on السريع 488.58 the raft wobbles. On والكنز 489.04 the camera TILTS DOWN under the surface (eased 0.6 s): the treasure-chest-open (h≈280) sinks slowly with its gold glow and a bubble trail; on كله 489.88 the glow dims; on راح 490.16 the last glint goes out into black. NEAR-SILENCE 489.0–489.9 (water only).",
+   "beats": [
+    486.5,
+    487.35,
+    488.58,
+    489.04,
+    489.88,
+    490.16
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 490.62,
+   "custom": true,
+   "mode": "image",
+   "size": "medium",
+   "device": "count",
+   "in": {
+    "kind": "match"
+   },
+   "spoken": "بحوالي مليارين و600 مليون دولار",
+   "note": "REVEAL before the board (director note): the Flor rises out of S15 black water as a golden ghost on orange rays (HeroObject); white pill «بعض التقديرات المنتشرة» 490.97; WordPop «قيمته بحوالي» 492.68/493.06; CountNumber «مليارين و600 مليون $» counts from مليارين 493.64 and lands ≈ 495.28 (مليون/دولار). The board returns in S21 with flor already champion (board.json flor 493.64).",
+   "beats": [
+    490.97,
+    492.68,
+    493.64,
+    495.04
+   ],
+   "host": [
+    {
+     "at": 490.62,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the sunken ship"
+    },
+    {
+     "at": 493.64,
+     "pose": "wow",
+     "why": "two billion six hundred million"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 495.96,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "note": "NOBODY FOUND IT — three claims: NightMap mode neon (dark sea, glowing outlines), region bbox [[92,-8],[110,9]] (Sumatra + Malay peninsula + the Strait), framed in the RIGHT three quarters (AZTIKA smallLeft must not cover a flag). A dashed red circle on the sea off north-east Sumatra (≈ [98.5,4.5], 'somewhere near Sumatra') with a big grey «؟» inside. On وللحين 495.96 ripple rings pass slowly over the circle; on محد 496.72 the «؟» pulses grey — nothing there (soft low thump). On البرتغال 497.72 a Flag in Portugal's colours rises at the LEFT edge of the map by a small arrow pointing off-map west (= far away) + white pill «البرتغال»; on إندونيسيا 498.68 a Flag (red|white horizontal) rises on Sumatra + white pill «إندونيسيا»; on ماليزيا 499.44 a Flag (red/white stripes + plain blue corner, no emblem) on the peninsula + white pill «ماليزيا» (pills 50 px, on land). On يقولون 500.48 a dotted line runs from each flag to the circle; on انلقت 501.41 grey pill «إذا انلقت» on the circle; three Bubbles «هي حقنا» pop from the flags at 501.92 / 502.10 / 502.28 (size 60).",
+   "beats": [
+    496.72,
+    497.72,
+    498.68,
+    499.44,
+    500.48,
+    501.41,
+    501.92
+   ],
+   "host": [
+    {
+     "at": 497.72,
+     "spot": "smallLeft",
+     "pose": "list",
+     "why": "counts the three countries on his fingers"
+    },
+    {
+     "at": 501.92,
+     "pose": "doubt",
+     "why": "«هي حقنا» — everyone says it's theirs"
+    },
+    {
+     "at": 502.8,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 502.92,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "THE IRONY — callback to the S4 raid map (same world; the 4 red pins «قريات · مسقط · خورفكان · هرمز» still smouldering). On نهبت 503.96 gold streams flow from each red pin out to sea and converge into ONE ship icon (the flower-sail carrack, h≈160) = the loot of our coasts; on سواحلنا 504.32 the Arabian coastline glows warm gold (the S2 'closer to us' gold). On غرقت 504.96 the ship, heavy with gold, tilts and SINKS straight down into the map's sea (ripple rings, the streams snap off); on بنهبها 505.60 one last gold bubble rises and pops.",
+   "beats": [
+    503.96,
+    504.32,
+    504.96,
+    505.6
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 506.12,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "THE PUNCHLINE: the S15 raft world (calm black water, grey dawn), close on Albuquerque alone on the wooden-raft, raft right of centre. On والقائد 506.12 slow push-in; on حي 507.50 he raises one hand (alive) + white pill «طلع منها حي»; on خشب 507.86 the camera settles on the single plank under him + gold pill «على قطعة خشب» (soft creak). A ship of gold above → one plank below.",
+   "beats": [
+    507.5,
+    507.86
+   ],
+   "host": [
+    {
+     "at": 506.12,
+     "spot": "sideLeft",
+     "pose": "doubt",
+     "why": "the raider survives — ironic"
+    },
+    {
+     "at": 507.86,
+     "pose": "shrug",
+     "why": "«على قطعة خشب»"
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "start": 508.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "BACK TO THE BOARD + the tag: render the BoardShot world (podium, entries from board.json, boardCamT) + overlays. Flor is the champion «مليارين و600 مليون $». On لقيناها 509.84 the LostTag (shared/LostTag: title «فلور دي لا مار», art portuguese-carrack, no year — 1511 is never said; s 0.55) swings in at right-centre (≈ x 1350, y 420); a red stamp «ضايعة» presses at 510.30 (stamps [{text:'ضايعة', tone:'red', at:510.3}]). On لمن 511.68 the tag flies (fly) and clips onto flor's podium front (lands ≈ 512.2) and rides with it when it steps aside. On الجواب 512.26 the board's NEW mystery (board.json: sanjose.mystery = 512.26 — director): flor steps aside and a black galleon silhouette pops into the champion spot ≈ 513.16 (riser). OUT: StripeWipe ≈ 513.5 → C08.",
+   "beats": [
+    509.84,
+    510.3,
+    511.68,
+    512.26,
+    513.16
+   ],
+   "host": [
+    {
+     "at": 509.84,
+     "pose": "think",
+     "why": "«لو لقيناها؟»"
+    },
+    {
+     "at": 512.26,
+     "pose": "point",
+     "why": "the second ship's silhouette"
+    },
+    {
+     "at": 513.5,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

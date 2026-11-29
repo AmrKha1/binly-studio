@@ -1,0 +1,93 @@
+{
+ "shots": [
+  {"id": "S1", "start": 198.44, "custom": true, "mode": "scene", "size": "close", "device": "mystery", "in": {"kind": "wipe"},
+   "note": "BRIDGE on the night stage (NightSky + GridFloor). yellow-diamond (ar 1.245, h 200) glowing at x 1180 y 520; «كرة قولف» 199.88 a code-drawn white golf ball (dimples, thick outline, same 200 px) pops beside it at x 1440 + white NPill «بحجم كرة قولف» (48) under both; «تخبيها» 200.94 cardboard-suitcase (ar 1.102, h 300) pops at x 800 and the diamond hops behind its top edge (move(), shrinks in); «شنطة» 201.46 the suitcase bounces once (latch click). «بس كيف» 201.78 the camera PULLS BACK (camAt ease.inOut 0.6 s, 1.0 → 0.42): the suitcase becomes small on the floor while a HUGE palace-room outline rises behind across the frame («غرفة» 202.60: dashed gold line drawing ~1500×800 — walls, three arched windows, a chandelier) with a big gold «؟» (220) in its centre; WordPop «غرفة كاملة؟» (120, «كاملة؟» gold) top at 202.60 / 202.92",
+   "beats": [199.88, 200.94, 201.46, 201.78, 202.6],
+   "host": [{"at": 202.05, "spot": "peekRight", "pose": "think", "why": "how do you lose a whole room?"}, {"at": 203.25, "off": true}]},
+
+  {"id": "S2", "start": 203.34, "custom": true, "mode": "map", "size": "wide", "device": "map", "in": {"kind": "match"},
+   "note": "PLACE: NightMap mode neon, region bbox [[8,47],[45,64]] (Germany → western Russia; the SAME map returns in S11), slow push toward St Petersburg. «سينت بيترسبورغ» 203.77 gold pin drops on St Petersburg (30.3E 59.9N) + white NPill «سانت بطرسبرغ» (48); «روسيا» 205.12 Russia fills soft cyan (spread from the pin) + white NPill «روسيا» (52) mid-country; «قصر» 205.93 a small code-drawn gold baroque palace icon (long front, h 110) pops at the pin; «كاثرين» 207.18 gold NPill «قصر كاترين» (52) under it",
+   "beats": [203.77, 205.12, 205.93, 207.18]},
+
+  {"id": "S3", "start": 207.66, "custom": true, "mode": "scene", "size": "wide", "device": "story", "flow": "plate",
+   "fallback": "RoomWorld warm + a wall of 4 amber-panel tiles (h 520) in gold mouldings + a drawn chandelier",
+   "note": "THE MOTIF — the search light finds it: PlateWorld natural bg/amber-room.jpg, slow push to the centre (1.0 → 1.12) + PlateFx dust; SearchBeam over it (dark 0.93, lamp on 207.70 with click, pool r 260). «جدرانها» 208.70 the pool slides along the RIGHT wall panels; «كهرمان» 209.86 FIND on a right-wall panel (x 1500 y 470): glint + reveal 209.9 — the darkness lifts and the room blazes amber-gold, chandeliers twinkle; Callout «كهرمان» (gold, 48) from that panel; «ورق ذهب» 211.02 Callout «ورق ذهب» (white, 48) from the gilded moulding on the left wall (x 330 y 300); 212.52 the push continues toward the windows",
+   "beats": [208.7, 209.86, 211.02, 212.52]},
+
+  {"id": "S4", "start": 213.04, "template": "HeroShot", "size": "close", "device": "reveal", "in": {"kind": "match"},
+   "props": {"at": 213.1, "src": "ar-lost-treasures/el/amber-panel.png", "ar": 0.71, "glow": "#FFA53D", "h": 520, "rays": "orange",
+    "label": {"text": "الغرفة الكهرمانية", "at": 213.1, "kind": "gold"},
+    "spoken": [{"w": "أعجوبة", "at": 213.48}, {"w": "الدنيا", "at": 214.14}, {"w": "الثامنة", "at": 214.58, "tone": "gold"}]},
+   "note": "the amber panel as the hero: «أعجوبة الدنيا الثامنة» word by word"},
+
+  {"id": "S5", "start": 215.08, "custom": true, "mode": "scene", "size": "wide", "device": "story", "flow": "plate", "in": {"kind": "dissolve"},
+   "fallback": "the S3 fallback room, darker",
+   "note": "the SAME amber-room plate, night grade (look night, amber glow dimmed 40 %), slow drift left. YearBadge «1941» (from 1950, counting BACK, label «سنة») top-centre at 215.30; «الجيش» 215.96 red light floods the three central windows, red searchlight beams sweep outside, a column of soldier silhouettes (grey helmets, RED rim, NO symbols, ~150 px) marches left → right behind the windows + red NPill «الجيش الألماني» (48) under the badge; «يدخل روسيا» 218.04 a distant boom: chandeliers swing, dust falls (PlateFx dust heavier); «والمسؤولين» 218.80 three palace staff (shared PalaceStaff wrapper — man, gold rim: one with a glue brush, one holding the wallpaper-roll art, one empty-handed) hurry in from the left (walk, move()) to x 600 / 820 / 1040, heads turning",
+   "beats": [215.96, 218.04, 218.8]},
+
+  {"id": "S6", "start": 220.1, "custom": true, "mode": "character", "size": "close", "device": "story", "flow": "plate", "fallback": "the S3 fallback wall",
+   "ok": "1.8 s push-in that continues S5 on the same plate (one place)",
+   "note": "the push continues: the three staff waist-up in front of the glowing right wall (plate at 1.6× on the right wall, slightly blurred). «يخبونها» 220.50 they spread their arms wide in front of the amber (up pose) as if to hide it; «وش سووا؟» 221.08 a big gold «؟» (160) pops above them",
+   "beats": [220.5, 221.08]},
+
+  {"id": "S7", "start": 221.88, "custom": true, "mode": "scene", "size": "medium", "device": "story", "signature": true, "in": {"kind": "match"},
+   "idea": "palace staff paste cheap plain wallpaper over the glowing amber walls panel by panel — the eighth wonder of the world hidden behind wallpaper",
+   "note": "★ SIGNATURE (brief). A frontal amber wall: fg = two PalaceStaff (gold rim) — one on a short wooden ladder at x 760 with a glue brush, one at x 1540 holding the wallpaper roll; mid = 4 amber-panel tiles (ar 0.71, h 470) in gold mouldings, centres x 690 / 1030 / 1370 / 1710, glowing #FFA53D, amber light on a parquet strip below; bg = warm chandelier glow at the top. CAMERA: drift right → left 1.0 → 1.05, a snap 1.0 → 1.08 on the payoff. «لصقوا» 221.88 the first plain sheet (cream #EFE6D2 + faint pale flourish like the wallpaper-roll art) ROLLS DOWN from the top over panel 1 — the wallpaper-roll art rides the sheet's bottom edge as the unrolling cylinder (moveTo eased 0.55 s) and the panel's glow dies under it; panel 2 «ورق» 222.40, panel 3 «عادي» 223.08, panel 4 «فوق» 223.54; «الكهرمان» 223.90 the last gap closes, the warm light drops to flat dull beige. «يعني غطوا» 224.42 the camera eases back; «أعجوبة» 225.43 white WordPop «أعجوبة الدنيا الثامنة» (72, «الثامنة» gold) top (callback to S4). NEAR-SILENCE 226.50–226.98. PAYOFF «بورق جدران» 226.98: WordPop «بورق جدران» (140, «جدران» gold) slams low (y 880), snap zoom; one sheet's corner curls down by itself showing a sliver of amber glow (one sparkle). Wall spans x 520–1880 so AZTIKA's peek (bottom-left) stays clear",
+   "beats": [222.4, 223.08, 223.54, 224.42, 225.43, 226.98],
+   "host": [{"at": 226.98, "spot": "peekLeft", "pose": "shrug", "why": "the eighth wonder… covered with wallpaper"}, {"at": 229.1, "off": true}]},
+
+  {"id": "S8", "start": 227.96, "custom": true, "mode": "scene", "size": "medium", "device": "story", "in": {"kind": "match"},
+   "note": "the same covered wall. «ما مشت» 228.84 red Stamp «ما مشت» (110) presses on the wallpaper centre; «النازيين» 229.26 two soldiers (grey helmets, RED rim, no symbols) stride in from the right (walk); «وصلوا» 230.08 one grabs a sheet's edge and RIPS it down diagonally — the amber glow bursts back out through the tear",
+   "beats": [228.84, 229.26, 230.08]},
+
+  {"id": "S9", "start": 230.5, "custom": true, "mode": "scene", "size": "medium", "device": "count",
+   "note": "the wall, paper gone, 4 panels glowing (left two-thirds). Right: a code-drawn gold stopwatch-clock (r 170, thick outline, tick marks only, NO digits) at x 1560 y 420; «36» 230.76 its hands spin fast (time racing); «ساعة» 231.20 gold NPill «36 ساعة بس» (56) under it; «فكوا» 232.38 the soldiers pry the panels off one by one — each hops and flies out down-left (flyOut) leaving a dark dashed outline on bare brick (thump ×4, 232.38–233.20); «كاملة» 233.20 the wall is bare, the clock stops (ding)",
+   "beats": [230.76, 231.2, 232.38, 233.2]},
+
+  {"id": "S10", "start": 234.44, "custom": true, "mode": "data", "size": "medium", "device": "count",
+   "note": "violet night stage + GridFloor: wooden-crate art (ar 1.022, h 120) ×27 in a MassGrid 9 cols × 3 rows (x 960 y 560, w 1300, h 420) popping in a fast wave 234.44 → 234.86; «27» 234.86 gold NPill «27 صندوق» (64) slams above the grid; «وشحنوها» 235.66 the whole grid slides off to the RIGHT together (whoosh) → into S11",
+   "beats": [234.86, 235.66]},
+
+  {"id": "S11", "start": 236.7, "custom": true, "mode": "map", "size": "wide", "device": "map", "in": {"kind": "match"},
+   "note": "the S2 NightMap again (same bbox, pin on St Petersburg). A red dotted Route draws from St Petersburg to Königsberg (20.5E 54.7N) 236.70 → 238.20 while a small wooden-crate (h 60) rides its head (eased along the path); «ألمانية» 237.18 white NPill «مدينة ألمانية» (48) near the end point; «كونكسبيرغ» 238.16 gold pin drops on Königsberg + gold NPill «كونيغسبرغ» (52). Pins/route only — do NOT fill Germany (modern borders would mislead)",
+   "beats": [237.18, 238.16]},
+
+  {"id": "S12", "start": 238.9, "custom": true, "mode": "scene", "size": "medium", "device": "story",
+   "note": "inside Königsberg castle (code-drawn: grey stone-block wall, two flickering torch sconces, a tall arched window with night sky, two plain dark-red banners with NO symbol). «ركبوها» 239.18 the 4 amber panels fly in from the left and lock onto the stone wall one after another (thunk ×4 by 239.9) — the warm glow returns; «وعرضوها» 240.60 a red velvet rope on brass posts slides up in front; three soldiers (grey helmets, red rim) stroll by, heads turned to the wall; «قلعة المدينة» 241.40 white NPill «قلعة المدينة» (48) top-left; «كأنها غنيمة» 242.24 a brass trophy plaque swings in under the panels + red NPill «كأنها غنيمة» (56)",
+   "beats": [239.18, 240.6, 241.4, 242.24]},
+
+  {"id": "S13", "start": 243.28, "custom": true, "mode": "scene", "size": "wide", "device": "story", "flow": "plate", "in": {"kind": "flash"},
+   "fallback": "WarWorld + the S12 castle silhouette on a hill, PlateFx smoke + embers",
+   "note": "PlateWorld natural bg/konigsberg-burning.jpg, slow push toward the castle + PlateFx smoke + embers. YearBadge «1945» (from 1941, forward) top-left at 243.88; «تنقصف» 246.20 three bomb flashes over the town (Flash 0.35 each at 246.2 / 246.5 / 246.8, no gore); «تحترق» 247.48 the castle fire surges, embers thicker; «الجيش الأحمر» 248.62 a line of soldiers (GREEN helmets, CYAN rim) rises over the foreground hill from the RIGHT and advances (walk) + cyan NPill «الجيش الأحمر» (48)",
+   "beats": [243.88, 246.2, 247.48, 248.62]},
+
+  {"id": "S14", "start": 249.73, "custom": true, "mode": "scene", "size": "close", "device": "lineup",
+   "note": "the S12 castle wall, DARK and smoky, panels gone (dashed outlines on the stone). SearchBeam (dark 0.95): «ومن يومها» 249.73 the lamp clicks on, the pool sweeps the wall — only empty outlines; «اختفت» 250.94 WordPop «الغرفة اختفت» (120, «اختفت» red) top. The pool then hops to three spots (path keys 251.76 / 252.67 / 253.71), each lighting a faint ghost in a round frame — a Lineup row at y 640: amber-panel «ولا لوح» ✖ 251.76 · wooden-crate «ولا صندوق» ✖ 252.67 · a drawn boot-print «ولا أثر» ✖ 253.71 (each ✖ on its word)",
+   "beats": [250.94, 251.76, 252.67, 253.71]},
+
+  {"id": "S15", "start": 254.16, "custom": true, "mode": "data", "size": "medium", "device": "gauge",
+   "spoken": "من 142 مليون لين أكثر من 500 مليون دولار",
+   "note": "violet night + soft orange Rays. amber-panel HeroObject (ar 0.71, h 440, glow #FFA53D) at x 860 y 480; NGauge at x 1500 (h 560): title «التقديرات» 255.10; ticks «142 مليون $» level 0.28 at 256.08 (white) → the tube keeps climbing, red ↑ bobs → «أكثر من 500 مليون $» level 0.92 at 258.86 (gold, boom). Spoken line WordPop (60) at y 975, right edge x 1840 (clears AZTIKA): «من» 255.82 «142» 256.08 «مليون» 257.16 «لين» 257.68 «أكثر» 258.28 «من» 258.68 «500» 258.86 gold «مليون» 259.16 «دولار» 259.94",
+   "beats": [255.1, 256.08, 258.86],
+   "host": [{"at": 254.16, "spot": "sideLeft", "pose": "present", "why": "presents what the room is worth"}, {"at": 258.86, "pose": "wow", "why": "more than 500 million"}]},
+
+  {"id": "S16", "start": 260.3, "custom": true, "mode": "scene", "size": "wide", "device": "stage", "in": {"kind": "match"}, "drift": false,
+   "note": "BOARD ROUND = BoardShot inside (NightSky + boardCamT GridFloor wide + PodiumGame entries @board) + overlays. The amber flies in from S15 (carry) onto the top podium: amber at 260.45 (BOARD CHANGE asked: 255.82 → 260.45), the diamond steps aside, boom, gold pill «من 142 لين 500 مليون $». The theories = three dark MysteryTiles (w 230 h 170, small gold «؟» corner) in the sky top-right (y 200; x 1700 / 1420 / 1140), each a code icon + white NPill (48) under it: «منجم» 261.92 (pickaxe + mine mouth) · «تحت بحيرة» 263.14 (blue waves) · «ملجأ سري» 264.08 (round steel bunker door); thin dashed lines link each to the amber podium. «لقاه» 265.12 LostTag (s 0.5, title «الغرفة الكهرمانية», year «1941», art amber-panel, stamps [{«ضايعة», red, 265.12}]) drops at x 1060 y 360 and flies onto the amber podium's front (fly at 265.45 → x 760 y 720 s 0.3)",
+   "beats": [260.45, 261.92, 263.14, 264.08, 265.12],
+   "host": [{"at": 260.45, "pose": "point", "why": "the amber takes the top podium"}, {"at": 263.14, "pose": "think", "why": "where did it go? the theories"}, {"at": 265.6, "off": true}]},
+
+  {"id": "S17", "start": 265.74, "custom": true, "mode": "character", "size": "medium", "device": "news",
+   "note": "dark violet newsroom corner: a British journalist (StoryPerson journalist, white rim, glasses, notepad) at a desk lamp, x 520. Newspapers + PaperStorm at x 1250: «تحقيق» 266.05 the first front page slaps in — headline «تحقيق صحفي»; «بريطاني» 266.98 white NPill «بريطانيا» (48) over the journalist; «2004» 267.80 YearBadge «2004» (size 90, from 1945, forward, accelerating) top-right; «يقلب القصة» 269.60 the top page FLIPS over (rotateY 180°) — its back shows the headline «مين دمّر الغرفة؟» in red",
+   "beats": [266.05, 266.98, 267.8, 269.6]},
+
+  {"id": "S18", "start": 270.74, "custom": true, "mode": "scene", "size": "medium", "device": "twist", "flow": "plate",
+   "fallback": "the S13 fallback (WarWorld + burning castle silhouette)",
+   "note": "konigsberg-burning plate again (darker grade 0.6), slow push. «دمّر الغرفة» 271.04 the castle fire flares; StrikeSwap centre (y 300, size 80): «النازيين» (red) shows at 272.72, struck ✖ at 273.13, swaps at 273.40 to «الجيش الروسي نفسه» ✔ (green); «بالغلط» 274.86 white NPill «بالغلط» (52) under it; «يحرر المدينة» 276.00 soldiers with GREEN helmets, CYAN rim advance over the foreground hill from the RIGHT, one field-gun flash toward the castle (boom) — the fire surges",
+   "beats": [271.04, 273.13, 273.4, 274.86, 276.0],
+   "host": [{"at": 273.4, "spot": "peekLeft", "pose": "react", "why": "the Russian army itself?!"}, {"at": 276.0, "off": true}]},
+
+  {"id": "S19", "start": 277.08, "custom": true, "mode": "character", "size": "close", "device": "twist", "out": {"kind": "fly"},
+   "note": "dark stage (NightSky dim, dark ground). A Russian searcher (StoryPerson officer, GREEN helmet, CYAN rim) at x 700 holding a torch; white NPill «روسيا» (52) over him at 278.46. SearchBeam from his torch hand sweeps right across the dark ground; faint dashed ghosts of the three theory icons (mine, lake, bunker) light up and fade as the pool passes — nothing; «عشرات السنين» 279.52 blank calendar pages blow across (no numbers) + white NPill «عشرات السنين» (48) top; «تدور على كنز» 280.60 the pool sweeps faster; PAYOFF «هي اللي حرقته» 281.58: the pool swings BACK onto his own boots — a small heap of ash with a dying ember and one charred amber shard; he looks down (shock); WordPop «هي اللي حرقته» (130, «حرقته» red) at 281.58 / 282.00. OUT 282.50: punch-in on the words, the rest flies out",
+   "beats": [278.46, 279.52, 280.6, 281.58]}
+ ]
+}

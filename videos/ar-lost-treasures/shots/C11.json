@@ -1,0 +1,293 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 713.22,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "RECAP on the board (PodiumGame + boardCamT from board.json, recapAt 713.22): C10's ink-run tag flies in from the top and clips onto the gold baghdad podium (match); the camera pulls back to the whole row, every contender's LostTag hanging from its podium (as each chapter left it). Small WordPop under the row (y 990, size 80) «وش أغلى شي ضاع؟» («أغلى» gold) on نرجع 713.63. Then the tags are RE-READ: on بيضة 714.36 the egg podium lights (tick) and its tag swings forward big (LostTag s 0.75 in front of the podium) + white pill «بيضة قيمتها 33 مليون» on 33 715.38; on رجعت 716.54 a GREEN stamp «رجعت ✔» presses on it (stamp + ding). On ألماسة 716.91 the camera glides to the diamond, its tag swings forward + pill «ألماسة غابت 100 سنة» on 100 718.48; on رجعت 719.14 green «رجعت ✔» presses. Each tag swings back onto its podium when the next one is called.",
+   "beats": [
+    713.63,
+    714.36,
+    715.38,
+    716.54,
+    716.91,
+    718.48,
+    719.14
+   ],
+   "host": [
+    {
+     "at": 713.22,
+     "spot": "smallLeft",
+     "pose": "think",
+     "why": "back to the question: the whole row"
+    },
+    {
+     "at": 714.8,
+     "pose": "list",
+     "why": "counts the tags as they're re-read"
+    },
+    {
+     "at": 719.14,
+     "pose": "joy",
+     "why": "«رجعت» — two came back"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 719.72,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "note": "Same board: on سفينة 719.72 the camera glides to San José, its tag swings forward + pill «سفينة فيها 20 مليار» on 20 720.84; on لقيناها 721.76 a CYAN stamp «لقيناها» presses (stamp + sonar ping).",
+   "beats": [
+    720.84,
+    721.76
+   ],
+   "host": [
+    {
+     "at": 721.76,
+     "pose": "point",
+     "why": "points at the found ship"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S3",
+   "start": 722.58,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "note": "Same board: on وحتى 722.58 the camera glides to Howells' podium; on هاولز 724.00 his tag swings forward; on يمكن 724.42 a GOLD stamp «يمكن» presses; on يمكن 725.67 a second, smaller gold stamp «بس يمكن» presses below it (stamp ×2, the second softer); on يوم 726.72 a tiny glint twinkles on the hard-drive (sparkle) — maybe one day.",
+   "beats": [
+    724,
+    724.42,
+    725.67,
+    726.72
+   ],
+   "host": [
+    {
+     "at": 724.42,
+     "pose": "shrug",
+     "why": "«يمكن، بس يمكن»"
+    },
+    {
+     "at": 727.1,
+     "off": true
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S4",
+   "start": 727.26,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SpaceWorld-dark navy + sand floor + bubbles (code), objects as HeroObjects",
+   "note": "THINGS THAT WAIT: PlateWorld bg/deep-sea-wreck.jpg (C08's plate, reused; slow drift right, PlateFx dust as floating sea particles + rising bubbles). On the sand in front, three objects rest CALMLY, each glowing softly on its word (no bounce — a slow fade-up glow, float=false): gold-bars on الذهب 727.51 (x 1450) + white pill «يصبر» on يصبر 728.04 · yellow-diamond on والألماس 728.42 (x 1000) + pill «يصبر» 729.18 · on والحديد 729.68 the wreck's iron cannon/hull in the plate lights up (gold outline glow) + pill «300 سنة» on 300 731.38. On وينتظر 732.42 sand settles slowly on all three; on ينزل 733.38 a SearchBeam from the top (lamp src {960,-260}) comes DOWN through the water and FINDS them — three glints (find, sparkle) — 'someone comes down for it'.",
+   "beats": [
+    727.51,
+    728.42,
+    729.68,
+    731.38,
+    732.42,
+    733.38
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 733.88,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "lineup",
+   "flow": "plate",
+   "fallback": "SunsetWorld night town + code river band, InkRiver black",
+   "note": "THE BOOK THAT WAS ERASED: cut to the BLACK Tigris (bg/tigris-1258.jpg, look night = darker, fires dimmed; InkRiver black from the start). On الكتاب 734.22 a closed-manuscript (h 300) floats on the black water; on انمحى 734.86 it sinks and DISSOLVES into ink (no splash, a slow ink bloom). Then three searchers try and fail, each ending in a red MarkPill ✖ of the spoken words (top-right stack, x 1450, y 260 / 360 / 460): on جهاز 735.53 a SearchBeam sweeps the black water — finds nothing → ✖ «ما في جهاز يلقاه» on يلقاه 736.08 · on غواص 736.83 a brass-diving-helmet drops in, bubbles, rises back EMPTY-handed → ✖ «ولا غواص ينزل له» on له 737.75 · on محكمة 738.30 a judge-gavel slams over the water — nothing comes up → ✖ «ولا محكمة ترجعه» on ترجعه 738.92 (gavel knock + thump).",
+   "beats": [
+    734.22,
+    734.86,
+    735.53,
+    736.08,
+    736.83,
+    737.75,
+    738.3,
+    738.92
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 739.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "Back on the board, framed on the bitcoin podium (the gold baghdad podium above, out of frame top). On البيتكوين 740.80 the bitcoin podium lights and its pile glows; on بمئات 742.20 / المليارات 742.82 a gold pill «بمئات المليارات» pops beside it (pop). Camera pushes slowly INTO the pile (it becomes S7).",
+   "beats": [
+    740.8,
+    742.2,
+    742.82
+   ],
+   "host": [
+    {
+     "at": 739.4,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "«وإذا فكرت فيها…» — back on the board"
+    },
+    {
+     "at": 742.2,
+     "pose": "wow",
+     "why": "«بمئات المليارات»"
+    },
+    {
+     "at": 743.4,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 743.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "thesis",
+   "signature": true,
+   "flow": "plate",
+   "fallback": "SunsetWorld night town + code river band, InkRiver black",
+   "ok": "the thesis line over the biggest image — the words are the point (RECIPE §6.3); the KeyString → ink drops → light is the mechanism",
+   "idea": "the lost Bitcoin melts into its key — a line of digits that goes grey and drips like ink into the black Tigris, where one point of gold light rises: the most expensive lost thing was always information",
+   "note": "★ THESIS. See brief S7. Part 1 (dark violet stage): on وش 743.50 the bitcoin pile's coins dissolve into cyan dots that gather into the KeyString capsule (count 24, one row, tone cyan, x 960 y 430); on معلومة 744.58 WordPop above it «معلومة» GOLD (size 140); on كم 745.54 the string types on (typing); on ونسيناها 746.74 it goes GREY (KeyString grey) and its ● dots begin to DRIP downward like ink. Part 2: on يعني 747.64 the camera tilts DOWN following the drops into the BLACK Tigris (tigris-1258 plate, look night, InkRiver black, fires dimmed to embers) — NEAR-SILENCE 747.4–749.5 (only the water bed). On أغلى 747.93 WordPop line 1 (y 170, size 110, white) «أغلى شي ضاع في التاريخ». PAYOFF on معلومة 750.32: where the drops sank, ONE point of gold light rises out of the black water and flares (small Flash 0.3, RevealRing with TAIL, shimmer) as line 2 (y 300, size 130) «دايم كان معلومة» lands with «معلومة» GOLD. Camera: slow push 1.0 → 1.1 toward the light.",
+   "beats": [
+    744.58,
+    745.54,
+    746.74,
+    747.64,
+    747.93,
+    749.52,
+    750.32
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 750.96,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "THE NEW RULE ON THE BOARD: the light from S7 flies up (carry) into the gold baghdad podium's glow. Frame: the two tallest podiums — bitcoin and the gold baghdad podium. On البيتكوين 751.76 the bitcoin podium lights, its label pill (board label) flashes gold; on سعرها 753.24 a green ✔ MarkPill «نعرف كم سعرها» under it (ding). On وبغداد 753.68 the camera glides UP to the gold podium (closed-manuscript, label «؟»); on معلومات 755.06 tiny glowing pages orbit it; on يحط 756.64 a reed pen tries to write into its pill — the ink RUNS OFF in drips (drip) — on سعر 757.06 the pill stays «؟» and WordPop under the board (y 980, size 90) «ما أحد قدر يحط لها سعر» («سعر» gold).",
+   "beats": [
+    751.76,
+    753.24,
+    753.68,
+    755.06,
+    756.64,
+    757.06
+   ],
+   "host": [
+    {
+     "at": 750.96,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at bitcoin: we know its price"
+    },
+    {
+     "at": 753.68,
+     "pose": "higher",
+     "why": "points up at the gold podium with no price"
+    },
+    {
+     "at": 755.66,
+     "pose": "shrug",
+     "why": "«ما أحد قدر يحط لها سعر»"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 757.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "signoff",
+   "drift": false,
+   "note": "SIGN-OFF (RECIPE §6.4): «وإلى هنا يخلص مقطعنا» — AZTIKA from BEHIND (awe) looking up at the gold baghdad podium; the board dims around it (Rays dark + Bokeh), the camera pulls back slowly; on يخلص 758.20 the other podiums' pills fade to grey, only the gold podium's «؟» glows.",
+   "beats": [
+    758.2
+   ],
+   "host": [
+    {
+     "at": 757.4,
+     "pose": "awe",
+     "why": "back view, looks up at the gold podium (the ending)"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S10",
+   "start": 759.38,
+   "size": "wide",
+   "device": "signoff",
+   "ok": "custom CtaBoard + NeonSign سلام (CTA standard, last shot, holds the tail)",
+   "note": "CUSTOM (builder): kit CtaShot / CtaBoard {at 759.5, like 761.28 (اللايك), sub 761.76 (واشترك), bell 762.4} — like + «اشترك» on golden podiums, each PRESSED on its word, bell rings, gold arrows point DOWN. On سلام 764.00 a NeonSign «سلام» (gold, size 200, top-right x 1350 y 200) flickers on (neon) while AZTIKA waves. Holds to the end + 5 s tail, silent after the neon hum fades.",
+   "beats": [
+    759.5,
+    761.28,
+    761.76,
+    762.4,
+    764
+   ],
+   "host": [
+    {
+     "at": 760.66,
+     "pose": "higher",
+     "why": "«اضغط زر اللايك» — points at the like button"
+    },
+    {
+     "at": 762.28,
+     "pose": "lower",
+     "why": "the arrows point down to the real buttons"
+    },
+    {
+     "at": 764,
+     "pose": "welcome",
+     "why": "«سلام» — waves goodbye"
+    }
+   ],
+   "mode": "scene",
+   "custom": true,
+   "cta": true
+  }
+ ]
+}

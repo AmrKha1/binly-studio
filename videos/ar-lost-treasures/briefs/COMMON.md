@@ -74,3 +74,24 @@ baghdad «؟» → twist (closed-manuscript, gold podium, the tallest, «ما ل
 7. Risers are rare: only before the chapter's ONE biggest reveal.
 8. Faceless cast only; no real flags of Nazi Germany or any hate symbol; war is shown without gore (no blood, no bodies —
    fallen banners, smoke, an empty helmet). 400 dead / 600 aboard = numbers on a quiet MassGrid of small dots, never bodies.
+
+## Hook times (ASR dropped 0–7.7 s — HAND-TIMED from the pause map; use these, not cue.mjs, before 8 s)
+0.10 «بيضة ذهب كانت على بعد خطوة إنها تنصهر» · 1.95 «وتنباع خردة» (ends 3.75) · 3.90 «ألماسة اختفت أكثر من 100 سنة…» ·
+6.15 «وطلعت كانت في شنطة كرتون» (شنطة 6.86, كرتون 7.20–7.73) · 7.92 «سفينة فيها مليارات» · 9.30 «لقيناها» ·
+10.06 «ونعرف وينها بالضبط» · 11.32 «ومحد مسموح له يلمسها» (ends 13.05) · 13.24 «وهارد ديسك صغير مدفون تحت أكثر من مليون طن زبالة» ·
+16.96 «فيه أكثر من نص مليار دولار» (ends 18.84) · 19.56 «كل هذول ضاعوا» · 20.60 «بعضهم رجع» · 21.20 «وبعضهم للحين ننتظره» ·
+22.78 «بس في شي واحد ضاع» · 24.20 «ومهما دورنا عليه…» · 25.54 «ما راح يرجع أبد» (ends 26.60) · 26.84 «وخلنا نبدأ منك أنت».
+NOTE: the script's intro paragraph «سوينا قبل أغلى الغلطات…» was NOT recorded — never show or reference it.
+
+## Chapters (videos/ar-lost-treasures/chapters.json) and the board (board.json — PodiumGame, entry times set)
+C01 0–43.08 hook · C02 43.08–113.32 egg · C03 113.32–198.44 diamond · C04 198.44–282.74 amber · C05 282.74–363.30 Howells ·
+C06 363.30–427.34 throne · C07 427.34–513.76 Flor de la Mar · C08 513.76–585.26 San José · C09 585.26–654.68 lost Bitcoin ·
+C10 654.68–713.22 Baghdad · C11 713.22–764.94 recap/thesis/CTA (video.json tail 5 s).
+
+## Director notes after planning (2026-11-29)
+- Art that EXISTS now (ignore any "missing → fallback" line in a shot): bg/delhi-1739.jpg · el/loose-gems.png · el/hard-drive-blank.png + every library item in COMMON (trash-bag, bitcoin-coin, bitcoin-pile, glowing-key, loose-diamonds, landfill-tile, gold-bars, money-pile, vault-door, cold-wallet, melting-crucible, old-book, hard-drive).
+- Signatures (8): C01 S9 · C02 S9 · C04 S7 · C05 S11 · C06 S6 (REWRITTEN: two Taj Mahals melt into one chair — no scale) · C08 S11 · C10 S8 · C11 S7. Shots marked "(not a ★ signature any more…)" keep their brief detail.
+- C07: the «مليارين و600 مليون دولار» moment gets a HeroObject (treasure-chest-open sinking / the carrack) + CountNumber with the spoken words before the board, like every other reveal.
+- tigris-1258 plate already shows a BLACK river: InkRiver must first tint the water blue-brown (an overlay band) and let the ink take it back to black.
+- Board (board.json) times are final: egg 41.28 · diamond 195.04 (mystery 117.06) · amber 260.45 · howells 357.60 · throne 394.40 · flor 493.64 · sanjose 550.60 (mystery 512.26) · bitcoin 630.86 (mystery 590.8, «أضعاف» 632.4) · baghdad 695.66 (mystery 645.8) · recap 713.22.
+- The compiler EMBEDS board.json into Cxx.tsx: after any board change the director re-runs compile-shots for every chapter. Custom board shots import videos/ar-lost-treasures/board.json directly (import board from '../../../../videos/ar-lost-treasures/board.json' or the path the kit templates use) — never copy the numbers by hand.

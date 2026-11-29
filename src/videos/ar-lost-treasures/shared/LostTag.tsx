@@ -76,7 +76,7 @@ export const LostTag: React.FC<LostTagProps> = ({
   const maxW = W * 0.84;
   const fit = Math.max(...lines.map((l) => textWidth(l, titleSize)));
   const tSize = Math.max(56, Math.min(titleSize, titleSize * (maxW / Math.max(1, fit))));
-  const lineH = tSize * 1.12;
+  const lineH = tSize * 1.32; // 1.12 let two Arabic lines touch (render gate TEXT ON TEXT)
   const yearY = titleTop + lines.length * lineH + 44;
   const stampY = H / 2 - 100;
 

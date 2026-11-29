@@ -1,0 +1,93 @@
+[
+ {
+  "t": 44.17,
+  "kind": "ping"
+ },
+ {
+  "t": 46.36,
+  "kind": "coins"
+ },
+ {
+  "t": 47.84,
+  "kind": "fire",
+  "dur": 1.4
+ },
+ {
+  "t": 48.1,
+  "kind": "ding"
+ },
+ {
+  "t": 49.1,
+  "kind": "crowd",
+  "dur": 4.5,
+  "gain": 0.5
+ },
+ {
+  "t": 56.12,
+  "kind": "clock"
+ },
+ {
+  "t": 59.76,
+  "kind": "cash"
+ },
+ {
+  "t": 62.6,
+  "kind": "water",
+  "dur": 0.8,
+  "gain": 0.6
+ },
+ {
+  "t": 64.48,
+  "kind": "cash"
+ },
+ {
+  "t": 65.78,
+  "kind": "correct"
+ },
+ {
+  "t": 67.56,
+  "kind": "fire",
+  "dur": 1.2
+ },
+ {
+  "t": 69.17,
+  "kind": "typing",
+  "dur": 0.9
+ },
+ {
+  "t": 71.5,
+  "kind": "tease"
+ },
+ {
+  "t": 75.36,
+  "kind": "impact"
+ },
+ {
+  "t": 80.65,
+  "kind": "pop"
+ },
+ {
+  "t": 87.7,
+  "kind": "correct"
+ },
+ {
+  "t": 94.6,
+  "kind": "scratch"
+ },
+ {
+  "t": 95.98,
+  "kind": "gasp"
+ },
+ {
+  "t": 98.04,
+  "kind": "cash"
+ },
+ {
+  "t": 104.62,
+  "kind": "boom"
+ },
+ {
+  "t": 107.48,
+  "kind": "tease"
+ }
+]

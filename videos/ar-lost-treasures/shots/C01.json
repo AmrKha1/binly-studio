@@ -1,0 +1,316 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 0,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "imperial-golden-egg missing → HeroObject draw: a Claude-drawn gold egg (ovoid shell, two enamel bands, a lid line at ≈45 % height, three small legs, highlight stripe, thick outline) — draw it once as eggArt in C01.custom and reuse",
+   "note": "PAYOFF AT 0 s (no title). Near-black violet NightSky; SearchBeam (shared) ON from 0.00 (at 0, no dark gap), lamp top-left, pool r≈330 already on the egg. The imperial-golden-egg (h≈380, x≈1060, y≈400) hangs in iron tongs (drawn, entering from top-right) over GoldMelt's crucible (ar-biggest-heists shared, s≈0.9, x≈1060, y≈1000, fire on, molten glow from 0) — orange light licks the egg's underside, embers rise. Slow push-in. ≈0.55 «ذهب» the egg glints (find sparkle at the egg); ≈1.40 «تنصهر» the tongs lower it 40 px toward the molten surface, sparks jump, its bottom edge glows orange. Word times before 8 s are hand-timed (≈) — check on a still strip",
+   "beats": [
+    0.55,
+    1.4
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 1.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "scrap-gold-jewelry missing → a heap of drawn gold rings/chains (GoldMelt ringArt / necklaceArt)",
+   "note": "same world, camera pulls back 1.0→0.85: a dark scrap-gold workbench — beside the crucible a heap of scrap-gold-jewelry (art, h≈220) on a tray; the egg sinks to the crucible's lip. «وتنباع» 1.95 a cheap brown price tag (no text) swings on the heap; ≈2.75 «خردة» red Stamp «خردة» (110) PRESSES top-right; ≈3.40 the furnace flares (flame whoosh) and the beam starts swinging off to the left (carries into S3)",
+   "beats": [
+    2.75,
+    3.4
+   ],
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S3",
+   "start": 3.9,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "mystery",
+   "note": "another dark place (deep violet): the beam lands on an EMPTY velvet jewel cushion on a pedestal (drawn). ≈4.20 «ألماسة» a dashed glowing outline of a diamond (yellow dashes) on the cushion where it should be; ≈4.60 «اختفت» the outline flickers out (soft glitch); ≈5.15 «أكثر من 100 سنة» CalendarCard (top-right, from 1 to 100, dur 0.9, label «سنة») tears its pages + grey NPill «أكثر من 100 سنة» (48) under it",
+   "beats": [
+    4.2,
+    4.6,
+    5.15
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 6.15,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "flow": "object",
+   "fallback": "cardboard-suitcase missing → drawn brown cardboard case (rounded corners, two latches, a scuffed edge, thick outline); yellow-diamond missing → HeroObject draw: faceted yellow gem",
+   "note": "the beam swings down to the floor and FINDS a battered cardboard-suitcase (art, h≈380, x≈1000, y≈650): find glint 6.86 «شنطة»; «كرتون» 7.20 the lid pops open a few cm — blazing yellow light pours out and the yellow-diamond (art, h≈150) peeks up inside, glowing (shimmer); camera snaps 1.0→1.08",
+   "beats": [
+    6.86,
+    7.2
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 7.92,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "drawn deep sea: navy gradient water, sand dunes, faint god-rays from the top, drifting silt + the spanish-galleon art (or a drawn wreck silhouette: broken masts, tilted hull)",
+   "note": "PlateWorld natural bg/deep-sea-wreck.jpg (slow push down-right) + PlateFx dust (silt). SearchBeam cold (color '#CFE8FF', lamp top-right = a submarine light, dark 0.85) sweeps the seabed. «مليارات» 8.52 six gold glints spark in the silt (coins); «لقيناها» 9.30 FIND: the spanish-galleon wreck (art, h≈430, tilted 8°) lit on the bottom (sparkle + sonar ping); «بالضبط» 10.82 a cyan crosshair ring + pin snaps onto the wreck (ping); «ومحد مسموح» 11.32 two heavy chains draw on around the hull (rattle); «يلمسها» 12.48 the chained-padlock (art, h≈200) SNAPS shut on the chains (lock clunk) + red NPill «ممنوع» (52) above it",
+   "beats": [
+    8.52,
+    9.3,
+    10.82,
+    11.32,
+    12.48
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 13.24,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "LandfillSlice (ar-costly-mistakes shared) + trash-bag (library) on a grey rainy NightSky; hard drive = driveArt",
+   "note": "PlateWorld natural bg/wales-landfill.jpg (grey-green, PlateFx rain light) under SearchBeam (dark 0.85). Starts CLOSE: a tiny hard drive (HeroObject draw driveArt(led), h≈240) lit by the beam, LED blinking. «مدفون» 14.18 five trash-bags (library art) tumble onto it and bury it (thumps); «مليون طن» 15.66 the camera pulls back FAR (close → wide) — a mountain of rubbish + grey NPill «أكثر من مليون طن زبالة» (48) top; «فيه» 16.96 the beam sweeps the mountain; «نص مليار» 17.98 a glint deep inside, the drive's outline glows cyan through the bags; «دولار» 18.84 gold NPill «أكثر من نص مليار $» (56) rises from the glint (cash ching)",
+   "beats": [
+    14.18,
+    15.66,
+    16.96,
+    17.98,
+    18.84
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 19.56,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "list",
+   "note": "THE MOTIF: dark violet NightSky + Bokeh. FOUR LostTags (shared, s≈0.6, titleSize 64) hang in a row on strings from the top, right → left in teaser order: egg «بيضة ذهب» (art egg) · «ألماسة» (yellow-diamond) · «سفينة» (spanish-galleon) · «هارد ديسك» (driveArt). They drop in 0.12 s apart from 19.56, swinging. «ضاعوا» 19.92 each gets a red stamp «ضايعة» (staggered 0.1 s); «رجع» 20.60 the egg and diamond tags restamp green «رجعت ✔»; «ننتظره» 22.28 the ship tag restamps gold «ننتظرها» and the drive tag gold «ننتظره». No years on the tags (none spoken)",
+   "beats": [
+    19.92,
+    20.6,
+    22.28
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 22.78,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "roadmap",
+   "note": "THE ROAD MAP: the camera pans LEFT, the four tags slide right and dim; a gold dotted JourneyPath draws RIGHT → LEFT from the last tag (at 22.78, dur 1.0, a tick as it passes each old tag); «واحد» 23.42 at its end a FIFTH LostTag (s≈0.85) drops in alone — title «؟», its art slot = a soft glowing gold shape with a GlowText «؟» (120) inside; «ضاع» 23.88 red stamp «ضايعة» presses",
+   "beats": [
+    23.42,
+    23.88
+   ],
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S9",
+   "start": 24.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "signature": true,
+   "idea": "the searchlight sweeps again and again over a fifth lost tag — its glowing contents crumble to gold dust, stamped «ما راح يرجع ✖»",
+   "note": "★ SIGNATURE (brief). fg = dust in the beam; mid = the fifth tag big (camera pushes 1.0→1.25); bg = darkness. «ومهما» 24.20 SearchBeam swings in; «دورنا» 24.88 it sweeps fast left-right-left over the tag (3 soft swishes) — each pass lights it, the art slot stays dim; NEAR-SILENCE 25.30–25.54; PAYOFF «ما راح يرجع» 25.54: the glowing «؟» shape CRACKS and breaks into ≈150 gold grains that pour off the tag like sand (sand hiss), low boom 26.00; «أبد» 26.60 restamp red «ما راح يرجع ✖» and the beam clicks off — only the gold dust glows, swirling upward (it becomes S10's «؟»)",
+   "beats": [
+    24.88,
+    25.54,
+    26,
+    26.6
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 26.84,
+   "size": "wide",
+   "device": "stage",
+   "note": "the home stage is born: NightSky + gold Rays + GridFloor; the gold dust from S9 streams up into a BIG MysteryPillar (≈45 % of the frame, centre) with a bright gold «؟» — the summit the viewer waits for (paid off in C10)",
+   "custom": true,
+   "mode": "scene"
+  },
+  {
+   "id": "S11",
+   "start": 27.96,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "rays",
+   "note": "gold Rays + Bokeh; AZTIKA closeLeft (host) points at the viewer; WordPop «أنت!» gold (150, right≈1650, y≈300) at 28.22. «دراسة أمريكية» 28.86 «أنت!» shrinks up and a documentArt sheet (HeroObject draw, h≈300, x≈1380, y≈620) pops beside him + white NPill «دراسة أمريكية» (48) under it",
+   "beats": [
+    28.22,
+    28.86
+   ],
+   "host": [
+    {
+     "at": 27.96,
+     "spot": "closeLeft",
+     "pose": "you",
+     "why": "«منك أنت» — speaks to the viewer"
+    },
+    {
+     "at": 29.8,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 29.84,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "RoomWorld (warm living room, night window): an ordinary person (StoryPerson man, gold rim) searching a sofa, cushions flying, three small gold «؟» over drawers. «يضيّع» 31.16 a cushion flies (whoosh), pose think→shock; «يومين» 32.08 a tear-off wall calendar (top-right, blank pages with a red header, no digits) loses TWO pages (paper tears 0.15 s apart); «ونص» 32.56 a third page tears HALFWAY and flaps + gold NPill «يومين ونص» (56); «كل سنة» 32.88 white NPill «كل سنة» (48) under it; «أغراضه» 34.28 a drawer slides open and things spill out (clatter)",
+   "beats": [
+    31.16,
+    32.08,
+    32.56,
+    32.88,
+    34.28
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 34.76,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "note": "Lineup (night-story) of three round frames on violet, centred x≈1250 (keep x < 700 free for AZTIKA): «مفتاح» 34.76 a gold key (drawn) · «جوال» 35.64 a phone (StoryPropIcon phone) · «ريموت» 36.44 a TV remote (drawn) — each pops on its word with its label pill (48) and a small gold «؟» over it (jingle · buzz · click)",
+   "beats": [
+    35.64,
+    36.44
+   ],
+   "host": [
+    {
+     "at": 34.76,
+     "spot": "sideLeft",
+     "pose": "list",
+     "why": "counts the lost things on his fingers"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 36.96,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "note": "same lineup. «تخيل» 37.44 the key and phone frames fade grey; «مو ريموت» 38.94 the remote frame gets a red ✖ slam (thump) and drops away; in its place a gold MysteryTile «؟» pops and glows",
+   "beats": [
+    37.44,
+    38.94
+   ],
+   "host": [
+    {
+     "at": 37.44,
+     "pose": "think",
+     "why": "«تخيل» — imagine"
+    }
+   ],
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S15",
+   "start": 39.48,
+   "template": "HeroShot",
+   "size": "close",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "props.src → the C01 eggArt draw (custom shot) if imperial-golden-egg is missing",
+   "props": {
+    "at": 40.44,
+    "src": "ar-lost-treasures/el/imperial-golden-egg.png",
+    "ar": 1,
+    "glow": "#FFC928",
+    "h": 420,
+    "label": {
+     "text": "قيمتها",
+     "at": 40.78,
+     "kind": "white"
+    }
+   },
+   "note": "the «؟» tile flips into the golden egg on gold rays (reveal ring) on «بيضة»",
+   "host": [
+    {
+     "at": 40.44,
+     "pose": "point",
+     "why": "presents the egg"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 41.28,
+   "template": "BoardShot",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "wipe"
+   },
+   "props": {
+    "game": "podium",
+    "entries": "@board",
+    "words": [
+     {
+      "w": "33",
+      "at": 41.28
+     },
+     {
+      "w": "مليون",
+      "at": 41.56,
+      "tone": "gold"
+     },
+     {
+      "w": "دولار",
+      "at": 42.62
+     }
+    ]
+   },
+   "note": "the egg flies from S15 onto the FIRST podium (board.json egg at 41.28, boom) «33 مليون $» — the game has started; StripeWipe into C02",
+   "host": [
+    {
+     "at": 42.62,
+     "pose": "wow",
+     "why": "33 million lands"
+    },
+    {
+     "at": 42.95,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

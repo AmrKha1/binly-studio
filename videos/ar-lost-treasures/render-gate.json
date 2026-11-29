@@ -1,0 +1,124 @@
+{
+ "go": true,
+ "slug": "ar-lost-treasures",
+ "at": "2026-11-29T23:08:56.917Z",
+ "fingerprint": "4d6fe8bb01d45949f4f62ff6d3445a5f6dfbfeec",
+ "reviewed": "Director reviewed every chapter on full + phone contact sheets vs the reference, fix rounds on all 11 chapters, whole-video pass (11 chapter sheets), round-1 gate issues fixed (faces, edges, tag line spacing, sfx gains) and deliberate items accepted in gate-ok.json with reasons, YouTube-safe (no gore, faceless cast, no Latin text)",
+ "accepted": [
+  {
+   "match": "_TestSheet.tsx",
+   "why": "the shared-pieces test page (Gallery 'lost'), never part of the video"
+  },
+  {
+   "match": "the voiceover/script says \"و",
+   "why": "Arabic prefix: on-screen word without the spoken conjunction و (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ل",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ل (لسويسرا → سويسرا, لكندا → كندا)"
+  },
+  {
+   "match": "the voiceover/script says \"ب",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ب (بفرنكين → فرنكين, بعشره → عشرة, بالعرش → العرش)"
+  },
+  {
+   "match": "\"سانت\" — the voiceover/script says \"كانت\"",
+   "why": "«سانت بطرسبرغ» (Saint Petersburg) — a name, the checker matched an unrelated word"
+  },
+  {
+   "match": "\"كاترين\" — the voiceover/script says \"كاثرين\"",
+   "why": "the name «قصر كاترين» as fixed in COMMON.md (the script writes it in Latin: Catherine)"
+  },
+  {
+   "match": "\"بريطانيا\" — the voiceover/script says \"بريطاني\"",
+   "why": "the country pill «بريطانيا» for «تحقيق صحفي بريطاني» — correct word"
+  },
+  {
+   "match": "\"خبير\" — the voiceover/script says \"كبير\"",
+   "why": "«خبير نفايات» is spoken («وخبير نفايات حسبها») — the checker matched a different word"
+  },
+  {
+   "match": "\"ضايع\" — the voiceover/script says \"ضايعه\"",
+   "why": "the masculine stamp for the hard drive (هارد = masculine) — same word"
+  },
+  {
+   "match": "\"ألبوكيرك\" — the voiceover/script says \"البوكارك\"",
+   "why": "the name spelled as fixed in COMMON.md; the ASR heard «البوكارك» once (the script writes Albuquerque)"
+  },
+  {
+   "match": "c03s8y × c03s8y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece, designed to touch)"
+  },
+  {
+   "match": "c04s5y × c04s5y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c04s13y × c04s13y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c05s3-y × c05s3-y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c05s14-y × c05s14-y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c07s2-yr × c07s2-yr__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c08s1y × c08s1y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "c08s9y × c08s9y__l",
+   "why": "YearBadge's year tile and its own label pill (one kit piece)"
+  },
+  {
+   "match": "SAME WORDS TWICE: «من 17»",
+   "why": "the range is shown word by word on the spoken words, then the board's pill holds it — deliberate (reference 0:23)"
+  },
+  {
+   "match": "TOO CROWDED",
+   "why": "board rounds + the C11 recap: every podium carries its lost tag (the video's motif); one tag is read at a time while the rest of the board dims"
+  },
+  {
+   "match": "hero c11s8-st-",
+   "why": "C11 S8: the camera rises to the gold podium; the lower podiums slide out of frame on purpose"
+  },
+  {
+   "match": "hero c11s6-st-throne",
+   "why": "C11 S6: push-in on the bitcoin podium; neighbours leave the frame on purpose"
+  },
+  {
+   "match": "c11s6-st-throne-title",
+   "why": "the title of a tag leaving the frame during the S6 push-in (dimmed)"
+  },
+  {
+   "match": "stamp-0 reaches outside",
+   "why": "the stamp of a small tag on a podium leaving the frame during a camera push (dimmed)"
+  },
+  {
+   "match": "(e.g. fire at",
+   "why": "fire crackle is an ambience bed under the scene (0.6), not a story hit"
+  },
+  {
+   "match": "(e.g. water at",
+   "why": "water / river / sea is an ambience bed (0.4–0.6), not a story hit"
+  }
+ ],
+ "rounds": 2,
+ "history": [
+  {
+   "at": "2026-11-29T22:20:19.696Z",
+   "issues": 74
+  },
+  {
+   "at": "2026-11-29T23:08:56.918Z",
+   "issues": 0
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+ {"t":118.47,"kind":"tease"},
+ {"t":120.91,"kind":"impact"},
+ {"t":121.94,"kind":"whoosh"},
+ {"t":122.5,"kind":"thump"},
+ {"t":125.34,"kind":"tease"},
+ {"t":128.26,"kind":"glass"},
+ {"t":129.38,"kind":"cash"},
+ {"t":129.6,"kind":"coins"},
+ {"t":131.04,"kind":"boom"},
+ {"t":147.12,"kind":"whoosh"},
+ {"t":147.3,"kind":"boom"},
+ {"t":154.74,"kind":"thump"},
+ {"t":158.18,"kind":"tease"},
+ {"t":163.04,"kind":"wrong"},
+ {"t":168.12,"kind":"correct"},
+ {"t":168.5,"kind":"low_drone","dur":4.5,"gain":0.6},
+ {"t":170.82,"kind":"suspense"},
+ {"t":180.42,"kind":"slam"},
+ {"t":181.2,"kind":"footsteps","dur":1.2,"gain":1},
+ {"t":189.78,"kind":"tease"},
+ {"t":194.68,"kind":"tease"}
+]

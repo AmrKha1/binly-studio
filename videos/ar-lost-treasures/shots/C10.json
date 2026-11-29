@@ -1,0 +1,264 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 654.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "timeline",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "TIME JUMP: SunsetWorld skyline town (domes + minarets), warm lamp-gold dusk. On قبل 654.68 a CalendarCard (x 960 y 480, size big) pops and tears pages FAST, accelerating (0 → 1200), label pill on top «قبل أكثر من» (white 52); the digits land on 1200 655.90; on سنة 656.26 green pill under it «سنة» (52). Camera slow push. (CalendarCard counts the YEARS BACK — never shows an unspoken calendar year.)",
+   "beats": [
+    655.9,
+    656.26
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 656.96,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld (warm wall, plank floor) + brass-oil-lamp HeroObjects hanging + book-stack-ancient shelves",
+   "note": "PlateWorld look natural bg/house-of-wisdom.jpg (from {x 0,y 0,s 1.0} to {s 1.12}, slow push to the central arch; PlateFx dust gold). Harun al-Rashid (StoryPerson sultan, BLACK Abbasid turban, long dark beard, gold rim, x 700) walks in from the left on هارون 656.96; name pill «هارون الرشيد» (gold 52) on الرشيد 657.25. On يجمع 658.36 / كتب 658.68 three books (old-book art) fly in from the right and stack on the left reading table (thump each, small). On ابنه 659.92 a second, younger caliph (sultan, black turban, short beard, gold rim, x 1250) steps in; pill «المأمون» on المأمون 660.28. On وكبّر 660.78 the camera PULLS BACK (s 1.12 → 0.96) — the hall widens: extra lamps light up one by one down both arcades (brass-oil-lamp glows, soft chimes); on بيت 662.94 WordPop at the top (y 170, size 130) «بيت الحكمة» («الحكمة» GOLD on 663.18) + shimmer.",
+   "beats": [
+    657.25,
+    658.36,
+    659.92,
+    660.28,
+    660.78,
+    662.94,
+    663.18
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 663.74,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "flow": "object",
+   "fallback": "bookArt(0..3) from shared/InkRiver",
+   "note": "NightMap PAPER, region bbox [[15,5],[85,45]] (Greece → India), Baghdad a gold pin glowing (nightProj 44.4, 33.3). On تنجاب 663.95 the camera eases in. Four dotted Routes draw on, each carrying a book (old-book / bookArt, h 90) that flies along it INTO Baghdad, with a white pill at its start: «اليونان» from Greece on اليونان 665.10 · «الفرس» from Iran on والفرس 665.82 · «الهند» from India on والهند 666.58 · «السريان» from the Syria / upper-Euphrates region on والسريان 667.20 (whoosh each). Each book landing makes Baghdad's glow a step brighter.",
+   "beats": [
+    665.1,
+    665.82,
+    666.58,
+    667.2
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 667.84,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld + the same desk",
+   "note": "Back on the house-of-wisdom plate, CLOSE on the right reading desk (from {x 0.72,y 0.78,s 1.9} drifting left). A translator (StoryPerson oldMan, white turban, gold rim) at the desk with the reed-pen-inkwell; on وتنترجم 667.84 he dips the pen; on للعربي 668.96 the open page fills with flowing gold ABSTRACT lines (wavy strokes — NO real or fake script) right → left (soft quill scratch). On والعلماء 669.44 two more scholars (oldMan, turbans, one holding a book) step in beside him; on يقرونها 670.18 one opens his book — warm light rises from its pages; on ويكتبون 670.80 a second page fills with gold lines; on ويزيدون 671.82 book-stack-ancient grows taller beside the desk (+2 books, thump) and a brass-astrolabe pops on the shelf (sparkle).",
+   "beats": [
+    668.96,
+    669.44,
+    670.18,
+    670.8,
+    671.82
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 672.42,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "THE ROUND CITY AS A LAMP: a dark world seen from above (NightMap neon, the whole Old World faint); at centre Baghdad drawn as the famous ROUND CITY (concentric gold walls, four gates, a dome at the centre — code-drawn, h 260). On جزء 672.75 thin threads of light start flowing in from every edge of the map toward it; on علم 673.88 / العالم 674.20 the threads thicken into streams of glowing pages; on يتجمع 675.41 the round city brightens; PAYOFF on مدينة 676.08 / وحدة 676.48 it blazes like a lighthouse (gold Rays behind it, RevealRing, no tail) while the rest of the map stays dark; WordPop top (y 150, size 110) «في مدينة وحدة» («وحدة» gold on 676.48).",
+   "beats": [
+    672.75,
+    673.88,
+    675.41,
+    676.08,
+    676.48
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 676.86,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "timeline",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "«وبعدين…» 676.86: the round city's light FLICKERS (twice) → flash to WarWorld (blood-red dark sky, drifting smoke, rising embers). On فبراير 677.54 YearBadge (x 960 y 470, size 140) pops with top pill «فبراير», digits tick FAST from 1240 and land on 1258 at 678.62 (riser kit); place pill «بغداد» under it on 679.2. Camera slow push. [builder: in cut + drift false — S6 continues S5's world (same drift) and flickers, then its own Flash into the war at 677.30]",
+   "beats": [
+    677.54,
+    678.62
+   ],
+   "drift": false
+  },
+  {
+   "id": "S7",
+   "start": 679.92,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld arch with a red sky window + WarWorld riders",
+   "note": "Back in the house-of-wisdom plate, now at NIGHT-RED: the courtyard sky through the central arch turns dark red (tint layer), smoke PlateFx. Camera pushes toward the arch (s 1.0 → 1.35). On المغول 679.92 a line of Mongol riders (StoryPerson soldier + fur hat, RED rim, on kit Horse, silhouette-dark, s ≈ 0.55) gallops across the courtyard behind the arch, right → left (gallop sfx); on هولاكو 681.60 the leader (taller fur hat with a plume, red rim) reins in at the arch centre; pill «هولاكو» (red 52) above him. On بغداد 682.70 they ride in through the arch. On أسبوع 683.16 pill «أسبوع كامل» (white 52, top-right). Then the lamps go OUT one by one (no gore, no figures harmed): القتل 684.64 the left lamps (soft puff) · والنهب 685.28 books sweep off a shelf into darkness · والحرق 685.86 embers + red glow rise from the bottom, the last lamp dies.",
+   "beats": [
+    681.6,
+    682.7,
+    683.16,
+    684.64,
+    685.28,
+    685.86
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 686.36,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "signature": true,
+   "flow": "plate",
+   "fallback": "SunsetWorld night skyline town + a code-drawn river band",
+   "idea": "the books of Baghdad fall into the Tigris until the river runs black with ink — and the searchlight that found every lost treasure in this video sweeps the black water and finds nothing",
+   "note": "★ THE RIVER OF INK. See brief S8. PlateWorld bg/tigris-1258.jpg (look natural; burning domes, smoke, the river winding to the front). At start a translucent moonlit blue WATER layer covers the river band so it reads as water. InkRiver over it (water ≈ {y0 600, y1 1000}): on الروايات 687.32 a small cream pill «تنقل بعض الروايات التاريخية» (48, top-left) — the certainty note; on الكتب 688.82 the first two books arc in from the left bank and splash; on انرمت 689.36 four more; on دجلة 690.44 pill «نهر دجلة» (white 52) on the water; on بكميات 690.82 a RAIN of books (≈ 18) from both banks, splash after splash, ink clouds blooming and drifting right. On لين 691.74 the SearchBeam switches on (lamp top-left) and sweeps the water as the ink spreads; on أسود 693.20 `black` — the whole river turns ink-black, the blue gone; PAYOFF on الحبر 693.88 the beam stops in the middle of the black water: its pool shows ONLY black ink — no glint, no find (the motif breaks). On وكم 694.26 the beam flickers OFF. Camera: slow push 1.0 → 1.15 down toward the water.",
+   "beats": [
+    687.32,
+    688.82,
+    689.36,
+    690.44,
+    690.82,
+    691.74,
+    693.2,
+    693.88
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 694.26,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "twist",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "idea": "the board's black silhouette with no price at all rises above every billion — the gold podium goes to «؟»",
+   "note": "TWIST ON THE BOARD (board.json baghdad: twist true, at 695.66, label «؟»): NEAR-SILENCE 694.26–695.6 (only the low water bed carries over); the whole row seen from low, every money podium lit, the black closed-manuscript silhouette hovering above them all; on قيمتها 695.08 its «؟» glows. PAYOFF on ولا 695.66: its podium rises ABOVE everything, GOLD (twist colour), the closed-manuscript appears in gold over it, Flash + RevealRing with TAIL, label «؟» (riser 695.0 → glass + boom + shimmer); on يجاوب 696.52 the camera eases back to show the gold podium towering over bitcoin.",
+   "beats": [
+    695.08,
+    695.66,
+    696.52
+   ],
+   "host": [
+    {
+     "at": 694.26,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "«وكم كانت قيمتها؟»"
+    },
+    {
+     "at": 695.8,
+     "pose": "wow",
+     "why": "the «؟» takes the gold podium"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 697.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "bookArt(1) from shared/InkRiver",
+   "note": "NO PRICE: close on the closed-manuscript (HeroObject h 460, x 1150, glow gold) on a dark stage + soft gold Rays. On تحط 698.04 a PriceTag on a string swings onto the book (kit PriceTag, empty white); on سعر 698.30 digits try to spin on it but stay blank (tick-tick, then nothing); on كتاب 698.76 the book glows. On تعرف 699.61 the book opens a crack — warm light; on مكتوب 700.14 a reed pen writes a gold line inside, and the INK RUNS OFF the page in drips; on فيه 700.44 the page is blank and a gold «؟» pops on the tag.",
+   "beats": [
+    698.04,
+    698.3,
+    699.61,
+    700.14,
+    700.44
+   ],
+   "host": [
+    {
+     "at": 698.3,
+     "pose": "shrug",
+     "why": "«ما تقدر تحط سعر على كتاب»"
+    },
+    {
+     "at": 700.74,
+     "pose": "think",
+     "why": "«والأغرب؟»"
+    },
+    {
+     "at": 702.42,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 700.74,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "THE HISTORIANS: a modern study (RoomWorld, cool evening light, book shelves). On والأغرب 700.74 WordPop small top (y 140, size 90) «والأغرب؟» (gold); on الضياع 701.80 / كامل 702.42 a dashed outline of a book on the desk fades to nothing (empty). On المؤرخين 704.18 two faceless historians (StoryPerson man, glasses, suit · woman, hijab, both cyan rim, holding books) face each other; on يتناقشون 705.08 Bubbles from both «؟» (each with a different-size «؟» — they disagree).",
+   "beats": [
+    701.8,
+    702.42,
+    704.18,
+    705.08
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 705.72,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "measure",
+   "note": "CloudWorld (fog of history) + a gold DASHED OUTLINE of the house-of-wisdom hall (arches + dome, like a blueprint, BlueprintCard-style, w 900) on بيت 705.72; pill «بيت الحكمة» (gold 52) on الحكمة 706.11. On هل 707.14 a «؟» appears beside it; on بالحجم 708.20 the outline GROWS big (s 1.3, ease); on نتخيله 708.78 it SHRINKS small (s 0.6) — then wavers between the two; on ضيّعناه 709.56 its dashes begin to dissolve from the edges into the fog; on إننا 710.82 only a faint fragment is left.",
+   "beats": [
+    706.11,
+    707.14,
+    708.2,
+    708.78,
+    709.56,
+    710.82
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 711.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "out": {
+    "kind": "fly"
+   },
+   "note": "THE TAG THAT CAN'T BE STAMPED: the fog clears to the dark stage; a LostTag (s 0.85, title «بيت الحكمة», year «1258», art closed-manuscript) swings in on مو 711.20. On متأكدين 711.74 a stamp PRESSES (stamp sfx) — but the ink RUNS: black drips slide down the tag and the stamp text dissolves (custom overlay over LostTag's stamp slot); on ضيّعناه 712.70 only a gold «؟» is left in the slot. Then the tag flies UP (whoosh) toward the board — C11 enters on it (match).",
+   "beats": [
+    711.74,
+    712.7
+   ]
+  }
+ ]
+}

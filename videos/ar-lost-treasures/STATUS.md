@@ -9,3 +9,32 @@ Owner present (2026-11-29). All Opus medium; log builders in builders.md.
 - timing → chapters.json (11 ch.) + board.json (PodiumGame) → COMMON.md → planners → plan-check → STOP 1
 - Owner (2026-11-29): full autonomy — 'you are the director, take the actions'. No waiting at STOP 1/2; report at the end.
 - 2026-11-29: VO MISSING 2 script parts (intro «سوينا قبل…» and the lost-Bitcoin section + «ضاع قريب منا… في بغداد»). Owner is recording 1b.wav + 8b.wav → copy vo-parts back to input/الصوت + new files → new-video again (re-gate + timing).
+- VO FINAL: 12 parts (owner's added.wav = whole Bitcoin section → vo-parts/8b.wav), 764.94 s, locked (--vo-ok, same 6:51 warn). Intro «سوينا قبل…» NOT recorded → video goes without it.
+- chapters.json (11) + board.json (PodiumGame, 9 entries) + scaffold. Shared pieces built (LostTag, SearchBeam, KeyString, NightScale, InkRiver; Gallery "lost").
+- 4 Opus planners running: C01–03 · C04–06 · C07–08 · C09–11.
+- Art ingested: 16 plates + 30 objects PASS (loose-gems approved: scattered by design) + library pieces copied. delhi-1739 regenerating (Flow project art-ar-lost-treasures-fix) — Flow returned a video file for it.
+- PLANNED C09 (15, sig S12 strike + key ●), C10 (13, sig S8 ink river + beam finds nothing), C11 (10, sig S7 thesis). plan-check PASS. Board: bitcoin at 630.86 mystery 590.8 label «بين 180 و285 مليار $» times «أضعاف»; baghdad mystery 645.8.
+- 20:56 PLANNED C01 (16, sig S9), C02 (20, sig S9), C03 (21, sigs S4 S20); diamond mystery 117.06; delhi-1739 plate added. compile-shots C01–C03. Builders C01 C02 C03 started (Opus).
+- PLANNED C07 (21, sig S4 raid map) + C08 (15, sig S11–15 four claimants + padlock). sanjose mystery 512.26.
+- PLANNED C04 (19) C05 (19) C06 (15; sig rewritten: Taj ×2 melt into the throne). Whole plan-check PASS: 184 shots, 8 sigs. All chapters compiled. Plan ready — 184 shots, 5 new pieces, Flow: on (17 plates + 31 objects). Owner gave autonomy → no STOP 1 wait.
+- 21:18 C02 built score 4, fix round 1 sent (S6 cloud night+bigger, S20 push-in egg, S16 brighter). C04 builder started.
+- 21:20 C01 built score 3.5, fix round 1 sent (teasers brighter/bigger, pillar, living room push-in, amber stamps). C05 builder started.
+- 21:24 C02 ACCEPTED after fix 1.
+- 21:26 C03 built score 4, fix round 1 sent (S20 payoff visible, S21 stamp/tag, S15 Zita bigger). C06 builder started.
+- 21:26 C01 ACCEPTED after fix 1 (S10 now custom pillar). KIT backlog: LostTag amber tone.
+- 21:29 C03 ACCEPTED after fix 1.
+- 21:46 C05 built score 3.5, fix round 1 sent (S11 sig bigger, no dashed frame, court pills, 900M pill). C07 builder started. TODO kit: PodiumGame pills overlap (620 vs long amber label). TODO C04: end headline «هي اللي حرقته» cut off left at 282.8.
+- KIT FIX (director): PodiumGame pills — odd ranks lifted 96 px, rank ≥ 3 pills hidden until recap (night-game.tsx). Verified on still 359.5.
+- 21:51 C04 built score 3, fix round 1 sent (S7 sig on the plate, S1 bigger, S16 tiles, S5 pill, S19 headline clip). C08 builder started.
+- 21:52 C05 ACCEPTED after fix 1.
+- 21:55 C06 built score 3.5, fix round 1 sent (S6 Taj bigger + marble/gold streams, S11/S12 too dark, S13 historians). C09 builder started. Board pills verified OK at 397 after kit fix.
+- 21:59 C06 ACCEPTED after fix 1.
+- 22:00 C04 ACCEPTED after fix 1. C10 builder started.
+- 22:24 C07 ACCEPTED (score 4, no fix; S17 board shot removed by builder, S16 hero count). KIT: PodiumGame pill collision layout (rank order, move up on overlap) — verified 359.5/397/510.5. C11 builder started.
+- 22:27 C08 built score 4, fix round 1 sent (pill cut at edge, S15 ending close + brighter).
+- 22:38 C08 ACCEPTED after fix 1. C09 built score 4 → fix 1 sent (board clutter «أضعاف»/tags/host). C10 built score 4 → fix 1 sent (horses, twist podium taller + big ؟, S8 end not all-black). C10 chapter in: wipe → dissolve (Baghdad pin carries over).
+- 22:44 C09 ACCEPTED after fix 1.
+- 22:45 C11 built score 3.5, fix 1 sent (pills cut at edge, bottom headline, CtaShot plan-check). KIT: PodiumGame recap shows top-3 pills only.
+- 22:52 C10 + C11 ACCEPTED after fixes. ALL 11 CHAPTERS BUILT. KIT: PodiumGame pills avoid objects too. sfx-scan: 36/min, 0 QUIET (C09 count sounds added). Next: sync-check → full-video pass → render gate.
+- plan-check whole video PASS (183 shots). TOOL: plan-check accepts a custom shot with "cta": true as the CtaShot (C11 S10 = CtaBoard + neon سلام). Host beats spaced (C03 S21, C06 S7).
+- sync-check PASS (237 sentences, 0 weak). Full-video pass: C01 OK; C10 tiny fixes sent (1200 no comma, historians earlier); C11 small fixes sent (recap pills at left edge, thesis margin, line vs pill). Next: render gate.

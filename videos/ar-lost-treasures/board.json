@@ -1,0 +1,95 @@
+{
+ "game": "podium",
+ "note": "PodiumGame. value = height only; label = exactly what is said. at = the spoken value's time; mystery = the black silhouette before it (planner may set it). Planners REPORT changes; the director edits this file.",
+ "entries": [
+  {
+   "id": "egg",
+   "label": "33 مليون $",
+   "at": 41.28,
+   "src": "ar-lost-treasures/el/imperial-golden-egg.png",
+   "ar": 0.619,
+   "glow": "#FFC928",
+   "value": 33
+  },
+  {
+   "id": "diamond",
+   "label": "ولا أحد يعرف",
+   "at": 195.04,
+   "src": "ar-lost-treasures/el/yellow-diamond.png",
+   "ar": 1.245,
+   "glow": "#FFE066",
+   "value": 90,
+   "mystery": 117.06
+  },
+  {
+   "id": "amber",
+   "label": "من 142 لين 500 مليون $",
+   "at": 260.45,
+   "src": "ar-lost-treasures/el/amber-panel.png",
+   "ar": 0.71,
+   "glow": "#FFA53D",
+   "value": 500
+  },
+  {
+   "id": "howells",
+   "label": "620 مليون $",
+   "at": 357.6,
+   "src": "ar-lost-treasures/el/hard-drive-blank.png",
+   "ar": 1.17,
+   "glow": "#7FD8FF",
+   "value": 620
+  },
+  {
+   "id": "throne",
+   "label": "ضعف تاج محل",
+   "at": 394.4,
+   "src": "ar-lost-treasures/el/peacock-throne.png",
+   "ar": 0.802,
+   "glow": "#FFC928",
+   "value": 1000
+  },
+  {
+   "id": "flor",
+   "label": "مليارين و600 مليون $",
+   "at": 493.64,
+   "src": "ar-lost-treasures/el/portuguese-carrack.png",
+   "ar": 1.151,
+   "glow": "#FFC928",
+   "value": 2600
+  },
+  {
+   "id": "sanjose",
+   "label": "من 17 لين 20 مليار $",
+   "at": 550.6,
+   "src": "ar-lost-treasures/el/spanish-galleon.png",
+   "ar": 1.136,
+   "glow": "#7CE07C",
+   "value": 20000,
+   "mystery": 512.26
+  },
+  {
+   "id": "bitcoin",
+   "label": "بين 180 و285 مليار $",
+   "at": 630.86,
+   "src": "ar-lost-treasures/el/bitcoin-pile.png",
+   "ar": 1.391,
+   "glow": "#FFB13D",
+   "value": 285000,
+   "times": "أضعاف",
+   "timesAt": 632.4,
+   "mystery": 590.8
+  },
+  {
+   "id": "baghdad",
+   "label": "؟",
+   "at": 695.66,
+   "mystery": 645.8,
+   "src": "ar-lost-treasures/el/closed-manuscript.png",
+   "ar": 1.151,
+   "glow": "#FFC928",
+   "twist": true,
+   "value": 1000000
+  }
+ ],
+ "recapAt": 713.22
+}
