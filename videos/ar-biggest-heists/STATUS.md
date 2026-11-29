@@ -51,3 +51,4 @@ Owner present (2026-11-28 evening). USAGE RUN (Arabic video #2): all Opus medium
 - Short candidates (owner): Baghdad bank C07 (400.5–455.9, «بغداد، 18 مارس 2003…» → «…ما أحد يعرف وينه»), Boston C06 (335.2→«ولا أحد تكلم» ~388), Antwerp C04 (sandwich). Start inside the story with place+time; not the opening.
 - OWNER: Short #1 = BAGHDAD (C07, «بغداد، 18 مارس 2003…» → «…ما أحد يعرف وينه»), made right after the final render; Boston/Antwerp only as extra if clearly as strong.
 - 02:16 GATE ✅ GO (round 3). C01 preview render (cloud, 0.5) started.
+- 02:25 C01 preview QA: motion all in reference range, -14 LUFS, sync 0.999; per-kind sfx deltas noisy on 38 s (slam/powerup 1–2 dB over phone rule) → judge on full render. FINAL RENDER started (Arabic default 1440p, CRF 17).
