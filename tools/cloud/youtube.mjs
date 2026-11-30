@@ -2,7 +2,7 @@
 // (support.google.com/youtube/answer/1722171) so it uploads fast, processes fast and keeps its quality:
 //   MP4 · H.264 High profile · progressive · 4:2:0 (yuv420p) · BT.709 colour TAGGED (no colour shift on YouTube) ·
 //   constant frame rate = the render's (60) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
-//   high-quality VBR (CRF 17 — owner 2026-11-29, was 12: same look on YouTube, ~½ the upload; capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
+//   high-quality VBR (CRF 12 — owner 2026-11-30 (CRF 17 tried 2026-11-29, reverted); capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
 //   AAC-LC 384 kb/s stereo 48 kHz · "faststart" (moov atom first = web-optimised, starts playing/processing at once).
 // res 1440 = optional upscale to 2560×1440 (lanczos): YouTube gives 1440p+ uploads its better codecs (VP9/AV1) and more
 // bitrate — evidence is mixed for flat animation, so it is an option to A/B test, not the default.
@@ -14,8 +14,8 @@ export const ytVideoArgs = ({res = 1080, fps = 60, fast = false} = {}) => {
   return [
     ...vf,
     '-c:v', 'libx264', '-preset', fast ? 'veryfast' : 'medium', '-profile:v', 'high', '-level:v', up ? '5.1' : '4.2',
-    // CRF 17 (owner 2026-11-29: "visually lossless" per FFmpeg, ~half the file of CRF 12, same look after YouTube's re-encode) + aq-mode 3 (more bits to dark, flat gradients — our night skies, glows and rays never band)
-    '-crf', '17', '-maxrate', up ? '60M' : '40M', '-bufsize', up ? '120M' : '80M', '-x264-params', 'aq-mode=3',
+    // CRF 12 (owner 2026-11-30: back to the "normal" master of ar-costly-mistakes ≈ 22 Mb/s; CRF 17 was tried on 2 videos) + aq-mode 3 (more bits to dark, flat gradients — our night skies, glows and rays never band)
+    '-crf', '12', '-maxrate', up ? '60M' : '40M', '-bufsize', up ? '120M' : '80M', '-x264-params', 'aq-mode=3',
     '-g', String(Math.round(fps / 2)), '-keyint_min', String(Math.round(fps / 2)), '-sc_threshold', '0', '-flags', '+cgop', '-bf', '2',
     '-r', String(fps), '-fps_mode', 'cfr',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
