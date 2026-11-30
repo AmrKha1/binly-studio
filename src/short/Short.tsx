@@ -2,7 +2,7 @@
 // laid out like the owner's reference screenshots: the hook TITLE pinned at the top (white line + gold line), the long
 // video's MOMENT in the middle (re-rendered sharp, not a cropped copy), the same moment blurred + darkened behind
 // everything, word-by-word SUBTITLES (the spoken word lights up gold — Shorts are often watched muted; long videos keep
-// "no subtitles"), and the red «الفيديو الكامل على القناة» pill pinned near the bottom for the whole Short. After the
+// "no subtitles"), and the red «الفيديو الكامل في القناة» pill pinned near the bottom for the whole Short. After the
 // moment ends, the last frame FREEZES for `freeze` s while the owner's outro voice says the pill's words.
 // Props (tools/short.mjs writes them; the words travel sealed — never in git): {from, to, title: [line1, line2],
 // words: [{w, s, e}] (long-video seconds), freeze = 3.5, pill}.
@@ -70,7 +70,7 @@ const SubLine: React.FC<{words: ShortProps['words']; t: number}> = ({words, t}) 
   );
 };
 
-export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.5, pill = 'الفيديو الكامل على القناة', outroDelay = OUTRO_DELAY, holdAt}) => {
+export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.5, pill = 'الفيديو الكامل في القناة', outroDelay = OUTRO_DELAY, holdAt}) => {
   setLang(active.meta.lang);
   const frame = useCurrentFrame();
   const local = frame / FPS;

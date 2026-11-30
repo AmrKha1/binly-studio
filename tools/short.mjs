@@ -5,7 +5,7 @@
 //   (short JSON extras: holdAt = picture holds an earlier long-video time; audioTo = sound stops here, picture runs to `to`)
 //   node tools/short.mjs render  [--slug s] [--id 1] [--master file.mp4]  → videos/<slug>/output/<slug>-short-<id>.mp4
 // The Short = src/short/Short.tsx: the hook title pinned on top, the long video's moment (sharp) over the same moment
-// blurred, word-by-word subtitles (the spoken word lights up gold), the red «الفيديو الكامل على القناة» pill pinned
+// blurred, word-by-word subtitles (the spoken word lights up gold), the red «الفيديو الكامل في القناة» pill pinned
 // near the bottom; then the last frame FREEZES `freeze` s while the owner's outro voice (library/vo/short-outro.*)
 // says the pill's words. Pick the moment: it hooks in its first 2 s, stands alone, and STOPS BEFORE THE ANSWER.
 // Length follows the story (owner 2026-11-21): good context + a whole story matter more than a short clip.
@@ -35,8 +35,13 @@ if (cmd === 'make') {
   if (title.length !== 2 || !title[0] || !title[1]) { console.log('--title needs two lines: "white line|gold line"'); process.exit(1); }
   const words = JSON.parse(fs.readFileSync(path.join(vdir, 'timing', 'words.json'), 'utf8')).filter((w) => w.e > from && w.s < to).map((w) => ({w: w.w, s: w.s, e: w.e}));
   fs.mkdirSync(path.dirname(sfile), {recursive: true});
-  fs.writeFileSync(sfile, JSON.stringify({from, to, title, words, freeze: +(a.freeze ?? 3.5)}, null, 1));
-  console.log(`short ${id}: ${from}–${to} s (${(to - from).toFixed(1)} s + ${a.freeze ?? 3.5} s freeze) · ${words.length} words · videos/${slug}/shorts/short-${id}.json`);
+  // the freeze (owner 2026-11-30): the outro voice starts 0.5 s into it, and the picture HOLDS 3 full seconds after the
+  // voice ends (time for the viewer to act) → freeze = 0.5 + outro length + 3.0 (round up to the frame)
+  const outroFile = ['wav', 'mp3', 'm4a', 'flac'].map((e) => path.join(ROOT, 'library', 'vo', `short-outro.${e}`)).find((f) => fs.existsSync(f));
+  const outroLen = outroFile ? Number(spawnSync(process.env.FFPROBE ?? 'ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', outroFile], {encoding: 'utf8'}).stdout.trim()) || 0 : 0;
+  const freeze = a.freeze !== undefined ? +a.freeze : Math.ceil((0.5 + outroLen + 3.0) * 60) / 60;
+  fs.writeFileSync(sfile, JSON.stringify({from, to, title, words, freeze: +freeze.toFixed(3)}, null, 1));
+  console.log(`short ${id}: ${from}–${to} s (${(to - from).toFixed(1)} s + ${freeze.toFixed(2)} s freeze: 0.5 s + outro ${outroLen.toFixed(2)} s + 3 s hold) · ${words.length} words · videos/${slug}/shorts/short-${id}.json`);
 } else if (cmd === 'preview') {
   const at = String(a.at ?? '1,6,12').split(',');
   const r = spawnSync(process.execPath, [path.join(ROOT, 'tools', 'still.mjs'), '--comp', 'Short', '--props', fs.readFileSync(sfile, 'utf8'), '--at', at.join(','), '--scale', '0.5', '--out', path.join(ROOT, '.cache', 'short')], {stdio: 'inherit'});
@@ -80,7 +85,7 @@ if (cmd === 'make') {
   // a breath, then the call); the pill swells at the same moment (src/short/Short.tsx OUTRO_DELAY)
   const delay = p.outroDelay ?? 0.5;
   const outro = ['wav', 'mp3', 'm4a', 'flac'].map((e) => path.join(ROOT, 'library', 'vo', `short-outro.${e}`)).find((f) => fs.existsSync(f));
-  if (!outro) console.log('  NOTE: no library/vo/short-outro.* yet — the freeze is silent until the owner\'s «الفيديو الكامل على القناة» voice is added');
+  if (!outro) console.log('  NOTE: no library/vo/short-outro.* yet — the freeze is silent until the owner\'s «الفيديو الكامل في القناة» voice is added');
   const mix = path.join(tmp, 'mix.wav');
   const inputs = ['-ss', String(p.from), '-t', String(dur), '-i', master, ...(outro ? ['-i', outro] : [])];
   // audioTo (owner 2026-11-29, Louvre Short): the master's sound stops (fast fade) at this long-video time while the

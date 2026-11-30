@@ -35,7 +35,7 @@ Your PC only does light work (planning and small preview pictures). The heavy re
 2. **Stop 2 — chapter 1 preview:** watch the FEEL at full speed (motion, sound) before the rest is built the same way.
 3. **Stop 3 — the final video:** 1440p 60 fps (Arabic), −14 LUFS, checked in the QA report.
 4. **Stop 4 — the hook Short:** ONE vertical Short (1080×1920 60 fps) from the best moment, stopping before the answer —
-   title on top, gold word-by-word subtitles, the red «الفيديو الكامل على القناة» pill, your outro voice at the end.
+   title on top, gold word-by-word subtitles, the red «الفيديو الكامل في القناة» pill, your outro voice at the end.
    Publish it AFTER the long video and link it to the long video in YouTube Studio ("Related video").
 
 Before ANY render the **Render Gate** checks everything the viewer will see and hear (overlaps, motion, sound, numbers
