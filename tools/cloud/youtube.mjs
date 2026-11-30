@@ -1,12 +1,14 @@
 // YOUTUBE MASTER (owner 2026-11-08): the final file is made to YouTube's own upload recommendations
 // (support.google.com/youtube/answer/1722171) so it uploads fast, processes fast and keeps its quality:
 //   MP4 · H.264 High profile · progressive · 4:2:0 (yuv420p) · BT.709 colour TAGGED (no colour shift on YouTube) ·
-//   constant frame rate = the render's (60) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
+//   constant frame rate YT_FPS = 30 (owner 2026-11-30: our videos are 1080p 30 fps CRF 12; the animation still renders at 60
+//   and the encode keeps every 2nd frame — exact frames) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
 //   high-quality VBR (CRF 12 — the owner's standard; capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
 //   AAC-LC 384 kb/s stereo 48 kHz · "faststart" (moov atom first = web-optimised, starts playing/processing at once).
-// res 1440 = optional upscale to 2560×1440 (lanczos): YouTube gives 1440p+ uploads its better codecs (VP9/AV1) and more
+// res 1440 = optional upscale (not the standard any more — owner 2026-11-30: 1080p) to 2560×1440 (lanczos): YouTube gives 1440p+ uploads its better codecs (VP9/AV1) and more
 // bitrate — evidence is mixed for flat animation, so it is an option to A/B test, not the default.
-export const ytVideoArgs = ({res = 1080, fps = 60, fast = false} = {}) => {
+export const YT_FPS = 30; // the delivered frame rate (owner 2026-11-30) — the render stays 60, the encode drops every 2nd frame
+export const ytVideoArgs = ({res = 1080, fps = YT_FPS, fast = false} = {}) => {
   const up = Number(res) === 1440;
   const vf = up
     ? ['-vf', 'scale=2560:1440:flags=lanczos:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p']
@@ -14,7 +16,7 @@ export const ytVideoArgs = ({res = 1080, fps = 60, fast = false} = {}) => {
   return [
     ...vf,
     '-c:v', 'libx264', '-preset', fast ? 'veryfast' : 'medium', '-profile:v', 'high', '-level:v', up ? '5.1' : '4.2',
-    // CRF 12 (the owner's standard master, ≈ 22 Mb/s at 1440p60 — never raise it) + aq-mode 3 (more bits to dark, flat gradients — our night skies, glows and rays never band)
+    // CRF 12 (the owner's standard master — never raise it) + aq-mode 3 (more bits to dark, flat gradients — our night skies, glows and rays never band)
     '-crf', '12', '-maxrate', up ? '60M' : '40M', '-bufsize', up ? '120M' : '80M', '-x264-params', 'aq-mode=3',
     '-g', String(Math.round(fps / 2)), '-keyint_min', String(Math.round(fps / 2)), '-sc_threshold', '0', '-flags', '+cgop', '-bf', '2',
     '-r', String(fps), '-fps_mode', 'cfr',
@@ -28,7 +30,7 @@ export const ytContainerArgs = () => ['-movflags', '+faststart', '-brand', 'mp42
  * Check a delivered file against the spec. probe = parsed `ffprobe -show_streams -show_format -of json`; head = the
  * first bytes of the file (to see whether the moov atom comes before mdat). Returns [{ok, label, value}].
  */
-export const ytCheck = (probe, head, {fps = 60} = {}) => {
+export const ytCheck = (probe, head, {fps = YT_FPS} = {}) => {
   const v = probe.streams.find((s) => s.codec_type === 'video') ?? {};
   const au = probe.streams.find((s) => s.codec_type === 'audio') ?? {};
   const [n, d] = String(v.avg_frame_rate ?? '0/1').split('/').map(Number);
@@ -46,7 +48,7 @@ export const ytCheck = (probe, head, {fps = 60} = {}) => {
   add([1080, 1440].includes(Number(v.height)) && Number(v.width) === Math.round((Number(v.height) * 16) / 9), 'Resolution 16:9', `${v.width}×${v.height}`);
   add(Math.abs(rate - fps) < 0.01 && Math.abs(rn / (rd || 1) - fps) < 0.01, 'Constant frame rate', `${rate.toFixed(3)} fps`);
   add(v.field_order === undefined || v.field_order === 'progressive', 'Progressive', v.field_order ?? 'progressive');
-  add(vbr >= 8e6, 'Video bitrate', `${(vbr / 1e6).toFixed(1)} Mb/s (YouTube suggests ~12 for 1080p60; flat animation needs fewer bits for the same quality — ≥ 8 passes)`);
+  add(vbr >= 8e6, 'Video bitrate', `${(vbr / 1e6).toFixed(1)} Mb/s (YouTube suggests ~8 for 1080p30 / ~12 for 1080p60; flat animation needs fewer bits for the same quality — ≥ 8 passes)`);
   add(au.codec_name === 'aac' && /LC/i.test(au.profile ?? 'LC'), 'Audio codec', `${au.codec_name} ${au.profile ?? ''}`);
   add(Number(au.sample_rate) === 48000 && Number(au.channels) === 2 && Number(au.bit_rate ?? 0) >= 256e3, 'Audio 48 kHz stereo', `${au.sample_rate} Hz, ${au.channels} ch, ${Math.round(Number(au.bit_rate ?? 0) / 1000)} kb/s`);
   return out;

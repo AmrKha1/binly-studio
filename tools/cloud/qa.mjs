@@ -6,7 +6,7 @@ import path from 'node:path';
 const FF = process.env.FFMPEG ?? "ffmpeg";
 const FP = process.env.FFPROBE ?? "ffprobe";
 import {execFileSync, spawnSync} from 'node:child_process';
-import {ytCheck} from './youtube.mjs';
+import {ytCheck, YT_FPS} from './youtube.mjs';
 
 const [, , video, vo, qaDir, fromS, toS] = process.argv;
 fs.mkdirSync(qaDir, {recursive: true});
@@ -118,11 +118,11 @@ if (Math.abs(lag) > 8) warn.push(`Voiceover offset ${((lag / 8000) * 1000).toFix
 // contact sheets: 1 frame / 3 s, 6x5 tiles per sheet (90 s per sheet), timestamps burned in
 const font = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf'].find((f) => fs.existsSync(f));
 const sheets = Math.ceil(dur / 90);
-// exact frames: every 180th frame (= 3 s at 60 fps), labelled with the real video second
+// exact frames: one every 3 s of the delivered video (YT_FPS), labelled with the real video second
 for (let k = 0; k < sheets; k++) {
   const base = off + k * 90;
   const label = font ? `,drawtext=fontfile=${font}:text='%{eif\\:n*3+${base}\\:d}s':x=6:y=6:fontsize=18:fontcolor=white:box=1:boxcolor=black@0.6` : '';
-  spawnSync(FF, ['-v', 'error', '-y', '-ss', String(k * 90), '-t', '90', '-i', video, '-vf', `select='not(mod(n\\,180))',scale=320:-1${label},tile=6x5:padding=4:color=gray`, '-fps_mode', 'vfr', '-frames:v', '1', path.join(qaDir, `sheet-${String(k + 1).padStart(2, '0')}.png`)]);
+  spawnSync(FF, ['-v', 'error', '-y', '-ss', String(k * 90), '-t', '90', '-i', video, '-vf', `select='not(mod(n\\,${YT_FPS * 3}))',scale=320:-1${label},tile=6x5:padding=4:color=gray`, '-fps_mode', 'vfr', '-frames:v', '1', path.join(qaDir, `sheet-${String(k + 1).padStart(2, '0')}.png`)]);
 }
 log(`- Contact sheets: ${sheets} (sheet-NN.png, one tile every 3 s${off ? `, times relative to ${off}s` : ''})`);
 // YouTube export spec (tools/cloud/youtube.mjs) — container, faststart, codec, colour tags, CFR, bitrate, audio
