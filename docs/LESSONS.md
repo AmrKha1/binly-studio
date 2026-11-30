@@ -5,7 +5,7 @@
 every fix, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
 delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
-**ARABIC VIDEOS FINISHED: 2** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
+**ARABIC VIDEOS FINISHED: 3** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
 > Where one contradicts PLAYBOOK / RETENTION / BUILDER, the docs win — lines marked (old style) are history only.
 
@@ -18,7 +18,15 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - (test) Contact sheets render each tile as a separate still (tools/sheet.mjs) — SVG ids would collide otherwise.
 - (superseded 2026-10-20) Text sizes: see PLAYBOOK owner prefs (key ≥ 72 · read ≥ 48 · secondary ≥ 36 · credits 26).
 
+## ar-lost-treasures (2026-11-30) — Arabic video #3
+- A recording can miss whole script sections: the transcript's paragraph list showed the jump (P40 → P45) with continuous word times. Always diff the script's paragraphs against transcript.md before planning; give the owner the exact text to record. A re-recorded file can be ONE section only — check its transcript before splitting it by pauses.
+- `new-video --force` deletes the video folder on a gate WARN/FAIL: back up plan/art/briefs first (or pass --vo-ok when the warning was already approved).
+- PodiumGame with long spoken ranges: pills collided on every board. Fixed in the kit: pills placed in rank order, moved up on any overlap with a pill OR an object, rank ≥ 3 hidden (recap too). Verify one board still per chapter.
+- The compiler EMBEDS board.json into Cxx.tsx — re-run compile-shots for every chapter after any board edit.
+- Flow sometimes returns a video file (.bin/Matroska) for an image scene — regenerate that one in a separate "-fix" project and add it with `art.mjs add`.
+
 ## Kit backlog
+- (ar-lost-treasures) LostTag needs an amber/gold stamp tone (C01 used a CSS override). NGauge/Lineup labels are 38–42 px (< 48 phone rule) → builders redrew them in 4 chapters; raise in the kit. StoryPerson: a `sit` pose (C07 clipped legs on the raft). Promote StoryCast types (ApronPerson, TsarPerson, PalaceStaff, MughalEmperor, PersianShah, Albuquerque, AbbasidCaliph, Scholar, MongolRider + HorseShape), Royals (EmpressZita, HabsburgEmperor), CardCase, SayBubble, FlipKey, Chain to the kit. Sound: whoosh/sparkle/slam phone peaks ~1–2 dB hot, several minor kinds 2–3 dB quiet (preview QA).
 - (ar-biggest-heists) StairGame twist Flash is drawn INSIDE the camera transform → move it to screen space. Sound: `card` cue gain ≈ −8 dB, `slam`/`powerup`/`sparkle` −2 dB (phone peaks < 10 dB under the voice in the final QA).
 - See docs/ASSETS.md (catalog of reusable pieces from past videos).
 - Collage with many prints + two-line credits fills the board; prefer ≤ 4 prints when every print has label + long credit.
