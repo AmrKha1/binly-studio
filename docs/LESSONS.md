@@ -94,4 +94,4 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - Flow sometimes returns a different scene (perfume bottle for scene-13) — always check each download before ingest; never accept fake Arabic script in art (draw writing in code).
 - ASR can drop the first seconds of the voice (0–7.7 s here): hand-time the hook and add the missing lines to captions.srt.
 - Short: when the story ends on a chapter wipe, use `holdAt` to freeze the last good frame while the voice finishes.
-- CRF 17 (VMAF 96.1 vs 96.9 at CRF 12) halved the master; 10:45 at 1440p60 = 1.19 GB.
+- (reverted 2026-11-30) A lighter master (higher CRF) was tried on ar-biggest-heists; the owner wants the CRF 12 master — never raise the CRF.
