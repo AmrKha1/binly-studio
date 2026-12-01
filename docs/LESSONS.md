@@ -19,6 +19,7 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - (superseded 2026-10-20) Text sizes: see PLAYBOOK owner prefs (key ≥ 72 · read ≥ 48 · secondary ≥ 36 · credits 26).
 
 ## ar-lost-treasures (2026-11-30) — Arabic video #3
+- THUMBNAIL (owner 2026-12-01): the owner used C (amber panel «500 مليون $» → Peacock Throne «مليارات» → burning book «؟»), made by ONE Flow 16:9 prompt that writes the Arabic words itself — prompt + why in references/thumbnails/README.md. Beat the director's pick B: saturated distinct colours + single beautiful objects + a simple mystery object.
 - A recording can miss whole script sections: the transcript's paragraph list showed the jump (P40 → P45) with continuous word times. Always diff the script's paragraphs against transcript.md before planning; give the owner the exact text to record. A re-recorded file can be ONE section only — check its transcript before splitting it by pauses.
 - `new-video --force` deletes the video folder on a gate WARN/FAIL: back up plan/art/briefs first (or pass --vo-ok when the warning was already approved).
 - PodiumGame with long spoken ranges: pills collided on every board. Fixed in the kit: pills placed in rank order, moved up on any overlap with a pill OR an object, rank ≥ 3 hidden (recap too). Verify one board still per chapter.

@@ -35,3 +35,25 @@ word over the glowing cuneiform tablet or an empty museum case). Icons can come 
 2. Pick the best variant → public/<slug>/thumb/*.jpg → videos/<slug>/thumbnail.json (`full: true` panels, `word`,
    `mystery` for the last) → render with `src/thumb/Thumb3.tsx` (command in its header) → youtube/thumbnail-A.jpg.
 3. Make a version B for YouTube's "Test & compare" (A/B Testing button in the upload Details).
+
+## Faster way: ONE Flow prompt, 16:9, Flow writes the words (ar-lost-treasures, 2026-12-01) — the owner USED this one
+Flow (Nano Banana) now writes short Arabic words correctly (4 of 4 good images had every word right; 2 of 6 variants
+came back broken as .bin — make 2 variants per idea). Write 3 ideas × 2 variants, 16:9, `download_quality: upscaled`,
+check every word, save 1280×720 JPG to videos/<slug>/youtube/. If a word is wrong but the picture is great → fall back
+to Thumb3 and draw the word in code. The owner's pick (thumbnail-C-amber-throne): red · purple · black panels, a price,
+then a big word, then «؟» over a burning book. The exact prompt (swap subjects, colours and words per video):
+
+> A YouTube thumbnail split into three tall vertical panels side by side, separated by thin white lines, read left to
+> right. Left panel: a huge glowing honey-orange carved amber wall panel in an ornate gold frame, warm golden light, on a
+> deep red background with bold sunburst rays; at the top of this panel, giant bold white Arabic text with a thick dark
+> outline and drop shadow reading exactly "500 مليون $". Middle panel: a magnificent golden jewelled royal throne with
+> two jewelled peacocks with spread tails on its back, sparkling, on a royal purple background with soft light rays; at
+> the top, giant bold white Arabic text with a thick dark outline reading exactly "مليارات". Right panel: pitch black and
+> mysterious: a single old closed leather book with a gold geometric cover burning at its edges, golden light and dark
+> smoke rising, black background; at the top, a giant bold white question mark "؟" with a gold glow. The dollar sign is
+> gold. Each subject is very large and fills the lower three quarters of its panel. Style: polished glossy YouTube
+> thumbnail illustration, clean bold dark outlines, rich cel shading, very saturated colours, high contrast.
+
+Why it won over the director's pick (B: hard drive → Bitcoin → library): three clearly different, very saturated panel
+colours (red / purple / black), three beautiful single objects (not a pile or a scene), and the mystery is a simple
+object with an action (a burning book), not a dark silhouette.
