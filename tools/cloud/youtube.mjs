@@ -1,14 +1,14 @@
 // YOUTUBE MASTER (owner 2026-11-08): the final file is made to YouTube's own upload recommendations
 // (support.google.com/youtube/answer/1722171) so it uploads fast, processes fast and keeps its quality:
 //   MP4 · H.264 High profile · progressive · 4:2:0 (yuv420p) · BT.709 colour TAGGED (no colour shift on YouTube) ·
-//   constant frame rate YT_FPS = 30 (owner 2026-11-30: our videos are 1080p 30 fps CRF 12; the animation still renders at 60
-//   and the encode keeps every 2nd frame — exact frames) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
+//   constant frame rate YT_FPS = 60 (owner 2026-12-01: every video = 2560×1440 60 fps CRF 12 — exactly the ar-costly-mistakes
+//   master; 1080p 30 fps was tried on ar-lost-treasures and dropped) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
 //   high-quality VBR (CRF 12 — the owner's standard; capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
 //   AAC-LC 384 kb/s stereo 48 kHz · "faststart" (moov atom first = web-optimised, starts playing/processing at once).
-// res 1440 = optional upscale (not the standard any more — owner 2026-11-30: 1080p) to 2560×1440 (lanczos): YouTube gives 1440p+ uploads its better codecs (VP9/AV1) and more
-// bitrate — evidence is mixed for flat animation, so it is an option to A/B test, not the default.
-export const YT_FPS = 30; // the delivered frame rate (owner 2026-11-30) — the render stays 60, the encode drops every 2nd frame
-export const ytVideoArgs = ({res = 1080, fps = YT_FPS, fast = false} = {}) => {
+// res 1440 = THE STANDARD (owner 2026-12-01): the 1080p render is upscaled to 2560×1440 (lanczos) — YouTube gives 1440p+ uploads its
+// better codecs (VP9/AV1) and more bitrate, so glows and night gradients stay clean even for 1080p viewers. res 1080 = previews only.
+export const YT_FPS = 60; // the delivered frame rate (owner 2026-12-01: 60 fps, like ar-costly-mistakes) — same as the render
+export const ytVideoArgs = ({res = 1440, fps = YT_FPS, fast = false} = {}) => {
   const up = Number(res) === 1440;
   const vf = up
     ? ['-vf', 'scale=2560:1440:flags=lanczos:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p']

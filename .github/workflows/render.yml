@@ -28,9 +28,9 @@ on:
         required: false
         default: "75"
       youtube:
-        description: "YouTube master height: 1080 (default) or 1440 (upscale test)"
+        description: "YouTube master height: 1440 (default, 60 fps CRF 12) or 1080"
         required: false
-        default: "1080"
+        default: "1440"
       token:
         description: "Unique id so tools can find this run"
         required: false

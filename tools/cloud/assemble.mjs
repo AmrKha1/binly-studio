@@ -45,8 +45,8 @@ run(['-i', 'final/mix.wav', '-af',
   '-c:a', 'pcm_s24le', 'final/master.wav']);
 // 4) the YOUTUBE MASTER (tools/cloud/youtube.mjs): one final encode from the near-lossless chunks to YouTube's upload
 //    spec (H.264 High, BT.709 tagged, CFR 60, closed GOP 0.5 s, CRF 12 VBR + aq-mode 3, AAC-LC 384k 48 kHz, faststart).
-//    res: 1080 (default) or 1440 (upscale test). Previews (scale < 1) use a fast preset.
-const res = Number(process.argv[5] || process.env.YT_RES || 1080);
+//    res: 1440 (THE STANDARD, owner 2026-12-01) or 1080. Previews (scale < 1) stay 1080p with a fast preset.
+const res = Number(process.argv[5] || process.env.YT_RES || 1440);
 const preview = Number(process.env.SCALE || 1) < 1;
 run(['-i', 'final/video-only.mp4', '-i', 'final/master.wav', '-map', '0:v', '-map', '1:a',
   ...ytVideoArgs({res: preview ? 1080 : res, fast: preview}), ...ytAudioArgs(),

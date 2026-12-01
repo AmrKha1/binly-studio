@@ -38,7 +38,7 @@ if (!a['no-loud'] && p0.streams.some((s) => s.codec_type === 'audio')) {
   console.log(`audio: ${m.input_i} LUFS / ${m.input_tp} dBTP → −14 LUFS / ≤ −1 dBTP`);
   af = ['-af', `loudnorm=I=-14:TP=-1.5:LRA=20:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,aresample=48000`];
 }
-const video = a.copy ? ['-c:v', 'copy'] : ytVideoArgs({res: Number(a.res ?? 1080), fps: Math.round(fps)});
+const video = a.copy ? ['-c:v', 'copy'] : ytVideoArgs({res: Number(a.res ?? 1440), fps: Math.round(fps)});
 const t0 = Date.now();
 const r = spawnSync(FF, ['-hide_banner', '-v', 'error', '-stats', '-y', '-i', input, '-map', '0:v:0', '-map', '0:a:0?', ...video, ...af, ...ytAudioArgs(), ...ytContainerArgs(), out], {stdio: ['ignore', 'inherit', 'inherit']});
 if (r.status !== 0) process.exit(1);
