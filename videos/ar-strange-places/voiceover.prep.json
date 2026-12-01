@@ -1,0 +1,379 @@
+{
+ "target_lufs": -20,
+ "parts": [
+  {
+   "file": "1.wav",
+   "seconds": 29.47,
+   "lufs_before": -19.7,
+   "gain_db": -0.3,
+   "peak_after_db": -3.5
+  },
+  {
+   "file": "2.wav",
+   "seconds": 29.47,
+   "lufs_before": -19.7,
+   "gain_db": -0.3,
+   "peak_after_db": -3.5
+  },
+  {
+   "file": "3.mp3",
+   "seconds": 60.84,
+   "lufs_before": -19.8,
+   "gain_db": -0.2,
+   "peak_after_db": -3.3
+  },
+  {
+   "file": "4.wav",
+   "seconds": 75.6,
+   "lufs_before": -19.2,
+   "gain_db": -0.8,
+   "peak_after_db": -4.9
+  },
+  {
+   "file": "5.wav",
+   "seconds": 65.2,
+   "lufs_before": -18.5,
+   "gain_db": -1.5,
+   "peak_after_db": -5.1
+  },
+  {
+   "file": "6.wav",
+   "seconds": 67.92,
+   "lufs_before": -19.2,
+   "gain_db": -0.8,
+   "peak_after_db": -4.3
+  },
+  {
+   "file": "7.wav",
+   "seconds": 66.48,
+   "lufs_before": -18.8,
+   "gain_db": -1.2,
+   "peak_after_db": -5.1
+  },
+  {
+   "file": "8.wav",
+   "seconds": 58.24,
+   "lufs_before": -19.2,
+   "gain_db": -0.8,
+   "peak_after_db": -3
+  },
+  {
+   "file": "9.wav",
+   "seconds": 86.16,
+   "lufs_before": -18.6,
+   "gain_db": -1.4,
+   "peak_after_db": -4.6
+  },
+  {
+   "file": "10.wav",
+   "seconds": 19.92,
+   "lufs_before": -18.4,
+   "gain_db": -1.6,
+   "peak_after_db": -5.9
+  },
+  {
+   "file": "11.wav",
+   "seconds": 7.36,
+   "lufs_before": -18,
+   "gain_db": -2,
+   "peak_after_db": -4.1
+  }
+ ],
+ "parts_joined": 11,
+ "seconds_before": 566.65,
+ "seconds_after": 551.32,
+ "pauses_trimmed": 158,
+ "join_gap_s": 0.35,
+ "keep_s": 0.19,
+ "max_pause_s": 0.23,
+ "marks": {
+  "parts": [
+   {
+    "file": "1.wav",
+    "start": 0.1,
+    "end": 28.17
+   },
+   {
+    "file": "2.wav",
+    "start": 28.52,
+    "end": 56.59
+   },
+   {
+    "file": "3.mp3",
+    "start": 56.94,
+    "end": 115.74
+   },
+   {
+    "file": "4.wav",
+    "start": 116.09,
+    "end": 189.83
+   },
+   {
+    "file": "5.wav",
+    "start": 190.18,
+    "end": 252.82
+   },
+   {
+    "file": "6.wav",
+    "start": 253.17,
+    "end": 318.08
+   },
+   {
+    "file": "7.wav",
+    "start": 318.43,
+    "end": 382.87
+   },
+   {
+    "file": "8.wav",
+    "start": 383.22,
+    "end": 440.18
+   },
+   {
+    "file": "9.wav",
+    "start": 440.53,
+    "end": 524.26
+   },
+   {
+    "file": "10.wav",
+    "start": 524.61,
+    "end": 543.72
+   },
+   {
+    "file": "11.wav",
+    "start": 544.07,
+    "end": 550.92
+   }
+  ],
+  "joins": [
+   {
+    "after": "1.wav",
+    "start": 28.17,
+    "end": 28.52
+   },
+   {
+    "after": "2.wav",
+    "start": 56.59,
+    "end": 56.94
+   },
+   {
+    "after": "3.mp3",
+    "start": 115.74,
+    "end": 116.09
+   },
+   {
+    "after": "4.wav",
+    "start": 189.83,
+    "end": 190.18
+   },
+   {
+    "after": "5.wav",
+    "start": 252.82,
+    "end": 253.17
+   },
+   {
+    "after": "6.wav",
+    "start": 318.08,
+    "end": 318.43
+   },
+   {
+    "after": "7.wav",
+    "start": 382.87,
+    "end": 383.22
+   },
+   {
+    "after": "8.wav",
+    "start": 440.18,
+    "end": 440.53
+   },
+   {
+    "after": "9.wav",
+    "start": 524.26,
+    "end": 524.61
+   },
+   {
+    "after": "10.wav",
+    "start": 543.72,
+    "end": 544.07
+   }
+  ],
+  "cuts": [
+   2.89,
+   5.62,
+   8.36,
+   10.96,
+   11.78,
+   15.94,
+   19.07,
+   20.95,
+   25.71,
+   26.79,
+   31.31,
+   34.04,
+   36.78,
+   39.38,
+   40.2,
+   44.36,
+   47.49,
+   49.37,
+   54.13,
+   55.21,
+   62.09,
+   65.5,
+   66.2,
+   70.81,
+   73.06,
+   76.13,
+   77.37,
+   78.71,
+   82.58,
+   86.27,
+   93.53,
+   94.83,
+   98.4,
+   101.98,
+   106.07,
+   109.66,
+   111.58,
+   114.27,
+   117.23,
+   118.66,
+   120.27,
+   121.19,
+   123.39,
+   130.68,
+   133.52,
+   137.75,
+   144.24,
+   147.45,
+   151.14,
+   152.78,
+   158.03,
+   161.9,
+   163.09,
+   171.64,
+   177.88,
+   181.81,
+   186.48,
+   190.84,
+   192.98,
+   195.96,
+   197.45,
+   199.42,
+   203.55,
+   205.48,
+   211.8,
+   213.81,
+   215.72,
+   220.87,
+   222.98,
+   226.77,
+   231.35,
+   234.71,
+   236.45,
+   237.78,
+   244.1,
+   253.75,
+   257.7,
+   259.35,
+   261.84,
+   263.93,
+   266.92,
+   268.08,
+   268.93,
+   269.95,
+   272.11,
+   275.63,
+   278.75,
+   283.65,
+   284.54,
+   287.81,
+   290.32,
+   294.06,
+   298.95,
+   299.66,
+   300.75,
+   304.62,
+   306.87,
+   310.96,
+   315.41,
+   323,
+   323.93,
+   325.05,
+   325.81,
+   326.84,
+   328.22,
+   329.51,
+   334.05,
+   335.36,
+   337.61,
+   340.83,
+   349.51,
+   350.75,
+   352.46,
+   371.34,
+   372.81,
+   373.8,
+   384.22,
+   388.35,
+   395.05,
+   396.92,
+   402.89,
+   404.9,
+   406.01,
+   407.98,
+   413.81,
+   416.09,
+   418.74,
+   420.26,
+   421.3,
+   434.48,
+   441.43,
+   444.91,
+   448.75,
+   451.86,
+   455.2,
+   462.85,
+   466.84,
+   470.18,
+   478.14,
+   482.31,
+   485,
+   486.23,
+   493.85,
+   499.25,
+   501.3,
+   506.8,
+   512.14,
+   513.61,
+   515.72,
+   518.43,
+   519.44,
+   529.44,
+   530.93,
+   532.11,
+   534.46,
+   536.87,
+   548.86,
+   550.19
+  ]
+ },
+ "seconds_saved": 15.33,
+ "pause_rule": "> 0.23 s → 0.19 s",
+ "silence_threshold_db": -50,
+ "sources": [
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\1.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\2.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\3.mp3",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\4.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\5.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\6.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\7.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\8.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\9.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\10.wav",
+  "D:\\Binly Studio\\videos\\ar-strange-places\\vo-parts\\11.wav"
+ ],
+ "lufs_after": -20,
+ "peak_after_db": -3,
+ "clipped_samples": 0
+}

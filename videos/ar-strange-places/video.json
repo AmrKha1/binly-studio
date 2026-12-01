@@ -1,0 +1,14 @@
+{
+ "slug": "ar-strange-places",
+ "title": "أغرب الأماكن على الأرض",
+ "lang": "ar",
+ "duration": 551.32,
+ "sampleRate": 48000,
+ "channels": 1,
+ "codec": "pcm_s24le",
+ "audio": "voiceover.wav",
+ "source": "11 parts",
+ "voPrep": true,
+ "tail": 5,
+ "created": "2026-12-01T18:47:29.098Z"
+}
