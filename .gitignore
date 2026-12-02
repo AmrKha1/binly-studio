@@ -41,3 +41,5 @@ videos/*/timing/*
 videos/*/layout-scan.json
 # Short props hold the spoken words (unreleased script) — local only; the cloud gets them sealed
 videos/*/shorts/
+# sensitive-word report (has spoken words) — the cloud only gets censor-mute.json (times)
+videos/*/censor.json

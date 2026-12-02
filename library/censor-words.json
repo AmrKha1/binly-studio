@@ -1,0 +1,28 @@
+{
+ "_about": "SENSITIVE WORDS (owner 2026-12-02): words YouTube may treat as violent/shocking for a new channel. tools/censor.mjs finds them in the voice (timing/words.json) → the final mix MUTES part of each word (the voiceover file itself is never touched), captions + Short subtitles mask the same letters, and on-screen text is flagged. Patterns are regexes on the NORMALISED word (no diacritics/tatweel, أإآ→ا, ة→ه, ى→ي) after the prefixes و/ف, ب/ل/ك/س, ال are removed. `root` = the letters that carry the meaning; mode part mutes from the root's 2nd letter to its end (يقتل → «يق…»). Add words freely.",
+ "mode": "part",
+ "pad": 0.03,
+ "words": [
+  {"name": "قتل (kill)", "re": "^(ي|ت|ن|ا|م)?(قتل)", "root": "قتل"},
+  {"name": "قاتل (killer)", "re": "^(قاتل)", "root": "قاتل"},
+  {"name": "ذبح (slaughter)", "re": "^(ي|ت|ن|ا|م)?(ذبح)", "root": "ذبح"},
+  {"name": "انتحار (suicide)", "re": "^(ي|ت|ا)?(نتحر|نتحار)", "root": "نتحر"},
+  {"name": "اغتصاب (rape)", "re": "^(ي|ت|ا|م)?(غتصب|غتصاب)", "root": "غتصب"},
+  {"name": "ارهاب (terror)", "re": "^(ارهاب)", "root": "ارهاب"},
+  {"name": "اعدام (execution)", "re": "^(اعدام|اعدم)", "root": "اعدام"},
+  {"name": "شنق (hang)", "re": "^(ي|ت|ن|م)?(شنق)", "root": "شنق"},
+  {"name": "طعن (stab)", "re": "^(ي|ت|ن|م)?(طعن)", "root": "طعن"},
+  {"name": "جثه (corpse)", "re": "^(جثه|جثث|جثت)", "root": "جثث"},
+  {"name": "مجزره (massacre)", "re": "^(مجزر|مجازر)", "root": "مجزر"},
+  {"name": "مخدرات (drugs)", "re": "^(مخدرات)", "root": "مخدرات"},
+  {"name": "kill", "re": "^(kill)", "root": "kill"},
+  {"name": "murder", "re": "^(murder)", "root": "murder"},
+  {"name": "suicide", "re": "^(suicid)", "root": "suicid"},
+  {"name": "rape", "re": "^(rape|raping|rapist)", "root": "rape"},
+  {"name": "terrorist", "re": "^(terroris)", "root": "terroris"},
+  {"name": "behead", "re": "^(behead)", "root": "behead"},
+  {"name": "massacre", "re": "^(massacr)", "root": "massacr"},
+  {"name": "slaughter", "re": "^(slaughter)", "root": "slaughter"},
+  {"name": "corpse", "re": "^(corpse)", "root": "corpse"}
+ ]
+}

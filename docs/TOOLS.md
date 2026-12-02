@@ -106,6 +106,11 @@ letter off a spoken word (misspelled names) · every file the code uses exists. 
 videos/<slug>/gate-ok.json. GO → videos/<slug>/render-gate.json (fingerprint of the video); `cloud.mjs render` refuses
 without it (tools/lib/render-gate-lock.mjs).
 
+## Sensitive-word censor — tools/censor.mjs (2026-12-02)
+List: `library/censor-words.json` (regex on the normalised word after و/ف، ب/ل/ك/س، ال; `root` = the meaning letters; mode `part` mutes from the root's 2nd letter to its end, `whole` the whole word; `pad` 0.03 s). `node tools/censor.mjs` → `videos/<slug>/censor.json` (report with the words, stays on this PC, git-ignored) + `censor-mute.json` (times only → the cloud: `tools/cloud/assemble.mjs` mutes the voice with 8 ms ramps). `upload-pack` captions and `short.mjs make` subtitles mask the same letters. The render gate runs it and FAILS words written on screen. `--test "…"` checks the list, `--skip 412` keeps a word, `--add 312.5-312.9` mutes an extra window.
+The same list keeps the YouTube TEXT clean: `seo-pack` never puts a listed word in a title, tag, hashtag or description line (and flags a chapter title that has one); `upload-pack` warns about one in description.md. سرقة-type words are not on the list: they stay allowed.
+The same list keeps the YouTube TEXT clean: `seo-pack` never puts a listed word in a title, tag, hashtag or description line (and flags a chapter title that has one); `upload-pack` warns about one in description.md. سرقة-type words are not on the list — they stay allowed.
+
 ## YouTube SEO pack — tools/seo-pack.mjs (2026-11-29)
 `node tools/seo-pack.mjs [--slug s]` — run AFTER upload-pack (it reuses `youtube/chapters.txt`). Writes
 `videos/<slug>/youtube/seo.md` (ready to paste) + `seo.json` (all research). Arabic video → Arabic only (no Latin letters);

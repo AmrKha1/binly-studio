@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {ROOT, args} from './lib/render.mjs';
 import {recordSignatures} from './lib/signatures.mjs';
+import {loadList as censorLoad, matchWord as censorMatch} from './lib/censor.mjs';
 
 const a = args();
 const active = fs.readFileSync(path.join(ROOT, 'src', 'active.ts'), 'utf8').match(/videos\/([^']+)'/)?.[1];
@@ -16,6 +17,7 @@ const out = path.join(vdir, 'youtube');
 fs.mkdirSync(out, {recursive: true});
 const meta = JSON.parse(fs.readFileSync(path.join(vdir, 'video.json'), 'utf8'));
 const chapters = JSON.parse(fs.readFileSync(path.join(vdir, 'chapters.json'), 'utf8'));
+const censorList = censorLoad(ROOT);
 const words = JSON.parse(fs.readFileSync(path.join(vdir, 'timing', 'words.json'), 'utf8'));
 
 // ---------- chapters (merge any < 10 s into the previous one)
@@ -46,7 +48,8 @@ const cues = [];
 let cur = [];
 const flush = () => {
   if (!cur.length) return;
-  cues.push({s: cur[0].s, e: cur[cur.length - 1].e, text: cur.map((w) => w.w).join(' ')});
+  // sensitive words (tools/censor.mjs): the caption shows the same letters masked that the mix mutes (يق**)
+  cues.push({s: cur[0].s, e: cur[cur.length - 1].e, text: cur.map((w) => censorMatch(w.w, censorList)?.masked ?? w.w).join(' ')});
   cur = [];
 };
 for (let i = 0; i < words.length; i++) {
@@ -106,6 +109,11 @@ const desc = [
   '',
 ].join('\n');
 fs.writeFileSync(path.join(out, 'description.md'), desc);
+// sensitive words (library/censor-words.json) must never reach the title/description/chapters: warn so they get renamed
+{
+  const hits = [...new Set(desc.split(/[\s،,.;:!?؟…"«»“”()\[\]\-–—/_#]+/).filter((w) => w && censorMatch(w, censorList)))];
+  if (hits.length) console.log(`SENSITIVE WORD in description.md (${hits.join(', ')}) — rename that chapter/line before publishing`);
+}
 
 console.log(`youtube package → videos/${slug}/youtube/: description.md (${chapterLines.length} chapters${chapterLines.length ? '' : ' — fewer than 3 valid, YouTube would ignore them'}), captions.srt (${cues.length} captions), chapters.txt${credits.length ? `, ${credits.length} image credit(s)` : ''}`);
 // the channel's signature memory (owner 2026-11-12): this video's signature ideas → library/signatures.json, so the next

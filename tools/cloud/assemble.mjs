@@ -25,8 +25,16 @@ const range = [];
 if (fromS) range.push('-ss', String(from));
 if (toS) range.push('-to', String(Number(toS)));
 // voiceover is only resampled/upmixed for the container; its samples are not processed (no gain, EQ, compression)
+// EXCEPT the sensitive-word censor (owner 2026-12-02, tools/censor.mjs → videos/<slug>/censor-mute.json, times only): part of each listed
+// word is muted with 8 ms ramps (5 ms gain steps); the voiceover file itself stays untouched
 // inputs: 0 = voiceover, 1 = music stem, 2 = sfx stem
-const filter = '[0:a]aresample=48000,aformat=channel_layouts=stereo[v];[1:a]aresample=48000[m];[2:a]aresample=48000[s];[v][m][s]amix=inputs=3:normalize=0:duration=first[a]';
+const cfile = path.join('videos', slug ?? '', 'censor-mute.json'); // times only (the words stay on the PC)
+const wins = slug && fs.existsSync(cfile) ? JSON.parse(fs.readFileSync(cfile, 'utf8')).windows ?? [] : [];
+const {muteExpr} = await import('../lib/censor.mjs');
+const mute = muteExpr(wins, from);
+if (wins.length) console.log(`censor: muting ${wins.length} window(s) in the voice`);
+const filter = `[0:a]aresample=48000,aformat=channel_layouts=stereo${mute ? `,asetnsamples=n=240,volume='${mute}':eval=frame` : ''}[v];`
+  + '[1:a]aresample=48000[m];[2:a]aresample=48000[s];[v][m][s]amix=inputs=3:normalize=0:duration=first[a]';
 // 1) the mix (24-bit wav)
 run([...range, '-i', vo, ...range, '-i', 'stems/music.wav', ...range, '-i', 'stems/sfx.wav',
   '-filter_complex', filter,

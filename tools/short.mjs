@@ -18,6 +18,7 @@ import {spawnSync} from 'node:child_process';
 import {ROOT, args} from './lib/render.mjs';
 import {gh, sh} from './lib/sys.mjs';
 import {dispatch, wait} from './lib/gha.mjs';
+import {loadList as censorLoad, matchWord as censorMatch} from './lib/censor.mjs';
 
 const a = args();
 const cmd = a._[0];
@@ -33,7 +34,7 @@ if (cmd === 'make') {
   if (!(to > from)) { console.log('usage: make --from <s> --to <s> --title "white line|gold line"'); process.exit(1); }
   const title = String(a.title ?? '').split('|').map((x) => x.trim());
   if (title.length !== 2 || !title[0] || !title[1]) { console.log('--title needs two lines: "white line|gold line"'); process.exit(1); }
-  const words = JSON.parse(fs.readFileSync(path.join(vdir, 'timing', 'words.json'), 'utf8')).filter((w) => w.e > from && w.s < to).map((w) => ({w: w.w, s: w.s, e: w.e}));
+  const words = JSON.parse(fs.readFileSync(path.join(vdir, 'timing', 'words.json'), 'utf8')).filter((w) => w.e > from && w.s < to).map((w) => ({w: censorMatch(w.w, censorLoad(ROOT))?.masked ?? w.w, s: w.s, e: w.e})); // sensitive words masked (tools/censor.mjs)
   fs.mkdirSync(path.dirname(sfile), {recursive: true});
   // the freeze (owner 2026-11-30): the outro voice starts 0.5 s into it, and the picture HOLDS 3 full seconds after the
   // voice ends (time for the viewer to act) → freeze = 0.5 + outro length + 3.0 (round up to the frame)

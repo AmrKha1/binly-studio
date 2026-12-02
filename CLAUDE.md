@@ -101,6 +101,7 @@ final render only in the cloud (this PC is too slow; local = stills/sheets only)
 | `node tools/art-check.mjs <folder|png…>` · `art.mjs check` · `art.mjs approve <name>` | ART CHECK GATE: every cut-out checked (holes, white fringe, specks, cut-off) + review sheet on night sky & magenta before any video uses it |
 | `node tools/silhouette.mjs list` · `search "name"` · `get <#> --as n` | shared animal/organism silhouettes (PhyloPic) |
 | `node tools/upload-pack.mjs` | YouTube description + captions.srt |
+| `node tools/censor.mjs` · `--test "words"` · `--skip i` · `--add a-b` | SENSITIVE WORDS (owner 2026-12-02, list: library/censor-words.json): the final mix mutes part of every listed spoken word (يقتل → «يق…»), captions + Short subtitles mask it (يق**), on-screen uses are flagged; runs inside the render gate; seo-pack/upload-pack keep listed words out of titles, tags, hashtags and descriptions |
 | `node tools/seo-pack.mjs [--slug s] [--titles "a\|b"]` | after upload-pack: YouTube SEO → youtube/seo.md — keyword research (real YouTube autocomplete), 5 checked titles ≤ 60, description, tags, 5 hashtags |
 | `node tools/compile-shots.mjs [Cxx]` | shot lists (videos/<slug>/shots/*.json) → chapter code |
 | `node tools/plan-check.mjs [Cxx]` | BEFORE building: flags long shots that go still, sentences with no visible change, monotony |

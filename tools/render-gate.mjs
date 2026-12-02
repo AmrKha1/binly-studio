@@ -40,6 +40,17 @@ const fingerprint = () => videoFingerprint(ROOT, slug);
   const g = path.join(vdir, 'vo-gate.json');
   if (!fs.existsSync(g)) add('voice', 'the voiceover is not locked by the voice gate (run new-video / vo-check)');
 }
+// 1b SENSITIVE WORDS (owner 2026-12-02, library/censor-words.json): spoken ones are muted in the final mix by
+// themselves (censor.json, refreshed here); words written ON SCREEN must be replaced in the picture
+{
+  const r = run('censor.mjs', ['--slug', slug]);
+  const out = (r.stdout + r.stderr).split(/\r?\n/);
+  const head = out.find((l) => /^censor:/.test(l));
+  if (head) console.log('  ' + head);
+  const at = out.findIndex((l) => /^ON SCREEN/.test(l));
+  if (at >= 0) out.slice(at + 1).filter((l) => /^\s+\S/.test(l)).forEach((l) => add('sensitive word', `${l.trim()} — replace it on screen (the voice is muted there; the picture must not show it)`));
+  if (r.status !== 0 && !head) add('sensitive word', 'tools/censor.mjs did not run — run it to see why');
+}
 // 2 project check (+ phone-size text in THIS video)
 {
   const r = run('check.mjs');

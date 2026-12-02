@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {ROOT, args} from './lib/render.mjs';
+import {loadList as censorLoad, matchWord as censorMatch} from './lib/censor.mjs';
 
 const a = args();
 const active = fs.readFileSync(path.join(ROOT, 'src', 'active.ts'), 'utf8').match(/videos\/([^']+)'/)?.[1];
@@ -61,6 +62,10 @@ const STOP_EN = new Set(
     'million billion thousand year years').split(/\s+/),
 );
 const STOP = AR ? STOP_AR : STOP_EN;
+// SENSITIVE WORDS (owner 2026-12-02, library/censor-words.json — the same list the voice censor mutes): never in a
+// title, tag, hashtag or description line. (سرقة-type words are NOT on the list: they stay allowed.)
+const censorList = censorLoad(ROOT);
+const sensitive = (s) => String(s ?? '').split(/[\s،,.;:!?؟…"«»“”()\[\]\-–—/_#]+/).filter((w) => w && censorMatch(w, censorList));
 const words = (s) => s.split(/[\s،,.;:!?؟…"«»“”()\[\]\-–—/]+/).filter(Boolean);
 // light stem: Arabic clitics (و ب ل ف ك + ال), English plural s
 const stem = (w) => {
@@ -390,6 +395,8 @@ const checkTitle = (t) => {
   const n = len(t);
   if (n > 60) issues.push(`${n} chars > 60`);
   if (AR && LATIN.test(t)) issues.push('Latin letters');
+  const sw = sensitive(t);
+  if (sw.length) issues.push(`sensitive word: ${sw.join(', ')}`);
   const bad = numIssues(t);
   if (bad.length) issues.push(`number not spoken: ${bad.join(', ')}`);
   const sp = spoils(t);
@@ -418,7 +425,7 @@ const hs = [];
 const pushH = (p) => {
   if (!p) return;
   const h = tagify(p);
-  if (len(h) < 3 || len(h) > 30 || (AR && LATIN.test(h)) || spoils(p).length || hs.some((x) => norm(x) === norm(h))) return;
+  if (sensitive(p).length || len(h) < 3 || len(h) > 30 || (AR && LATIN.test(h)) || spoils(p).length || hs.some((x) => norm(x) === norm(h))) return;
   hs.push(h);
 };
 pushH(usable.find((k) => k.core && words(k.phrase).length <= 3 && !k.spoiler)?.phrase ?? shortTitle);
@@ -441,7 +448,7 @@ let tagChars = 0;
 const pushT = (t) => {
   if (!t) return;
   t = t.replace(/[<>,]/g, '').trim();
-  if (!t || len(t) > 100 || /^[\d\s]+$/.test(t) || (AR && LATIN.test(t)) || tags.some((x) => x === t)) return;
+  if (!t || sensitive(t).length || len(t) > 100 || /^[\d\s]+$/.test(t) || (AR && LATIN.test(t)) || tags.some((x) => x === t)) return;
   const cost = tagCost(t) + (tags.length ? 1 : 0);
   if (tagChars + cost > 500 || tags.length >= 15) return;
   tags.push(t);
@@ -465,7 +472,7 @@ if (tags.length < 12) {
 } // fewer tags beat off-topic ones
 
 // ---------------------------------------------------------------- description
-const okLine = (s) => !(AR && LATIN.test(s)) && !spoils(s).length && !numIssues(s).length;
+const okLine = (s) => !sensitive(s).length && !(AR && LATIN.test(s)) && !spoils(s).length && !numIssues(s).length;
 const line1Src = hookSentences.find(okLine) ?? '';
 const line1 = len(line1Src) > 160 ? cutClause(line1Src, 150) + '…' : line1Src;
 const kwStems = new Set(usable.slice(0, 5).flatMap((k) => content(k.phrase).map(stem)));
@@ -474,11 +481,11 @@ const line2 =
     .filter((s) => s !== line1Src && okLine(s))
     .map((s) => ({s, n: content(s).map(stem).filter((x) => kwStems.has(x) || x === topicStem).length}))
     .sort((x, y) => y.n - x.n)
-    .find((x) => x.n > 0)?.s ?? `${TITLE}${AR ? '.' : '.'}`;
+    .find((x) => x.n > 0)?.s ?? (sensitive(TITLE).length ? '' : `${TITLE}.`);
 const line2Short = len(line2) > 160 ? cutClause(line2, 150) + '…' : line2;
 const stops = chapters.filter((c) => c.id !== hookId && !endIds.has(c.id) && !spoilerIds.has(c.id) && okLine(c.title ?? '')).map((c) => c.title.trim());
 const para = AR
-  ? `في هالفيديو: ${TITLE}، قصة ورا قصة: ${stops.slice(0, 6).join('، ')}${ladder || twistTease ? `… ${fem ? 'والأخيرة' : 'والأخير'} ما تتوقع${fem ? 'ها' : 'ه'}.` : '.'}`
+  ? `في هالفيديو: ${sensitive(TITLE).length ? '' : TITLE + '، '}قصة ورا قصة: ${stops.slice(0, 6).join('، ')}${ladder || twistTease ? `… ${fem ? 'والأخيرة' : 'والأخير'} ما تتوقع${fem ? 'ها' : 'ه'}.` : '.'}`
   : `In this video: ${TITLE}, story by story: ${stops.slice(0, 6).join(', ')}${ladder || twistTease ? "… and the last one you won't expect." : '.'}`;
 let chapterLines = read(path.join('youtube', 'chapters.txt')).trim().split('\n').filter(Boolean);
 if (!chapterLines.length) {
@@ -495,6 +502,7 @@ const L = AR
   : {chapters: 'Chapters:', sources: 'Sources:', src: (i) => `• [Source ${i}: name — link]`, cta: 'If you enjoyed it, like and subscribe 🔔'};
 const description = [line1, line2Short, '', para, '', ...(chapterLines.length ? [L.chapters, ...chapterLines, ''] : []), L.sources, L.src(1), L.src(2), L.src(3), '', L.cta, '', hs.slice(0, 3).join(' ')].join('\n');
 const descIssues = [];
+for (const c of chapterLines) { const sw = sensitive(c); if (sw.length) descIssues.push(`chapter line has a sensitive word (${sw.join(', ')}): «${c}» — rename that chapter`); }
 if (AR && LATIN.test(description.replace(/https?:\/\/\S+/g, ''))) descIssues.push('Latin letters outside source links');
 const dn = numIssues(description.split(L.chapters)[0]);
 if (dn.length) descIssues.push(`number not spoken: ${dn.join(', ')}`);

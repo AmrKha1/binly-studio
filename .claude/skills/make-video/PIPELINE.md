@@ -359,6 +359,8 @@ yellow/dark/murky/cheap frames) and watch the whole video as contact sheets at 2
 a slow entrance/fade, a long transition, a sag in the middle without a re-hook, a hook that doesn't deliver the
 promise in 5 s, an outro that drags → fix it (one builder round per chapter at most), then render.
 
+**Sensitive words (owner 2026-12-02)** — violent/shocking words in the voice (يقتل، يذبح، انتحار… list: `library/censor-words.json`) are MUTED in part by the final mix (the voiceover file is never touched) and masked in captions/Short subtitles: the render gate runs `node tools/censor.mjs` itself. Never WRITE such a word on screen (the gate fails it) — show the idea instead. A wrong match → `--skip <#>`; a missed one → `--add a-b`, or add it to the list for every future video.
+
 **5e · RENDER GATE (owner 2026-11-11 — never skip)** — after 5–5d: `node tools/render-gate.mjs --reviewed "<what you
 looked at>"`. It runs every automatic check (voice lock · check.mjs · phone text · plan-check · sync WEAK/FROZEN/BLANK ·
 sound density · numbers exactly as spoken · names spelled as in the script · every file exists · the LAYOUT SCAN: text on

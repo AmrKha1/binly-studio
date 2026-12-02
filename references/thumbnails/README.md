@@ -41,7 +41,8 @@ Flow (Nano Banana) now writes short Arabic words correctly (4 of 4 good images h
 came back broken as .bin — make 2 variants per idea). Write 3 ideas × 2 variants, 16:9, `download_quality: upscaled`,
 check every word, save 1280×720 JPG to videos/<slug>/youtube/. If a word is wrong but the picture is great → fall back
 to Thumb3 and draw the word in code. The owner's pick (thumbnail-C-amber-throne): red · purple · black panels, a price,
-then a big word, then «؟» over a burning book. The exact prompt (swap subjects, colours and words per video):
+then a big word, then «؟» over a pitch-black domed ancient library (black silhouette, gold rim light, glowing arched
+doorways, gold sparks, dark water reflections). The exact prompt (swap subjects, colours and words per video):
 
 > A YouTube thumbnail split into three tall vertical panels side by side, separated by thin white lines, read left to
 > right. Left panel: a huge glowing honey-orange carved amber wall panel in an ornate gold frame, warm golden light, on a
@@ -49,11 +50,11 @@ then a big word, then «؟» over a burning book. The exact prompt (swap subject
 > outline and drop shadow reading exactly "500 مليون $". Middle panel: a magnificent golden jewelled royal throne with
 > two jewelled peacocks with spread tails on its back, sparkling, on a royal purple background with soft light rays; at
 > the top, giant bold white Arabic text with a thick dark outline reading exactly "مليارات". Right panel: pitch black and
-> mysterious: a single old closed leather book with a gold geometric cover burning at its edges, golden light and dark
-> smoke rising, black background; at the top, a giant bold white question mark "؟" with a gold glow. The dollar sign is
+> mysterious: a huge ancient domed library building in black silhouette, outlined by a thin gold rim light, its arched
+> doorways glowing warm gold, gold sparks floating, dark water reflecting it, black night background; at the top, a giant bold white question mark "؟" with a gold glow. The dollar sign is
 > gold. Each subject is very large and fills the lower three quarters of its panel. Style: polished glossy YouTube
 > thumbnail illustration, clean bold dark outlines, rich cel shading, very saturated colours, high contrast.
 
 Why it won over the director's pick (B: hard drive → Bitcoin → library): three clearly different, very saturated panel
 colours (red / purple / black), three beautiful single objects (not a pile or a scene), and the mystery is a simple
-object with an action (a burning book), not a dark silhouette.
+object for the mystery: a dark domed building outlined in gold with glowing doorways.
