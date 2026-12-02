@@ -68,8 +68,18 @@ async function analyze() {
 // codec + bitrate, so the deep gradients and glows stay clean even for 1080p viewers; we still RENDER at 1080p — only the
 // final encode scales up). English stays 1080p. Override with --yt 1080|1440.
 const ytDefault = () => '1440'; // owner 2026-12-01: every video is delivered 2560×1440 60 fps CRF 12 (like ar-costly-mistakes; --yt 1080 = smaller file)
+// REAL 2K (owner 2026-12-02, TRIAL on the next video → owner decides to keep it): the final render DRAWS every frame at
+// 2560×1440 (the 1920×1080 design × 4/3 — same layout, more pixels; code-drawn text/lines get real extra detail), so the
+// 1440p master is no longer a stretched 1080p. Previews (--scale 0.5) are unchanged; a stretched 1080p master is no longer possible (lock below).
+const REAL_2K = '1.3333333333333333';
 async function render() {
-  const scale = a.scale ?? '1';
+  let scale = a.scale !== undefined ? String(a.scale) : (String(a.yt ?? ytDefault()) === '1440' ? REAL_2K : '1');
+  // NO-STRETCH LOCK (owner 2026-12-02: "no stretched, no fake — real 2K"): a 1440p master is NEVER a stretched 1080p
+  // render; any final scale other than 4/3 is drawn at real 2K instead. Previews (scale < 1) stay small and fast.
+  if (String(a.yt ?? ytDefault()) === '1440' && Number(scale) >= 1 && Math.abs(Number(scale) - 4 / 3) > 1e-6) {
+    console.log(`scale ${scale} would make a STRETCHED 1440p master — drawing it at real 2K instead (scale 4/3 → 2560×1440)`);
+    scale = REAL_2K;
+  }
   const from = a.from !== undefined ? String(a.from) : '';
   const to = a.to !== undefined ? String(a.to) : '';
   push(`render: ${slug}${from || to ? ` ${from}-${to}` : ''} scale ${scale}`);
@@ -78,7 +88,8 @@ async function render() {
   await wait(id, 'render');
   const outDir = path.join(ROOT, 'videos', slug, 'output');
   fs.mkdirSync(outDir, {recursive: true});
-  const base = from || to ? `${slug}-part-${from || 0}-${to || 'end'}${scale !== '1' ? '-preview' : ''}` : `${slug}${scale !== '1' ? '-preview' : ''}`;
+  const prev = Number(scale) < 1; // only a smaller-than-1080p render is a preview (real 2K = 4/3 is the final)
+  const base = from || to ? `${slug}-part-${from || 0}-${to || 'end'}${prev ? '-preview' : ''}` : `${slug}${prev ? '-preview' : ''}`;
   let name = `${base}.mp4`;
   for (let v = 2; fs.existsSync(path.join(outDir, name)); v++) name = `${base}-v${v}.mp4`;
   const tmp = path.join(ROOT, '.cache', `dl-${id}`);

@@ -52,7 +52,7 @@ Never a video model for plates/objects; keep `max_credits: 0`.
 
 # NIGHT LOOK — AZTIKA (Arabic) hero objects (owner 2026-11-08: copy the model video, references/universe-claude)
 The blocks above are the ENGLISH white-mode look. Arabic videos (lang "ar", or plan.json "look":"night") use the blocks
-below instead — `tools/art.mjs prompts` switches automatically. Worlds (sky, map, city, room…) are built in code
+below instead — `tools/art.mjs prompts` switches automatically. **Every Flow image is downloaded at the 2K upscale (`download_quality: "upscaled"`, owner 2026-12-02): the video is rendered at real 2560×1440.** Worlds (sky, map, city, room…) are built in code
 (kit/night-worlds); generated art is for the HERO OBJECTS the story is about (diamond, crown, palace, painting, capsule,
 money pile, land plot, car, ship…) — the glowing centrepiece of a shot. The glow, rays and sparkles are added in code
 (kit/night-fx HeroObject), never painted into the image. Measured references: crown + diamonds 2:28, money pile + land

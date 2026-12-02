@@ -5,7 +5,8 @@
 //   master; 1080p 30 fps was tried on ar-lost-treasures and dropped) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
 //   high-quality VBR (CRF 12 — the owner's standard; capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
 //   AAC-LC 384 kb/s stereo 48 kHz · "faststart" (moov atom first = web-optimised, starts playing/processing at once).
-// res 1440 = THE STANDARD (owner 2026-12-01): the 1080p render is upscaled to 2560×1440 (lanczos) — YouTube gives 1440p+ uploads its
+// res 1440 = THE STANDARD (owner 2026-12-01). Since 2026-12-02 (real 2K, trial) the render itself is 2560×1440, so this
+// scale is a no-op; an old --scale 1 render (1080p) is still upscaled to 2560×1440 (lanczos) — YouTube gives 1440p+ uploads its
 // better codecs (VP9/AV1) and more bitrate, so glows and night gradients stay clean even for 1080p viewers. res 1080 = previews only.
 export const YT_FPS = 60; // the delivered frame rate (owner 2026-12-01: 60 fps, like ar-costly-mistakes) — same as the render
 export const ytVideoArgs = ({res = 1440, fps = YT_FPS, fast = false} = {}) => {

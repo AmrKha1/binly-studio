@@ -112,6 +112,9 @@ the script/transcript, decide the generated art (rules + exact prompt blocks: do
 3. `node tools/art.mjs prompts <slug>` → art/prompts.json + art/prompts.md (owner fallback).
 4. ONE `flow_generate` call: project `art-<slug>`, scenes = art/prompts.json (model Nano Banana 2.1 = DEFAULT, omit `model`;
    Pro only if the owner asks; for speed → Nano Banana 2 Lite — docs/ART-STYLE.md "Image model ORDER"; max_credits 0 — free).
+   **EVERY Flow image is downloaded at the 2K upscale (owner 2026-12-02): `download_quality: "upscaled"` on every scene —
+   art, fixes, thumbnails (art/prompts.json already has it); a re-download = `flow_download` with `quality: "upscaled"`.
+   The final render draws at real 2560×1440, so 1K art would be the soft spot.**
    Then keep working; check back with `flow_wait` only when you need the art (never poll in a loop).
 5. When done: `node tools/art.mjs ingest <slug>` → objects cut out (frames removed, enclosed gaps opened), named, added
    to the library, copied into public/<slug>/ (sizes in public/<slug>/art.json).
@@ -397,7 +400,11 @@ say so and let the owner decide. **HOW each Short hooks, holds and sends viewers
 the long master + library/vo/short-outro.* over the 3.5 s freeze) → `videos/<slug>/output/<slug>-short-1.mp4`. Tell the
 owner: publish it AFTER the long video and link it to the long video in YouTube Studio ("Related video").
 
-**8 · Deliver** — ⚑ **USAGE REPORT REMINDER (owner 2026-11-28):** if this is the SECOND Arabic video (the one after
+**8 · Deliver** — ⚑ **REAL 2K TRIAL (owner 2026-12-02):** the first video rendered at real 2560×1440 (cloud.mjs default
+since then) — report the file size, the render time and a crop comparison (one text-heavy frame: `still.mjs --scale 1`
+stretched ×4/3 vs `--scale 1.3333333333333333`), and ASK the owner: keep real 2K or go back to the stretched 1080p? Write
+the answer into CLAUDE.md "Rules that never bend" + tools/cloud.mjs, then delete this reminder.
+⚑ **USAGE REPORT REMINDER (owner 2026-11-28):** if this is the SECOND Arabic video (the one after
 ar-costly-mistakes) — fill the usage report in docs/MODEL-TEST.md, put the numbers in REPORT.md and the final message,
 and ASK the owner: stay all Opus, or bring Sonnet back for some chapters? Write their answer into step 4, then delete
 this reminder.
