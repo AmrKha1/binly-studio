@@ -44,3 +44,5 @@ Owner: full autonomy ("you are the director… I leave you in charge"). Flow con
 - Then: chapter-1 preview (cloud.mjs render ar-strange-places --from 0 --to 28.17 --scale 0.5) → owner watches (STOP 2)
   → full render → QA → Short (STOP 4) → upload pack.
 - Polish list above (raft icon C01, small icons C06 S13, C07 S5 start, C02 S7 empty beats) — optional, after the gate.
+
+## 2026-12-02 — gate GO (round 3), chapter-1 preview rendered (videos/ar-strange-places/output/ar-strange-places-part-0-28.17-preview.mp4). STOP 2: waiting for the owner on the feel → then full render `node tools/cloud.mjs render ar-strange-places`.
