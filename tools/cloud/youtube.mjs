@@ -1,7 +1,7 @@
 // YOUTUBE MASTER (owner 2026-11-08): the final file is made to YouTube's own upload recommendations
 // (support.google.com/youtube/answer/1722171) so it uploads fast, processes fast and keeps its quality:
 //   MP4 · H.264 High profile · progressive · 4:2:0 (yuv420p) · BT.709 colour TAGGED (no colour shift on YouTube) ·
-//   constant frame rate YT_FPS = 60 (owner 2026-12-01: every video = 2560×1440 60 fps CRF 12 — exactly the ar-costly-mistakes
+//   constant frame rate YT_FPS = 60 (owner 2026-12-01: every video = 2560×1440 60 fps CRF 12 — the ar-costly-mistakes delivery settings (drawn at real 2K since 2026-12-02)
 //   master; 1080p 30 fps was tried on ar-lost-treasures and dropped) · closed GOP of half the frame rate (keyframe every 0.5 s) · 2 B-frames ·
 //   high-quality VBR (CRF 12 — the owner's standard; capped, aq-mode 3 against banding in dark gradients) — YouTube re-encodes everything, so a richer source = a sharper result ·
 //   AAC-LC 384 kb/s stereo 48 kHz · "faststart" (moov atom first = web-optimised, starts playing/processing at once).

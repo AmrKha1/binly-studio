@@ -57,8 +57,8 @@ floor, mains hum, clipping in the original parts, even delivery) → vo-check.md
 Chunks render near-lossless (`--color-space=bt709 --jpeg-quality=100 --crf=12`), then assemble encodes ONCE to YouTube's
 upload spec (tools/cloud/youtube.mjs, support.google.com/youtube/answer/1722171): MP4, H.264 High, yuv420p, BT.709
 tagged, CFR 60, closed GOP 0.5 s, 2 B-frames, CRF 12 VBR + aq-mode 3 (no banding in dark gradients), AAC-LC 384k 48 kHz
-stereo, faststart, audio −14 LUFS / −1 dBTP. The QA report lists every spec check. `cloud.mjs render <slug> --yt 1440` =
-optional 2560×1440 upscale (YouTube gives 1440p+ its better codecs; A/B test it once). `tools/youtube-export.mjs` does
+stereo, faststart, audio −14 LUFS / −1 dBTP. The QA report lists every spec check. `cloud.mjs render <slug>` =
+the 2560×1440 master DRAWN at real 2K (owner 2026-12-02 — no stretching; YouTube gives 1440p+ its better codecs). `tools/youtube-export.mjs` does
 the same for any existing file. This PC also has a FULL ffmpeg on PATH (winget Gyan.FFmpeg 9.0.2) — the export tool uses it.
 
 ## Optional, outside the Studio

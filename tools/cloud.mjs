@@ -1,7 +1,7 @@
 // Cloud jobs on GitHub Actions (free, parallel). Run long ones in the background.
 //   node tools/cloud.mjs push ["message"]                 commit + push the studio (code, plans, timing)
 //   node tools/cloud.mjs analyze <slug> [--model small.en] transcribe + align → videos/<slug>/timing/
-//   node tools/cloud.mjs render <slug> [--scale 0.5] [--from 120 --to 210] [--yt 1440]   (YouTube master 1080 default, or 1440 upscale)
+//   node tools/cloud.mjs render <slug> [--scale 0.5] [--from 120 --to 210] [--yt 1440]   (the 2560×1440 master, drawn at real 2K)
 //        → videos/<slug>/output/<file>.mp4 + videos/<slug>/qa/<label>/ (qa_report.md, sheet-NN.png)
 //   node tools/cloud.mjs runs                             recent runs
 import fs from 'node:fs';
@@ -65,9 +65,9 @@ async function analyze() {
 }
 
 // the YouTube upload size: Arabic (AZTIKA) = 1440p by default (owner 2026-11-11: YouTube gives 1440p uploads its better
-// codec + bitrate, so the deep gradients and glows stay clean even for 1080p viewers; we still RENDER at 1080p — only the
-// final encode scales up). English stays 1080p. Override with --yt 1080|1440.
-const ytDefault = () => '1440'; // owner 2026-12-01: every video is delivered 2560×1440 60 fps CRF 12 (like ar-costly-mistakes; --yt 1080 = smaller file)
+// codec + bitrate, so the deep gradients and glows stay clean even for 1080p viewers). Since 2026-12-02 the frames are
+// DRAWN at real 2560×1440 (REAL_2K below) — nothing is stretched. --yt 1080 = a smaller 1080p file (drawn at 1080p).
+const ytDefault = () => '1440'; // owner 2026-12-01: every video is delivered 2560×1440 60 fps CRF 12 (the ar-costly-mistakes delivery settings — drawn at real 2K now; --yt 1080 = smaller file)
 // REAL 2K (owner 2026-12-02, TRIAL on the next video → owner decides to keep it): the final render DRAWS every frame at
 // 2560×1440 (the 1920×1080 design × 4/3 — same layout, more pixels; code-drawn text/lines get real extra detail), so the
 // 1440p master is no longer a stretched 1080p. Previews (--scale 0.5) are unchanged; a stretched 1080p master is no longer possible (lock below).

@@ -402,8 +402,8 @@ owner: publish it AFTER the long video and link it to the long video in YouTube 
 
 **8 · Deliver** — ⚑ **REAL 2K TRIAL (owner 2026-12-02):** the first video rendered at real 2560×1440 (cloud.mjs default
 since then) — report the file size, the render time and a crop comparison (one text-heavy frame: `still.mjs --scale 1`
-stretched ×4/3 vs `--scale 1.3333333333333333`), and ASK the owner: keep real 2K or go back to the stretched 1080p? Write
-the answer into CLAUDE.md "Rules that never bend" + tools/cloud.mjs, then delete this reminder.
+stretched ×4/3 vs `--scale 1.3333333333333333`), and show the owner (he chose real 2K and NO stretching, ever — the lock in cloud.mjs stays). Mark it confirmed in
+CLAUDE.md "Rules that never bend" (drop the word TRIAL), then delete this reminder.
 ⚑ **USAGE REPORT REMINDER (owner 2026-11-28):** if this is the SECOND Arabic video (the one after
 ar-costly-mistakes) — fill the usage report in docs/MODEL-TEST.md, put the numbers in REPORT.md and the final message,
 and ASK the owner: stay all Opus, or bring Sonnet back for some chapters? Write their answer into step 4, then delete
