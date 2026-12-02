@@ -1,0 +1,347 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 115.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "wipe"
+   },
+   "flow": "object",
+   "fallback": "natron-lake-tile missing → HeroObject draw: a floating tile with a red lake, white-pink salt crust and a tiny dark volcano cone",
+   "note": "the STATION SIGN: red mist + slow red Rays (tone red); HeroObject natron-lake-tile (h≈420, x 960, y 610, glow '#FF4B5B', enter rise 115.80) + RevealRing; WordPop (y≈190, size 130): «بحيرة» white 115.80 · «ناترون» gold 116.35 (on screen ALWAYS ناترون)",
+   "beats": [
+    115.8,
+    116.35
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 117.04,
+   "custom": true,
+   "mode": "image",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "stone-flamingo missing → drawn chalky grey-white flamingo silhouette (one leg, hairline cracks) on a dark rock",
+   "note": "a dark violet desk under one warm lamp. ≈117.70 «صورها» a PHOTO PRINT (cream border, slight tilt, h≈560) slaps down (shutter + soft flash): inside, the red lake at dusk and a stone-flamingo (art) standing on one leg on a dark rock; ≈118.35 «طيور واقفة» push into the photo (1.0 → 1.25); ≈120.25 «مو حيّة» a thin heartbeat line under the bird beeps twice and goes FLAT (short flat tone), greys out",
+   "beats": [
+    117.7,
+    118.35,
+    120.25
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 121,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "the S2 drawn stone bird",
+   "note": "the bird alone (the photo border dissolves away), close: ≈120.90 «متحجرة» stone grain + hairline cracks creep up its body, the colour drains to chalk (grind); ≈122.50 «تماثيل» a museum Spotlight snaps on from above and a dark stone plinth slides under it — a statue in a gallery; two more stone flamingos fade in on plinths behind, smaller",
+   "beats": [
+    120.9,
+    122.5
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 123.22,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "news",
+   "note": "VIRAL: ≈123.75 «انتشرت» copies of the stone-bird photo pop on 5 small Phones (night-ui) across the frame one after another, share arrows fly between them (swish); ≈124.30 «بعنوان» a front page slaps in centre (Newspapers, PaperStorm behind) — headline «البحيرة اللي تحوّل الحيوانات لحجر» (≥ 56), the stone-bird photo on it; ≈127.50 «لحجر» the word «لحجر» flashes gold on the headline (pop)",
+   "beats": [
+    123.75,
+    124.3,
+    127.5
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 127.98,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "map",
+   "flow": "plate",
+   "fallback": "drawn wide lake: deep red water, white-pink salt crusts, a dark volcano cone on the horizon, dusk violet sky",
+   "note": "PlateWorld natural bg/natron-lake.jpg (pan R → L, s 1.0 → 1.15) + PlateFx dust/heat. ≈128.70 «تنزانيا» a small neon inset map top-left (NightMap neon, East Africa bbox, Tanzania glowing, a red pin on the lake) + white NPill «تنزانيا» (48); ≈129.90 «أحمر» the water's red deepens — a slow red ripple spreads across the lake; ≈131.15 «قاسية» the white salt crusts fizz with tiny bubbles, wisps rise; ≈132.30 «ما يتصدق» a red danger glow pulses along the shoreline",
+   "beats": [
+    128.7,
+    129.9,
+    131.15,
+    132.3
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 133.38,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "drawn white salt cubes (sparkling)",
+   "note": "dark teal-red science look (ScienceWorld, red tint) + HoloRing: a glass beaker of the red lake water, close. ≈133.30 «مالحة مَرّة» salt-crystals (art) grow on the rim and inside (crystal sparkles) + white NPill «مالحة مَرّة» (48); ≈136.05 «تحرق الجلد» a red hazard diamond pops right: a hand icon with sting lines; ≈136.95 «والعيون» a second hazard diamond: an eye icon squinting with sting lines (icons only, no gore)",
+   "beats": [
+    133.3,
+    136.05,
+    136.95
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 137.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "note": "RoomWorld as a kitchen (warm wall, a shelf, the under-sink cabinet): the beaker of red water on the counter at right; ≈137.55 «قريبة من قوة» two empty glass gauge tubes rise behind the counter; ≈138.65 «المنظفات القوية» a household cleaner spray bottle (drawn: generic white/blue bottle, a hazard diamond, NO text) slides in at left; ≈139.30 both tubes fill red to almost the same height (the lake's a hair lower) + white NPills «البحيرة» / «المنظفات» (48) under them; ≈140.30 «في البيت» the camera pulls back to show the whole kitchen",
+   "beats": [
+    138.65,
+    139.3,
+    140.3
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 140.76,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "count",
+   "spoken": "أحيانًا توصل 60 درجة",
+   "note": "close, drawn: the red lake surface steaming (heat haze, small bubbles). ≈140.70 «وحرارتها» a big glass thermometer (gold rim, red column) plunges in (splash); ≈141.80 «أحيانًا توصل» the red column climbs; ≈142.75 «60» CountNumber «60» (170, beside the thermometer) lands gold; ≈143.10 «درجة» white NPill «درجة» (48) under it; the heat shimmer thickens",
+   "beats": [
+    140.7,
+    141.8,
+    142.75,
+    143.1
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 144.06,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "note": "SPLIT with a gold seam: left = an ordinary grey-green shore, right = the red Natron shore; on each a small pale grey bird silhouette lying still (no gore). ≈145.55 «ما تتحلل» LEFT: a small clock spins and the bird fades to a dashed outline then blows away as dust (normal); ≈146.50 «مثل العادة» white NPill «مثل العادة» (48) on the left; RIGHT: the bird STAYS — a gold ring pulses on it",
+   "beats": [
+    145.55,
+    146.5
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 147.34,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "the S2 drawn stone bird + drawn salt cubes",
+   "note": "push into the RIGHT bird (the seam slides away): ≈147.25 «الأملاح» salt-crystals sparkle and settle over it (glints); ≈147.80 «تنشّفها» droplets steam off it (wisps, hiss); ≈148.40 «وتحفظها» a glassy white crust coats it (sheen sweep); ≈150.00 «يشبه الحجر» it rises upright as the chalky stone-flamingo (art crossfade) on its rock — the statue from the photo (stone grind)",
+   "beats": [
+    147.25,
+    147.8,
+    148.4,
+    150
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S11",
+   "start": 151,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "signature": true,
+   "idea": "the camera pulls out of the famous 'stone bird' photo through the lens of a tripod camera — and finds the photographer standing the dead birds up himself",
+   "flow": "plate",
+   "fallback": "the S5 drawn lake shore; photo-camera missing → drawn black camera with a gold lens ring on a tripod",
+   "note": "★ SIGNATURE (brief). bg/natron-lake.jpg (shore, dusk). Starts INSIDE the famous photo (the S2 composition fills the frame). NEAR-SILENCE 151.00–151.68 (ambience drops). ≈152.10 «لازم تعرفه» the photo's border glows; ≈152.80 «الصور المشهورة هذي» it wobbles; ≈153.75 «المصوّر» PULL BACK — the photo shrinks into the viewfinder of a camera on a tripod (photo-camera art), revealing the PHOTOGRAPHER (StoryPerson man + safari hat + vest, gold rim) kneeling by the rock + white NPill «المصوّر» (48) ≈154.00; ≈155.60 «جمع الطيور الميتة» he lifts a stone flamingo from a short row of them on the sand; ≈156.75 «ووقّفها» he stands it upright on the rock and tilts its neck into the famous pose; PAYOFF ≈157.25 «بهالشكل» he steps to the tripod — CLICK: white flash 0.4 and a photo border snaps around the frame: the exact famous photo, staged",
+   "beats": [
+    152.1,
+    153.75,
+    155.6,
+    156.75,
+    157.25
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 157.82,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "list",
+   "flow": "object",
+   "fallback": "drawn pink flamingo silhouette in flight (long neck, black wing tips)",
+   "note": "drawn red lake at dusk, two halves: LEFT the stone bird on its rock — ≈159.05 «تحفظ الجثث» green MarkPill ✔ «تحفظ الجثث» (48, ding); RIGHT ≈159.90 «بس» a live pink lesser-flamingo (art) flies across the sky (wing flaps); ≈160.45 «ما تجمّد» a grey stone ripple chases its wings, cracks and falls off — it flies on; ≈161.15 «وهو طاير» red MarkPill ✖ «ما تجمّد طير وهو طاير» (48, thump)",
+   "beats": [
+    159.05,
+    159.9,
+    160.45,
+    161.15
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 161.78,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "lineup",
+   "note": "RE-HOOK: drawn red lake, low angle at dusk; ≈161.70 «والأغرب» near-silence beat, the camera rises slowly over the red water; ≈164.10 «أغلب الكائنات» ghost animal silhouettes (fish, frog, zebra, antelope — PhyloPic via tools/silhouette.mjs, white dashed glow) pop along the shore; ≈165.00 / 165.40 / 165.80 «ما تقدر تعيش» each gets a small red ✖ and fades",
+   "beats": [
+    161.7,
+    164.1,
+    165,
+    165.8
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 166.16,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "spoken": "تقريبًا ثلاث أرباع",
+   "flow": "object",
+   "fallback": "drawn pink flamingo silhouettes (standing, one leg)",
+   "note": "dark pink-violet stage: MassGrid of 20 lesser-flamingo icons (art, h≈90; 4 rows × 5), all grey. ≈166.85 «ثلاث أرباع» 15 of them light up PINK row by row (glow, ticks) — exactly ¾; ≈167.35 gold NPill «تقريبًا ثلاث أرباع» (56) on top; ≈168.10 «الفلامنغو الصغير» white NPill «الفلامنغو الصغير» (48) under the grid; ≈169.20 «في العالم كله» a faint glowing globe outline grows behind the grid",
+   "beats": [
+    166.85,
+    167.35,
+    168.1,
+    169.2
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 169.78,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "plate",
+   "fallback": "drawn white salt flat with small mud mounds, a band of red caustic water around it, cracked near shore; hyena missing → PhyloPic hyena silhouette with a cyan rim",
+   "note": "PlateWorld natural bg/natron-nest-flats.jpg (wide, slow push) + PlateFx dust. The 15 pink flamingos fly in from S14 (carry) and land on the salt flats; ≈170.25 «تنولد» chicks pop up on the mud nests (flamingo-chick-nest art ×5, staggered 170.25–170.90, cheeps); ≈170.80 «أطرافها» a gold ring outlines the nest island; ≈171.40 «ليش؟» a gold «؟» pops over the flats; ≈172.10 «لأن المويه قاسية» camera pulls back: the band of red caustic water around the island glows red and fizzes; ≈174.45 «ولا حيوان مفترس» a spotted-hyena (art) prowls in on the near shore (walk, growl); ≈175.70 «يقدر يقطعها» it dips a paw in the red water — sizzle + steam puff — it yelps and backs off (move()); ≈176.95 «للأعشاش» the chicks sit safe, a soft gold shield ring pulses round the nests",
+   "beats": [
+    170.25,
+    170.8,
+    171.4,
+    172.1,
+    174.45,
+    175.7,
+    176.95
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 177.64,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (Wahbah + Darvaza pins lit) — focus natron at 177.55 (turn 1.0 s from Turkmenistan). The RuleTablet, BIGGER than C03's (w≈900, h≈380, x≈1180, y≈580, in front of the globe, clear of AZTIKA) rises ≈177.90 «أخطر بحيرة» with «أخطر بحيرة» (stone thud). NEAR-SILENCE 179.10–179.82. ≈180.05 «أأْمَن» CRACK (crackAt 180.05: cracks, gold light, chips, thump); ≈180.60 «مكان» FLIP (flipAt 180.60) → truth «أأْمَن مكان لصغارها» (gold) + RevealRing; ≈181.00 «لصغارها» a tiny flamingo-chick (art) peeks over the tablet's corner (pop)",
+   "beats": [
+    177.9,
+    180.05,
+    180.6,
+    181
+   ],
+   "host": [
+    {
+     "at": 177.64,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the rule"
+    },
+    {
+     "at": 180.05,
+     "pose": "wow",
+     "why": "the deadliest lake is the safest nursery"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 181.66,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "note": "camera pulls back to the whole globe: ≈181.60 «وإذا نيترون» the gold route draws darvaza → natron (181.60–182.40, soft whoosh); ≈182.45 «بحيرة» PIN DROPS on Tanzania (thump + ground ring) + icon disc natron-lake-tile pops 182.60 + white NPill «بحيرة ناترون» (48); ≈183.00 «يعيش» the tablet (truth side) flies and shrinks onto the pin (flyTo at 183.00, whoosh) → the mini chip clinks beside the disc ≈183.55",
+   "beats": [
+    181.6,
+    182.45,
+    183,
+    183.55
+   ],
+   "host": [
+    {
+     "at": 182.45,
+     "pose": "point",
+     "why": "points at the new pin"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S18",
+   "start": 184.26,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "TEASE: ≈184.20 «فالمحطة الجاية» the globe turns east across the Gulf of Aden toward the Indian Ocean (focus lon 53.9 lat 12.5, 1.2 s) — the three lit pins slide left; ≈186.50 «مليان حياة» a burst of green sparkles + tiny leaves rises from an island-sized spot off Yemen (no pin, no name, soft shimmer); ≈188.30 «ما تلقاها في أي مكان ثاني» a black silhouette of a strange umbrella-shaped tree (DragonTree silhouette or dragon-blood-tree art blacked out, green rim) pops over the spot with a small gold «؟». OUT: StripeWipe ≈189.40 into C05",
+   "beats": [
+    184.2,
+    186.5,
+    188.3
+   ],
+   "host": [
+    {
+     "at": 186.5,
+     "pose": "think",
+     "why": "«مكان مليان حياة» — what could it be?"
+    },
+    {
+     "at": 189.3,
+     "off": true
+    }
+   ],
+   "ok": "the globe visit is one board return (S16–S18, 12.2 s: crack → pin → tease) — the camera travels between beats",
+   "in": {
+    "kind": "cut"
+   }
+  }
+ ]
+}

@@ -2155,5 +2155,545 @@
   "w": 2752,
   "h": 1536,
   "from": "manual"
+ },
+ "desert-highway": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/desert-highway.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "wahbah-rim": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/wahbah-rim.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "karakum-rig-1971": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/karakum-rig-1971.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "darvaza-night": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/darvaza-night.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "natron-lake": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/natron-lake.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "natron-nest-flats": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/natron-nest-flats.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "socotra-coast": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/socotra-coast.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "socotra-plateau": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/socotra-plateau.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "dallol-pools": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/dallol-pools.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "wadi-hitan": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/wadi-hitan.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "tethys-sea": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/tethys-sea.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "richat-ground": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/richat-ground.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "point-nemo-ocean": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/point-nemo-ocean.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "spacecraft-seabed": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/spacecraft-seabed.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-strange-places"
+ },
+ "white-desert-suv": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/white-desert-suv.png",
+  "w": 862,
+  "h": 524,
+  "from": "ar-strange-places"
+ },
+ "wahbah-crater-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/wahbah-crater-tile.png",
+  "w": 845,
+  "h": 632,
+  "from": "ar-strange-places"
+ },
+ "flaming-meteor": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/flaming-meteor.png",
+  "w": 644,
+  "h": 638,
+  "from": "ar-strange-places",
+  "check": [
+   "SPECKS (6 loose bits)"
+  ],
+  "approved": "2026-12-01"
+ },
+ "drilling-derrick": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/drilling-derrick.png",
+  "w": 452,
+  "h": 845,
+  "from": "ar-strange-places",
+  "check": [
+   "HOLE (1 white gap, 0.4 % of the object)"
+  ],
+  "approved": "2026-12-01"
+ },
+ "darvaza-fire-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/darvaza-fire-tile.png",
+  "w": 845,
+  "h": 663,
+  "from": "ar-strange-places"
+ },
+ "salt-crystals": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "desert",
+   "crater",
+   "night"
+  ],
+  "file": "el/salt-crystals.png",
+  "w": 570,
+  "h": 600,
+  "from": "ar-strange-places",
+  "check": [
+   "SPECKS (5 loose bits)"
+  ]
+ },
+ "stone-flamingo": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/stone-flamingo.png",
+  "w": 522,
+  "h": 736,
+  "from": "ar-strange-places"
+ },
+ "lesser-flamingo": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/lesser-flamingo.png",
+  "w": 507,
+  "h": 741,
+  "from": "ar-strange-places"
+ },
+ "flamingo-chick-nest": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/flamingo-chick-nest.png",
+  "w": 615,
+  "h": 577,
+  "from": "ar-strange-places"
+ },
+ "photo-camera": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/photo-camera.png",
+  "w": 755,
+  "h": 586,
+  "from": "ar-strange-places"
+ },
+ "spotted-hyena": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/spotted-hyena.png",
+  "w": 798,
+  "h": 607,
+  "from": "ar-strange-places"
+ },
+ "natron-lake-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "lake",
+   "flamingo",
+   "night"
+  ],
+  "file": "el/natron-lake-tile.png",
+  "w": 811,
+  "h": 615,
+  "from": "ar-strange-places"
+ },
+ "dragon-blood-tree": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/dragon-blood-tree.png",
+  "w": 743,
+  "h": 698,
+  "from": "ar-strange-places"
+ },
+ "red-resin-jar": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/red-resin-jar.png",
+  "w": 506,
+  "h": 640,
+  "from": "ar-strange-places"
+ },
+ "socotra-chameleon": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/socotra-chameleon.png",
+  "w": 682,
+  "h": 545,
+  "from": "ar-strange-places"
+ },
+ "striped-land-snail": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/striped-land-snail.png",
+  "w": 686,
+  "h": 506,
+  "from": "ar-strange-places"
+ },
+ "dallol-pools-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/dallol-pools-tile.png",
+  "w": 764,
+  "h": 645,
+  "from": "ar-strange-places"
+ },
+ "car-battery": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "island",
+   "socotra",
+   "dallol",
+   "night"
+  ],
+  "file": "el/car-battery.png",
+  "w": 648,
+  "h": 618,
+  "from": "ar-strange-places"
+ },
+ "whale-fossil": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/whale-fossil.png",
+  "w": 1189,
+  "h": 401,
+  "from": "ar-strange-places"
+ },
+ "ancient-whale": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/ancient-whale.png",
+  "w": 1025,
+  "h": 590,
+  "from": "ar-strange-places"
+ },
+ "city-bus": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/city-bus.png",
+  "w": 792,
+  "h": 398,
+  "from": "ar-strange-places"
+ },
+ "eye-of-sahara-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/eye-of-sahara-tile.png",
+  "w": 890,
+  "h": 704,
+  "from": "ar-strange-places"
+ },
+ "old-satellite": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/old-satellite.png",
+  "w": 756,
+  "h": 543,
+  "from": "ar-strange-places"
+ },
+ "cargo-spacecraft": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "whale",
+   "sahara",
+   "space",
+   "night"
+  ],
+  "file": "el/cargo-spacecraft.png",
+  "w": 775,
+  "h": 484,
+  "from": "ar-strange-places"
+ },
+ "microscope": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "ocean",
+   "science",
+   "night"
+  ],
+  "file": "el/microscope.png",
+  "w": 420,
+  "h": 693,
+  "from": "ar-strange-places"
+ },
+ "alien-water-planet": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "ocean",
+   "science",
+   "night"
+  ],
+  "file": "el/alien-water-planet.png",
+  "w": 620,
+  "h": 623,
+  "from": "ar-strange-places"
+ },
+ "yellow-life-raft": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "ocean",
+   "science",
+   "night"
+  ],
+  "file": "el/yellow-life-raft.png",
+  "w": 682,
+  "h": 467,
+  "from": "ar-strange-places"
+ },
+ "pacific-ocean-tile": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "ocean",
+   "science",
+   "night"
+  ],
+  "file": "el/pacific-ocean-tile.png",
+  "w": 686,
+  "h": 646,
+  "from": "ar-strange-places"
+ },
+ "falling-spacecraft": {
+  "kind": "el",
+  "tags": [
+   "places",
+   "ocean",
+   "science",
+   "night"
+  ],
+  "file": "el/falling-spacecraft.png",
+  "w": 615,
+  "h": 649,
+  "from": "ar-strange-places"
  }
 }

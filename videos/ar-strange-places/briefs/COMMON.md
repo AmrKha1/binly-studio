@@ -58,3 +58,19 @@ If a file is missing when you build, use the shot's "fallback" and say so in you
 6. Sound gains stay 1.0 in sfx/Cxx.json (0.8 slams; lower only for ambience).
 7. Risers are rare: only before the chapter's ONE biggest reveal.
 8. Natron: dead birds are shown as chalky stone statues (the art), never gore. Spacecraft fall without explosions near people.
+
+## Director notes after planning + art (2026-12-01)
+- **TIMES IN ONE PLACE (the voice will shift):** every absolute time in Cxx.custom.tsx lives in the `const T = {…}` table at
+  the top of the file (durations/offsets may be literal; absolute cue times never). sfx/Cxx.json times are absolute too.
+  The director later adds one constant Δ to every T value, sfx time, shots JSON and globe.json when the Al-Wahbah part
+  arrives. GlobeBoard data: import videos/ar-strange-places/globe.json (stations, rule times, pin times) — never copy it.
+- Art that EXISTS (public/ar-strange-places/el/): all of COMMON's list EXCEPT salt-crystals (cut-out failed → draw salt in
+  code) and flamingo-flock (missing → several lesser-flamingo copies). alien-water-planet came out as EARTH → do NOT use it
+  for "another planet": use kit `Planet` (code) instead. Library added: space-station · astronaut · skyscraper · rocket.
+  All 14 plates exist (bg/*.jpg) — dusk/night versions, rich and on-style.
+- Shared pieces are built (src/videos/ar-strange-places/shared, index.ts): GlobeBoard (+ GlobeScene, globeCamT, globePinXY,
+  PLACE_ICONS) · RuleTablet · EarthSlice (+ sliceAnchors) · WhaleSkeleton (+ whaleLegsXY: the legs are ~60 px → push in or
+  Callout when they light up) · DragonTree (+ dragonCutXY; being polished) · NemoPoint (+ nemoKm). Props in each file
+  header; demos in Gallery strange / strange2 / strange3. Use the Flow icon tiles as GlobeBoard icons where they exist.
+- Signatures (8): C01 S6 · C03 S7 · C04 S11 · C05 S4 · C06 S13 · C07 S7 · C08 S6 · C09 S17 (+ C02's one when recorded).
+  Shots that lost the ★ (C05 S12, C06 S15, C07 S8) keep their brief detail — build them as written.

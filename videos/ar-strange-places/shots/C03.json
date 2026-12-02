@@ -1,0 +1,319 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 56.59,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "in": {
+    "kind": "wipe"
+   },
+   "flow": "object",
+   "fallback": "darvaza-fire-tile missing → HeroObject draw: a floating sand tile (thick outline, bevel) with a round pit full of orange flame tongues",
+   "note": "the STATION SIGN: orange Rays + embers; HeroObject darvaza-fire-tile (h≈430, x 960, y 610, glow '#FF8A2A', enter rise at 56.62) + RevealRing; WordPop (y≈190, size 130): «الحفرة» white 56.62 · «المشتعلة» gold 57.15. Fire roar swells",
+   "beats": [
+    56.62,
+    57.15
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 57.96,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline desert (dusk) + drilling-derrick art (or drawn steel derrick) + two drawn trailers and pipes on the sand",
+   "note": "PlateWorld natural bg/karakum-rig-1971.jpg, wide → closer on the derrick (s 1.0 → 1.2, move toward x≈1100) + PlateFx dust. YearBadge «1971» (top-right x≈1480 y≈230, from 2024 counting BACK, accelerating, label «سنة», at 57.90 → lands on 1971 ≈58.80); ≈60.95 «صحراء تركمانستان» white NPill «صحراء تركمانستان» (48) under the badge; ≈62.40 «فريق سوفييتي» four engineers (StoryPerson engineer + hardhat + overalls, red-orange rim '#FF7A45') walk in to the derrick (walk, move()); ≈63.20 «يحفر» the drill turns, the derrick bobs (clank loop); ≈64.45 «غاز ونفط» two icon discs pop over the drill: a blue gas flame + white NPill «غاز», a black oil drop + white NPill «نفط» (48)",
+   "beats": [
+    58.25,
+    60.95,
+    62.4,
+    63.2,
+    64.45
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 65.28,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "the camera drops below the sand (the plate's ground line matches the slice's surface): EarthSlice (shared) — desert surface with the derrick (drilling-derrick art or EarthSlice's drawn rig) + the four tiny engineers; under it a dark gas pocket (gas at 65.20). ≈65.20 «وفجأة» everything shakes (rumble), dust puffs; ≈67.10 «انهارت» collapse {at 67.10, rigX = derrick x}: the roof over the pocket caves in, the engineers run off left (move()); ≈67.70 «والحفّارة» the derrick tilts; ≈69.15 «طاحت» it slides down into the hole (crash); ≈69.70 «حفرة كبيرة» dust settles round a big dark hole",
+   "beats": [
+    65.2,
+    67.1,
+    67.7,
+    69.15,
+    69.7
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 70.62,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "back on the SURFACE, close, dusk (SunsetWorld desert, low sun, long shadows): the fresh dark hole in the sand with broken rock edges. ≈71.30 «بدت تطلّع» violet-grey gas wisps curl up out of it (hiss), heat haze shimmers; ≈72.30 «غاز» cyan NPill «غاز» (48) pops beside the wisps; the gas thickens",
+   "beats": [
+    71.3,
+    72.3
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 72.84,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "same world, camera pulls back: the four engineers (red-orange rim) at the rim, one hand over their noses. ≈73.40 «وش تسوي» the chief turns to the viewer — a Bubble with a gold «؟» (icon only); ≈74.75 «حفرة تطلّع غاز» the gas cloud swells over them, they step back; ≈75.85 «قرروا» the bubble shrinks back, one engineer strikes a flare (bright red-orange spark, crackle); ≈76.45 «يوَلّعونه» he throws it — it arcs (move(), 0.5 s) into the hole; ≈76.95 WHOOMP: an orange fireball bursts up out of the hole (Flash 0.35, boom) — carries into S6",
+   "beats": [
+    73.4,
+    74.75,
+    75.85,
+    76.45,
+    76.95
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S6",
+   "start": 77.12,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "flash"
+   },
+   "flow": "plate",
+   "fallback": "drawn night desert (dune silhouettes, NightSky) + a round pit full of orange flame tongues, glow on the rim, embers",
+   "note": "PlateWorld natural bg/darvaza-night.jpg (wide, slow push s 1.0 → 1.12) + PlateFx embers + heat shimmer; the fire settles into the pit. ≈78.00 «بسيطة» three small engineers (red-orange rim) at the rim nod, one thumbs-up (pose up); ≈78.45 «نحرق الغاز» the flames flare (roar); ≈79.45 «وخلال كم أسبوع» RuleTablet (shared) rises top-left (x≈560, y≈330, w 760, h 300) — text «خلال كم أسبوع… تطفى» (stone thud); ≈81.60 «تِطْفى لحالها» the engineers turn and walk away (walk), confident",
+   "beats": [
+    78,
+    78.45,
+    79.45,
+    81.6
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 82.46,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "signature": true,
+   "idea": "a tear-off calendar over the burning crater flips from weeks to years and races past 50 while the stone rule «a few weeks» cracks and turns gold",
+   "spoken": "أكثر من 50 سنة",
+   "flow": "plate",
+   "fallback": "the S6 fallback pit",
+   "note": "★ SIGNATURE (brief). bg = darvaza-night plate (continues, slow push), mid = CalendarCard big (x≈1200, y≈380, ≈380 px), fg = the RuleTablet top-left (from S6). ≈82.40 «الكم أسبوع» the calendar pops: label «أسبوع», 1 → 2 → 3 (one page per 0.3 s, tear ticks). NEAR-SILENCE 82.9–83.58 (fire ambience dips). ≈83.50 «صارت» the label flips to «سنة», pages rip faster and faster — torn pages fly into the fire and burn — the sky above cycles sun/moon in a blur (time-lapse); count 1 → 50 on an accelerating S-curve. ≈84.45 «أكثر» the tablet CRACKS (crackAt 84.45: cracks, gold light, chips, thump). ≈85.10 «50» the count lands gold «50» + the tablet FLIPS (flipAt 85.10) to its truth «أكثر من 50 سنة» (gold). PAYOFF ≈85.65 «سنة»: Flash 0.4 + RevealRing gold on the calendar + gold NPill «أكثر من 50 سنة» (56) under it; the fire roars higher",
+   "beats": [
+    83.5,
+    84.45,
+    85.1,
+    85.65
+   ],
+   "ok": "darvaza-night plate carried through S7–S9 (≈10 s on screen in total); S7 is the calendar signature on it",
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S8",
+   "start": 86.12,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "measure",
+   "note": "the camera swings OVERHEAD: a drawn top-down view of the burning pit (sandy rim, walls = a ring of hundreds of small orange flames, glowing centre, embers rising toward the lens). ≈86.60 «عَرْضها» a gold Measure line draws rim to rim across it; ≈88.00 «ملعب كورة» a glowing football pitch (translucent green, white touchlines, halfway line, centre circle, two penalty boxes + tiny goals) slides down over the crater — its length matches the crater's width exactly (referee whistle) + gold NPill «تقريبًا بعرض ملعب كورة» (52) on the Measure line. No metres anywhere",
+   "beats": [
+    86.6,
+    88
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 88.82,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S6 fallback pit under a drawn sky that cycles night → day → night",
+   "ok": "same plate as S6/S7 (the place itself) — a 2.5 s time-lapse beat; the crater is on screen 82.46–91.30",
+   "note": "bg/darvaza-night.jpg low angle (s 1.2, slow pan right). TIME-LAPSE: ≈88.80 «والنار» the flames flare; ≈90.30 «ليل» a crescent moon + stars arc fast over the crater; ≈90.70 «ونهار» the sky flushes to a pale day haze (plate grade brightens), a sun arcs across, then back to night — the fire never changes once",
+   "beats": [
+    88.8,
+    90.3,
+    90.7
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 91.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "FAR VIEW, drawn: NightSky + dark desert dune silhouettes (3 layers); far away the crater is a small orange star on the horizon with a big soft orange DOME of light rising into the night sky. ≈91.20 «وضَوّها» the camera pulls far back from the fire to this view (the dome blooms); a desert track in the foreground, a small truck with headlights; ≈92.30 «يبان من بعيد» the truck stops, a tiny driver (StoryPerson man, cyan rim) steps out and points at the glow (engine stop); ≈93.00 «في الليل» stars twinkle, the dome breathes",
+   "beats": [
+    92.3,
+    93
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 93.63,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "EarthSlice again (night): the burning pit on the surface line (flames inside the crater); ≈93.55 «والحفّارة» the camera dives down from the flames into the ground; deep in the rock the fallen derrick lies tilted, drawn as a DASHED glowing gold outline (rumour — «يقولون»); ≈94.15 «طاحت؟» a gold «؟» pops by it; ≈94.45 «يقولون» grey NPill «يقولون» (48); ≈95.50 «للحين هناك» the dashed outline glows on; ≈96.75 «في مكان ما» a soft search beam sweeps the rock; ≈97.75 «تحت النار» the flames above flare and a gold arrow points from the fire down to the derrick",
+   "beats": [
+    94.15,
+    94.45,
+    95.5,
+    96.75,
+    97.75
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 98.3,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "news",
+   "flow": "object",
+   "fallback": "the S1 drawn fire-tile inside the phone",
+   "note": "dark violet bg with an orange fire glow from below. ≈98.90 «آخر الأخبار» a Phone (night-ui, h≈760, x≈1200, float) slides up: a news card — a live thumbnail of the burning crater (darvaza-fire-tile, flames flicker) + white headline bar «آخر الأخبار» (48); ≈100.25 «للحين» a red live dot blinks on the thumbnail; ≈101.15 «ما انطفت» gold NPill «للحين ما انطفت» (52) presses in under the phone (thump)",
+   "beats": [
+    98.9,
+    100.25,
+    101.15
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 101.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S6 fallback pit, camera at the rim",
+   "note": "bg/darvaza-night.jpg at the rim (s 1.15, slow pan left) + PlateFx embers. ≈102.00 «غلطة حفر» red Stamp «غلطة حفر» (110) presses top-right; ≈103.05 «صارت مكان» the stamp flies out; tourists walk in along the rim (StoryPerson man + woman with phones, cyan rim; StoryCrowd n≈8 behind) — crowd murmur; ≈104.36 «السياح» phones up — 3 camera flashes pop (shutter clicks), one selfie; ≈105.10 «من كل مكان» more tiny tourists stream in from both edges",
+   "beats": [
+    102,
+    103.05,
+    104.36,
+    105.1
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 105.9,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (shared, globe.json; Wahbah pin already lit from C02). ≈105.80 focus darvaza (turn 1.0 s from Arabia); route wahbah → darvaza draws 106.25–107.05 (soft whoosh); ≈107.10 «متوقعينها» PIN DROPS on Turkmenistan (thump + ground ring) + icon disc darvaza-fire-tile pops 107.25 + white NPill «الحفرة المشتعلة» (48); ≈107.75 «صارت عشرات السنين» the cracked RuleTablet (truth side «أكثر من 50 سنة», w≈620) flies in from the left (whoosh) and shrinks onto the pin (flyTo at 107.75) → the mini chip clinks beside the disc ≈108.50 «عشرات»",
+   "beats": [
+    106.25,
+    107.1,
+    107.75,
+    108.5
+   ],
+   "host": [
+    {
+     "at": 105.9,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "back on the globe — presents the turn to Turkmenistan"
+    },
+    {
+     "at": 107.4,
+     "pose": "point",
+     "why": "points at the new pin"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 109.52,
+   "custom": true,
+   "mode": "map",
+   "size": "close",
+   "device": "stage",
+   "drift": false,
+   "note": "globeCamT pushes in on the Darvaza pin (zoom ≈1.35): ≈109.60 «بس هذي الحفرة» the disc glows; ≈110.45 «سوّاها الإنسان» a small engineer figure (hardhat, red-orange rim) pops beside the disc and tips his hat (pop) — man-made",
+   "beats": [
+    109.6,
+    110.45
+   ],
+   "host": [
+    {
+     "at": 110.45,
+     "pose": "think",
+     "why": "«سوّاها الإنسان» — man made this"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S16",
+   "start": 111.44,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "TEASE: ≈111.40 «خلنا نروح» the camera pulls back and the globe turns south-west toward East Africa (focus lon 36 lat −2, 1.2 s); ≈112.10 «لمكان» a faint dashed route starts from the Darvaza pin southward and stops short; ≈113.00 «الطبيعة» the clouds over East Africa part and a deep RED glow pulses through (no pin, no name); ≈114.30 «أقسى بكثير» the red glow throbs bigger (low rumble) + a small red «؟» pops at the dashed route's end. OUT: StripeWipe ≈115.30 into C04",
+   "beats": [
+    112.1,
+    113,
+    114.3
+   ],
+   "host": [
+    {
+     "at": 114.3,
+     "pose": "scared",
+     "why": "«أقسى بكثير»"
+    },
+    {
+     "at": 115.3,
+     "off": true
+    }
+   ],
+   "ok": "the globe visit is one board return (S14–S16, 9.8 s) — the camera travels between beats, like the reference board rounds",
+   "in": {
+    "kind": "cut"
+   }
+  }
+ ]
+}

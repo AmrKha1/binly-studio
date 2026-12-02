@@ -73,3 +73,48 @@ Palette per chapter: Arabian desert noon white-salt · Karakum night fire orange
 Socotra green-violet alien · Dallol acid yellow-green · Fayoum sand → deep Tethys blue · Sahara ochre → orbit black ·
 Pacific deep navy → space. Near-silence before: «المويه» (C02), «أكثر من 50 سنة» (C03), «أأْمَن مكان» (C04), «ما فيها شي
 حي» (C06), «كان عنده رِجُول» (C07), «من الفضاء» (C08), «فوق راسك» (C10), the thesis line (C11).
+
+## ⚠ Voiceover status (2026-12-01)
+The owner's 2.wav is a byte-for-byte COPY of 1.wav → the hook+bridge plays twice (28.52–56.59) and the Al-Wahbah section
+is missing. The script's recap paragraph («طيب، خلنا نرجع خطوة…» → «بس آخر مكان، يكسر شي أكبر من كل هذا») was not
+recorded either. Times below are the CURRENT clock; when the real part 2 arrives, every time after 28.17 shifts by one
+constant Δ = (new part 2 length − 28.07 s) — tools shift the shot JSONs. C02 (Al-Wahbah) is planned from the script and
+timed when the recording exists. C01 (part 1, 0–28.17) never moves.
+
+## Spine (chapters.json; current clock)
+C01 0–28.17 hook: Point Nemo tease (the lone raft → up to the ISS) → the globe + the «؟» pin → "every place breaks a
+bigger rule" (the first tablet) → the road ahead → "the first stop is very close to us" (the globe turns to Arabia).
+C02 Al-Wahbah (slot): desert drive → the ground vanishes → 2 km / 250 m / an 80-floor tower that doesn't poke out → the
+white salt floor «مو ثلج» → 250 km from Taif → the meteor myth ✖ → EarthSlice steam blast → "in one of the driest places…
+WATER opened it" → top 100 geological sites → pin 1; bridge: "fire did something stranger".
+C03 56.59–115.74 Darvaza: 1971 rig → collapse → gas → "light it, a few weeks" → CalendarCard weeks → years «أكثر من 50 سنة»
+(tablet cracks) → a football field wide, day and night, glow seen from afar → the rig still under the fire → still burning
+→ tourists → pin 2; bridge: "made by man… now nature, far harsher".
+C04 115.74–189.83 Natron: the viral "stone birds" photo → red lake, caustic like strong cleaners, 60° → salts preserve →
+the photographer staged them (myth caught) → ¾ of the lesser flamingos are born here → predators can't cross → «أخطر
+بحيرة… أأْمَن مكان» → pin 3; bridge: "the opposite: full of life".
+C05 189.83–252.82 Socotra: an island hundreds of km from the Yemeni mainland, "another planet" → the umbrella tree → cut
+it, it bleeds → 1000 years → Egyptians, Greeks, Romans → 825 plants / 37 % · reptiles 90 % · land snails 95 % (bars) →
+"if the island vanished, whole kinds of life vanish" → pin 4; bridge: "where scientists found NO life".
+C06 252.82–318.08 Dallol: 100 m below sea level and sinking, 45° even in winter → colours like spilled paint → boiling,
+salty, acid stronger than battery acid → "wherever we found water, we found life" (deep sea, vents) → 2019: microbes around,
+the pools themselves: no life (tablet cracks) → water on another planet ≠ life → «أحلى مكان بالألوان… رفضته الحياة» → pin 5.
+C07 318.08–382.87 Whale Valley: 150 km SW of Cairo, Fayoum, no sea, no river → whale skeletons, 400+, up to 15 m (longer than
+a bus) → 40 million years ago the Tethys sea → whales swam where cars drive → ★ the skeletons have LEGS → World Heritage 2005
+→ "the desert was a sea floor… the whale had legs" → pin 6; bridge: "you have to leave the Earth to understand the next".
+C08 382.87–440.18 Eye of the Sahara: Mauritania, rings within rings like an eye looking at the sky → 40 km, half an hour by
+car → standing next to it: just rocks → only from above (★ pull-up to orbit) → astronauts' landmark → "remember Al-Wahbah?"
+meteor myth ✖ again → an old dome eroded into rings → "clearer from space than standing on it" → pin 7.
+C09 440.18–524.26 Point Nemo: the globe spins past every pin (silent recap) to the empty Pacific → the «؟» pin becomes Nemo →
+farthest from any land, 4 km deep → 2,688 km → more than 1.5× Riyadh–Cairo → «نيمو… ولا أحد» → ★ the twist: the ISS at
+400 km = Riyadh–Dammam → nearest humans above your head → closer to space than to any human → the spacecraft cemetery since
+the seventies, hundreds on the seabed → the last one: the ISS itself → ★ the same station ends here.
+C10 524.26–551.32 thesis + CTA: fire that won't die, water without life, whales in the desert (the tablets fly past) → maybe
+the strangest place shows how small we are → "your nearest neighbours may be in the sky" (the raft, the ISS overhead, pull
+up to the whole globe with 8 pins) → CtaShot (like/subscribe) → «في أمان الله» — the video ends on the CtaShot.
+
+## Sound
+No music. Kit sounds + story cues: car on gravel, wind (C02) · rig machinery, ground collapse rumble, gas hiss, fire roar,
+crowd murmur (C03) · camera shutter, water lap, flamingo calls, hyena growl (C04) · waves, knife cut, drip (C05) · bubbling,
+sizzle (C06) · underwater ambience, whale call, car pass (C07) · wind, radio beep (C08) · ocean waves, ISS shimmer, re-entry
+whoosh, splash (C09) · soft wind, warm shimmer (C10).

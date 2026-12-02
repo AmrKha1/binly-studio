@@ -1,0 +1,232 @@
+{
+ "desert-highway": {
+  "kind": "bg",
+  "file": "desert-highway.jpg",
+  "ar": 1.792
+ },
+ "wahbah-rim": {
+  "kind": "bg",
+  "file": "wahbah-rim.jpg",
+  "ar": 1.792
+ },
+ "karakum-rig-1971": {
+  "kind": "bg",
+  "file": "karakum-rig-1971.jpg",
+  "ar": 1.792
+ },
+ "darvaza-night": {
+  "kind": "bg",
+  "file": "darvaza-night.jpg",
+  "ar": 1.792
+ },
+ "natron-lake": {
+  "kind": "bg",
+  "file": "natron-lake.jpg",
+  "ar": 1.792
+ },
+ "natron-nest-flats": {
+  "kind": "bg",
+  "file": "natron-nest-flats.jpg",
+  "ar": 1.792
+ },
+ "socotra-coast": {
+  "kind": "bg",
+  "file": "socotra-coast.jpg",
+  "ar": 1.792
+ },
+ "socotra-plateau": {
+  "kind": "bg",
+  "file": "socotra-plateau.jpg",
+  "ar": 1.792
+ },
+ "dallol-pools": {
+  "kind": "bg",
+  "file": "dallol-pools.jpg",
+  "ar": 1.792
+ },
+ "wadi-hitan": {
+  "kind": "bg",
+  "file": "wadi-hitan.jpg",
+  "ar": 1.792
+ },
+ "tethys-sea": {
+  "kind": "bg",
+  "file": "tethys-sea.jpg",
+  "ar": 1.792
+ },
+ "richat-ground": {
+  "kind": "bg",
+  "file": "richat-ground.jpg",
+  "ar": 1.792
+ },
+ "point-nemo-ocean": {
+  "kind": "bg",
+  "file": "point-nemo-ocean.jpg",
+  "ar": 1.792
+ },
+ "spacecraft-seabed": {
+  "kind": "bg",
+  "file": "spacecraft-seabed.jpg",
+  "ar": 1.792
+ },
+ "white-desert-suv": {
+  "kind": "el",
+  "file": "white-desert-suv.png",
+  "ar": 1.645
+ },
+ "wahbah-crater-tile": {
+  "kind": "el",
+  "file": "wahbah-crater-tile.png",
+  "ar": 1.337
+ },
+ "darvaza-fire-tile": {
+  "kind": "el",
+  "file": "darvaza-fire-tile.png",
+  "ar": 1.275
+ },
+ "stone-flamingo": {
+  "kind": "el",
+  "file": "stone-flamingo.png",
+  "ar": 0.709
+ },
+ "lesser-flamingo": {
+  "kind": "el",
+  "file": "lesser-flamingo.png",
+  "ar": 0.684
+ },
+ "flamingo-chick-nest": {
+  "kind": "el",
+  "file": "flamingo-chick-nest.png",
+  "ar": 1.066
+ },
+ "photo-camera": {
+  "kind": "el",
+  "file": "photo-camera.png",
+  "ar": 1.288
+ },
+ "spotted-hyena": {
+  "kind": "el",
+  "file": "spotted-hyena.png",
+  "ar": 1.315
+ },
+ "natron-lake-tile": {
+  "kind": "el",
+  "file": "natron-lake-tile.png",
+  "ar": 1.319
+ },
+ "dragon-blood-tree": {
+  "kind": "el",
+  "file": "dragon-blood-tree.png",
+  "ar": 1.064
+ },
+ "red-resin-jar": {
+  "kind": "el",
+  "file": "red-resin-jar.png",
+  "ar": 0.791
+ },
+ "socotra-chameleon": {
+  "kind": "el",
+  "file": "socotra-chameleon.png",
+  "ar": 1.251
+ },
+ "striped-land-snail": {
+  "kind": "el",
+  "file": "striped-land-snail.png",
+  "ar": 1.356
+ },
+ "dallol-pools-tile": {
+  "kind": "el",
+  "file": "dallol-pools-tile.png",
+  "ar": 1.184
+ },
+ "car-battery": {
+  "kind": "el",
+  "file": "car-battery.png",
+  "ar": 1.049
+ },
+ "whale-fossil": {
+  "kind": "el",
+  "file": "whale-fossil.png",
+  "ar": 2.965
+ },
+ "ancient-whale": {
+  "kind": "el",
+  "file": "ancient-whale.png",
+  "ar": 1.737
+ },
+ "city-bus": {
+  "kind": "el",
+  "file": "city-bus.png",
+  "ar": 1.99
+ },
+ "eye-of-sahara-tile": {
+  "kind": "el",
+  "file": "eye-of-sahara-tile.png",
+  "ar": 1.264
+ },
+ "old-satellite": {
+  "kind": "el",
+  "file": "old-satellite.png",
+  "ar": 1.392
+ },
+ "cargo-spacecraft": {
+  "kind": "el",
+  "file": "cargo-spacecraft.png",
+  "ar": 1.601
+ },
+ "microscope": {
+  "kind": "el",
+  "file": "microscope.png",
+  "ar": 0.606
+ },
+ "alien-water-planet": {
+  "kind": "el",
+  "file": "alien-water-planet.png",
+  "ar": 0.995
+ },
+ "yellow-life-raft": {
+  "kind": "el",
+  "file": "yellow-life-raft.png",
+  "ar": 1.46
+ },
+ "pacific-ocean-tile": {
+  "kind": "el",
+  "file": "pacific-ocean-tile.png",
+  "ar": 1.062
+ },
+ "falling-spacecraft": {
+  "kind": "el",
+  "file": "falling-spacecraft.png",
+  "ar": 0.948
+ },
+ "space-station": {
+  "kind": "el",
+  "file": "space-station.png",
+  "ar": 1.57
+ },
+ "astronaut": {
+  "kind": "el",
+  "file": "astronaut.png",
+  "ar": 0.747
+ },
+ "skyscraper": {
+  "kind": "el",
+  "file": "skyscraper.png",
+  "ar": 0.633
+ },
+ "rocket": {
+  "kind": "el",
+  "file": "rocket.png",
+  "ar": 0.717
+ },
+ "drilling-derrick": {
+  "kind": "el",
+  "file": "drilling-derrick.png",
+  "ar": 0.535
+ },
+ "flaming-meteor": {
+  "kind": "el",
+  "file": "flaming-meteor.png",
+  "ar": 1.009
+ }
+}

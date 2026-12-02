@@ -49,6 +49,7 @@ import {NightPage21, NightPage22, NightPage23, NightPage24} from './pages/night2
 import {CostlySharedPage} from '../videos/ar-costly-mistakes/shared/_TestSheet';
 import {HeistsSharedPage} from '../videos/ar-biggest-heists/shared/_TestSheet';
 import {LostSharedPage} from '../videos/ar-lost-treasures/shared/_TestSheet';
+import {StrangeGlobePage, StrangeMiscPage, StrangeNemoPage} from '../videos/ar-strange-places/shared/_TestSheet';
 
 // Kit showcase pages. Render a page: node tools/still.mjs Gallery --props '{"page":"icons"}' --at 2
 export const GALLERY: Record<string, React.FC<{t: number}>> = {
@@ -78,6 +79,9 @@ export const GALLERY: Record<string, React.FC<{t: number}>> = {
   costly: CostlySharedPage, // ar-costly-mistakes shared pieces (test page)
   heists: HeistsSharedPage, // ar-biggest-heists shared pieces (test page)
   lost: LostSharedPage, // ar-lost-treasures shared pieces (test page)
+  strange: StrangeGlobePage, // ar-strange-places GlobeBoard (test page)
+  strange2: StrangeMiscPage, // ar-strange-places RuleTablet · EarthSlice · WhaleSkeleton · DragonTree
+  strange3: StrangeNemoPage, // ar-strange-places NemoPoint
   glow: Glow,
   arabic: Arabic,
   motion: Motion,

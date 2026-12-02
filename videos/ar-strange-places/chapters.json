@@ -1,1 +1,104 @@
-[]
+[
+ {
+  "id": "C01",
+  "start": 0,
+  "end": 28.17,
+  "title": "أقرب ناس… مو على الأرض",
+  "ref": "H",
+  "recipe": {
+   "device": "globe",
+   "question": "وش أغرب مكان على وجه الأرض؟"
+  }
+ },
+ {
+  "id": "C02",
+  "start": 28.17,
+  "end": 56.59,
+  "title": "حفرة في نص الصحراء",
+  "ref": "4",
+  "in": {
+   "kind": "wipe"
+  },
+  "note": "SLOT for the Al-Wahbah part (2.wav was a copy of 1.wav) — times change when the real part arrives"
+ },
+ {
+  "id": "C03",
+  "start": 56.59,
+  "end": 115.74,
+  "title": "نار الكم أسبوع",
+  "ref": "8",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C04",
+  "start": 115.74,
+  "end": 189.83,
+  "title": "بحيرة الحجر",
+  "ref": "4",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C05",
+  "start": 189.83,
+  "end": 252.82,
+  "title": "جزيرة من كوكب ثاني",
+  "ref": "5",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C06",
+  "start": 252.82,
+  "end": 318.08,
+  "title": "أحلى مكان بالألوان",
+  "ref": "11",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C07",
+  "start": 318.08,
+  "end": 382.87,
+  "title": "حيتان في الصحراء",
+  "ref": "6",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C08",
+  "start": 382.87,
+  "end": 440.18,
+  "title": "عين تطالع السما",
+  "ref": "12",
+  "in": {
+   "kind": "wipe"
+  }
+ },
+ {
+  "id": "C09",
+  "start": 440.18,
+  "end": 524.26,
+  "title": "نقطة نيمو",
+  "ref": "9",
+  "in": {
+   "kind": "match"
+  }
+ },
+ {
+  "id": "C10",
+  "start": 524.26,
+  "end": 551.32,
+  "title": "أقرب جيرانك",
+  "ref": "E",
+  "in": {
+   "kind": "match"
+  }
+ }
+]

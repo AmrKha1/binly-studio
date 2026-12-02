@@ -1,0 +1,23 @@
+[
+  {"t": 323.7, "kind": "wind", "dur": 4.2, "gain": 0.5},
+  {"t": 326.94, "kind": "whoosh"},
+  {"t": 330.15, "kind": "tick"},
+  {"t": 330.38, "kind": "tick"},
+  {"t": 330.6, "kind": "tick"},
+  {"t": 330.82, "kind": "tick"},
+  {"t": 336.4, "kind": "thump"},
+  {"t": 336.94, "kind": "tease"},
+  {"t": 338.95, "kind": "boom", "gain": 0.8},
+  {"t": 342.46, "kind": "whoosh"},
+  {"t": 342.7, "kind": "water", "dur": 6.4, "gain": 0.5},
+  {"t": 345.16, "kind": "low_drone", "dur": 1.6, "gain": 0.6},
+  {"t": 348.3, "kind": "swoosh"},
+  {"t": 349.32, "kind": "whoosh"},
+  {"t": 362.38, "kind": "thump"},
+  {"t": 368.36, "kind": "impact", "gain": 0.8},
+  {"t": 372.5, "kind": "low_drone", "dur": 1.2, "gain": 0.6},
+  {"t": 374.4, "kind": "boom", "gain": 0.8},
+  {"t": 375.6, "kind": "ding"},
+  {"t": 380.7, "kind": "riser", "dur": 0.8},
+  {"t": 381.48, "kind": "whoosh"}
+]

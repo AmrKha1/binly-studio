@@ -1,0 +1,274 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 189.83,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "map",
+   "in": {
+    "kind": "wipe"
+   },
+   "note": "PLACE: NightMap mode neon, region bbox [[41,10],[58,19.5]] (Yemen + Gulf of Aden + Socotra), outlines draw on cyan from 189.9; title WordPop «سقطرى» (150, gold, top-right, y≈150) pops 189.95 as the wipe clears. «جزيرة» 190.60 Socotra (53.9E 12.5N) fills green + a gold ring pulse + slight pop; «يمنية» 191.32 Yemen fills warm ochre + white NPill «اليمن» (48) on it; «المحيط الهندي» 192.00 cyan NPill «المحيط الهندي» (48) in the open sea below + slow wave lines drift; «البر اليمني» 193.48 a gold dashed Measure draws from the Yemeni coast (49.1E 14.5N) to the island (0.7 s); «مئات الكيلومترات» 194.32 gold label «مئات الكيلومترات» (52) on the line. Camera: slow push toward the island (it hands over to the coast plate)",
+   "beats": [
+    190.6,
+    191.32,
+    192,
+    193.48,
+    194.32
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 195.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline desert (dusk) + drawn grey granite peaks + a turquoise sea band + white dunes",
+   "note": "PlateWorld natural bg/socotra-coast.jpg (slow push left, s 1.05→1.15) + PlateFx dust (sea wind). «وأول ما تنزل» 195.66 a faceless EXPLORER (StoryPerson explorer, safari hat, small backpack, gold rim, h≈300) walks in from the right on the sand (walk, move()); «تحس» 197.18 he stops and looks up (think); «كوكب ثاني» 198.46 the sky tints alien (violet-green wash over the top 40 %), a big ringed Planet (kit Planet, violet, ring, r≈150) RISES behind the mountains + a small second moon, sparkles twinkle + WordPop «كوكب ثاني» (130, gold «كوكب», top); «أشهر شي فيها» 199.28 the odd bottle trees on the rocks catch a light sweep (sparkle) — the camera starts drifting up-left toward the plateau",
+   "beats": [
+    196,
+    197.18,
+    198.46,
+    199.28
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 200.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline desert (dusk) with a rock ledge; DragonTree is code-drawn anyway",
+   "note": "PlateWorld natural bg/socotra-plateau.jpg (slow push to centre) + PlateFx dust. DragonTree (shared) x 960, base y 960, h 700, grow at 200.40 «شجرة» (rises from the rock), sway on. «كأنها» 201.58 a cyan dashed UMBRELLA outline (code-drawn: open canopy + hooked handle, handle DOWN) pops above the crown; «مظلة مقلوبة» 202.24 it flips 180° (handle UP, eased 0.45 s) and slides down onto the crown — the canopy outline fits the crown dome exactly (ding), then fades; «اسمها» 203.38 gold NPill «شجرة دم الأخوين» (56) top-centre (y≈130), never over the crown",
+   "beats": [
+    200.4,
+    201.58,
+    202.24,
+    203.38
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 205.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "signature": true,
+   "idea": "the umbrella tree is slashed and dark red sap runs down its trunk and drips onto the rock — the tree that bleeds",
+   "flow": "plate",
+   "fallback": "dark violet dusk gradient + a rock ledge (DragonTree is code-drawn)",
+   "ok": "same plateau plate as S3 (closer) — the tree's place stays on screen",
+   "note": "★ SIGNATURE (brief). CLOSE: DragonTree h≈1500 so the thick trunk + the lower crown fill the centre (base y≈1150), plateau plate behind blurred/darker (s 1.6), a dark rock ledge in the foreground. «ليش هالاسم؟» 205.24 the name pill «شجرة دم الأخوين» (52) slides in top + a gold «؟» (GlowText 120) pops beside it; «لو جرحت» 207.25 cutAt: a bright knife-flash streak slashes diagonally across the trunk (swish + cut), a pale gash opens; «يطلع منها» 208.06 bleed starts: dark glossy red sap wells in the cut; «سائل أحمر غامق» 209.08 2–3 glossy streams run down the bark (slow, resin-thick, highlight stripe); PAYOFF «كأنها تنزف» 210.90: drops fall and splat on the rock (drip ×3) + WordPop «كأنها تنزف» (130, red «تنزف», top-right). Camera: slow push on the cut from 205.1 to 211.5 (1.0→1.18). Resin, never gore",
+   "beats": [
+    205.24,
+    207.25,
+    208.06,
+    209.08,
+    210.9
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 211.5,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "flow": "plate",
+   "fallback": "SunsetWorld skyline desert with the DragonTree",
+   "ok": "same plateau plate as S3/S4 (13 s of Socotra's tree in three sizes)",
+   "note": "medium: the DragonTree (h 620, x 1220) on the plateau plate (s 1.1). «وبعضها» 211.56 TIME-LAPSE: the light sweeps day → night → day 4× in 1.3 s (sky grade pulses gold/indigo, the tree's shadow swings on the rock, stars flicker on/off); «ممكن يعيش» 212.20 white NPill «ممكن يعيش» (48) at x 640 y 300; «1000» 212.86 CountNumber «1000 سنة» (150, x 640 y 470) counting from 211.9, lands gold on 212.90",
+   "beats": [
+    211.56,
+    212.2,
+    212.86
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 213.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "HeroObject draw: a code-drawn round clay jar (terracotta, dark rim) brimming with glossy dark red resin",
+   "note": "SunsetWorld skyline pyramids (old, warm) + Rays orange behind. «الحضارات القديمة» 213.91 HeroObject red-resin-jar (h≈420, glow '#E8402F', enter rise, x 960 y 560) + RevealRing; «عرفتها» 215.10 one fat red drop falls into the jar (sparkle)",
+   "beats": [
+    213.91,
+    215.1
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 215.5,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "story",
+   "note": "same SunsetWorld pyramids (no rays). Three faceless ANCIENTS (StoryPerson, h≈330, gold rim; wrappers in shared/ if a piece is missing): EGYPTIAN (man, hat headband, outfit robe white) x 1460; GREEK (man, a green laurel wreath on headband, outfit robe pale blue) x 960; ROMAN (man, hat helmet with a red crest, outfit robe + red sash) x 460. «المصريين» 215.56 the Egyptian rises in + white NPill «المصريين» (48) above him; «واليونان» 216.46 the Greek + «اليونان»; «والرومان» 216.98 the Roman + «الرومان»; «يستخدمون» 217.98 each lifts a small red-resin-jar (h≈90, pose hold) — three red glints; «العلاج» 219.64 cyan NPill «العلاج» (52) + a small bowl icon pops at top-right; «الألوان» 220.30 a red brush stroke paints across the bottom of the frame + red NPill «الألوان» (52) top-left",
+   "beats": [
+    215.56,
+    216.46,
+    216.98,
+    217.98,
+    219.64,
+    220.3
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 220.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "mystery",
+   "note": "dark violet stage (NightSky + GridFloor). The DragonTree (h 380) at x 1350 on a small rock; «الغريب» 220.97 the camera pulls back (1.15→1.0); «مو الشجرة بس» 221.82 four MysteryTiles (w 150, gold «؟») pop around it left and above (thump ticks) — other living things still hidden + WordPop «مو الشجرة بس» (120, gold «بس», top)",
+   "beats": [
+    220.97,
+    221.82
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 222.68,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "count",
+   "note": "same stage: the tree and tiles fly out (flyOut). «825» 223.72 MassGrid of 825 tiny green leaf glyphs fills over 1.2 s — the grid is MASKED to the shape of Socotra island (a long east-west island, w≈1300 h≈520, centre y 560) so the leaves build the island (tick roll); 224.74 gold NPill «حوالي 825 نوع نبات» (56) top-centre; «في سقطرى» 226.04 the island's outline glows + white NPill «سقطرى» (48) on its east tip",
+   "beats": [
+    223.72,
+    224.74,
+    226.04
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 226.8,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "note": "same leaf island, camera pushes in a little. «37%» 226.91 a gold light wave sweeps right → left: 37 % of the leaves turn GOLD (seeded picks, spread over the island) and the rest dim to grey-green; CountNumber «37%» (150, gold, x 960 y 230) lands 227.30; «ما لها وجود» 228.24 white NPill «ما لها وجود في أي مكان ثاني» (52) under the island (y 900); «على الأرض» 230.42 a small planet-earth icon (art, h 110) at the pill's left end + red Mark ✖ on it (thump)",
+   "beats": [
+    226.91,
+    228.24,
+    230.42
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 231.16,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "chart",
+   "note": "the gold leaves stream up into BAR 1 of an NBars chart (right edge x 1700, len 1000 per 100 %, thick 90, gap 170, rows y 330 / 560 / 790): row 1 «نبات» (white NPill 48 at the right end + a small dragon-blood-tree icon) already at 37 % gold. «والزواحف؟» 231.24 socotra-chameleon art (h 120) pops at row 2's right end + «زواحف» pill; «90%» 232.06 bar 2 grows to 90 % (cyan→gold) + gold pill «90%» (56) at its tip; «إلا هنا» 233.64 gold NPill «ما تلقاها إلا هنا» (48) pops under bar 2; «والحلزونات» 234.48 striped-land-snail art (h 110) pops at row 3 + «حلزونات البر» pill; «95%» 236.26 bar 3 grows to 95 % + gold pill «95%» (56) + RevealRing at its tip. Keep x < 650 free for AZTIKA",
+   "beats": [
+    231.24,
+    232.06,
+    233.64,
+    234.48,
+    236.26
+   ],
+   "host": [
+    {
+     "at": 231.24,
+     "spot": "sideLeft",
+     "pose": "react",
+     "why": "the species are found only here"
+    },
+    {
+     "at": 234.48,
+     "pose": "point",
+     "why": "the snails' bar"
+    },
+    {
+     "at": 236.26,
+     "pose": "wow",
+     "why": "95 % — nowhere else"
+    },
+    {
+     "at": 237.3,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 237.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "reveal",
+   "signature": false,
+   "note": "★ SIGNATURE (brief). Dark violet night sea (NightSky + a calm dark-blue sea band from y 640 with soft reflections). Centre: a code-drawn ISLAND tile (granite + white sand, ~1100×300) with the DragonTree (h 360) in the middle, socotra-chameleon (h 110) left, striped-land-snail (h 90) right, 3 small green plant clusters. «اختفت» 237.88 the island dissolves from its edges (DragonTree fade, sand grains drift up); «بتختفي معها» 239.18 chameleon → plants → snail fade one by one, each leaving a dashed outline (soft ticks); 240.40 RuleTablet text «لها نسخة ثانية؟» (w 980, h 360, text 72) rises over the empty dashed island (thud); PAYOFF «ما لها» 241.84 crackAt (cracks, gold light, chips, thump + Flash 0.3); «ثانية» 242.82 flipAt → truth «ما لها نسخة ثانية» (gold); «الكوكب كله» 243.24 the tablet's rim glows. Camera: slow pull back 1.1→1.0",
+   "beats": [
+    237.88,
+    239.18,
+    240.4,
+    241.84,
+    242.82
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 243.98,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "THE GLOBE (shared GlobeBoard on NightSky + GridFloor wide, its own camera via globeCamT; x 1120 y 500 r 330; stations from globe.json, wahbah/darvaza/natron pins already lit). focus: socotra from 243.98 (turn ≥ 0.9 s). The cracked tablet (truth side «ما لها نسخة ثانية», w 560) stands in front-right at the start. Route natron → socotra draws 243.98–244.70; «سقطرى» 244.76 PIN DROP: gold pin + ring pulse, icon disc (dragon-blood-tree art) + name NPill «سقطرى» (48); 245.30 the tablet flyTo the pin (shrinks) → rule chip lands 245.90 (clink); «حياة» 246.50 the Socotra disc pulses green + tiny sparkles; «فالمكان الجاي» 248.20 the globe eases a little west toward Ethiopia (focus lon 40.3 lat 14.24, zoom 1.15, 1.1 s); «العلماء» 250.54 a faint grey GHOST pin (dashed outline, «؟», no drop) flickers on Ethiopia; «حياة أصلًا» 251.98 a red ✖ pops on the ghost pin (thump). OUT 252.60 StripeWipe → C06",
+   "beats": [
+    244.76,
+    245.9,
+    246.5,
+    248.2,
+    250.54,
+    251.98
+   ],
+   "host": [
+    {
+     "at": 243.98,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the globe as Socotra's pin drops"
+    },
+    {
+     "at": 245.9,
+     "pose": "point",
+     "why": "the cracked rule lands on the pin"
+    },
+    {
+     "at": 248.2,
+     "pose": "think",
+     "why": "the next place: no life at all?"
+    },
+    {
+     "at": 251.98,
+     "pose": "doubt",
+     "why": "scientists found no life"
+    },
+    {
+     "at": 252.6,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "device": "globe",
+ "note": "GlobeBoard stations (shared/GlobeBoard). lon/lat real. at = pin drop time (director sets from the planners' reports). rule = the chapter's RuleTablet (front → truth, narrator's words). All Arabic on screen.",
+ "mystery": {
+  "lon": -123.39,
+  "lat": -48.88,
+  "at": 12.25,
+  "note": "black «؟» pin in the empty Pacific from the hook; becomes the Nemo pin in C09",
+  "revealAt": 444.02
+ },
+ "stations": [
+  {
+   "id": "wahbah",
+   "name": "فوّهة الوعبة",
+   "lon": 41.14,
+   "lat": 22.9,
+   "icon": "wahbah-crater-tile",
+   "rule": {
+    "front": "نيزك ضرب المكان",
+    "truth": "اللي فتحها… المويه"
+   },
+   "at": null
+  },
+  {
+   "id": "darvaza",
+   "name": "الحفرة المشتعلة",
+   "lon": 58.44,
+   "lat": 40.25,
+   "icon": "darvaza-fire-tile",
+   "rule": {
+    "front": "خلال كم أسبوع… تطفى",
+    "truth": "أكثر من 50 سنة"
+   },
+   "routeFrom": "wahbah",
+   "at": 107.1,
+   "crackAt": 84.45,
+   "flipAt": 85.1,
+   "flyAt": 107.75,
+   "chipAt": 108.5
+  },
+  {
+   "id": "natron",
+   "name": "بحيرة ناترون",
+   "lon": 36.05,
+   "lat": -2.42,
+   "icon": "natron-lake-tile",
+   "rule": {
+    "front": "أخطر بحيرة",
+    "truth": "أأْمَن مكان لصغارها"
+   },
+   "routeFrom": "darvaza",
+   "at": 182.45,
+   "crackAt": 180.05,
+   "flipAt": 180.6,
+   "flyAt": 183,
+   "chipAt": 183.55
+  },
+  {
+   "id": "socotra",
+   "name": "سقطرى",
+   "lon": 53.9,
+   "lat": 12.5,
+   "icon": "dragon-blood-tree",
+   "rule": {
+    "front": "لها نسخة ثانية؟",
+    "truth": "ما لها نسخة ثانية"
+   },
+   "routeFrom": "natron",
+   "at": 244.76,
+   "crackAt": 241.84,
+   "flipAt": 242.82,
+   "chipAt": 245.9
+  },
+  {
+   "id": "dallol",
+   "name": "دالول",
+   "lon": 40.3,
+   "lat": 14.24,
+   "icon": "dallol-pools-tile",
+   "rule": {
+    "front": "وين ما لقينا مويه… لقينا حياة",
+    "truth": "ما فيها شي حي"
+   },
+   "routeFrom": "socotra",
+   "at": 311.4,
+   "crackAt": 297.7,
+   "flipAt": 299.42,
+   "chipAt": 312.5
+  },
+  {
+   "id": "hitan",
+   "name": "وادي الحيتان",
+   "lon": 30.04,
+   "lat": 29.27,
+   "icon": "whale-fossil",
+   "rule": {
+    "front": "لا بحر قريب، ولا نهر",
+    "truth": "كانت قاع بحر"
+   },
+   "routeFrom": "dallol",
+   "at": 374.4,
+   "crackAt": 368.36,
+   "flipAt": 370.3,
+   "chipAt": 375.6,
+   "pullUp": 381.48
+  },
+  {
+   "id": "richat",
+   "name": "عين الصحراء",
+   "lon": -11.4,
+   "lat": 21.12,
+   "icon": "eye-of-sahara-tile",
+   "rule": {
+    "front": "لو وقفت جنبها",
+    "truth": "من الفضاء أوضح"
+   },
+   "routeFrom": "hitan",
+   "at": 435.9,
+   "routeAt": 434.98,
+   "crackAt": 437.56,
+   "flipAt": 437.98,
+   "chipAt": 439.8
+  },
+  {
+   "id": "nemo",
+   "name": "نقطة نيمو",
+   "lon": -123.39,
+   "lat": -48.88,
+   "icon": "pacific-ocean-tile",
+   "rule": {
+    "front": "أقرب ناس لك… على الأرض",
+    "truth": "فوق راسك"
+   },
+   "routeFrom": "richat",
+   "at": 444.02,
+   "routeAt": 443.24,
+   "crackAt": 487.94,
+   "flipAt": 488.16,
+   "chipAt": 541.9
+  }
+ ],
+ "recapAt": 440.3
+}

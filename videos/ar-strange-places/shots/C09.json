@@ -1,0 +1,380 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 440.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "SILENT RECAP on the globe — the recap paragraph was never recorded: NO recap words on screen. GlobeBoard (r 330, camera pulled back slightly), NightSky + GridFloor wide. recapAt 440.30: centred on lon 35 lat 20 — all 7 pins lit, the whole gold route glows and a light runs along it pin to pin (wahbah → darvaza → natron → socotra → dallol → hitan → richat, a soft tick per pin, 440.3–441.5). «جنوب المحيط الهادئ» 441.57 the globe spins WEST (Atlantic → the Americas, eased) and settles on the empty South Pacific by 442.34 — the black «؟» pin glows violet there (mystery; riser short); «نقطة اسمها» 443.24 the route draws richat → the «؟» (0.8 s); «نقطة نيمو» 444.02 the «؟» turns GOLD = the nemo station's pin drop (icon disc pacific-ocean-tile + gold name pill «نقطة نيمو», boom)",
+   "beats": [
+    441.57,
+    442.34,
+    443.24,
+    444.02
+   ],
+   "host": [
+    {
+     "at": 440.18,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "the globe with every place so far"
+    },
+    {
+     "at": 442.34,
+     "pose": "point",
+     "why": "the «؟» pin in the empty ocean"
+    },
+    {
+     "at": 444.76,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 444.76,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "map",
+   "note": "FARTHEST FROM LAND — dive from the nemo pin (match) into NemoPoint (shared) top-down, scale 0.6 (far out); the raft is only a gold dot with its ring here. «أبعد» 445.68 eight gold dashed lines shoot from the point to every edge of the frame (staggered 0.6 s, whoosh) — water all the way; «في المحيط» 446.70 the camera pulls back further (scale 0.6 → 0.45) — still no land; «يابسة» 447.62 gold NPill «أبعد مكان عن أي يابسة» (52) top centre; the wave pattern drifts slowly",
+   "beats": [
+    445.68,
+    446.7,
+    447.62
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 448.85,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "lineup",
+   "flow": "plate",
+   "fallback": "code-drawn ocean horizon: deep navy waves to a flat horizon under a dusk-violet sky",
+   "note": "SEA LEVEL — PlateWorld natural bg/point-nemo-ocean.jpg (slow push 1.0 → 1.05), waves ambience. The yellow life raft (yellow-life-raft art h≈150, x 960, y 800; NemoPoint's draw if missing) with the tiny viewer on it (StoryPerson man, gold rim, h≈120) bobs centre. Ghosts on the horizon, each struck: «جزيرة» 448.85 a faint palm-island silhouette rises at right → red ✖ (thump), it sinks; «علامة» 449.82 a marker-buoy silhouette at left → ✖; «ولا أي شي» 450.93 a ship silhouette far centre → ✖ — the horizon is empty. «مويه زرقاء» 451.96 the camera sinks THROUGH the surface (the plate stays as the top third, a water line wipes past) into NemoPoint's side cut; «عمق» 453.42 depth: a gold Measure drops from the raft to a dim seabed far below (0.6 s); «4» 454.28 gold NPill «تقريبًا 4 كيلو» (52) beside the line",
+   "beats": [
+    449.82,
+    450.93,
+    451.96,
+    453.42,
+    454.28
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 455.02,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "count",
+   "spoken": "حوالي 2,688 كيلو",
+   "note": "NemoPoint top-down, the raft + viewer centre with the gold ring (scale 1 → 0.3 while the rings grow). «وأقرب يابسة» 455.60 distance rings expand from the raft (rings {at 455.60}, soft ticks) as the camera pulls back; «هنا» 456.24 three tiny specks of land pop at the edges (pop ×3); «2,688» 457.26 the gold distance line draws from the raft to the nearest speck (distance {at 457.0}) and a CountNumber (size 150) counts to 2,688 above it — white while counting, GOLD on «كيلو» 458.48 — with the spoken words under it «حوالي 2,688 كيلو» (WordPop 80, «2,688» gold)",
+   "beats": [
+    455.6,
+    456.24,
+    457.26,
+    458.48
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 459.4,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "THE SAME LINE ON A MAP WE KNOW — the gold 2,688 line from S4 flies over (carry) onto a NightMap neon (bbox [[14,14],[56,38]]: Saudi Arabia, Egypt, Libya, the Red Sea and the Mediterranean edge, cyan outlines). «أكثر» 459.67 it lays down starting at Riyadh (24.71°N 46.68°E) pointing at Cairo (30.04°N 31.24°E), drawn TO SCALE (≈1.65× Riyadh–Cairo: it ends in the Mediterranean north of Libya); small gold dots mark both cities; «مَرّة» 460.28 the Riyadh–Cairo segment glows white (once); «ونُص» 460.66 a gold bracket marks one more HALF beyond Cairo — and the line still runs further + gold NPill «أكثر من مَرّة ونُص» (52) top; «الرياض» 461.72 white NPill «الرياض» (48); «والقاهرة» 462.08 white NPill «القاهرة» (48). No km numbers on the map",
+   "beats": [
+    459.67,
+    460.28,
+    460.66,
+    461.72,
+    462.08
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 462.68,
+   "custom": true,
+   "mode": "text",
+   "size": "medium",
+   "device": "quote",
+   "ok": "the name's meaning is the point (the script's own line) — written on an old scroll over the lonely raft, not a card",
+   "note": "TOP-DOWN ocean again (NemoPoint scale 0.8, the raft small at x 960 y 840). «الاسم» 462.95 the ancient-scroll (library art, h≈360, x 960, y 380) unrolls above the raft (paper rustle); «نيمو» 464.54 on it, dark-ink write-on «نيمو» (size 120) — Arabic only, never Latin letters; «باللاتيني» 465.28 a small grey NPill «باللاتيني» (44) under the scroll; «ولا أحد» 466.54 the ink word dissolves and «ولا أحد» writes on in GOLD (130) while the camera pulls back from the raft: one tiny figure, nobody else in sight",
+   "beats": [
+    462.95,
+    464.54,
+    465.28,
+    466.54
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 467.58,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "THE TURN — the raft from above, close (NemoPoint scale 1.6: the viewer on the yellow raft fills the centre). «بس هنا» 467.58 waves lap; «يجي» 468.28 the man on the raft LOOKS UP (pose up); «يِقْلِب» 469.24 the camera FLIPS: it swings from looking down at the sea to looking straight UP from the raft (0.8 s, eased) — the sea rotates away, the night sky and stars fill the frame, the raft's yellow rim stays at the bottom edge; «كل شي» 469.74 a tiny bright light crosses the stars high above (the ISS, not named yet; soft shimmer)",
+   "beats": [
+    468.28,
+    469.24,
+    469.74
+   ],
+   "host": [
+    {
+     "at": 467.58,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "«بس هنا يجي الشي اللي يقلب كل شي»"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 470.28,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "spoken": "تقريبًا 400 كيلو",
+   "note": "ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9 — the Pacific below). «محطة الفضاء» 470.28 the ISS (library space-station art via HeroObject h≈220, glow cyan-white) glides in from the right along a dotted orbit arc above the limb to x 1250 y 360; «الدولية» 471.04 white NPill «محطة الفضاء الدولية» (48) under it; «تدور حول الأرض» 471.58 the dotted orbit arc draws around the planet; «ارتفاع» 472.88 a gold Measure rises from the surface (a small gold Nemo ring on the planet under the ISS) up to the station; «400» 474.04 CountNumber 400 (size 150) beside it, gold on «كيلو» 474.42, + the spoken words under it «تقريبًا 400 كيلو» (WordPop 80, «400» gold)",
+   "beats": [
+    471.04,
+    471.58,
+    472.88,
+    474.04
+   ],
+   "host": [
+    {
+     "at": 470.6,
+     "pose": "higher",
+     "why": "points up at the space station"
+    },
+    {
+     "at": 474.42,
+     "pose": "wow",
+     "why": "only 400 km up"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 475.1,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "note": "NightMap neon Saudi Arabia (bbox [[34,15],[58,33]], cyan outline, the map centre-right x 1150). «يعني» 475.39 the gold 400 Measure line from S8 flies in (carry) and lies flat over the map; «تقريبًا نفس المسافة» 476.00 gold NPill «تقريبًا نفس المسافة» (52) top; «الرياض» 476.96 gold pin at Riyadh (24.71°N 46.68°E) + white NPill «الرياض» (48); «والدمام» 477.36 gold pin at Dammam (26.43°N 50.10°E) + white NPill «الدمام» (48) — the line snaps exactly between them (ding); 477.7 the line starts to swing UP to vertical (it becomes the UP line of S10)",
+   "beats": [
+    475.39,
+    476,
+    476.96,
+    477.36
+   ],
+   "host": [
+    {
+     "at": 477.92,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 477.92,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "measure",
+   "note": "SIDE VIEW, TO SCALE (NemoPoint side composition): the sea surface across the frame at y≈620 (gentle waves), dusk-navy sky with stars above, deep blue below. «واقف» 478.58 the raft + viewer (gold ring) pops at x 1560 y 620; «نقطة نيمو» 479.36 gold NPill «نقطة نيمو» (48) under the raft; «ومرّت محطة الفضاء فوقك» 480.60 the ISS (same art, h≈120) glides in and stops straight ABOVE the raft at the 400 height (UP line length = 0.149 × the 2,688 across line: ≈ 209 px when across = 1400 px → ISS at y≈410); «أقرب بشر» 481.82 RuleTablet (front «أقرب ناس لك… على الأرض», w 640, h 240, x 640, y 200) rises top-left (thud); «أي دولة» 484.42 a long gold dashed line runs LEFT across the sea from the raft to a tiny land speck with tiny houses at x≈160 — red ✖ on it (thump); «أي سفينة» 485.58 a tiny ship sits on the line half-way → ✖",
+   "beats": [
+    478.58,
+    479.36,
+    480.6,
+    481.82,
+    484.42,
+    485.58
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 486.06,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "twist",
+   "note": "THE TWIST «فوق راسك». «بيكونون» 486.06 a gold UP line races from the raft to the ISS and the camera follows it UP (tilt 0.5 s) to frame the ISS close (h≈420, x 1200 y 430); the RuleTablet stays top-left; «رُوّاد الفضاء» 486.74 three tiny faceless astronauts (StoryPerson astronaut, gold rims, h≈70) light up in its windows (sparkle). NEAR-SILENCE 487.3–487.94 (no ambience). «فوق» 487.94 the tablet CRACKS (Flash 0.4, chips, thump); «راسك» 488.16 it flips to the truth «فوق راسك» (GOLD) + RevealRing with TAIL around the ISS (boom)",
+   "beats": [
+    486.74,
+    487.94,
+    488.16
+   ],
+   "host": [
+    {
+     "at": 488.16,
+     "spot": "peekLeft",
+     "pose": "wow",
+     "why": "the twist: the nearest people are above your head"
+    }
+   ],
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S12",
+   "start": 488.58,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "compare",
+   "note": "PAYOFF — the camera pulls back to the S10 side view (to scale) so BOTH lines read at once: UP to the ISS (short, GOLD, gold NPill «تقريبًا 400 كيلو» (48) beside it) and ACROSS the sea to the far land (long, white, white NPill «حوالي 2,688 كيلو» (48) above its middle). The «فوق راسك» tablet shrinks to a chip beside the ISS. «إنت» 489.32 the raft's gold ring pulses; «أقرب للفضاء» 489.94 the UP line flashes gold + green ✔ at its top (ding); «أي إنسان» 492.68 the ACROSS line dims grey, the far speck tiny + red ✖ (thump). Slow push toward the raft. The host peeks bottom-left, below the sea line — never over the speck",
+   "beats": [
+    489.32,
+    489.94,
+    492.68
+   ],
+   "host": [
+    {
+     "at": 489.94,
+     "pose": "you",
+     "why": "«إنت هناك أقرب للفضاء» — points at the viewer"
+    },
+    {
+     "at": 493.95,
+     "off": true
+    }
+   ],
+   "in": {
+    "kind": "dissolve"
+   }
+  },
+  {
+   "id": "S13",
+   "start": 493.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "MISSION CONTROL — a dark control room (deep navy; a wide glossy wall screen w≈1300 h≈560 at x 960 y 360 with a gold frame; a row of desks with small glowing monitors in the foreground). On the screen a NightMap neon world (bbox [[-180,-70],[180,75]], cyan) with the gold Nemo dot. «بعيد عن كل شي» 494.90 gold rings pulse out from the dot over the empty Pacific; «وكالات الفضاء» 496.20 three engineers (StoryPerson engineer, cyan rims, from behind, h≈300) at the desks look up (pose think); «تستخدمه» 497.74 a red target reticle locks onto the dot (beep ×2); «لشي غريب» 498.62 a gold «؟» pops over it; «مقبرة» 498.98 the «؟» becomes a gold NPill «مقبرة للمركبات الفضائية» (52) on the screen (boom)",
+   "beats": [
+    494.9,
+    496.2,
+    497.74,
+    498.62,
+    498.98
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 501.06,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "space",
+   "note": "FROM ORBIT TO THE GRAVEYARD — SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9). «الأقمار الصناعية» 501.06 an old-satellite (art h≈220; fallback code: box + two panels + dish) drifts top-centre, panels glinting; «والمركبات» 502.26 a cargo-spacecraft (art h≈180) drifts at right; «خلص عُمْرها» 503.60 both power down: lights blink off, colours dim grey (power-down); «ينزّلونها» 504.10 they tip and fall with a short orange re-entry flame + streak (whoosh); the camera follows them down and dissolves into NemoPoint top-down (no raft — the empty point, its gold ring); «هنا» 505.02 two splashes inside the gold ring (splash ×2); «على أحد» 506.08 green MarkPill ✔ «ما تطيح على أحد» (48) — no land, nobody near",
+   "beats": [
+    502.26,
+    503.6,
+    504.1,
+    505.02,
+    506.08
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 506.58,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "dark navy deep-water gradient + a code-drawn grey seabed band and wreck silhouettes (panels, dishes, capsule halves)",
+   "note": "THE SEABED — PlateWorld natural bg/spacecraft-seabed.jpg (the camera sinks: s 1.15 framed high → 1.0) + PlateFx dust (slow pale marine snow). «السبعينات» 506.90 white NPill «من السبعينات» (48) top-right; «لين اليوم» 507.90 a gold arrow draws to a gold NPill «لين اليوم» (48) beside it (time passing); «مئات» 509.08 many small spacecraft silhouettes (old-satellite / cargo-spacecraft / falling-spacecraft art, h 60–110, ~24, seeded) sink down through the water and settle on the seabed one after another (soft thuds, bubbles); «المركبات» 509.76 gold NPill «مئات المركبات» (52) top centre; «قاع» 511.16 the camera settles on the seabed, light rays from above dim",
+   "beats": [
+    506.9,
+    507.9,
+    509.08,
+    509.76,
+    511.16
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 511.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "note": "THE LAST ON THE LIST — the camera rises fast from the seabed up through the water into space (0.6 s, whoosh): SpaceWorld + the Earth limb at the bottom. «القائمة» 513.00 a dark silhouette in orbit (the ISS shape filled black, violet glow) + a gold «؟» beside it; «محطة الفضاء الدولية» 513.42 it LIGHTS UP: the ISS (library space-station art via HeroObject, h≈380, x 1150, y 420) + RevealRing (no tail) + white NPill «محطة الفضاء الدولية» (48) under it; «نفسها» 515.10 a red NPill «نفسها» (52) presses in above it",
+   "beats": [
+    513,
+    513.42,
+    515.1
+   ],
+   "host": [
+    {
+     "at": 511.9,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "«وآخر واحد في القائمة؟»"
+    },
+    {
+     "at": 515.1,
+     "pose": "scared",
+     "why": "the station itself"
+    },
+    {
+     "at": 515.58,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 515.58,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "space",
+   "signature": true,
+   "idea": "the International Space Station — home of your nearest neighbours — powers down, tips out of orbit and streaks down into the same gold ring at Point Nemo",
+   "note": "★ SIGNATURE (brief). One continuous fall from orbit to the sea. Background: space + kit Earth (y 1480, r 620, lon -123.4, lat -48.9) → at the end NemoPoint top-down (NO raft: the empty point and its gold ring). Mid: the dashed PLAN arc. Foreground: the ISS (space-station art, h 380 → 140) and its flame. «لما يخلص» 515.82 the ISS's windows and panels blink off one by one (power-down, 0.6 s); «الخطة» 516.84 a dashed gold arc draws from it down to the Nemo spot on the planet (the plan); «تنزل» 517.66 the ISS tilts nose-down and drops along the arc (ease in), an orange re-entry glow grows at its front (roar); «هنا…» 518.06 the camera dives with it — the surface rushes up, dissolve into the top-down ocean at 518.4. NEAR-SILENCE 518.2–518.9 (only the roar). PAYOFF «نيمو» 518.92: it plunges into the CENTRE of the gold ring — a tall splash + steam, RevealRing with TAIL, Flash 0.35 — and gold NPill «نقطة نيمو» (56) lands above the ring",
+   "beats": [
+    516.38,
+    516.84,
+    517.66,
+    518.06,
+    518.92
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 519.28,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S15 fallback seabed",
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "ECHO — under the splash: bg/spacecraft-seabed.jpg again (graded darker), PlateFx dust. «نفس المحطة» 519.54 the ISS (empty — nobody on board) sinks slowly through the water trailing bubbles; «أقرب ناس» 520.88 a gold-framed memory circle (Ø≈420, top-right x 1500 y 280) fades in showing the S12 picture — the raft below, the ISS overhead with its lit windows — + white NPill «أقرب ناس» (48) under it; «هي» 522.28 the memory circle fades out and the camera follows the ISS down among the hundreds of wrecks; «بتنتهي» 523.06 it settles on the seabed (soft thud, silt cloud), its gold rim fades; «في الأخير» 523.80 the light from above dims. OUT 524.1: whoosh up to the surface → C10's globe",
+   "beats": [
+    519.54,
+    520.88,
+    522.28,
+    523.06
+   ]
+  }
+ ]
+}

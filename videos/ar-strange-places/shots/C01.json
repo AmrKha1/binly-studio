@@ -1,0 +1,306 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 0,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "yellow-life-raft missing → NemoPoint's own drawn raft (small yellow oval, dark outline, one highlight) with the drawn top-down man",
+   "note": "PAYOFF AT 0 s, no title. NemoPoint (shared) top-down, x 960 y 540, scale ≈1.6 at 0 → 1.25 at 1.87 (slow rise, eased): endless deep-blue ocean, gentle drifting wave pattern edge to edge (no land, no ship), at the centre the tiny 'you' — a faceless man (dark round head, gold rim, arms out) sitting on the small yellow-life-raft (art, ≈90 px). Waves rock the raft from frame 0. ≈0.10 «فيه مكان» the soft gold ring pulses out around him (ping); ≈0.95 «على وجه الأرض» the pull-up quickens a touch — more empty ocean on every side. Ocean waves ambience from 0. HAND TIMES before 11.9 s (ASR is wrong there) — check on a strip",
+   "beats": [
+    0.1,
+    0.95
+   ],
+   "drift": false
+  },
+  {
+   "id": "S2",
+   "start": 1.87,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "flow": "object",
+   "fallback": "drawn yellow raft (side view: a fat yellow tube ring, dark outline, highlight stripe)",
+   "note": "SIDE VIEW at sea level, close: night ocean (deep navy water, moonlit wave lines, a perfectly flat empty horizon at y≈560 all the way across), violet night sky with stars above. The man (StoryPerson man, gold rim — the viewer 'you') on the yellow-life-raft (art, side, h≈170) bobbing. ≈1.95 «لو وقفت» he rises to his feet (move() up 0.4 s, water slosh); ≈2.45 «فيه» he turns (flip) and shades his eyes (pose point→think) scanning the empty horizon; camera orbits slightly (horizon drifts). Nothing on the horizon, anywhere",
+   "beats": [
+    1.95,
+    2.45
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "measure",
+   "note": "back TOP-DOWN on NemoPoint (scale 1.2 → 0.9 over the shot). Search rings: ≈3.10 «أقرب ناس» a gold ring expands from the raft to the frame edge (soft sonar tick); ≈3.90 a second ring; ≈4.55 «على الأرض» a third, wider — each sweeps past the edges and finds NOTHING (rings: NO land specks in the hook — the islands are C09's reveal); ≈5.15 «أصلًا» the camera lifts once more: still only ocean, the raft a speck with its gold ring",
+   "beats": [
+    3.1,
+    3.9,
+    4.55,
+    5.15
+   ],
+   "drift": false
+  },
+  {
+   "id": "S4",
+   "start": 5.73,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "lineup",
+   "note": "same top-down ocean, wider. Three GHOSTS around the raft (white dashed glowing outlines, ≈220 px, drawn): ≈5.60 «لا جيران» a little house with a lit window pops upper-right + white NPill «لا جيران» (48) under it; ≈6.25 «ولا سفينة» a ship pops left + NPill «ولا سفينة» (48); ≈7.25 «ولا جزيرة» an island with one palm pops bottom-right + NPill «ولا جزيرة» (48). Each gets a red ✖ badge (Mark, thump) ≈0.35 s after it pops, then dissolves into the waves (≈0.6 s later) — by 8.3 only the raft is left",
+   "beats": [
+    5.6,
+    6.25,
+    7.25
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
+  },
+  {
+   "id": "S5",
+   "start": 8.47,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "space",
+   "note": "THE RISE begins (part 1 of the signature): top-down, camera rises straight up from the raft — NemoPoint scale 0.9 → 0.2 (ease in, accelerating), the raft becomes a pulsing gold dot with a gold ring marker that stays centred; ≈8.50 «أقرب بشر» the rise starts (long wind whoosh); ≈9.20 a thin layer of white-violet clouds rushes past the lens (whoosh). Continues straight into S6 (match, no settle: settle 0.08)",
+   "beats": [
+    8.5,
+    9.2
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
+  },
+  {
+   "id": "S6",
+   "start": 9.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "reveal",
+   "signature": true,
+   "idea": "the camera rises from a lone raft in an endless ocean until the space station glides right over him — the nearest people are in space",
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.3
+   },
+   "note": "★ SIGNATURE (brief). The rise breaks out of the sky: the ocean becomes the deep-blue curve of the Earth (kit Earth from orbit, centred on lon −123.39 lat −48.88, filling the lower ⅔, thin blue atmosphere line, clouds), stars fade in above; the gold dot + ring pulse on the curve. ≈10.20 «فوق راسك» the rise eases to a stop. NEAR-SILENCE 10.86–11.07 (only a low hum). PAYOFF ≈10.95 «في الفضاء»: the ISS (kit ISS s≈1.0, or library space-station art) glides in from the right into the top centre right over the dot (move(), solar wings glint, light sweep), a gold dashed line draws from the dot UP to it (0.3 s), a tethered spacewalking astronaut (kit Astronaut s≈0.3, gold accent) waves down; RevealRing gold with tail on the ISS (shimmer). The ISS keeps gliding left (exits in S7)",
+   "beats": [
+    10.2,
+    10.95,
+    11.25
+   ],
+   "drift": false
+  },
+  {
+   "id": "S7",
+   "start": 11.88,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "dissolve",
+    "dur": 0.4
+   },
+   "drift": false,
+   "note": "THE GLOBE IS BORN: the camera keeps pulling back — the Earth's curve becomes the whole globe and settles onto the home stage: GlobeBoard (shared, x 960 y 500 r 330, own camera globeCamT) on NightSky + GridFloor wide (rise into view ≈11.95); the ISS shrinks to a tiny glint circling it. ≈12.25 «نوصل له» the gold dot becomes the black «؟» MYSTERY pin with violet glow (mystery {lon −123.39, lat −48.88, at 12.25} — riser short + boom built in); ≈12.90 «خلنا» the globe starts its slow idle turn (the «؟» drifts toward the limb). AZTIKA rises in sideLeft",
+   "beats": [
+    12.25,
+    12.9
+   ],
+   "host": [
+    {
+     "at": 12.9,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the globe and the «؟» pin"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 13.84,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "note": "same stage, globe a little lower/right (x≈1080, y≈560) so the words breathe: ≈13.75 the globe whirls once faster (eased) — as continents pass, 7 dim gold sparks blink at the 7 station spots (globe.json lon/lat; unlabelled teasers, no pins). WordPop (right≈1680, y≈150, size 120): «أغرب» gold 13.70 · «الأماكن» 14.25 · «اللي» 14.75 · «على» 14.98 · «كوكبنا» 15.10",
+   "beats": [
+    13.7,
+    14.25,
+    15.1
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S9",
+   "start": 15.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "stage",
+   "note": "camera tilts down to the GridFloor in front of the globe (globe dims, its top half behind). RuleTablet (shared, x≈1180 y≈600 w 640 h 300, text «قاعدة») rises from the floor ≈15.80 «وكل مكان» (stone thud); ≈16.60 «بيكسر» crackAt 16.60 — cracks race across, gold light leaks, chips fly (crack + thump). No flip (no truth yet)",
+   "beats": [
+    16.6
+   ],
+   "host": [
+    {
+     "at": 16.6,
+     "pose": "wow",
+     "why": "the rule tablet cracks"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
+  },
+  {
+   "id": "S10",
+   "start": 17.28,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "note": "camera pulls back: the cracked «قاعدة» tablet slides right and shrinks (≈0.55); two MORE tablets rise to its LEFT (Arabic reads right → left), each bigger and glowing brighter: ≈17.70 «أكبر» a medium blank tablet (thud) → cracks ≈17.95; ≈18.35 «اللي قبله» the BIGGEST (≈1.4× the first) rises — its face shows a big gold «؟» instead of text and it does NOT crack (the last rule is still waiting); shimmer",
+   "beats": [
+    17.7,
+    17.95,
+    18.35
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "host": [
+    {
+     "at": 17.3,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 19.17,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "roadmap",
+   "note": "THE ROAD MAP: the tablets fly out (flyOut down); JourneyPath (kit) gold dotted wave draws RIGHT → LEFT across the stage (at 19.17, dur 1.05, x0≈1790 y0≈540 → x1≈840 y1≈480, amp 70, 2 waves); 7 small dark station discs (r≈46, gold rim) pop with ticks as the head passes — inside each the place icon DIMMED to a silhouette (wahbah-crater-tile, darvaza-fire-tile, natron-lake-tile, dragon-blood-tree, dallol-pools-tile, whale-fossil, eye-of-sahara-tile; fallback: simple code glyphs). ≈20.25 «لآخر مكان» at the path's end a big black «؟» pin token (≈170 px, violet glow, same look as the globe's mystery pin) drops in (boom). The globe stays dim behind",
+   "beats": [
+    19.17,
+    19.6,
+    20.25
+   ],
+   "host": [
+    {
+     "at": 19,
+     "spot": "smallLeft",
+     "pose": "present",
+     "why": "returns small at the side to present the road map"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
+  },
+  {
+   "id": "S12",
+   "start": 20.84,
+   "custom": true,
+   "mode": "map",
+   "size": "close",
+   "device": "mystery",
+   "drift": false,
+   "note": "≈20.84 «المكان» the «؟» token flies (carry, move()) onto the globe — the globe turns (focus mystery, 1.0 s) so the Pacific faces us and the token lands exactly on the mystery pin ≈21.60 (thump); camera pushes in on it (globeCamT zoom ≈1.3); ≈21.90 «تعيد التفكير» the «؟» pin pulses violet and a ring ripples out over the empty ocean",
+   "beats": [
+    21.6,
+    21.9
+   ],
+   "host": [
+    {
+     "at": 21.96,
+     "pose": "think",
+     "why": "«تعيد التفكير»"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S13",
+   "start": 23.3,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "note": "camera pulls back; the globe turned so the «؟» sits near the right limb and the Americas/Asia show: ≈23.50 «عايش» thousands of tiny warm gold city-light dots spread across every continent from many points (fill 1.1 s); ≈24.55 «مليان ناس» they swell brighter + crowd murmur swells — while the ocean around the «؟» pin stays DARK and empty: one black hole in a planet of lights",
+   "beats": [
+    23.5,
+    24.55
+   ],
+   "host": [
+    {
+     "at": 23.58,
+     "pose": "you",
+     "why": "«إنك عايش» — to the viewer"
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  },
+  {
+   "id": "S14",
+   "start": 25.56,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "≈25.50 «وأول» the city lights fade back; the globe turns (focus lon 45 lat 24, 1.1 s, eased) — the «؟» slides to the far side and hides; ≈25.75 «محطة» a gold pulse ring blinks on the Arabian Peninsula (NO pin yet — the Wahbah pin drops in C02); ≈26.50 «قريبة» camera pushes toward Arabia (zoom 1.25); ≈27.25 «منا» gold NPill «قريبة منا» (52) pops above the peninsula; ≈27.66 «مرة» punch-in → OUT: StripeWipe ≈27.95 into C02",
+   "beats": [
+    25.75,
+    26.5,
+    27.25,
+    27.66
+   ],
+   "host": [
+    {
+     "at": 25.7,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at Arabia, the first stop"
+    },
+    {
+     "at": 27.8,
+     "off": true
+    }
+   ],
+   "in": {
+    "kind": "cut"
+   }
+  }
+ ]
+}
