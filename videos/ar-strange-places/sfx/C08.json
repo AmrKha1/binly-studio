@@ -1,22 +1,99 @@
 [
-  {"t": 382.9, "kind": "wind", "dur": 3.5, "gain": 0.5},
-  {"t": 386.99, "kind": "tease"},
-  {"t": 388.16, "kind": "rumble", "dur": 1.6, "gain": 0.6},
-  {"t": 393.3, "kind": "sparkle"},
-  {"t": 394.02, "kind": "swish", "gain": 0.7},
-  {"t": 399.18, "kind": "clock"},
-  {"t": 402.66, "kind": "wind", "dur": 4.0, "gain": 0.5},
-  {"t": 405.0, "kind": "tease"},
-  {"t": 407.68, "kind": "fall", "gain": 0.7},
-  {"t": 409.9, "kind": "wind", "dur": 0.7, "gain": 0.4},
-  {"t": 411.3, "kind": "sparkle"},
-  {"t": 418.54, "kind": "ping"},
-  {"t": 420.3, "kind": "tease"},
-  {"t": 424.28, "kind": "fire", "dur": 1.5, "gain": 0.5},
-  {"t": 426.02, "kind": "wrong"},
-  {"t": 426.05, "kind": "thump"},
-  {"t": 429.26, "kind": "rumble", "dur": 1.2, "gain": 0.5},
-  {"t": 431.32, "kind": "wind", "dur": 1.4, "gain": 0.6},
-  {"t": 435.9, "kind": "boom", "gain": 0.8},
-  {"t": 437.98, "kind": "correct"}
+ {
+  "t": 428.21,
+  "kind": "wind",
+  "dur": 3.5,
+  "gain": 0.5
+ },
+ {
+  "t": 432.3,
+  "kind": "tease"
+ },
+ {
+  "t": 433.47,
+  "kind": "rumble",
+  "dur": 1.6,
+  "gain": 0.6
+ },
+ {
+  "t": 438.61,
+  "kind": "sparkle"
+ },
+ {
+  "t": 439.33,
+  "kind": "swish",
+  "gain": 1
+ },
+ {
+  "t": 444.49,
+  "kind": "clock"
+ },
+ {
+  "t": 447.97,
+  "kind": "wind",
+  "dur": 4,
+  "gain": 0.5
+ },
+ {
+  "t": 450.31,
+  "kind": "tease"
+ },
+ {
+  "t": 452.99,
+  "kind": "fall",
+  "gain": 1
+ },
+ {
+  "t": 455.21,
+  "kind": "wind",
+  "dur": 0.7,
+  "gain": 0.4
+ },
+ {
+  "t": 456.61,
+  "kind": "sparkle"
+ },
+ {
+  "t": 463.85,
+  "kind": "ping"
+ },
+ {
+  "t": 465.61,
+  "kind": "tease"
+ },
+ {
+  "t": 469.59,
+  "kind": "fire",
+  "dur": 1.5,
+  "gain": 1
+ },
+ {
+  "t": 471.33,
+  "kind": "wrong"
+ },
+ {
+  "t": 471.36,
+  "kind": "thump"
+ },
+ {
+  "t": 474.57,
+  "kind": "rumble",
+  "dur": 1.2,
+  "gain": 0.5
+ },
+ {
+  "t": 476.63,
+  "kind": "wind",
+  "dur": 1.4,
+  "gain": 0.6
+ },
+ {
+  "t": 481.21,
+  "kind": "boom",
+  "gain": 0.8
+ },
+ {
+  "t": 483.29,
+  "kind": "correct"
+ }
 ]

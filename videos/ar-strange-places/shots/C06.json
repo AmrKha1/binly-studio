@@ -2,7 +2,7 @@
  "shots": [
   {
    "id": "S1",
-   "start": 252.82,
+   "start": 298.13,
    "custom": true,
    "mode": "map",
    "size": "medium",
@@ -12,43 +12,43 @@
    },
    "note": "PLACE: title WordPop «دالول» (150, gold, top-right, y≈150) pops 252.95 as the wipe clears; NightMap mode neon, region bbox [[33,3],[48,15.5]] (Horn of Africa), outlines draw on cyan. «إثيوبيا» 253.85 Ethiopia fills warm ochre + white NPill «إثيوبيا» (48); «منطقة» 254.96 a pulsing hot-orange dot in the north-east (40.3E 14.24N, the Danakil) + the camera pushes toward it (hands over to the profile)",
    "beats": [
-    253.85,
-    254.96
+    299.16,
+    300.27
    ]
   },
   {
    "id": "S2",
-   "start": 255.3,
+   "start": 300.61,
    "custom": true,
    "mode": "diagram",
    "size": "medium",
    "device": "measure",
    "note": "SIDE PROFILE (EarthSlice layers only — no water/magma — framed full width, dusk violet sky): at the left a calm sea band whose surface sets the level; to the right the land dips into a deep basin with a white salt floor. «تحت مستوى البحر» 255.40 a cyan dashed line draws across the whole frame at the sea surface (y≈430) + cyan NPill «مستوى البحر» (48) at its left end; «بحوالي 100 متر» 256.36 a gold Measure from the line down to the basin floor + label «حوالي 100 متر» (52); «وللحين قاعدة تنزل» 257.58 the basin floor keeps sinking slowly (≈ 20 px/s) and a red ↓ arrow bobs under it; «تنزل أكثر» 258.52 red NPill «تنزل أكثر» (48) beside the arrow",
    "beats": [
-    255.4,
-    256.36,
-    257.58,
-    258.52
+    300.71,
+    301.67,
+    302.89,
+    303.83
    ]
   },
   {
    "id": "S3",
-   "start": 259.1,
+   "start": 304.41,
    "custom": true,
    "mode": "data",
    "size": "close",
    "device": "gauge",
    "note": "SunsetWorld skyline desert graded HOT (orange haze) over a white salt flat, heat shimmer (wavy distortion bands rising). A big glossy code-drawn THERMOMETER (h≈560, glass tube, red liquid, gold rim, hero finish) at x 1250. «والحرارة» 259.14 it pops (popRef) and the red liquid starts climbing; «حتى في الشتاء» 261.08 white NPill «الشتاء» (48) + a white snowflake icon pop at x 560; 261.80 the snowflake melts into a drop and falls (drip — the joke); «45» 262.68 the liquid hits the top tick, the bulb glows + gold NPill «تتعدى 45 درجة» (56) at x 600 y 520 (pop + boom)",
    "beats": [
-    259.14,
-    261.08,
-    261.8,
-    262.68
+    304.45,
+    306.39,
+    307.11,
+    307.99
    ]
   },
   {
    "id": "S4",
-   "start": 263.7,
+   "start": 309.01,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -57,117 +57,117 @@
    "fallback": "a code-drawn field of terraced yellow / lime / orange mineral pools with small chimneys on a white salt crust under a dusk sky",
    "note": "PlateWorld natural bg/dallol-pools.jpg — the camera RISES from a low view of the white salt edge up over the terraces (from {s 1.3, y low} to {s 1.05}) + PlateFx smoke (thin steam wisps). Grade starts greyed (saturation 0.55). «ولما توصل» 263.76 a faceless EXPLORER (StoryPerson explorer, safari hat, cyan rim, small, back view) walks in bottom-left; «تشوف ألوان» 264.68 the colours BLOOM to full saturation + sparkles twinkle over the terraces; «أصفر فاقع» 266.78 a round yellow paint swatch pops on the yellow terrace + gold NPill «أصفر» (48); «وأخضر» 267.80 green swatch + green NPill «أخضر» (48) on the green; «وبرتقالي» 268.76 orange swatch + white NPill «برتقالي» (48) with an orange dot",
    "beats": [
-    264.68,
-    266.78,
-    267.8,
-    268.76
+    309.99,
+    312.09,
+    313.11,
+    314.07
    ]
   },
   {
    "id": "S5",
-   "start": 269.6,
+   "start": 314.91,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "story",
    "note": "the gag: white salt crust ground (code-drawn, cracked hexagon pattern) under a violet dusk sky. «كأن أحد» 269.70 THREE big code-drawn PAINT CANS (metal can, rim, wire handle; yellow / green / orange paint, NO text) tumble in from the top (whoosh); «كبّ» 270.60 they tip over and POUR — thick glossy paint streams splash onto the crust (glug + splash); «على الأرض» 271.58 the three puddles spread and set into stepped terraces (dallol-pools-tile art fades in under them, h≈420) + sparkles",
    "beats": [
-    269.7,
-    270.6,
-    271.58
+    315.01,
+    315.91,
+    316.89
    ]
   },
   {
    "id": "S6",
-   "start": 272.1,
+   "start": 317.41,
    "custom": true,
    "mode": "scene",
    "size": "close",
    "device": "story",
    "note": "CLOSE on ONE pool (code-drawn: acid-green water in a lumpy yellow salt rim, a small salt chimney, dark violet background with steam). «برك مويه تغلي» 272.21 the water BOILS — fast bubbles, steam puffs + red NPill «تغلي» (48) top-right (bubbling ambience); «مالحة» 273.68 salt-crystals art (h≈160) grows on the rim (3 clusters, crackle) + white NPill «مالحة» (48); «جنوني» 274.90 the crystals spike bigger + a small shake",
    "beats": [
-    272.21,
-    273.68,
-    274.9
+    317.52,
+    318.99,
+    320.21
    ]
   },
   {
    "id": "S7",
-   "start": 275.4,
+   "start": 320.71,
    "custom": true,
    "mode": "diagram",
    "size": "medium",
    "device": "compare",
    "note": "dark violet stage (NightSky + GridFloor). Two glowing vertical TUBES (w 110, h 520, base y 830, thick outline): LEFT x 700 = the pool (a small dallol-pools-tile icon h 120 on top), RIGHT x 1240 = car-battery art (h 200) beside its tube. «وحمضية» 275.48 the left tube fills with acid-green liquid + green NPill «حمضية» (48); «لدرجة» 276.74 it keeps climbing; «أقوى من» 277.40 the battery slides in at right (move()) and its tube fills to ~65 % (yellow); «البطارية» 277.94 white NPill «حمض البطارية» (48) under it — the pool's tube passes it to the top with a red ↑ + gold NPill «أقوى» (56) over the left tube (thump)",
    "beats": [
-    275.48,
-    276.74,
-    277.4,
-    277.94
+    320.79,
+    322.05,
+    322.71,
+    323.25
    ]
   },
   {
    "id": "S8",
-   "start": 278.4,
+   "start": 323.71,
    "custom": true,
    "mode": "character",
    "size": "medium",
    "device": "story",
    "note": "LabWorld (beige light lab). A wall monitor (code-drawn, glossy dark frame) at x 1250. «السالفة» 278.85 the monitor flicks on showing the dallol-pools-tile (glowing colours); «العلماء» 279.90 two SCIENTISTS (StoryPerson scientist, labcoat, glasses, cyan rim) slide in from the left; «يهتمون» 280.38 both lean in toward the screen + a cyan Bubble «؟» from the first one",
    "beats": [
-    278.85,
-    279.9,
-    280.38
+    324.16,
+    325.21,
+    325.69
    ]
   },
   {
    "id": "S9",
-   "start": 281.2,
+   "start": 326.51,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "quote",
    "note": "THE RULE: dark violet stage (NightSky + GridFloor). RuleTablet text «وين ما لقينا مويه… لقينا حياة» (w 1150, h 380, text 68) rises at x 1160 y 470 at 281.30 (thud). «لقينا مويه» 282.70 a glowing cyan WATER DROP icon (code-drawn, h 120) pops top-left of the tablet (x 700 y 220); «لقينا حياة» 283.42 a gold arrow draws from the drop to a green SPROUT + two tiny green microbes (h 110, x 1640 y 220) that pop (ding) — water → life",
    "beats": [
-    282.7,
-    283.42
+    328.01,
+    328.73
    ],
    "host": [
     {
-     "at": 281.26,
+     "at": 326.57,
      "spot": "sideLeft",
      "pose": "present",
      "why": "presents the rule"
     },
     {
-     "at": 283.42,
+     "at": 328.73,
      "pose": "point",
      "why": "water means life"
     },
     {
-     "at": 284.3,
+     "at": 329.61,
      "off": true
     }
    ]
   },
   {
    "id": "S10",
-   "start": 284.3,
+   "start": 329.61,
    "custom": true,
    "mode": "scene",
    "size": "wide",
    "device": "story",
    "note": "DEEP OCEAN (code-drawn: navy gradient going black, faint light rays from the top fading, marine-snow particles drifting). The camera DESCENDS (pan down 284.36→285.6). «أعماق المحيط» 285.00 cyan NPill «أعماق المحيط» (48) top-right; «البراكين اللي تحت البحر» 286.24 a BLACK-SMOKER vent (code-drawn rock chimney, orange glowing cracks, black plume billowing up) rises into frame bottom-centre + white NPill «براكين تحت البحر» (48) (rumble); «كائنات صغيرة» 287.91 tiny glowing microbes swarm around the vent (ParticleSwarm green/cyan + bacterium silhouettes) and white tube worms with red tips pop on its base; «عايشة» 289.04 green MarkPill ✔ «عايشة» (52) top-left (ding)",
    "beats": [
-    285,
-    286.24,
-    287.91,
-    289.04
+    330.31,
+    331.55,
+    333.22,
+    334.35
    ]
   },
   {
    "id": "S11",
-   "start": 290.1,
+   "start": 335.41,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -177,14 +177,14 @@
    "ok": "same Dallol plate continues in S12 (7.5 s in total)",
    "note": "PlateWorld natural bg/dallol-pools.jpg (slow pan left, evening grade 0.6) + PlateFx smoke (steam). «2019» 290.42 YearBadge «2019» (from 2026 counting back, label «سنة», size 110) top-right; «فريق علماء» 291.00 three SCIENTISTS (labcoat, glasses, cyan rim; the middle one with prop flask) walk in from the left (move()); «درس» 292.70 the middle one crouches and dips the flask into the ground beside a pool — the sample glints",
    "beats": [
-    290.42,
-    291,
-    292.7
+    335.73,
+    336.31,
+    338.01
    ]
   },
   {
    "id": "S12",
-   "start": 294,
+   "start": 339.31,
    "custom": true,
    "mode": "scene",
    "size": "close",
@@ -194,34 +194,33 @@
    "ok": "same Dallol plate as S11, closer (s 1.3) — the search continues",
    "note": "same plate closer (s 1.3). A big Magnifier (r 230) glides in: «كائنات دقيقة» 294.18 over the salt ground AROUND the pools — inside: cyan microbes wriggling (bacterium shapes); «حولها» 295.80 green MarkPill ✔ «حولها» (52); «أما البرك نفسها…» 296.34 the Magnifier glides onto a bubbling pool (move(), 0.8 s) — inside: only bubbles, nothing alive. NEAR-SILENCE 297.0–297.70 (ambience drops)",
    "beats": [
-    294.18,
-    295.8,
-    296.34
+    339.49,
+    341.11,
+    341.65
    ]
   },
   {
    "id": "S13",
-   "start": 297.55,
+   "start": 342.86,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "reveal",
-   "signature": true,
-   "idea": "the rule tablet «wherever we found water, we found life» stands in the coloured acid pools and cracks — the sprout beside it withers while the water drop stays",
+   "signature": false,
    "flow": "plate",
    "fallback": "the S4 fallback pools field, blurred",
    "ok": "payoff hold — the crack and the flip need their 3 s; the Dallol plate is the backdrop only",
    "note": "★ SIGNATURE (brief). Background: bg/dallol-pools.jpg darker + blurred (s 1.2), steam rising. Foreground: the S9 RuleTablet «وين ما لقينا مويه… لقينا حياة» (w 1150, centre x 1060 y 470) already standing among the pools, the water drop (top-left) and the sprout (top-right) beside it; the Magnifier small at bottom-left still showing the empty pool. PAYOFF «ما فيها حياة» 297.70 crackAt: cracks race, gold light leaks, chips fly, thump + Flash 0.4; 298.13 the sprout withers grey and drops off-frame; «مويه» 298.82 the water drop pulses cyan (it is still there); «وما فيها شي حي» 299.42 flipAt → truth «ما فيها شي حي» (gold, swish); 300.30 a small punch-in on the tablet",
    "beats": [
-    297.7,
-    298.13,
-    298.82,
-    299.42
+    343.01,
+    343.44,
+    344.13,
+    344.73
    ]
   },
   {
    "id": "S14",
-   "start": 300.6,
+   "start": 345.91,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -230,38 +229,38 @@
    "fallback": "kit Planet (blue, brown band) with a cyan glow",
    "note": "SpaceWorld. «معناه» 301.68 the stars rush slightly (zoom into space) and a dim planet silhouette appears right (x 1240); «مويه على كوكب ثاني» 303.06 HeroObject alien-water-planet (h≈480, glow cyan, x 1240 y 520) lights up + RevealRing; 303.40 green MarkPill ✔ «مويه» (52) at its upper-left; «ما يعني بالضرورة» 304.42 a thin dashed scan beam sweeps across the planet (soft whoosh); «بنلقى فيه حياة» 305.86 grey NPill «حياة؟» (52) pops under the ✔ pill and sways (no check — unknown)",
    "beats": [
-    301.68,
-    303.06,
-    303.4,
-    304.42,
-    305.86
+    346.99,
+    348.37,
+    348.71,
+    349.73,
+    351.17
    ],
    "host": [
     {
-     "at": 300.64,
+     "at": 345.95,
      "spot": "sideLeft",
      "pose": "think",
      "why": "what does this mean?"
     },
     {
-     "at": 303.4,
+     "at": 348.71,
      "pose": "point",
      "why": "water on another planet"
     },
     {
-     "at": 305.86,
+     "at": 351.17,
      "pose": "shrug",
      "why": "life is not guaranteed"
     },
     {
-     "at": 306.6,
+     "at": 351.91,
      "off": true
     }
    ]
   },
   {
    "id": "S15",
-   "start": 306.6,
+   "start": 351.91,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -272,14 +271,14 @@
    "ok": "payoff hold — the chapter's thesis line lands over the pools",
    "note": "★ SIGNATURE (brief). PlateWorld natural bg/dallol-pools.jpg — WIDE pull-back (s 1.35→1.0), full saturation + PlateFx smoke. «أحلى مكان بالألوان» 306.97 colour bloom (saturation up, sparkles twinkle across the terraces) + WordPop line 1 «أحلى مكان بالألوان…» (130, gold «بالألوان», y 150); «هو المكان» 308.66 from all four edges ~30 tiny glowing LIFE motes (green/cyan microbes, 4 small leaf glyphs) drift inward toward the pools; «رفضته الحياة» 309.94 each hits an invisible line at the pools' rim, flashes, BOUNCES back and fades out (soft ticks + one low thump) + WordPop line 2 «رفضته الحياة» (130, red «رفضته», y 300)",
    "beats": [
-    306.97,
-    308.66,
-    309.94
+    352.28,
+    353.97,
+    355.25
    ]
   },
   {
    "id": "S16",
-   "start": 310.8,
+   "start": 356.11,
    "custom": true,
    "mode": "map",
    "size": "wide",
@@ -293,27 +292,27 @@
    },
    "note": "THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: dallol from 310.82. The cracked tablet (truth «ما فيها شي حي», w 560) in front-right at the start. Route socotra → dallol draws 310.82–311.35; «طاري المويه» 311.40 PIN DROP: pin + ring, icon disc (dallol-pools-tile) + name NPill «دالول» (48); 311.90 the tablet flyTo the pin → rule chip lands 312.50 (clink); «الجاية» 312.66 the globe turns north-west to Egypt (focus hitan, 1.1 s); «مويتها راحت» 313.54 a translucent blue sea tint over North Africa DRAINS away (shrinks to nothing by 314.70, soft whoosh); «بس اللي كانوا عايشين» 315.22 a pale cyan ghost WHALE outline swims across Egypt on the globe (whale call, faint); «موجودين» 317.22 it turns into white glinting bones (sparkle). OUT 317.95 StripeWipe → C07",
    "beats": [
-    311.4,
-    312.5,
-    312.66,
-    313.54,
-    315.22,
-    317.22
+    356.71,
+    357.81,
+    357.97,
+    358.85,
+    360.53,
+    362.53
    ],
    "host": [
     {
-     "at": 310.82,
+     "at": 356.13,
      "spot": "sideLeft",
      "pose": "present",
      "why": "back on the globe"
     },
     {
-     "at": 312.5,
+     "at": 357.81,
      "pose": "point",
      "why": "the cracked rule joins the Dallol pin"
     },
     {
-     "at": 313.8,
+     "at": 359.11,
      "off": true,
      "why": "the globe zooms toward Egypt — leave it the whole frame"
     }

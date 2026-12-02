@@ -6,44 +6,44 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C05.custom';
 
-// C05 · 189.83–252.82 s · "جزيرة من كوكب ثاني" · 13 shots (0 template, 13 custom)
+// C05 · 235.14–298.13 s · "جزيرة من كوكب ثاني" · 13 shots (0 template, 13 custom)
 export const C05: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 189.83–195.10 · custom: PLACE: NightMap mode neon, region bbox [[41,10],[58,19.5]] (Yemen + Gulf of Aden + Socotra), outlines draw on 
-      {start: 189.83, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 195.10–200.20 · custom: PlateWorld natural bg/socotra-coast.jpg (slow push left, s 1.05→1.15) + PlateFx dust (sea wind). «وأول ما تنزل
-      {start: 195.1, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 200.20–205.10 · custom: PlateWorld natural bg/socotra-plateau.jpg (slow push to centre) + PlateFx dust. DragonTree (shared) x 960, bas
-      {start: 200.2, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 205.10–211.50 · custom: ★ SIGNATURE (brief). CLOSE: DragonTree h≈1500 so the thick trunk + the lower crown fill the centre (base y≈115
-      {start: 205.1, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 211.50–213.60 · custom: medium: the DragonTree (h 620, x 1220) on the plateau plate (s 1.1). «وبعضها» 211.56 TIME-LAPSE: the light swe
-      {start: 211.5, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 213.60–215.50 · custom: SunsetWorld skyline pyramids (old, warm) + Rays orange behind. «الحضارات القديمة» 213.91 HeroObject red-resin-
-      {start: 213.6, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 215.50–220.60 · custom: same SunsetWorld pyramids (no rays). Three faceless ANCIENTS (StoryPerson, h≈330, gold rim; wrappers in shared
-      {start: 215.5, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 220.60–222.68 · custom: dark violet stage (NightSky + GridFloor). The DragonTree (h 380) at x 1350 on a small rock; «الغريب» 220.97 th
-      {start: 220.6, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 222.68–226.80 · custom: same stage: the tree and tiles fly out (flyOut). «825» 223.72 MassGrid of 825 tiny green leaf glyphs fills ove
-      {start: 222.68, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 226.80–231.16 · custom: same leaf island, camera pushes in a little. «37%» 226.91 a gold light wave sweeps right → left: 37 % of the l
-      {start: 226.8, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 231.16–237.30 · custom: the gold leaves stream up into BAR 1 of an NBars chart (right edge x 1700, len 1000 per 100 %, thick 90, gap 1
-      {start: 231.16, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 237.30–243.98 · custom: ★ SIGNATURE (brief). Dark violet night sea (NightSky + a calm dark-blue sea band from y 640 with soft reflecti
-      {start: 237.3, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 243.98–252.82 · custom: THE GLOBE (shared GlobeBoard on NightSky + GridFloor wide, its own camera via globeCamT; x 1120 y 500 r 330; s
-      {start: 243.98, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S13 t={t} />},
+      // S1 · 235.14–240.41 · custom: PLACE: NightMap mode neon, region bbox [[41,10],[58,19.5]] (Yemen + Gulf of Aden + Socotra), outlines draw on 
+      {start: 235.14, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 240.41–245.51 · custom: PlateWorld natural bg/socotra-coast.jpg (slow push left, s 1.05→1.15) + PlateFx dust (sea wind). «وأول ما تنزل
+      {start: 240.41, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 245.51–250.41 · custom: PlateWorld natural bg/socotra-plateau.jpg (slow push to centre) + PlateFx dust. DragonTree (shared) x 960, bas
+      {start: 245.51, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 250.41–256.81 · custom: ★ SIGNATURE (brief). CLOSE: DragonTree h≈1500 so the thick trunk + the lower crown fill the centre (base y≈115
+      {start: 250.41, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 256.81–258.91 · custom: medium: the DragonTree (h 620, x 1220) on the plateau plate (s 1.1). «وبعضها» 211.56 TIME-LAPSE: the light swe
+      {start: 256.81, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 258.91–260.81 · custom: SunsetWorld skyline pyramids (old, warm) + Rays orange behind. «الحضارات القديمة» 213.91 HeroObject red-resin-
+      {start: 258.91, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 260.81–265.91 · custom: same SunsetWorld pyramids (no rays). Three faceless ANCIENTS (StoryPerson, h≈330, gold rim; wrappers in shared
+      {start: 260.81, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 265.91–267.99 · custom: dark violet stage (NightSky + GridFloor). The DragonTree (h 380) at x 1350 on a small rock; «الغريب» 220.97 th
+      {start: 265.91, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 267.99–272.11 · custom: same stage: the tree and tiles fly out (flyOut). «825» 223.72 MassGrid of 825 tiny green leaf glyphs fills ove
+      {start: 267.99, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 272.11–276.47 · custom: same leaf island, camera pushes in a little. «37%» 226.91 a gold light wave sweeps right → left: 37 % of the l
+      {start: 272.11, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 276.47–282.61 · custom: the gold leaves stream up into BAR 1 of an NBars chart (right edge x 1700, len 1000 per 100 %, thick 90, gap 1
+      {start: 276.47, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 282.61–289.29 · custom: ★ SIGNATURE (brief). Dark violet night sea (NightSky + a calm dark-blue sea band from y 640 with soft reflecti
+      {start: 282.61, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 289.29–298.13 · custom: THE GLOBE (shared GlobeBoard on NightSky + GridFloor wide, its own camera via globeCamT; x 1120 y 500 r 330; s
+      {start: 289.29, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S13 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 231.19 && t < 237.70 && <HostTrack t={t} id="host-C05-0" {...({"spots":[{"at":231.24,"spot":"sideLeft"}],"poses":[[231.24,"react"],[234.48,"point"],[236.26,"wow"]],"enter":{"kind":"riseSoft","at":231.24},"exit":{"kind":"fadeOut","at":237.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 243.93 && t < 253.00 && <HostTrack t={t} id="host-C05-1" {...({"spots":[{"at":243.98,"spot":"sideLeft"}],"poses":[[243.98,"present"],[245.9,"point"],[248.2,"think"],[251.98,"doubt"]],"enter":{"kind":"riseSoft","at":243.98},"exit":{"kind":"fadeOut","at":252.6,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 276.50 && t < 283.01 && <HostTrack t={t} id="host-C05-0" {...({"spots":[{"at":276.55,"spot":"sideLeft"}],"poses":[[276.55,"react"],[279.79,"point"],[281.57,"wow"]],"enter":{"kind":"riseSoft","at":276.55},"exit":{"kind":"fadeOut","at":282.61,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 289.24 && t < 298.31 && <HostTrack t={t} id="host-C05-1" {...({"spots":[{"at":289.29,"spot":"sideLeft"}],"poses":[[289.29,"present"],[291.21,"point"],[293.51,"think"],[297.29,"doubt"]],"enter":{"kind":"riseSoft","at":289.29},"exit":{"kind":"fadeOut","at":297.91,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

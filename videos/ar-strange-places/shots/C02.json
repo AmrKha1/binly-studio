@@ -1,0 +1,368 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 28.17,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "rays",
+   "in": {
+    "kind": "wipe"
+   },
+   "flow": "object",
+   "fallback": "wahbah-crater-tile missing → HeroObject draw: a floating sand tile (thick outline, bevel) with a round bowl crater and a white salt floor (PLACE_ICONS.crater look)",
+   "note": "the STATION SIGN (same grammar as C03 S1): warm desert-gold Rays + drifting sand sparkles on NightSky; HeroObject wahbah-crater-tile (h≈430, x 960, y 610, glow '#FFD27A', enter rise at 28.20) + RevealRing (gold, no tail); WordPop (y≈190, size 130): «فوّهة» white 28.20 · «الوعبة» gold 28.90. Desert wind ambience starts",
+   "beats": [
+    28.9
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 29.36,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "SunsetWorld desert at dusk + a drawn straight asphalt road to the horizon (dashed centre line, vanishing point x 960 y 480)",
+   "note": "PlateWorld natural bg/desert-highway.jpg, slow push toward the vanishing point (s 1.0 → 1.1) + PlateFx dust. The white-desert-suv (art, faces front-right = coming toward us) drives DOWN the road from the horizon: ≈29.36 «تخيل» a speck with two headlight glints at the vanishing point (x≈960 y≈485, h≈40), grows on an eased path (moveTo) to h≈300 at x≈1180 y≈820 by 33.3 — wheels bounce, dust trail (engine hum); ≈30.50 «بالسيارة» its headlight beams flare on; ≈31.20 «صحراء مستوية» a thin gold level line sweeps along the flat horizon left → right (soft sweep) — dead flat; ≈32.30 «ما فيها شي» a gust: sand streams across the road, a drawn tumbleweed rolls past right → left — nothing else anywhere (wind)",
+   "beats": [
+    30.5,
+    31.2,
+    32.3
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 33.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "Claude-drawn, low camera beside the road at night (NightSky, sand, the asphalt running to the RIGHT edge): the SUV big (art, h≈420, x≈720, y≈650, facing right). ≈33.45 «وفجأة» the ground shakes (rumble, camera shake 0.3 s), headlights flicker; ≈34.15 «الأرض» a jagged crack races across the road just ahead of the bumper (x≈1180, top to bottom of the road; crack snap); ≈34.45 «قدامك» the SUV skids to a stop (tyre screech, dust cloud, nose dips); ≈35.20 «تختفي» everything right of the crack DROPS away (the road + sand slab fall out of frame with dust) — beyond it a huge dark void, the far crater wall a faint brown silhouette on the horizon; pebbles tumble off the new edge into the darkness; the camera tilts over the edge (→ S4 by match)",
+   "beats": [
+    34.15,
+    34.45,
+    35.2
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 35.76,
+   "custom": true,
+   "mode": "image",
+   "size": "wide",
+   "device": "measure",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "plate",
+   "fallback": "drawn wide crater: brown rim ring, dark gullied walls, a white salt oval floor, NightSky",
+   "note": "THE CRATER REVEALED — PlateWorld natural bg/wahbah-rim.jpg wide (s 1.12 → 1.0, slow pull-back: the hole is bigger than the frame) + PlateFx dust. For scale: the SUV (art, h≈60) parked on the near rim lower-left (x≈330, y≈930) + the tiny driver beside it (StoryPerson man + ghutra, gold rim, h≈70). ≈35.70 «حفرة» RevealRing on the bowl (low boom); ≈36.30 «عَرْضها» a gold Measure draws rim to rim across the bowl (x1≈70 → x2≈1850, y≈400); ≈37.30 «2 كيلومتر» gold NPill «تقريبًا 2 كيلومتر» (52) on its middle (y≈340); ≈38.05 «وعمقها» a vertical gold Measure from the far rim (x≈1450, y≈330) down to the salt floor (y≈640); ≈39.40 «250» gold NPill «حوالي 250 متر» (52) beside it (x≈1640, y≈490)",
+   "beats": [
+    36.3,
+    37.3,
+    38.05,
+    39.4
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 40.78,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "measure",
+   "signature": true,
+   "idea": "an 80-floor skyscraper is lowered into the desert crater on glowing cables — it lands on the salt floor and its top never comes out over the rim",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "★ SIGNATURE (brief). The crater in CROSS-SECTION (Claude-drawn, night): the ground cut through the middle — surface line y≈300 (sand; the tiny SUV + driver on the left rim, x≈170), steep gullied brown rock walls on both sides falling to the white salt floor at y≈960 (the bowl fills the frame width), NightSky above. The vertical Measure «حوالي 250 متر» (from S4) stands on the right wall (x≈1780, y 300 → 960). ≈41.85 «برج» the skyscraper (library art, h≈620 → w≈390) comes down from above the frame on two glowing gold cables (moveTo, eased 1.0 s; descending whoosh) into the bowl centre (x≈960) and settles on the salt floor ≈42.85 (thump + salt-dust puff); ≈42.55 «80» its windows light up floor by floor bottom → top (0.45 s, rising ticks) while a gold NPill «80 دور» (56) pops left of it (x≈560, y≈620) — its count ticks 1 → 80 with the windows and LANDS on 80 by 43.00 «دور»; ≈43.95 «ما بيطلع» the cables unhook and whip up out of frame; a dashed gold RIM LINE draws across at surface level (y≈300); PAYOFF ≈44.65 «راسه»: the roof + antenna stand CLEARLY below the rim line (gap ≈40 px, a small gold bracket marks it), the roof's red beacon blinks, the tiny driver on the rim leans over looking down; RevealRing on the roof (no tail)",
+   "beats": [
+    41.85,
+    42.55,
+    43.95,
+    44.65
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 45.38,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "dissolve"
+   },
+   "flow": "plate",
+   "fallback": "the S4 drawn crater, camera tilting down onto its white floor",
+   "note": "bg/wahbah-rim.jpg again, from the rim (s 1.0 → 1.25, the camera TILTS DOWN into the bowl across the shot) + PlateFx dust. ≈45.40 «وهذا» the S5 tower fades up and away (ghost dissolve); ≈45.95 «الغريب» a soft glint runs across the salt floor (shimmer); ≈46.70 «لما تِطِلّ» in the foreground the driver (StoryPerson man + ghutra, gold rim, h≈420, back view, x≈620 y≈900) walks to the edge and bends over it (figure tilts ≈15°); ≈47.50 «تحت» the camera tilts down over his shoulder into the bowl; ≈49.10 «بيضاء ناصعة» the salt floor blooms bright white (white glow halo, twinkles); ≈50.95 «فرش ثلج» PlateFx snow starts drifting down into the crater + a big glowing snowflake (drawn, ≈160 px, white, thick outline, gold rim) pops over the floor with white NPill «ثلج» (48) under it; ≈52.00 «الصحراء» the camera eases back a touch: snow inside the crater, desert all around",
+   "beats": [
+    45.95,
+    46.7,
+    47.5,
+    49.1,
+    50.95,
+    52
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 52.6,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "compare",
+   "in": {
+    "kind": "match"
+   },
+   "note": "MACRO on the crater floor (Claude-drawn: a close patch of the white floor, soft violet night light, sand grains at the edges); the snowflake from S6 floats in the middle. ≈53.15 «مو ثلج» a red ✖ (Mark) slams on the snowflake (error buzz) and it shatters into little cubes; ≈54.25 «بلورات» salt crystals GROW up from the floor — code-drawn clear white-cyan cubes with stepped (hopper) faces, thick dark outlines, one bright facet each, a cluster of 9–12 (staggered crystal tinkles); ≈54.85 «ملحية» white NPill «بلورات ملحية» (52) pops above the cluster; ≈56.35 «القاع كله» the camera pulls back fast: the crystal carpet spreads from the centre to the walls — the whole floor glitters (sparkle sweep)",
+   "beats": [
+    53.15,
+    54.25,
+    54.85,
+    56.35
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 57.3,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "NightMap (kit/night-maps, neon) of western Arabia, region bbox [[37.5,19.5],[44.5,25]] (nightProj for points): Saudi land glowing outline, the Red Sea dark at the left edge; faint white NPill «السعودية» (48) on the land from the start; slow camera push toward the route. ≈57.45 «فوّهة الوعبة» a gold pin drops at the crater (lon 41.14, lat 22.9; thump) with a small icon disc (wahbah-crater-tile, r≈70) + gold NPill «فوّهة الوعبة» (48); ≈59.40 «الطائف» a white dot + white NPill «الطائف» (48) at Taif (lon 40.42, lat 21.27); ≈60.40 «250» a gold dashed route draws from Taif up to the crater (0.8 s, whoosh) + gold NPill «تقريبًا 250 كيلو» (52) beside the line; ≈61.70 «باتجاه الشمال الشرقي» a gold compass rose (≈150 px, x≈1650 y≈820) spins and settles, its north-east needle glowing along the route (tick)",
+   "beats": [
+    57.45,
+    59.4,
+    60.4,
+    61.7
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 63.38,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "LONG AGO at the crater (Claude-drawn — the same drawn world as S11: NightSky + a drawn crater rim in 3/4 view along the bottom third — rocky brown edge, the dark bowl, the white floor glimpsed — warm-sepia old-time grade), slow pan left + drifting dust. ≈63.40 «ولسنين» the stars wheel across the sky (time-lapse star trails); ≈64.75 «الناس» three old-time locals walk in along the near rim (StoryPerson arabMan with a glowing lantern, arabWoman, arabMan with a staff; gold rim; h≈330; walk); ≈65.20 «يحسبون» the lantern man points up at the sky; ≈65.85 «نيزك» the flaming-meteor (art, h≈230) streaks from the top-right sky down at the bowl — drawn translucent with a DASHED gold outline glow (a belief, not a fact — the C03 rumour look) (whoosh + fire roar); ≈66.40 «ضرب» it plunges into the bowl: a dashed-outline flash + dust ring (boom, shake); ≈66.75 «المكان» the RuleTablet (shared) rises in the sky top-left (x≈560, y≈300, w 760, h 300, text «نيزك ضرب المكان», stone thud)",
+   "beats": [
+    64.75,
+    65.2,
+    65.85,
+    66.4,
+    66.75
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 67.45,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "measure",
+   "in": {
+    "kind": "dissolve"
+   },
+   "note": "TOP-DOWN on the crater (Claude-drawn: dark sandy ground, the round bowl — rim ring, radial gullies on the walls, the white salt floor in the middle; night tint); the camera has risen straight overhead. ≈68.05 «دائري» a gold compass pen draws a PERFECT circle exactly on the rim (0.5 s, pen scratch); ≈68.60 «ومرتب» a crosshair + 4 tick marks snap onto the centre (ding); ≈69.25 «بشكل غريب» a dashed gold arrow comes down from the top-right corner into the centre (the 'something fell from the sky' logic) + a gold «؟» pops beside it (pop)",
+   "beats": [
+    68.05,
+    68.6,
+    69.25
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 70.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "THE MYTH STRUCK: NightSky + the crater rim silhouette low along the bottom (dim). The RuleTablet «نيزك ضرب المكان» (centre-right, x≈1180 y≈430, w 820, h 340) and the flaming-meteor (art, h≈300, x≈500, y≈420) hovering beside it, flames flickering (float). ≈70.35 «الجواب» a white spotlight beam sweeps down onto both; ≈71.30 «عكس» a red ✖ (Mark, ≈220 px) SLAMS on the meteor (error buzz + thump): its flames die into grey smoke and it drops out of frame (fall whoosh); ≈71.95 «كذا تمامًا» the tablet shudders (shake 0.3 s, low rumble) — NO crack yet; ≈72.40 the camera dives DOWN into the ground under the crater (→ S12 by match)",
+   "beats": [
+    70.35,
+    71.3,
+    71.95
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 72.8,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "EarthSlice (shared, x 960 y 560, w 1500 h 760) — the ground under the crater, BEFORE it existed: ≈72.75 «قبل» a rewind sweep (white streak lines run right → left over the card, rewind whoosh) and the slice shows a FLAT desert surface (no crater); ≈73.50 «مليون سنة» gold NPill «قبل حوالي مليون سنة» (52) top-right (x≈1480, y≈120) + the sky band flickers day ↔ night (time-lapse); ≈74.85 «صخر ذايب» magma {at 74.85, rise 1, dur 3.6}: a glowing orange-red magma body rises slowly from the bottom (bubbling, low rumble) + white NPill «صخر ذايب» (48) beside it (sliceAnchors magmaTop, right side); ≈75.80 «وحار مَرّة» it glows hotter (brighter + heat shimmer above it); ≈77.40 «ووصل» water {at 77.40, level 0.66}: a cyan groundwater band spreads out in the rock above the magma + cyan NPill «مويه جوفية» (48) on the left (x≈420) ≈78.00; ≈78.50 «جوفية» the magma's top TOUCHES the water (sizzle)",
+   "beats": [
+    73.5,
+    74.85,
+    75.8,
+    77.4,
+    78.5
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 79.08,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "PUSH IN on the contact point (the same EarthSlice, camera zoom ≈1.9 on where the magma meets the water): ≈79.05 «والمويه» the water band shimmers; ≈80.40 «تلمس» contact — the water's edge bubbles and hisses (sizzle); ≈81.10 «بهالحرارة» the water's rim glows orange-hot; ≈81.75 «تتحول» the water FLASHES into steam: pale violet-grey steam puffs boil up through the rock (custom puffs over the slice, hiss rising); ≈82.40 «بخار» white NPill «بخار» (48) beside the steam; ≈83.00 «في لحظة» pressure: the rock above bulges and hairline cracks race up toward the surface (creak). NEAR-SILENCE 83.10–83.45 (only the hiss)",
+   "beats": [
+    80.4,
+    81.1,
+    81.75,
+    82.4,
+    83
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 83.52,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "reveal",
+   "signature": true,
+   "idea": "under one of the driest deserts, hot rock meets groundwater — the water flashes to steam and BLOWS the crater open; the stone rule «a meteor hit it» cracks and turns to «the WATER opened it»",
+   "in": {
+    "kind": "match"
+   },
+   "note": "★ SIGNATURE (brief). The camera pulls back to the whole EarthSlice (zoom 1.9 → 1.0, 0.5 s): ≈84.35 «انفجر» blast {at 84.35}: the steam blows up through the rock — pressure ring, the surface BLOWS OPEN upward, rock chunks arc out, Flash 0.35, BOOM + rumble + camera shake; ≈85.00 «وفتح» crater {at 85.00}: the dust falls back, a round bowl is left in the surface; ≈85.55 «الحفرة» the white salt floor settles in the bowl (crystals twinkle) + RevealRing gold on the bowl; ≈86.25 «كلها» the camera tilts up out of the cut to the surface — the bowl lines up with the crater plate (→ S15 by match). The payoff of this signature lands in S15 (the tablet)",
+   "beats": [
+    84.35,
+    85,
+    85.55,
+    86.25
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 86.92,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "in": {
+    "kind": "match"
+   },
+   "flow": "plate",
+   "fallback": "the S4 drawn crater",
+   "note": "THE RULE BREAKS — bg/wahbah-rim.jpg (s 1.2 → 1.05, rising over the bowl) + PlateFx dust. ≈88.00 «أنشف» dry: the near-rim ground cracks into dry-mud polygons (crackle), heat shimmer + a dust devil spins across the rim (wind); ≈88.55 «الأماكن» the RuleTablet «نيزك ضرب المكان» (shared, x 1060 y 400, w 820 h 340) rises over the bowl (stone thud). NEAR-SILENCE 89.30–89.70. ≈89.65 «اللي فتح» the camera pushes in on the tablet (soft riser 89.75–90.85 — the chapter's ONE riser); ≈90.85 «كانت» CRACK (crackAt 90.85: cracks race, gold light leaks, chips fly, impact + glass snap); PAYOFF ≈91.20 «المويه» FLIP (flipAt 91.20) to the truth «اللي فتحها… المويه» in GOLD + cyan water droplets spray out of the cracks and rain back down (splash), the salt floor below glints cyan; Flash 0.3",
+   "beats": [
+    88,
+    88.55,
+    89.65,
+    90.85,
+    91.2
+   ],
+   "host": [
+    {
+     "at": 88.55,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "the old rule rises over the crater"
+    },
+    {
+     "at": 91.2,
+     "pose": "wow",
+     "why": "«كانت المويه» — the rule flips"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 91.92,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "THE GLOBE — THE FIRST PIN: NightSky + GridFloor wide + GlobeBoard (shared; stations + mystery from globe.json; the «؟» pin hidden on the far side); C01 left it turned to Arabia. focus wahbah at 91.92 (small eased turn, zoom 1.15). ≈92.70 «انختارت» PIN DROP (wahbah at 92.78; no route — first station): gold pin + ground ring + icon disc wahbah-crater-tile + gold name pill «فوّهة الوعبة» (48) (thump + pop); ≈93.80 «أهم» exactly 100 tiny gold sparks blink on across the land of the visible side (seeded, staggered 0.5 s, soft twinkles); ≈94.15 «100» gold NPill «أهم 100 موقع جيولوجي» (52) presses in top-right (x≈1480, y≈150); ≈95.15 «جيولوجي» the cracked RuleTablet (truth side «اللي فتحها… المويه», w≈620) flies in from the left (whoosh) and shrinks onto the pin (flyAt 95.24) → the chip clinks beside the disc at 95.99 «العالم» (chipAt); the 99 other sparks fade out",
+   "beats": [
+    92.7,
+    93.8,
+    94.15,
+    95.15
+   ],
+   "host": [
+    {
+     "at": 92.9,
+     "pose": "point",
+     "why": "the journey's first pin drops"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 96.3,
+   "custom": true,
+   "mode": "map",
+   "size": "close",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "out": {
+    "kind": "wipe"
+   },
+   "note": "TEASE: globeCamT pushes in on the Wahbah pin (zoom ≈1.35): ≈97.05 «المويه» a cyan ripple ring spreads from the pin over the peninsula (water drip); ≈98.30 «الوعبة» the disc glows; ≈98.60 «فالنار» the camera pulls back and the globe turns north-east toward Turkmenistan (focus lon 58.44 lat 40.25, 1.2 s); ≈99.50 «مكان ثاني» a faint dashed gold route starts from the Wahbah pin heading north-east and stops short; ≈100.30 «سوّت» the clouds over Central Asia part — an ORANGE fire glow flickers through (no pin, no name), embers drift up (fire crackle); ≈101.20 «أغرب» the glow flares bigger (fire whoosh) + a small orange «؟» pops at the dashed route's end. OUT: StripeWipe ≈101.60 into C03 (its orange Rays)",
+   "beats": [
+    97.05,
+    98.3,
+    98.6,
+    99.5,
+    100.3,
+    101.2
+   ],
+   "host": [
+    {
+     "at": 97.2,
+     "pose": "present",
+     "why": "«إذا المويه سوّت هذا»"
+    },
+    {
+     "at": 99.6,
+     "pose": "point",
+     "why": "the globe turns to the next place"
+    },
+    {
+     "at": 101.3,
+     "pose": "scared",
+     "why": "«شي أغرب» — fire"
+    },
+    {
+     "at": 101.75,
+     "off": true
+    }
+   ]
+  }
+ ]
+}

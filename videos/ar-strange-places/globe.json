@@ -6,7 +6,7 @@
   "lat": -48.88,
   "at": 12.25,
   "note": "black «؟» pin in the empty Pacific from the hook; becomes the Nemo pin in C09",
-  "revealAt": 444.02
+  "revealAt": 518.67
  },
  "stations": [
   {
@@ -19,7 +19,11 @@
     "front": "نيزك ضرب المكان",
     "truth": "اللي فتحها… المويه"
    },
-   "at": null
+   "at": 92.78,
+   "crackAt": 90.85,
+   "flipAt": 91.2,
+   "flyAt": 95.24,
+   "chipAt": 95.99
   },
   {
    "id": "darvaza",
@@ -32,15 +36,15 @@
     "truth": "أكثر من 50 سنة"
    },
    "routeFrom": "wahbah",
-   "at": 107.1,
-   "crackAt": 84.45,
-   "flipAt": 85.1,
-   "flyAt": 107.75,
-   "chipAt": 108.5
+   "at": 152.41,
+   "crackAt": 129.76,
+   "flipAt": 130.41,
+   "flyAt": 153.06,
+   "chipAt": 153.81
   },
   {
    "id": "natron",
-   "name": "بحيرة ناترون",
+   "name": "بحيرة نيترون",
    "lon": 36.05,
    "lat": -2.42,
    "icon": "natron-lake-tile",
@@ -49,11 +53,11 @@
     "truth": "أأْمَن مكان لصغارها"
    },
    "routeFrom": "darvaza",
-   "at": 182.45,
-   "crackAt": 180.05,
-   "flipAt": 180.6,
-   "flyAt": 183,
-   "chipAt": 183.55
+   "at": 227.76,
+   "crackAt": 225.36,
+   "flipAt": 225.91,
+   "flyAt": 228.31,
+   "chipAt": 228.86
   },
   {
    "id": "socotra",
@@ -66,10 +70,10 @@
     "truth": "ما لها نسخة ثانية"
    },
    "routeFrom": "natron",
-   "at": 244.76,
-   "crackAt": 241.84,
-   "flipAt": 242.82,
-   "chipAt": 245.9
+   "at": 290.07,
+   "crackAt": 287.15,
+   "flipAt": 288.13,
+   "chipAt": 291.21
   },
   {
    "id": "dallol",
@@ -82,10 +86,10 @@
     "truth": "ما فيها شي حي"
    },
    "routeFrom": "socotra",
-   "at": 311.4,
-   "crackAt": 297.7,
-   "flipAt": 299.42,
-   "chipAt": 312.5
+   "at": 356.71,
+   "crackAt": 343.01,
+   "flipAt": 344.73,
+   "chipAt": 357.81
   },
   {
    "id": "hitan",
@@ -98,11 +102,11 @@
     "truth": "كانت قاع بحر"
    },
    "routeFrom": "dallol",
-   "at": 374.4,
-   "crackAt": 368.36,
-   "flipAt": 370.3,
-   "chipAt": 375.6,
-   "pullUp": 381.48
+   "at": 419.71,
+   "crackAt": 413.67,
+   "flipAt": 415.61,
+   "chipAt": 420.91,
+   "pullUp": 426.79
   },
   {
    "id": "richat",
@@ -115,11 +119,11 @@
     "truth": "من الفضاء أوضح"
    },
    "routeFrom": "hitan",
-   "at": 435.9,
-   "routeAt": 434.98,
-   "crackAt": 437.56,
-   "flipAt": 437.98,
-   "chipAt": 439.8
+   "at": 481.21,
+   "routeAt": 480.29,
+   "crackAt": 482.87,
+   "flipAt": 483.29,
+   "chipAt": 485.11
   },
   {
    "id": "nemo",
@@ -132,12 +136,12 @@
     "truth": "فوق راسك"
    },
    "routeFrom": "richat",
-   "at": 444.02,
-   "routeAt": 443.24,
-   "crackAt": 487.94,
-   "flipAt": 488.16,
-   "chipAt": 541.9
+   "at": 518.67,
+   "routeAt": 517.89,
+   "crackAt": 562.59,
+   "flipAt": 562.81,
+   "chipAt": 616.55
   }
  ],
- "recapAt": 440.3
+ "recapAt": 514.95
 }

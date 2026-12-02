@@ -1,0 +1,234 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 485.49,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "note": "STEP BACK from C08's globe (GlobeBoard on NightSky + GridFloor wide, all 7 pins + their rule chips, focus richat; host sideLeft as in C08). ≈485.80 «خلنا نرجع» the camera pulls back and tilts DOWN (eased 0.9 s): the globe rises and shrinks toward the top of the frame (dimmer, slow idle turn); ≈486.85 «خطوة» the 7 cracked rule chips lift off their pins and fall like small gold stars to the floor (7 soft ticks, 0.1 s apart, route order — wahbah first); ≈487.30 «ونشوف» each lands and GROWS into a full RuleTablet standing in a row RIGHT → LEFT = THE RECAP ROW (see brief): wahbah rightmost (x≈1780) … richat leftmost (x≈640), y≈720, each w≈190 h≈240 at this wide framing, truth side but DARK (cracks unlit, text dim grey), its place's icon disc on its arch DIMMED to a silhouette (the C01 road-map look); 7 stone thuds in a quick roll; a dotted gold route line runs along the floor through their bases; ≈487.80 «وين وصلنا» the camera starts trucking right toward the first tablet",
+   "beats": [
+    485.8,
+    486.85,
+    487.3,
+    487.8
+   ],
+   "host": [
+    {
+     "at": 485.49,
+     "spot": "sideLeft",
+     "pose": "present",
+     "enter": "fade",
+     "why": "«خلنا نرجع خطوة» — the whole journey"
+    },
+    {
+     "at": 487,
+     "off": true,
+     "why": "off: the row of tablets takes the stage"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 488.42,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "RECAP ROW close framing on tablet 1 (wahbah, «اللي فتحها… المويه»; w≈600 h≈360, x≈1150, icon disc wahbah-crater-tile r≈100 on its arch; tablet 2 dark, partly in frame on the left). ≈488.95 «بحفرة» it LIGHTS (cracks blaze gold, the truth text goes dim grey → GOLD, the icon pops to colour + small RevealRing; stone shimmer); ≈490.55 «المويه» cyan droplets spray out of its cracks and rain down (splash) and the word «المويه» on the tablet beats (heartBeat)",
+   "beats": [
+    488.95,
+    490.55
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 491.06,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck LEFT along the row (0.35 s, whoosh) to tablet 2 (darvaza, «أكثر من 50 سنة»; tablet 1 lit at the right edge). ≈491.70 «نار» it LIGHTS — darvaza-fire-tile pops to colour, orange flame tongues lick up the tablet's edges (fire whoosh); ≈492.70 «تِطْفى» the flames shrink and dwindle to a tiny flicker on «أسابيع» (fizzle) — almost out",
+   "beats": [
+    491.7,
+    492.7
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 494.02,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "CLOSE on tablet 2's face: ≈494.60 «أكثر» the flames ROAR back up around it (fire roar) and the cracks flare; ≈495.25 «50» the gold «50» in «أكثر من 50 سنة» stamps bigger (heartBeat + thump) — embers fly",
+   "beats": [
+    494.6,
+    495.25
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 496.3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck left to tablet 3 (natron, «أأْمَن مكان لصغارها»): ≈496.95 «بحيرة» it LIGHTS — natron-lake-tile pops, a red caustic shimmer runs over the stone (bubbling hiss); ≈497.55 «أخطر» the red glow throbs danger-red (heartBeat, low warning tone); ≈499.15 «يحمي صغارها» the flamingo-chick-nest art (h≈170) pops at the tablet's foot (pop + soft chick peep) and the glow turns from red to warm gold — safe",
+   "beats": [
+    496.95,
+    497.55,
+    499.15
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 499.98,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck left to tablet 4 (socotra, «ما لها نسخة ثانية»), a little closer: ≈500.65 «جزيرة» it LIGHTS — the dragon-blood-tree icon pops (leaf rustle), a green-violet glow on the stone; ≈501.95 «ما لها مثيل» a ghost copy of the tree icon tries to appear beside the disc and dissolves under a small ✖ (soft error tick) — there is no second one; the truth line pulses",
+   "beats": [
+    500.65,
+    501.95
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 502.88,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck left to tablet 5 (dallol, «ما فيها شي حي»): ≈503.40 «مويه» it LIGHTS — dallol-pools-tile pops (acid yellow-green), bubbles rise from its cracks (bubbling); ≈504.10 «بدون حياة» a tiny green sprout at its foot withers grey and droops (C06 callback, soft fall tone)",
+   "beats": [
+    503.4,
+    504.1
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 504.94,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck left to tablet 6 (hitan, «كانت قاع بحر»): ≈505.05 «وحيتان» it LIGHTS — whale-fossil pops; a blue sea light ripples over the stone and the ancient-whale art (h≈110) swims across over the tablet's arch (underwater whoosh + short whale call); ≈505.60 «برِجُول» two tiny gold leg strokes flick out under the swimming whale's belly (ring pulse, ding)",
+   "beats": [
+    505.05,
+    505.6
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 507.14,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "whip-truck left to tablet 7 (richat, «من الفضاء أوضح», the leftmost): ≈507.05 «وعين» it LIGHTS — eye-of-sahara-tile pops, its rings glow; ≈508.70 «من الفضاء» the camera cranes UP above the tablet (tilt 0.5 s, soft whoosh) and the eye icon's rings OPEN like an eye (blink + shimmer)",
+   "beats": [
+    507.05,
+    508.7
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 509.36,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "recap",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "PULL BACK WIDE: the whole row of 7 lit tablets (x≈1780 → 640, y≈700, each w≈190) with the dotted gold route along their bases, the globe faint high above. ≈509.30 «كل مكان» a light runs along the route right → left through every base (7 soft ticks); ≈510.20 «كسر» ALL 7 cracks blaze gold AT ONCE — Flash 0.3, one big crack-impact chord, chips burst from every tablet; ≈510.60 «قاعِدة» the 7 truth lines glow gold together (shimmer). WordPop top (y≈170, size 120): «كل» white 509.36 · «مكان» white 509.63 · «كسر» GOLD 510.20 · «قاعِدة» white 510.60",
+   "beats": [
+    510.2,
+    510.6
+   ],
+   "host": [
+    {
+     "at": 509.36,
+     "spot": "smallLeft",
+     "pose": "joy",
+     "enter": "riseSoft",
+     "why": "back for «كل مكان كسر قاعدة» — every place broke a rule"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 511.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "mystery",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "out": {
+    "kind": "fly"
+   },
+   "note": "THE LAST RULE: ≈511.15 «بس» the 7 tablets dim to half (their glow drains) and the camera pans LEFT past the row's end onto empty floor; ≈511.85 «مكان» an 8th tablet RISES from the floor — much bigger (w≈480 h≈620, x≈1000, y≈560; ≈2.5× the row's tablets), DARK obsidian stone (RuleTablet stone 'dark', no text) with a VIOLET rim instead of gold, UNCRACKED (deep stone thud + floor dust); ≈512.40 «يكسر» a big black «؟» (≈300 px, violet glow, the same look as the globe's mystery pin) fades up on its face, and thin gold streaks flow from the 7 small tablets along the floor route into its base (it drinks their light). NEAR-SILENCE 512.90–513.25 (only a low hum). ≈513.25 «أكبر» it pulses violet once — LOW BOOM, the floor grid flashes violet, the camera pushes in on the «؟» (zoom 1.0 → 1.25); ≈514.05 «كل هذا» the «؟» lifts off the face, shrinks into the black «؟» pin token and flies UP out of the top of the frame (whoosh); the camera tilts up after it: the globe (all 7 pins lit) comes back down into the stage centre and the token slips behind it to the far side (where the Pacific waits). OUT → C09 S1 by match (the same globe)",
+   "beats": [
+    511.85,
+    512.4,
+    513.25,
+    514.05
+   ],
+   "host": [
+    {
+     "at": 511.75,
+     "pose": "point",
+     "why": "points at the last place «بس آخر مكان»"
+    },
+    {
+     "at": 513.28,
+     "pose": "wow",
+     "why": "«شي أكبر من كل هذا»"
+    }
+   ]
+  }
+ ]
+}

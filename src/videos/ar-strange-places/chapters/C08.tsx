@@ -6,42 +6,42 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C08.custom';
 
-// C08 · 382.87–440.18 s · "عين تطالع السما" · 12 shots (0 template, 12 custom)
+// C08 · 428.18–485.49 s · "عين تطالع السما" · 12 shots (0 template, 12 custom)
 export const C08: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 382.87–388.16 · custom: NightMap mode neon, region bbox [[-20,8],[40,36]] (the Sahara), x 960 y 560 w 1760 h 920; AZTIKA off. Chapter 
-      {start: 382.87, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 388.16–392.34 · custom: THE RINGS FROM ABOVE (match from S1's «؟»). Chapter-local component RichatGround (reused in S3, S4, S6, S8, S1
-      {start: 388.16, in: {"kind":"match"}, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 392.34–394.88 · custom: the same rings, CLOSE (s 1.25, centred). «كأنها» 392.34 the camera eases in; «عين» 393.24 a GOLD almond EYE ou
-      {start: 392.34, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 394.88–402.66 · custom: RichatGround flat again (no eye outline), pulled back (s 0.85, ring centre y 500, outer ring y≈120–880). «عَرْ
-      {start: 394.88, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 402.66–408.38 · custom: GROUND LEVEL — PlateWorld natural bg/richat-ground.jpg (slow push 1.0 → 1.06 to the centre) + PlateFx dust (li
-      {start: 402.66, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 408.38–412.56 · custom: ★ SIGNATURE (brief). One continuous RISE. «شكلها» 408.38 the explorer looks UP (pose up); the camera starts to
-      {start: 408.38, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 412.56–415.90 · custom: ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -11.4, lat 21.12, slow spin) — the eye = a small glowing rin
-      {start: 412.56, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 415.90–420.14 · custom: INSIDE THE CAPSULE: a round PORTHOLE (Ø≈760, thick dark metal rim, gold bolts, glass glint) at x 1150 y 520; t
-      {start: 415.9, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 420.14–422.06 · custom: CALLBACK on the violet stage (NightSky + GridFloor). «الوعبة» 420.68 the wahbah-crater-tile (C02 art, h≈330) p
-      {start: 420.14, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 422.06–426.98 · custom: THE MYTH AGAIN — same stage: the wahbah tile flies out; the eye tile glides to x 1130 and grows (h 430). «العل
-      {start: 422.06, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 426.98–434.58 · custom: EarthSlice (shared, ≈1500×760, centre) — the true story under the eye. «قبة» 426.98 a DOME of rock layers bulg
-      {start: 426.98, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 434.58–440.18 · custom: THE GLOBE — GlobeBoard (stations + mystery from globe.json, all pins so far lit), NightSky + GridFloor wide. f
-      {start: 434.58, drift: false, render: (t: number) => <Custom.S12 t={t} />},
+      // S1 · 428.18–433.47 · custom: NightMap mode neon, region bbox [[-20,8],[40,36]] (the Sahara), x 960 y 560 w 1760 h 920; AZTIKA off. Chapter 
+      {start: 428.18, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 433.47–437.65 · custom: THE RINGS FROM ABOVE (match from S1's «؟»). Chapter-local component RichatGround (reused in S3, S4, S6, S8, S1
+      {start: 433.47, in: {"kind":"match"}, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 437.65–440.19 · custom: the same rings, CLOSE (s 1.25, centred). «كأنها» 392.34 the camera eases in; «عين» 393.24 a GOLD almond EYE ou
+      {start: 437.65, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 440.19–447.97 · custom: RichatGround flat again (no eye outline), pulled back (s 0.85, ring centre y 500, outer ring y≈120–880). «عَرْ
+      {start: 440.19, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 447.97–453.69 · custom: GROUND LEVEL — PlateWorld natural bg/richat-ground.jpg (slow push 1.0 → 1.06 to the centre) + PlateFx dust (li
+      {start: 447.97, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 453.69–457.87 · custom: ★ SIGNATURE (brief). One continuous RISE. «شكلها» 408.38 the explorer looks UP (pose up); the camera starts to
+      {start: 453.69, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 457.87–461.21 · custom: ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -11.4, lat 21.12, slow spin) — the eye = a small glowing rin
+      {start: 457.87, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 461.21–465.45 · custom: INSIDE THE CAPSULE: a round PORTHOLE (Ø≈760, thick dark metal rim, gold bolts, glass glint) at x 1150 y 520; t
+      {start: 461.21, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 465.45–467.37 · custom: CALLBACK on the violet stage (NightSky + GridFloor). «الوعبة» 420.68 the wahbah-crater-tile (C02 art, h≈330) p
+      {start: 465.45, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 467.37–472.29 · custom: THE MYTH AGAIN — same stage: the wahbah tile flies out; the eye tile glides to x 1130 and grows (h 430). «العل
+      {start: 467.37, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 472.29–479.89 · custom: EarthSlice (shared, ≈1500×760, centre) — the true story under the eye. «قبة» 426.98 a DOME of rock layers bulg
+      {start: 472.29, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 479.89–485.49 · custom: THE GLOBE — GlobeBoard (stations + mystery from globe.json, all pins so far lit), NightSky + GridFloor wide. f
+      {start: 479.89, drift: false, render: (t: number) => <Custom.S12 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 420.09 && t < 427.38 && <HostTrack t={t} id="host-C08-0" {...({"spots":[{"at":420.14,"spot":"sideLeft"}],"poses":[[420.14,"you"],[423.26,"skeptical"],[426.02,"react"]],"enter":{"kind":"riseSoft","at":420.14},"exit":{"kind":"fadeOut","at":426.98,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 434.53 && <HostTrack t={t} id="host-C08-1" {...({"spots":[{"at":434.58,"spot":"sideLeft"}],"poses":[[434.58,"present"],[436.1,"point"],[437.98,"wow"]],"enter":{"kind":"riseSoft","at":434.58}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 465.40 && t < 472.69 && <HostTrack t={t} id="host-C08-0" {...({"spots":[{"at":465.45,"spot":"sideLeft"}],"poses":[[465.45,"you"],[468.57,"skeptical"],[471.33,"react"]],"enter":{"kind":"riseSoft","at":465.45},"exit":{"kind":"fadeOut","at":472.29,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 479.84 && <HostTrack t={t} id="host-C08-1" {...({"spots":[{"at":479.89,"spot":"sideLeft"}],"poses":[[479.89,"present"],[481.41,"point"],[483.29,"wow"]],"enter":{"kind":"riseSoft","at":479.89}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

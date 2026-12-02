@@ -22,16 +22,16 @@ import GLOBE from '../../../../videos/ar-strange-places/globe.json';
 type GStation = (typeof GLOBE.stations)[number] & {chipAt?: number; at: number | null};
 const st = (id: string) => GLOBE.stations.find((s) => s.id === id) as GStation;
 const T = {
-  s1: 524.26, run: 524.62, bob: 525.88, settle: 527.08, //          «ومن بداية المقطع وإحنا ندوّر على أماكن ما تشبه الأرض»
-  s2: 527.84, fire: 527.84, flare: 528.6, water: 529.12, whales: 530.74, // «نار ما تنطفي، ومويه ما فيها حياة، وحيتان في الصحراء»
-  s3: 531.96, w1: 532.21, w2: 533.04, w3: 533.44, w4: 533.6, w5: 533.98, // «بس يمكن أغرب مكان على وجه الأرض»
-  tree: 534.32, planet: 535.54, grey: 536.34, //                     «مو المكان اللي يبين كأنه كوكب ثاني»
-  s4: 536.74, rise: 537.88, q1: 538.26, q2: 538.56, q3: 538.82, small: 539.44, // «يمكن هو المكان اللي يوريك قد إيش الإنسان صغير»
-  turn: 539.0, globe: 540.02, //                                     «على هالكوكب…» (the globe turns to Nemo while the ocean covers it)
-  iss: 541.2, near: 541.46, chip: (st('nemo').chipAt ?? 541.9) as number, fi: 543.2, sky: 543.28, // «لدرجة إن أقرب جيرانك ممكن يكونون في السماء»
-  s5: 543.66, glow: 544.46, //                                       «وإلى هنا يخلص مقطعنا»
-  s6: 545.4, ctaIn: 545.6, like: 547.32, sub: 547.84, bell: 548.4, // «اضغط زر اللايك واشترك في القناة»
-  bye1: 550.04, bye2: 550.29, bye3: 550.55, //                       «في أمان الله»
+  s1: 598.91, run: 599.27, bob: 600.53, settle: 601.73, //          «ومن بداية المقطع وإحنا ندوّر على أماكن ما تشبه الأرض»
+  s2: 602.49, fire: 602.49, flare: 603.25, water: 603.77, whales: 605.39, // «نار ما تنطفي، ومويه ما فيها حياة، وحيتان في الصحراء»
+  s3: 606.61, w1: 606.86, w2: 607.69, w3: 608.09, w4: 608.25, w5: 608.63, // «بس يمكن أغرب مكان على وجه الأرض»
+  tree: 608.97, planet: 610.19, grey: 610.99, //                     «مو المكان اللي يبين كأنه كوكب ثاني»
+  s4: 611.39, rise: 612.53, q1: 612.91, q2: 613.21, q3: 613.47, small: 614.09, // «يمكن هو المكان اللي يوريك قد إيش الإنسان صغير»
+  turn: 613.65, globe: 614.67, //                                     «على هالكوكب…» (the globe turns to Nemo while the ocean covers it)
+  iss: 615.85, near: 616.11, chip: (st('nemo').chipAt ?? 616.55) as number, fi: 617.85, sky: 617.93, // «لدرجة إن أقرب جيرانك ممكن يكونون في السماء»
+  s5: 618.31, glow: 619.11, //                                       «وإلى هنا يخلص مقطعنا»
+  s6: 620.05, ctaIn: 620.25, like: 621.97, sub: 622.49, bell: 623.05, // «اضغط زر اللايك واشترك في القناة»
+  bye1: 624.69, bye2: 624.94, bye3: 625.2, //                       «في أمان الله»
   recap: 500, //                                                     (technical: GlobeBoard recap mode = every pin small + lit, the whole route drawn)
 };
 
@@ -452,7 +452,7 @@ const GlobeEnd: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// S4 · 536.74 · «يمكن هو المكان اللي يوريك قد إيش الإنسان صغير على هالكوكب… لدرجة إن أقرب جيرانك ممكن يكونون في السماء»
+// S4 · 611.39 · «يمكن هو المكان اللي يوريك قد إيش الإنسان صغير على هالكوكب… لدرجة إن أقرب جيرانك ممكن يكونون في السماء»
 export const S4: React.FC<{t: number}> = ({t}) => {
   const oceanO = 1 - ease.inOut(clamp01((t - T.globe) / 0.4));
   cueSfx('sparkle', 'c10-planet-in', t >= T.globe && t < T.globe + 0.3, 960, {at: T.globe, hit: 0.3});
@@ -471,7 +471,7 @@ export const S4: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// S5 · 543.66 · «وإلى هنا يخلص مقطعنا» — the same planet (invisible cut), Rays dark + Bokeh, AZTIKA from behind (hud)
+// S5 · 618.31 · «وإلى هنا يخلص مقطعنا» — the same planet (invisible cut), Rays dark + Bokeh, AZTIKA from behind (hud)
 export const S5: React.FC<{t: number}> = ({t}) => (
   <g>
     <Defs />
@@ -479,7 +479,7 @@ export const S5: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
-// ================================================================= S6 · 545.40 · the CTA (the LAST shot, holds the 5 s tail)
+// ================================================================= S6 · 620.05 · the CTA (the LAST shot, holds the 5 s tail)
 const BYE = ['في', 'أمان', 'الله'];
 export const S6: React.FC<{t: number}> = ({t}) => (
   <g>

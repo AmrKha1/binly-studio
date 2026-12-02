@@ -6,53 +6,53 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C04.custom';
 
-// C04 · 115.74–189.83 s · "بحيرة الحجر" · 18 shots (0 template, 18 custom)
+// C04 · 161.05–235.14 s · "بحيرة الحجر" · 18 shots (0 template, 18 custom)
 export const C04: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 115.74–117.04 · custom: the STATION SIGN: red mist + slow red Rays (tone red); HeroObject natron-lake-tile (h≈420, x 960, y 610, glow 
-      {start: 115.74, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 117.04–121.00 · custom: a dark violet desk under one warm lamp. ≈117.70 «صورها» a PHOTO PRINT (cream border, slight tilt, h≈560) slaps
-      {start: 117.04, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 121.00–123.22 · custom: the bird alone (the photo border dissolves away), close: ≈120.90 «متحجرة» stone grain + hairline cracks creep 
-      {start: 121, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 123.22–127.98 · custom: VIRAL: ≈123.75 «انتشرت» copies of the stone-bird photo pop on 5 small Phones (night-ui) across the frame one a
-      {start: 123.22, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 127.98–133.38 · custom: PlateWorld natural bg/natron-lake.jpg (pan R → L, s 1.0 → 1.15) + PlateFx dust/heat. ≈128.70 «تنزانيا» a small
-      {start: 127.98, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 133.38–137.56 · custom: dark teal-red science look (ScienceWorld, red tint) + HoloRing: a glass beaker of the red lake water, close. ≈
-      {start: 133.38, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 137.56–140.76 · custom: RoomWorld as a kitchen (warm wall, a shelf, the under-sink cabinet): the beaker of red water on the counter at
-      {start: 137.56, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 140.76–144.06 · custom: close, drawn: the red lake surface steaming (heat haze, small bubbles). ≈140.70 «وحرارتها» a big glass thermom
-      {start: 140.76, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 144.06–147.34 · custom: SPLIT with a gold seam: left = an ordinary grey-green shore, right = the red Natron shore; on each a small pal
-      {start: 144.06, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 147.34–151.00 · custom: push into the RIGHT bird (the seam slides away): ≈147.25 «الأملاح» salt-crystals sparkle and settle over it (g
-      {start: 147.34, in: {"kind":"cut"}, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 151.00–157.82 · custom: ★ SIGNATURE (brief). bg/natron-lake.jpg (shore, dusk). Starts INSIDE the famous photo (the S2 composition fill
-      {start: 151, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 157.82–161.78 · custom: drawn red lake at dusk, two halves: LEFT the stone bird on its rock — ≈159.05 «تحفظ الجثث» green MarkPill ✔ «ت
-      {start: 157.82, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 161.78–166.16 · custom: RE-HOOK: drawn red lake, low angle at dusk; ≈161.70 «والأغرب» near-silence beat, the camera rises slowly over 
-      {start: 161.78, render: (t: number) => <Custom.S13 t={t} />},
-      // S14 · 166.16–169.78 · custom: dark pink-violet stage: MassGrid of 20 lesser-flamingo icons (art, h≈90; 4 rows × 5), all grey. ≈166.85 «ثلاث 
-      {start: 166.16, render: (t: number) => <Custom.S14 t={t} />},
-      // S15 · 169.78–177.64 · custom: PlateWorld natural bg/natron-nest-flats.jpg (wide, slow push) + PlateFx dust. The 15 pink flamingos fly in fro
-      {start: 169.78, in: {"kind":"match"}, render: (t: number) => <Custom.S15 t={t} />},
-      // S16 · 177.64–181.66 · custom: GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (Wahbah + Darvaza pins lit) — focus natron at 177.55 (turn
-      {start: 177.64, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
-      // S17 · 181.66–184.26 · custom: camera pulls back to the whole globe: ≈181.60 «وإذا نيترون» the gold route draws darvaza → natron (181.60–182.
-      {start: 181.66, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S17 t={t} />},
-      // S18 · 184.26–189.83 · custom: TEASE: ≈184.20 «فالمحطة الجاية» the globe turns east across the Gulf of Aden toward the Indian Ocean (focus lo
-      {start: 184.26, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S18 t={t} />},
+      // S1 · 161.05–162.35 · custom: the STATION SIGN: red mist + slow red Rays (tone red); HeroObject natron-lake-tile (h≈420, x 960, y 610, glow 
+      {start: 161.05, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 162.35–166.31 · custom: a dark violet desk under one warm lamp. ≈117.70 «صورها» a PHOTO PRINT (cream border, slight tilt, h≈560) slaps
+      {start: 162.35, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 166.31–168.53 · custom: the bird alone (the photo border dissolves away), close: ≈120.90 «متحجرة» stone grain + hairline cracks creep 
+      {start: 166.31, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 168.53–173.29 · custom: VIRAL: ≈123.75 «انتشرت» copies of the stone-bird photo pop on 5 small Phones (night-ui) across the frame one a
+      {start: 168.53, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 173.29–178.69 · custom: PlateWorld natural bg/natron-lake.jpg (pan R → L, s 1.0 → 1.15) + PlateFx dust/heat. ≈128.70 «تنزانيا» a small
+      {start: 173.29, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 178.69–182.87 · custom: dark teal-red science look (ScienceWorld, red tint) + HoloRing: a glass beaker of the red lake water, close. ≈
+      {start: 178.69, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 182.87–186.07 · custom: RoomWorld as a kitchen (warm wall, a shelf, the under-sink cabinet): the beaker of red water on the counter at
+      {start: 182.87, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 186.07–189.37 · custom: close, drawn: the red lake surface steaming (heat haze, small bubbles). ≈140.70 «وحرارتها» a big glass thermom
+      {start: 186.07, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 189.37–192.65 · custom: SPLIT with a gold seam: left = an ordinary grey-green shore, right = the red Natron shore; on each a small pal
+      {start: 189.37, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 192.65–196.31 · custom: push into the RIGHT bird (the seam slides away): ≈147.25 «الأملاح» salt-crystals sparkle and settle over it (g
+      {start: 192.65, in: {"kind":"cut"}, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 196.31–203.13 · custom: ★ SIGNATURE (brief). bg/natron-lake.jpg (shore, dusk). Starts INSIDE the famous photo (the S2 composition fill
+      {start: 196.31, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 203.13–207.09 · custom: drawn red lake at dusk, two halves: LEFT the stone bird on its rock — ≈159.05 «تحفظ الجثث» green MarkPill ✔ «ت
+      {start: 203.13, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 207.09–211.47 · custom: RE-HOOK: drawn red lake, low angle at dusk; ≈161.70 «والأغرب» near-silence beat, the camera rises slowly over 
+      {start: 207.09, render: (t: number) => <Custom.S13 t={t} />},
+      // S14 · 211.47–215.09 · custom: dark pink-violet stage: MassGrid of 20 lesser-flamingo icons (art, h≈90; 4 rows × 5), all grey. ≈166.85 «ثلاث 
+      {start: 211.47, render: (t: number) => <Custom.S14 t={t} />},
+      // S15 · 215.09–222.95 · custom: PlateWorld natural bg/natron-nest-flats.jpg (wide, slow push) + PlateFx dust. The 15 pink flamingos fly in fro
+      {start: 215.09, in: {"kind":"match"}, render: (t: number) => <Custom.S15 t={t} />},
+      // S16 · 222.95–226.97 · custom: GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (Wahbah + Darvaza pins lit) — focus natron at 177.55 (turn
+      {start: 222.95, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
+      // S17 · 226.97–229.57 · custom: camera pulls back to the whole globe: ≈181.60 «وإذا نيترون» the gold route draws darvaza → natron (181.60–182.
+      {start: 226.97, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S17 t={t} />},
+      // S18 · 229.57–235.14 · custom: TEASE: ≈184.20 «فالمحطة الجاية» the globe turns east across the Gulf of Aden toward the Indian Ocean (focus lo
+      {start: 229.57, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S18 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 177.59 && t < 189.70 && <HostTrack t={t} id="host-C04-0" {...({"spots":[{"at":177.64,"spot":"sideLeft"}],"poses":[[177.64,"present"],[180.05,"wow"],[182.45,"point"],[186.5,"think"]],"enter":{"kind":"riseSoft","at":177.64},"exit":{"kind":"fadeOut","at":189.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 222.90 && t < 235.01 && <HostTrack t={t} id="host-C04-0" {...({"spots":[{"at":222.95,"spot":"sideLeft"}],"poses":[[222.95,"present"],[225.36,"wow"],[227.76,"point"],[231.81,"think"]],"enter":{"kind":"riseSoft","at":222.95},"exit":{"kind":"fadeOut","at":234.61,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

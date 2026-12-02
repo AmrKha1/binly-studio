@@ -6,7 +6,7 @@
   "seen from above" · the meteor myth struck ✖ twice (Wahbah, then the Eye).
 - Look/motion/sound = the reference «وش أغلى شيء في الكون؟» (docs/kit/night.md, references/universe-claude/RECIPE.md,
   MOTION.md, SOUND.md). Night kit only, never white mode. Arabic on screen only (digits 123 fine, NO Latin letters — the
-  script writes Natron / Dallol / Tethys / Nemo in Latin: on screen ALWAYS ناترون · دالول · تيثس · نيمو).
+  script writes Natron / Dallol / Tethys / Nemo in Latin: on screen ALWAYS نيترون · دالول · تيثس · نيمو).
 - Numbers EXACTLY as spoken; approximations keep their word («تقريبًا 2 كيلومتر», «حوالي 250 متر»); ranges in words.
 - Text sizes: free text ≥ 56 px, pills ≥ 34 px (names/labels ≥ 48), key line 120–150 px, one gold key word per headline.
   Nothing over the key object. Check a `--phone` sheet.
@@ -17,7 +17,7 @@
 - Owner gave full autonomy (2026-12-01: "you are the director… I leave you in charge"): decide, don't ask. Quality first.
 
 ## Names on screen (Arabic letters, spelled exactly like this)
-فوّهة الوعبة · الوعبة · الطائف · السعودية · تركمانستان · السوفييت · الحفرة المشتعلة · بحيرة ناترون · تنزانيا · الفلامنغو الصغير ·
+فوّهة الوعبة · الوعبة · الطائف · السعودية · تركمانستان · السوفييت · الحفرة المشتعلة · بحيرة نيترون · تنزانيا · الفلامنغو الصغير ·
 سقطرى · اليمن · المحيط الهندي · شجرة دم الأخوين · المصريين · اليونان · الرومان · دالول · إثيوبيا · وادي الحيتان · القاهرة ·
 الفيوم · تيثس · شمال أفريقيا · عين الصحراء · موريتانيا · الصحراء الكبرى · نقطة نيمو · المحيط الهادئ · محطة الفضاء الدولية ·
 الرياض · الدمام.
@@ -74,3 +74,10 @@ If a file is missing when you build, use the shot's "fallback" and say so in you
   header; demos in Gallery strange / strange2 / strange3. Use the Flow icon tiles as GlobeBoard icons where they exist.
 - Signatures (8): C01 S6 · C03 S7 · C04 S11 · C05 S4 · C06 S13 · C07 S7 · C08 S6 · C09 S17 (+ C02's one when recorded).
   Shots that lost the ★ (C05 S12, C06 S15, C07 S8) keep their brief detail — build them as written.
+
+## VOICE UPDATE (2026-12-02) — all times shifted
+The real Al-Wahbah part + the recap (8b) were recorded. New master 625.97 s. All shots/sfx/globe/custom times were shifted:
+C03–C08 +45.31 s, C09–C10 +74.65 s. Chapters now: C01 0–28.17 · C02 28.17–101.90 Al-Wahbah · C03 101.90–161.05 ·
+C04 161.05–235.14 · C05 235.14–298.13 · C06 298.13–363.39 · C07 363.39–428.18 · C08 428.18–485.49 ·
+C11 485.49–514.83 THE RECAP («طيب، خلنا نرجع خطوة…») · C09 514.83–598.91 · C10 598.91–625.97 (+5 s CTA tail).
+The globe's wahbah station has no times yet (C02's planner reports them); every globe visit after C02 shows its pin.

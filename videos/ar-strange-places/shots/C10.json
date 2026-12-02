@@ -2,7 +2,7 @@
  "shots": [
   {
    "id": "S1",
-   "start": 524.26,
+   "start": 598.91,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -13,13 +13,13 @@
    },
    "note": "THE WHOLE JOURNEY — GlobeBoard, camera framed wide, NightSky + GridFloor wide; all 8 pins lit with their icon discs + cracked chips (nemo's chip lands later, S4), the full route glowing. «ومن بداية المقطع» 524.62 a light runs along the route from the first pin (wahbah) toward the last (soft tick per pin) while the globe turns slowly to follow; «ندوّر على أماكن» 525.88 each disc bobs as the light passes; «ما تشبه الأرض» 527.08 the globe settles centred on Africa/Arabia (lon 35, lat 18) with 7 pins in view",
    "beats": [
-    524.62,
-    525.88,
-    527.08
+    599.27,
+    600.53,
+    601.73
    ],
    "host": [
     {
-     "at": 524.26,
+     "at": 598.91,
      "spot": "smallLeft",
      "pose": "present",
      "why": "the whole journey on the globe"
@@ -28,20 +28,20 @@
   },
   {
    "id": "S2",
-   "start": 527.84,
+   "start": 602.49,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "recap",
    "note": "THE RULE-BREAKERS FLY PAST — the globe dims behind; three icon discs lift off their pins and fly toward the camera one per phrase, landing in a row RIGHT → LEFT (h≈250, y 470), each with its small cracked-tablet chip: «نار» 527.84 darvaza-fire-tile at x 1620 + white NPill «نار ما تنطفي» (48) under it (fire whoosh) — 528.60 its flames flare; «ومويه» 529.12 dallol-pools-tile at x 1220 + NPill «مويه ما فيها حياة» (48) (bubbling); «وحيتان» 530.74 whale-fossil at x 820 + NPill «حيتان في الصحراء» (48) (whale call, soft). Nothing under x 650 (AZTIKA)",
    "beats": [
-    528.6,
-    529.12,
-    530.74
+    603.25,
+    603.77,
+    605.39
    ],
    "host": [
     {
-     "at": 527.84,
+     "at": 602.49,
      "pose": "list",
      "why": "counts the three strange places on his fingers"
     }
@@ -53,26 +53,26 @@
   },
   {
    "id": "S3",
-   "start": 531.96,
+   "start": 606.61,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "thesis",
    "note": "«بس يمكن» 531.96 the three tiles step back (shrink 0.85, y 560); WordPop top (y 170, size 110): «أغرب» GOLD 532.21 · «مكان» 533.04 · «على» 533.44 · «وجه» 533.60 · «الأرض» 533.98; «مو المكان» 534.32 the dragon-blood-tree (art, h≈280) joins the row at the far right; «كوكب ثاني» 535.54 the alien-water-planet (art, h≈320) rises behind the row (violet glow); «ثاني» 536.34 the tiles, the tree and the planet all fade to GREY and slide apart — not the answer (soft thump)",
    "beats": [
-    532.21,
-    534.32,
-    535.54,
-    536.34
+    606.86,
+    608.97,
+    610.19,
+    610.99
    ],
    "host": [
     {
-     "at": 531.96,
+     "at": 606.61,
      "pose": "think",
      "why": "«بس يمكن…» the thesis turns"
     },
     {
-     "at": 536.74,
+     "at": 611.39,
      "off": true
     }
    ],
@@ -83,25 +83,25 @@
   },
   {
    "id": "S4",
-   "start": 536.74,
+   "start": 611.39,
    "custom": true,
    "mode": "scene",
    "size": "close",
    "device": "thesis",
    "note": "THE THESIS — from the raft to the planet (the last 'seen from above'). «يمكن هو المكان» 536.74 dissolve to NemoPoint top-down CLOSE (scale 3: the yellow raft and the tiny viewer fill the centre, gold ring); «يوريك» 537.88 the camera starts to RISE (scale 3 → 0.2, ease in-out, ≈2.4 s); «الإنسان» 538.82 the figure shrinks to a dot; «صغير» 539.44 just a gold point in endless blue — WordPop line 1 (y 150, size 110) «قد إيش الإنسان صغير» with «صغير» GOLD (words on 538.26 · 538.56 · 538.82 · 539.44); «هالكوكب» 540.02 line 1 fades and the ocean dissolves into GlobeBoard zoomed in on the nemo pin, pulling back to the WHOLE globe with all 8 pins lit (1.2 s); «أقرب جيرانك» 541.46 the ISS (space-station art, h≈110) glides over the globe's limb and stops right above the nemo pin, a thin gold line links them; 541.90 the «فوق راسك» chip flies onto the nemo pin (clink — globe nemo rule.at 541.90); «في السماء» 543.28 WordPop line 2 (y 960, size 110) «أقرب جيرانك… في السماء» with «السماء» GOLD (words on 541.46 · 541.90 · 543.20 · 543.28) + RevealRing with TAIL around the ISS (shimmer)",
    "beats": [
-    537.88,
-    539.44,
-    540.02,
-    541.46,
-    541.9,
-    543.28
+    612.53,
+    614.09,
+    614.67,
+    616.11,
+    616.55,
+    617.93
    ],
    "drift": false
   },
   {
    "id": "S5",
-   "start": 543.66,
+   "start": 618.31,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -109,11 +109,11 @@
    "drift": false,
    "note": "SIGN-OFF — «وإلى هنا يخلص مقطعنا»: the globe + the ISS stay (lines faded), Rays dark behind + Bokeh, the camera pulls back slowly; AZTIKA rises at sideLeft seen from BEHIND (awe), looking up at the globe; «يخلص» 544.46 the route and the 8 pins glow one last time (soft shimmer) and settle",
    "beats": [
-    544.46
+    619.11
    ],
    "host": [
     {
-     "at": 543.66,
+     "at": 618.31,
      "spot": "sideLeft",
      "pose": "awe",
      "why": "back view, looks up at the globe (the ending)"
@@ -125,7 +125,7 @@
   },
   {
    "id": "S6",
-   "start": 545.4,
+   "start": 620.05,
    "custom": true,
    "cta": true,
    "mode": "scene",
@@ -134,24 +134,24 @@
    "ok": "custom CtaBoard + «في أمان الله» per the voice (CTA standard, the LAST shot, holds the 5 s tail)",
    "note": "CTA (= CtaShot: NightSky + GridFloor + kit CtaBoard {at 545.6, like 547.32 (اللايك), sub 547.84 (واشترك), bell 548.40}) — like + «اشترك» on golden podiums, each PRESSED on its word, the bell rings, gold arrows point DOWN. «في أمان الله» 550.04: WordPop GOLD «في أمان الله» (size 120, y 170, centred over the board — never over the buttons): «في» 550.04 · «أمان» 550.29 · «الله» 550.55. Holds to the end + the 5 s tail (video.json tail 5), silent after the last sound",
    "beats": [
-    547.32,
-    547.84,
-    548.4,
-    550.04
+    621.97,
+    622.49,
+    623.05,
+    624.69
    ],
    "host": [
     {
-     "at": 546.8,
+     "at": 621.45,
      "pose": "higher",
      "why": "«اضغط زر اللايك» — points at the like button"
     },
     {
-     "at": 548.3,
+     "at": 622.95,
      "pose": "lower",
      "why": "the arrows point down to the real buttons"
     },
     {
-     "at": 550.04,
+     "at": 624.69,
      "pose": "welcome",
      "why": "«في أمان الله» — waves goodbye"
     }

@@ -1,11 +1,49 @@
 [
-  {"t": 524.26, "kind": "wind", "dur": 3.2, "gain": 0.45},
-  {"t": 527.84, "kind": "fire", "dur": 1.2, "gain": 0.6},
-  {"t": 529.12, "kind": "bubble", "gain": 0.8},
-  {"t": 530.74, "kind": "low_drone", "dur": 1, "gain": 0.5},
-  {"t": 531.96, "kind": "tease"},
-  {"t": 536.34, "kind": "thump"},
-  {"t": 537, "kind": "water", "dur": 1, "gain": 0.4},
-  {"t": 539.44, "kind": "ping", "gain": 0.8},
-  {"t": 541.9, "kind": "glass", "gain": 0.7}
+ {
+  "t": 598.91,
+  "kind": "wind",
+  "dur": 3.2,
+  "gain": 0.45
+ },
+ {
+  "t": 602.49,
+  "kind": "fire",
+  "dur": 1.2,
+  "gain": 1
+ },
+ {
+  "t": 603.77,
+  "kind": "bubble",
+  "gain": 0.8
+ },
+ {
+  "t": 605.39,
+  "kind": "low_drone",
+  "dur": 1,
+  "gain": 0.5
+ },
+ {
+  "t": 606.61,
+  "kind": "tease"
+ },
+ {
+  "t": 610.99,
+  "kind": "thump"
+ },
+ {
+  "t": 611.65,
+  "kind": "water",
+  "dur": 1,
+  "gain": 1
+ },
+ {
+  "t": 614.09,
+  "kind": "ping",
+  "gain": 0.8
+ },
+ {
+  "t": 616.55,
+  "kind": "glass",
+  "gain": 1
+ }
 ]

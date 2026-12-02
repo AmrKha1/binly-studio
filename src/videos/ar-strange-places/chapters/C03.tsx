@@ -6,49 +6,49 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C03.custom';
 
-// C03 · 56.59–115.74 s · "نار الكم أسبوع" · 16 shots (0 template, 16 custom)
+// C03 · 101.90–161.05 s · "نار الكم أسبوع" · 16 shots (0 template, 16 custom)
 export const C03: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 56.59–57.96 · custom: the STATION SIGN: orange Rays + embers; HeroObject darvaza-fire-tile (h≈430, x 960, y 610, glow '#FF8A2A', ent
-      {start: 56.59, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 57.96–65.28 · custom: PlateWorld natural bg/karakum-rig-1971.jpg, wide → closer on the derrick (s 1.0 → 1.2, move toward x≈1100) + P
-      {start: 57.96, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 65.28–70.62 · custom: the camera drops below the sand (the plate's ground line matches the slice's surface): EarthSlice (shared) — d
-      {start: 65.28, in: {"kind":"match"}, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 70.62–72.84 · custom: back on the SURFACE, close, dusk (SunsetWorld desert, low sun, long shadows): the fresh dark hole in the sand 
-      {start: 70.62, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 72.84–77.12 · custom: same world, camera pulls back: the four engineers (red-orange rim) at the rim, one hand over their noses. ≈73.
-      {start: 72.84, in: {"kind":"cut"}, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 77.12–82.46 · custom: PlateWorld natural bg/darvaza-night.jpg (wide, slow push s 1.0 → 1.12) + PlateFx embers + heat shimmer; the fi
-      {start: 77.12, in: {"kind":"flash"}, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 82.46–86.12 · custom: ★ SIGNATURE (brief). bg = darvaza-night plate (continues, slow push), mid = CalendarCard big (x≈1200, y≈380, ≈
-      {start: 82.46, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 86.12–88.82 · custom: the camera swings OVERHEAD: a drawn top-down view of the burning pit (sandy rim, walls = a ring of hundreds of
-      {start: 86.12, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 88.82–91.30 · custom: bg/darvaza-night.jpg low angle (s 1.2, slow pan right). TIME-LAPSE: ≈88.80 «والنار» the flames flare; ≈90.30 «
-      {start: 88.82, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 91.30–93.63 · custom: FAR VIEW, drawn: NightSky + dark desert dune silhouettes (3 layers); far away the crater is a small orange sta
-      {start: 91.3, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 93.63–98.30 · custom: EarthSlice again (night): the burning pit on the surface line (flames inside the crater); ≈93.55 «والحفّارة» t
-      {start: 93.63, in: {"kind":"match"}, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 98.30–101.70 · custom: dark violet bg with an orange fire glow from below. ≈98.90 «آخر الأخبار» a Phone (night-ui, h≈760, x≈1200, flo
-      {start: 98.3, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 101.70–105.90 · custom: bg/darvaza-night.jpg at the rim (s 1.15, slow pan left) + PlateFx embers. ≈102.00 «غلطة حفر» red Stamp «غلطة ح
-      {start: 101.7, render: (t: number) => <Custom.S13 t={t} />},
-      // S14 · 105.90–109.52 · custom: GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (shared, globe.json; Wahbah pin already lit from C02). ≈10
-      {start: 105.9, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
-      // S15 · 109.52–111.44 · custom: globeCamT pushes in on the Darvaza pin (zoom ≈1.35): ≈109.60 «بس هذي الحفرة» the disc glows; ≈110.45 «سوّاها ا
-      {start: 109.52, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S15 t={t} />},
-      // S16 · 111.44–115.74 · custom: TEASE: ≈111.40 «خلنا نروح» the camera pulls back and the globe turns south-west toward East Africa (focus lon 
-      {start: 111.44, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
+      // S1 · 101.90–103.27 · custom: the STATION SIGN: orange Rays + embers; HeroObject darvaza-fire-tile (h≈430, x 960, y 610, glow '#FF8A2A', ent
+      {start: 101.9, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 103.27–110.59 · custom: PlateWorld natural bg/karakum-rig-1971.jpg, wide → closer on the derrick (s 1.0 → 1.2, move toward x≈1100) + P
+      {start: 103.27, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 110.59–115.93 · custom: the camera drops below the sand (the plate's ground line matches the slice's surface): EarthSlice (shared) — d
+      {start: 110.59, in: {"kind":"match"}, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 115.93–118.15 · custom: back on the SURFACE, close, dusk (SunsetWorld desert, low sun, long shadows): the fresh dark hole in the sand 
+      {start: 115.93, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 118.15–122.43 · custom: same world, camera pulls back: the four engineers (red-orange rim) at the rim, one hand over their noses. ≈73.
+      {start: 118.15, in: {"kind":"cut"}, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 122.43–127.77 · custom: PlateWorld natural bg/darvaza-night.jpg (wide, slow push s 1.0 → 1.12) + PlateFx embers + heat shimmer; the fi
+      {start: 122.43, in: {"kind":"flash"}, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 127.77–131.43 · custom: ★ SIGNATURE (brief). bg = darvaza-night plate (continues, slow push), mid = CalendarCard big (x≈1200, y≈380, ≈
+      {start: 127.77, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 131.43–134.13 · custom: the camera swings OVERHEAD: a drawn top-down view of the burning pit (sandy rim, walls = a ring of hundreds of
+      {start: 131.43, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 134.13–136.61 · custom: bg/darvaza-night.jpg low angle (s 1.2, slow pan right). TIME-LAPSE: ≈88.80 «والنار» the flames flare; ≈90.30 «
+      {start: 134.13, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 136.61–138.94 · custom: FAR VIEW, drawn: NightSky + dark desert dune silhouettes (3 layers); far away the crater is a small orange sta
+      {start: 136.61, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 138.94–143.61 · custom: EarthSlice again (night): the burning pit on the surface line (flames inside the crater); ≈93.55 «والحفّارة» t
+      {start: 138.94, in: {"kind":"match"}, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 143.61–147.01 · custom: dark violet bg with an orange fire glow from below. ≈98.90 «آخر الأخبار» a Phone (night-ui, h≈760, x≈1200, flo
+      {start: 143.61, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 147.01–151.21 · custom: bg/darvaza-night.jpg at the rim (s 1.15, slow pan left) + PlateFx embers. ≈102.00 «غلطة حفر» red Stamp «غلطة ح
+      {start: 147.01, render: (t: number) => <Custom.S13 t={t} />},
+      // S14 · 151.21–154.83 · custom: GLOBE VISIT: NightSky + GridFloor wide + GlobeBoard (shared, globe.json; Wahbah pin already lit from C02). ≈10
+      {start: 151.21, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
+      // S15 · 154.83–156.75 · custom: globeCamT pushes in on the Darvaza pin (zoom ≈1.35): ≈109.60 «بس هذي الحفرة» the disc glows; ≈110.45 «سوّاها ا
+      {start: 154.83, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S15 t={t} />},
+      // S16 · 156.75–161.05 · custom: TEASE: ≈111.40 «خلنا نروح» the camera pulls back and the globe turns south-west toward East Africa (focus lon 
+      {start: 156.75, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 105.85 && t < 115.70 && <HostTrack t={t} id="host-C03-0" {...({"spots":[{"at":105.9,"spot":"sideLeft"}],"poses":[[105.9,"present"],[107.4,"point"],[110.45,"think"],[114.3,"scared"]],"enter":{"kind":"riseSoft","at":105.9},"exit":{"kind":"fadeOut","at":115.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 151.16 && t < 161.01 && <HostTrack t={t} id="host-C03-0" {...({"spots":[{"at":151.21,"spot":"sideLeft"}],"poses":[[151.21,"present"],[152.71,"point"],[155.76,"think"],[159.61,"scared"]],"enter":{"kind":"riseSoft","at":151.21},"exit":{"kind":"fadeOut","at":160.61,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

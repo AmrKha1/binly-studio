@@ -1,27 +1,119 @@
 [
- {"t": 253.85, "kind": "swish"},
- {"t": 259.1, "kind": "wind", "dur": 4.2, "gain": 0.4},
- {"t": 261.8, "kind": "drip"},
- {"t": 262.68, "kind": "boom"},
- {"t": 263.7, "kind": "bubble", "dur": 5.5, "gain": 0.35},
- {"t": 264.68, "kind": "sparkle"},
- {"t": 270.6, "kind": "splash"},
- {"t": 271.58, "kind": "sparkle"},
- {"t": 272.21, "kind": "bubble", "dur": 3.0, "gain": 0.6},
- {"t": 273.68, "kind": "glass"},
- {"t": 277.94, "kind": "thump"},
- {"t": 280.38, "kind": "tease"},
- {"t": 283.42, "kind": "ding"},
- {"t": 284.36, "kind": "water", "dur": 1.2, "gain": 0.5},
- {"t": 286.24, "kind": "rumble", "dur": 1.2, "gain": 0.7},
- {"t": 290.1, "kind": "wind", "dur": 3.5, "gain": 0.35},
- {"t": 292.7, "kind": "water", "dur": 0.6, "gain": 0.5},
- {"t": 299.42, "kind": "swish"},
- {"t": 303.06, "kind": "sparkle"},
- {"t": 304.42, "kind": "whoosh", "gain": 0.6},
- {"t": 305.86, "kind": "tease"},
- {"t": 306.97, "kind": "sparkle"},
- {"t": 309.94, "kind": "thump"},
- {"t": 315.22, "kind": "low_drone", "dur": 1.6, "gain": 0.5},
- {"t": 317.22, "kind": "sparkle"}
+ {
+  "t": 299.16,
+  "kind": "swish"
+ },
+ {
+  "t": 304.41,
+  "kind": "wind",
+  "dur": 4.2,
+  "gain": 0.4
+ },
+ {
+  "t": 307.11,
+  "kind": "drip"
+ },
+ {
+  "t": 307.99,
+  "kind": "boom"
+ },
+ {
+  "t": 309.01,
+  "kind": "bubble",
+  "dur": 5.5,
+  "gain": 0.35
+ },
+ {
+  "t": 309.99,
+  "kind": "sparkle"
+ },
+ {
+  "t": 315.91,
+  "kind": "splash"
+ },
+ {
+  "t": 316.89,
+  "kind": "sparkle"
+ },
+ {
+  "t": 317.52,
+  "kind": "bubble",
+  "dur": 3,
+  "gain": 0.6
+ },
+ {
+  "t": 318.99,
+  "kind": "glass"
+ },
+ {
+  "t": 323.25,
+  "kind": "thump"
+ },
+ {
+  "t": 325.69,
+  "kind": "tease"
+ },
+ {
+  "t": 328.73,
+  "kind": "ding"
+ },
+ {
+  "t": 329.67,
+  "kind": "water",
+  "dur": 1.2,
+  "gain": 1
+ },
+ {
+  "t": 331.55,
+  "kind": "rumble",
+  "dur": 1.2,
+  "gain": 0.7
+ },
+ {
+  "t": 335.41,
+  "kind": "wind",
+  "dur": 3.5,
+  "gain": 0.35
+ },
+ {
+  "t": 338.01,
+  "kind": "water",
+  "dur": 0.6,
+  "gain": 1
+ },
+ {
+  "t": 344.73,
+  "kind": "swish"
+ },
+ {
+  "t": 348.37,
+  "kind": "sparkle"
+ },
+ {
+  "t": 349.73,
+  "kind": "whoosh",
+  "gain": 1
+ },
+ {
+  "t": 351.17,
+  "kind": "tease"
+ },
+ {
+  "t": 352.28,
+  "kind": "sparkle"
+ },
+ {
+  "t": 355.25,
+  "kind": "thump"
+ },
+ {
+  "t": 360.53,
+  "kind": "low_drone",
+  "dur": 1.6,
+  "gain": 0.5
+ },
+ {
+  "t": 362.53,
+  "kind": "sparkle"
+ }
 ]

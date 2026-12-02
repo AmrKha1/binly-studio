@@ -1,23 +1,91 @@
 [
-  {"t": 189.95, "kind": "boom"},
-  {"t": 195.1, "kind": "water", "dur": 4.6, "gain": 0.5},
-  {"t": 196.0, "kind": "wind", "dur": 3.0, "gain": 0.5},
-  {"t": 198.46, "kind": "sparkle"},
-  {"t": 202.75, "kind": "ding"},
-  {"t": 205.3, "kind": "tease"},
-  {"t": 209.1, "kind": "suspense", "gain": 0.8},
-  {"t": 210.9, "kind": "drip"},
-  {"t": 211.2, "kind": "drip"},
-  {"t": 212.9, "kind": "boom"},
-  {"t": 215.5, "kind": "drip"},
-  {"t": 220.3, "kind": "swish"},
-  {"t": 222.25, "kind": "tease"},
-  {"t": 224.74, "kind": "pop"},
-  {"t": 230.62, "kind": "thump"},
-  {"t": 232.4, "kind": "ding"},
-  {"t": 236.6, "kind": "ding"},
-  {"t": 237.88, "kind": "fall"},
-  {"t": 244.76, "kind": "boom"},
-  {"t": 248.2, "kind": "whoosh"},
-  {"t": 251.98, "kind": "thump"}
+ {
+  "t": 235.26,
+  "kind": "boom"
+ },
+ {
+  "t": 240.41,
+  "kind": "water",
+  "dur": 4.6,
+  "gain": 0.5
+ },
+ {
+  "t": 241.31,
+  "kind": "wind",
+  "dur": 3,
+  "gain": 0.5
+ },
+ {
+  "t": 243.77,
+  "kind": "sparkle"
+ },
+ {
+  "t": 248.06,
+  "kind": "ding"
+ },
+ {
+  "t": 250.61,
+  "kind": "tease"
+ },
+ {
+  "t": 254.41,
+  "kind": "suspense",
+  "gain": 0.8
+ },
+ {
+  "t": 256.21,
+  "kind": "drip"
+ },
+ {
+  "t": 256.51,
+  "kind": "drip"
+ },
+ {
+  "t": 258.21,
+  "kind": "boom"
+ },
+ {
+  "t": 260.81,
+  "kind": "drip"
+ },
+ {
+  "t": 265.61,
+  "kind": "swish"
+ },
+ {
+  "t": 267.56,
+  "kind": "tease"
+ },
+ {
+  "t": 270.05,
+  "kind": "pop"
+ },
+ {
+  "t": 275.93,
+  "kind": "thump"
+ },
+ {
+  "t": 277.71,
+  "kind": "ding"
+ },
+ {
+  "t": 281.91,
+  "kind": "ding"
+ },
+ {
+  "t": 283.19,
+  "kind": "fall"
+ },
+ {
+  "t": 290.07,
+  "kind": "boom"
+ },
+ {
+  "t": 293.51,
+  "kind": "whoosh"
+ },
+ {
+  "t": 297.29,
+  "kind": "thump"
+ }
 ]

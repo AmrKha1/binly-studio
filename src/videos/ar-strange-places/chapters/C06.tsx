@@ -6,51 +6,51 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C06.custom';
 
-// C06 · 252.82–318.08 s · "أحلى مكان بالألوان" · 16 shots (0 template, 16 custom)
+// C06 · 298.13–363.39 s · "أحلى مكان بالألوان" · 16 shots (0 template, 16 custom)
 export const C06: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 252.82–255.30 · custom: PLACE: title WordPop «دالول» (150, gold, top-right, y≈150) pops 252.95 as the wipe clears; NightMap mode neon,
-      {start: 252.82, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 255.30–259.10 · custom: SIDE PROFILE (EarthSlice layers only — no water/magma — framed full width, dusk violet sky): at the left a cal
-      {start: 255.3, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 259.10–263.70 · custom: SunsetWorld skyline desert graded HOT (orange haze) over a white salt flat, heat shimmer (wavy distortion band
-      {start: 259.1, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 263.70–269.60 · custom: PlateWorld natural bg/dallol-pools.jpg — the camera RISES from a low view of the white salt edge up over the t
-      {start: 263.7, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 269.60–272.10 · custom: the gag: white salt crust ground (code-drawn, cracked hexagon pattern) under a violet dusk sky. «كأن أحد» 269.
-      {start: 269.6, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 272.10–275.40 · custom: CLOSE on ONE pool (code-drawn: acid-green water in a lumpy yellow salt rim, a small salt chimney, dark violet 
-      {start: 272.1, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 275.40–278.40 · custom: dark violet stage (NightSky + GridFloor). Two glowing vertical TUBES (w 110, h 520, base y 830, thick outline)
-      {start: 275.4, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 278.40–281.20 · custom: LabWorld (beige light lab). A wall monitor (code-drawn, glossy dark frame) at x 1250. «السالفة» 278.85 the mon
-      {start: 278.4, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 281.20–284.30 · custom: THE RULE: dark violet stage (NightSky + GridFloor). RuleTablet text «وين ما لقينا مويه… لقينا حياة» (w 1150, h
-      {start: 281.2, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 284.30–290.10 · custom: DEEP OCEAN (code-drawn: navy gradient going black, faint light rays from the top fading, marine-snow particles
-      {start: 284.3, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 290.10–294.00 · custom: PlateWorld natural bg/dallol-pools.jpg (slow pan left, evening grade 0.6) + PlateFx smoke (steam). «2019» 290.
-      {start: 290.1, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 294.00–297.55 · custom: same plate closer (s 1.3). A big Magnifier (r 230) glides in: «كائنات دقيقة» 294.18 over the salt ground AROUN
-      {start: 294, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 297.55–300.60 · custom: ★ SIGNATURE (brief). Background: bg/dallol-pools.jpg darker + blurred (s 1.2), steam rising. Foreground: the S
-      {start: 297.55, render: (t: number) => <Custom.S13 t={t} />},
-      // S14 · 300.60–306.60 · custom: SpaceWorld. «معناه» 301.68 the stars rush slightly (zoom into space) and a dim planet silhouette appears right
-      {start: 300.6, render: (t: number) => <Custom.S14 t={t} />},
-      // S15 · 306.60–310.80 · custom: ★ SIGNATURE (brief). PlateWorld natural bg/dallol-pools.jpg — WIDE pull-back (s 1.35→1.0), full saturation + P
-      {start: 306.6, render: (t: number) => <Custom.S15 t={t} />},
-      // S16 · 310.80–318.08 · custom: THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: d
-      {start: 310.8, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
+      // S1 · 298.13–300.61 · custom: PLACE: title WordPop «دالول» (150, gold, top-right, y≈150) pops 252.95 as the wipe clears; NightMap mode neon,
+      {start: 298.13, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 300.61–304.41 · custom: SIDE PROFILE (EarthSlice layers only — no water/magma — framed full width, dusk violet sky): at the left a cal
+      {start: 300.61, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 304.41–309.01 · custom: SunsetWorld skyline desert graded HOT (orange haze) over a white salt flat, heat shimmer (wavy distortion band
+      {start: 304.41, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 309.01–314.91 · custom: PlateWorld natural bg/dallol-pools.jpg — the camera RISES from a low view of the white salt edge up over the t
+      {start: 309.01, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 314.91–317.41 · custom: the gag: white salt crust ground (code-drawn, cracked hexagon pattern) under a violet dusk sky. «كأن أحد» 269.
+      {start: 314.91, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 317.41–320.71 · custom: CLOSE on ONE pool (code-drawn: acid-green water in a lumpy yellow salt rim, a small salt chimney, dark violet 
+      {start: 317.41, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 320.71–323.71 · custom: dark violet stage (NightSky + GridFloor). Two glowing vertical TUBES (w 110, h 520, base y 830, thick outline)
+      {start: 320.71, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 323.71–326.51 · custom: LabWorld (beige light lab). A wall monitor (code-drawn, glossy dark frame) at x 1250. «السالفة» 278.85 the mon
+      {start: 323.71, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 326.51–329.61 · custom: THE RULE: dark violet stage (NightSky + GridFloor). RuleTablet text «وين ما لقينا مويه… لقينا حياة» (w 1150, h
+      {start: 326.51, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 329.61–335.41 · custom: DEEP OCEAN (code-drawn: navy gradient going black, faint light rays from the top fading, marine-snow particles
+      {start: 329.61, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 335.41–339.31 · custom: PlateWorld natural bg/dallol-pools.jpg (slow pan left, evening grade 0.6) + PlateFx smoke (steam). «2019» 290.
+      {start: 335.41, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 339.31–342.86 · custom: same plate closer (s 1.3). A big Magnifier (r 230) glides in: «كائنات دقيقة» 294.18 over the salt ground AROUN
+      {start: 339.31, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 342.86–345.91 · custom: ★ SIGNATURE (brief). Background: bg/dallol-pools.jpg darker + blurred (s 1.2), steam rising. Foreground: the S
+      {start: 342.86, render: (t: number) => <Custom.S13 t={t} />},
+      // S14 · 345.91–351.91 · custom: SpaceWorld. «معناه» 301.68 the stars rush slightly (zoom into space) and a dim planet silhouette appears right
+      {start: 345.91, render: (t: number) => <Custom.S14 t={t} />},
+      // S15 · 351.91–356.11 · custom: ★ SIGNATURE (brief). PlateWorld natural bg/dallol-pools.jpg — WIDE pull-back (s 1.35→1.0), full saturation + P
+      {start: 351.91, render: (t: number) => <Custom.S15 t={t} />},
+      // S16 · 356.11–363.39 · custom: THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: d
+      {start: 356.11, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 281.21 && t < 284.70 && <HostTrack t={t} id="host-C06-0" {...({"spots":[{"at":281.26,"spot":"sideLeft"}],"poses":[[281.26,"present"],[283.42,"point"]],"enter":{"kind":"riseSoft","at":281.26},"exit":{"kind":"fadeOut","at":284.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 300.59 && t < 307.00 && <HostTrack t={t} id="host-C06-1" {...({"spots":[{"at":300.64,"spot":"sideLeft"}],"poses":[[300.64,"think"],[303.4,"point"],[305.86,"shrug"]],"enter":{"kind":"riseSoft","at":300.64},"exit":{"kind":"fadeOut","at":306.6,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 310.77 && t < 314.20 && <HostTrack t={t} id="host-C06-2" {...({"spots":[{"at":310.82,"spot":"sideLeft"}],"poses":[[310.82,"present"],[312.5,"point"]],"enter":{"kind":"riseSoft","at":310.82},"exit":{"kind":"fadeOut","at":313.8,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 326.52 && t < 330.01 && <HostTrack t={t} id="host-C06-0" {...({"spots":[{"at":326.57,"spot":"sideLeft"}],"poses":[[326.57,"present"],[328.73,"point"]],"enter":{"kind":"riseSoft","at":326.57},"exit":{"kind":"fadeOut","at":329.61,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 345.90 && t < 352.31 && <HostTrack t={t} id="host-C06-1" {...({"spots":[{"at":345.95,"spot":"sideLeft"}],"poses":[[345.95,"think"],[348.71,"point"],[351.17,"shrug"]],"enter":{"kind":"riseSoft","at":345.95},"exit":{"kind":"fadeOut","at":351.91,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 356.08 && t < 359.51 && <HostTrack t={t} id="host-C06-2" {...({"spots":[{"at":356.13,"spot":"sideLeft"}],"poses":[[356.13,"present"],[357.81,"point"]],"enter":{"kind":"riseSoft","at":356.13},"exit":{"kind":"fadeOut","at":359.11,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

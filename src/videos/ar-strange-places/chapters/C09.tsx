@@ -6,56 +6,56 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C09.custom';
 
-// C09 · 440.18–524.26 s · "نقطة نيمو" · 18 shots (0 template, 18 custom)
+// C09 · 514.83–598.91 s · "نقطة نيمو" · 18 shots (0 template, 18 custom)
 export const C09: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 440.18–444.76 · custom: SILENT RECAP on the globe — the recap paragraph was never recorded: NO recap words on screen. GlobeBoard (r 33
-      {start: 440.18, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 444.76–448.85 · custom: FARTHEST FROM LAND — dive from the nemo pin (match) into NemoPoint (shared) top-down, scale 0.6 (far out); the
-      {start: 444.76, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 448.85–455.02 · custom: SEA LEVEL — PlateWorld natural bg/point-nemo-ocean.jpg (slow push 1.0 → 1.05), waves ambience. The yellow life
-      {start: 448.85, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 455.02–459.40 · custom: NemoPoint top-down, the raft + viewer centre with the gold ring (scale 1 → 0.3 while the rings grow). «وأقرب ي
-      {start: 455.02, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 459.40–462.68 · custom: THE SAME LINE ON A MAP WE KNOW — the gold 2,688 line from S4 flies over (carry) onto a NightMap neon (bbox [[1
-      {start: 459.4, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 462.68–467.58 · custom: TOP-DOWN ocean again (NemoPoint scale 0.8, the raft small at x 960 y 840). «الاسم» 462.95 the ancient-scroll (
-      {start: 462.68, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 467.58–470.28 · custom: THE TURN — the raft from above, close (NemoPoint scale 1.6: the viewer on the yellow raft fills the centre). «
-      {start: 467.58, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 470.28–475.10 · custom: ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9 — the Pacific below). «محطة الفضاء» 470.28
-      {start: 470.28, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 475.10–477.92 · custom: NightMap neon Saudi Arabia (bbox [[34,15],[58,33]], cyan outline, the map centre-right x 1150). «يعني» 475.39 
-      {start: 475.1, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 477.92–486.06 · custom: SIDE VIEW, TO SCALE (NemoPoint side composition): the sea surface across the frame at y≈620 (gentle waves), du
-      {start: 477.92, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 486.06–488.58 · custom: THE TWIST «فوق راسك». «بيكونون» 486.06 a gold UP line races from the raft to the ISS and the camera follows it
-      {start: 486.06, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 488.58–493.95 · custom: PAYOFF — the camera pulls back to the S10 side view (to scale) so BOTH lines read at once: UP to the ISS (shor
-      {start: 488.58, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 493.95–501.06 · custom: MISSION CONTROL — a dark control room (deep navy; a wide glossy wall screen w≈1300 h≈560 at x 960 y 360 with a
-      {start: 493.95, render: (t: number) => <Custom.S13 t={t} />},
-      // S14 · 501.06–506.58 · custom: FROM ORBIT TO THE GRAVEYARD — SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9). «الأقمار الصناعية
-      {start: 501.06, render: (t: number) => <Custom.S14 t={t} />},
-      // S15 · 506.58–511.90 · custom: THE SEABED — PlateWorld natural bg/spacecraft-seabed.jpg (the camera sinks: s 1.15 framed high → 1.0) + PlateF
-      {start: 506.58, render: (t: number) => <Custom.S15 t={t} />},
-      // S16 · 511.90–515.58 · custom: THE LAST ON THE LIST — the camera rises fast from the seabed up through the water into space (0.6 s, whoosh): 
-      {start: 511.9, render: (t: number) => <Custom.S16 t={t} />},
-      // S17 · 515.58–519.28 · custom: ★ SIGNATURE (brief). One continuous fall from orbit to the sea. Background: space + kit Earth (y 1480, r 620, 
-      {start: 515.58, render: (t: number) => <Custom.S17 t={t} />},
-      // S18 · 519.28–524.26 · custom: ECHO — under the splash: bg/spacecraft-seabed.jpg again (graded darker), PlateFx dust. «نفس المحطة» 519.54 the
-      {start: 519.28, render: (t: number) => <Custom.S18 t={t} />},
+      // S1 · 514.83–519.41 · custom: SILENT RECAP on the globe — the recap paragraph was never recorded: NO recap words on screen. GlobeBoard (r 33
+      {start: 514.83, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 519.41–523.50 · custom: FARTHEST FROM LAND — dive from the nemo pin (match) into NemoPoint (shared) top-down, scale 0.6 (far out); the
+      {start: 519.41, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 523.50–529.67 · custom: SEA LEVEL — PlateWorld natural bg/point-nemo-ocean.jpg (slow push 1.0 → 1.05), waves ambience. The yellow life
+      {start: 523.5, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 529.67–534.05 · custom: NemoPoint top-down, the raft + viewer centre with the gold ring (scale 1 → 0.3 while the rings grow). «وأقرب ي
+      {start: 529.67, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 534.05–537.33 · custom: THE SAME LINE ON A MAP WE KNOW — the gold 2,688 line from S4 flies over (carry) onto a NightMap neon (bbox [[1
+      {start: 534.05, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 537.33–542.23 · custom: TOP-DOWN ocean again (NemoPoint scale 0.8, the raft small at x 960 y 840). «الاسم» 462.95 the ancient-scroll (
+      {start: 537.33, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 542.23–544.93 · custom: THE TURN — the raft from above, close (NemoPoint scale 1.6: the viewer on the yellow raft fills the centre). «
+      {start: 542.23, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 544.93–549.75 · custom: ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9 — the Pacific below). «محطة الفضاء» 470.28
+      {start: 544.93, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 549.75–552.57 · custom: NightMap neon Saudi Arabia (bbox [[34,15],[58,33]], cyan outline, the map centre-right x 1150). «يعني» 475.39 
+      {start: 549.75, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 552.57–560.71 · custom: SIDE VIEW, TO SCALE (NemoPoint side composition): the sea surface across the frame at y≈620 (gentle waves), du
+      {start: 552.57, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 560.71–563.23 · custom: THE TWIST «فوق راسك». «بيكونون» 486.06 a gold UP line races from the raft to the ISS and the camera follows it
+      {start: 560.71, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 563.23–568.60 · custom: PAYOFF — the camera pulls back to the S10 side view (to scale) so BOTH lines read at once: UP to the ISS (shor
+      {start: 563.23, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 568.60–575.71 · custom: MISSION CONTROL — a dark control room (deep navy; a wide glossy wall screen w≈1300 h≈560 at x 960 y 360 with a
+      {start: 568.6, render: (t: number) => <Custom.S13 t={t} />},
+      // S14 · 575.71–581.23 · custom: FROM ORBIT TO THE GRAVEYARD — SpaceWorld + kit Earth (y 1480, r 620, lon -123.4, lat -48.9). «الأقمار الصناعية
+      {start: 575.71, render: (t: number) => <Custom.S14 t={t} />},
+      // S15 · 581.23–586.55 · custom: THE SEABED — PlateWorld natural bg/spacecraft-seabed.jpg (the camera sinks: s 1.15 framed high → 1.0) + PlateF
+      {start: 581.23, render: (t: number) => <Custom.S15 t={t} />},
+      // S16 · 586.55–590.23 · custom: THE LAST ON THE LIST — the camera rises fast from the seabed up through the water into space (0.6 s, whoosh): 
+      {start: 586.55, render: (t: number) => <Custom.S16 t={t} />},
+      // S17 · 590.23–593.93 · custom: ★ SIGNATURE (brief). One continuous fall from orbit to the sea. Background: space + kit Earth (y 1480, r 620, 
+      {start: 590.23, render: (t: number) => <Custom.S17 t={t} />},
+      // S18 · 593.93–598.91 · custom: ECHO — under the splash: bg/spacecraft-seabed.jpg again (graded darker), PlateFx dust. «نفس المحطة» 519.54 the
+      {start: 593.93, render: (t: number) => <Custom.S18 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 440.13 && t < 445.16 && <HostTrack t={t} id="host-C09-0" {...({"spots":[{"at":440.18,"spot":"sideLeft"}],"poses":[[440.18,"present"],[442.34,"point"]],"enter":{"kind":"riseSoft","at":440.18},"exit":{"kind":"fadeOut","at":444.76,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 467.53 && t < 478.32 && <HostTrack t={t} id="host-C09-1" {...({"spots":[{"at":467.58,"spot":"sideLeft"}],"poses":[[467.58,"think"],[470.6,"higher"],[474.42,"wow"]],"enter":{"kind":"riseSoft","at":467.58},"exit":{"kind":"fadeOut","at":477.92,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 488.11 && t < 494.35 && <HostTrack t={t} id="host-C09-2" {...({"spots":[{"at":488.16,"spot":"peekLeft"}],"poses":[[488.16,"wow"],[489.94,"you"]],"enter":{"kind":"riseSoft","at":488.16},"exit":{"kind":"fadeOut","at":493.95,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 511.85 && t < 515.98 && <HostTrack t={t} id="host-C09-3" {...({"spots":[{"at":511.9,"spot":"sideLeft"}],"poses":[[511.9,"think"],[515.1,"scared"]],"enter":{"kind":"riseSoft","at":511.9},"exit":{"kind":"fadeOut","at":515.58,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 514.78 && t < 519.81 && <HostTrack t={t} id="host-C09-0" {...({"spots":[{"at":514.83,"spot":"sideLeft"}],"poses":[[514.83,"present"],[516.99,"point"]],"enter":{"kind":"riseSoft","at":514.83},"exit":{"kind":"fadeOut","at":519.41,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 542.18 && t < 552.97 && <HostTrack t={t} id="host-C09-1" {...({"spots":[{"at":542.23,"spot":"sideLeft"}],"poses":[[542.23,"think"],[545.25,"higher"],[549.07,"wow"]],"enter":{"kind":"riseSoft","at":542.23},"exit":{"kind":"fadeOut","at":552.57,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 562.76 && t < 569.00 && <HostTrack t={t} id="host-C09-2" {...({"spots":[{"at":562.81,"spot":"peekLeft"}],"poses":[[562.81,"wow"],[564.59,"you"]],"enter":{"kind":"riseSoft","at":562.81},"exit":{"kind":"fadeOut","at":568.6,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 586.50 && t < 590.63 && <HostTrack t={t} id="host-C09-3" {...({"spots":[{"at":586.55,"spot":"sideLeft"}],"poses":[[586.55,"think"],[589.75,"scared"]],"enter":{"kind":"riseSoft","at":586.55},"exit":{"kind":"fadeOut","at":590.23,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

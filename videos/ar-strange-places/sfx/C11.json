@@ -1,0 +1,134 @@
+[
+ {
+  "t": 485.8,
+  "kind": "whoosh"
+ },
+ {
+  "t": 487.8,
+  "kind": "swish"
+ },
+ {
+  "t": 488.9,
+  "kind": "ding"
+ },
+ {
+  "t": 490.55,
+  "kind": "splash"
+ },
+ {
+  "t": 491.06,
+  "kind": "whoosh"
+ },
+ {
+  "t": 491.7,
+  "kind": "fire",
+  "dur": 1
+ },
+ {
+  "t": 492.7,
+  "kind": "popdown"
+ },
+ {
+  "t": 494.6,
+  "kind": "fire",
+  "dur": 1.4
+ },
+ {
+  "t": 495.25,
+  "kind": "thump"
+ },
+ {
+  "t": 496.3,
+  "kind": "whoosh"
+ },
+ {
+  "t": 496.92,
+  "kind": "bubble"
+ },
+ {
+  "t": 497.55,
+  "kind": "suspense"
+ },
+ {
+  "t": 499.15,
+  "kind": "pop"
+ },
+ {
+  "t": 499.98,
+  "kind": "whoosh"
+ },
+ {
+  "t": 500.6,
+  "kind": "swish"
+ },
+ {
+  "t": 501.95,
+  "kind": "wrong"
+ },
+ {
+  "t": 502.88,
+  "kind": "whoosh"
+ },
+ {
+  "t": 503.38,
+  "kind": "bubble"
+ },
+ {
+  "t": 504.1,
+  "kind": "fall"
+ },
+ {
+  "t": 504.94,
+  "kind": "whoosh"
+ },
+ {
+  "t": 505.12,
+  "kind": "water",
+  "dur": 1
+ },
+ {
+  "t": 505.62,
+  "kind": "ding"
+ },
+ {
+  "t": 507.14,
+  "kind": "whoosh"
+ },
+ {
+  "t": 508.68,
+  "kind": "swish"
+ },
+ {
+  "t": 510.2,
+  "kind": "impact"
+ },
+ {
+  "t": 510.22,
+  "kind": "glass"
+ },
+ {
+  "t": 510.6,
+  "kind": "sparkle"
+ },
+ {
+  "t": 511.25,
+  "kind": "swoosh"
+ },
+ {
+  "t": 511.2,
+  "kind": "rumble",
+  "dur": 0.7
+ },
+ {
+  "t": 512.4,
+  "kind": "tease"
+ },
+ {
+  "t": 513.25,
+  "kind": "boom"
+ },
+ {
+  "t": 514.05,
+  "kind": "whoosh"
+ }
+]

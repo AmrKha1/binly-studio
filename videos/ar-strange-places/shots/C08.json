@@ -2,7 +2,7 @@
  "shots": [
   {
    "id": "S1",
-   "start": 382.87,
+   "start": 428.18,
    "custom": true,
    "mode": "map",
    "size": "wide",
@@ -12,15 +12,15 @@
    },
    "note": "NightMap mode neon, region bbox [[-20,8],[40,36]] (the Sahara), x 960 y 560 w 1760 h 920; AZTIKA off. Chapter line on the spoken title: WordPop top (y 150, size 120) «عين» GOLD 383.05 · «الصحراء» white 383.30. «موريتانيا» 384.33 Mauritania (MRT) fills warm ochre (spread from its centre, 0.6 s) + white NPill «موريتانيا» (52) on it; «الصحراء الكبرى» 385.45 an ochre sand tint spreads EAST across North Africa (areas ESH, MLI, DZA, NER, LBY, EGY, TCD, SDN, TUN, MAR with spread from [-11.4,21.1], dur 1.2) + white NPill «الصحراء الكبرى» (48) mid-Sahara (≈ lon 12, lat 24); «شي غريب» 386.99 at the Richat spot (nightProj(-11.4, 21.12)) a gold «؟» pops inside a pulsing gold ring (thump); from 386.99 the camera pushes 1.0 → 1.18 toward that spot (S2 dives into it)",
    "beats": [
-    383.3,
-    384.33,
-    385.45,
-    386.99
+    428.61,
+    429.64,
+    430.76,
+    432.3
    ]
   },
   {
    "id": "S2",
-   "start": 388.16,
+   "start": 433.47,
    "custom": true,
    "mode": "diagram",
    "size": "medium",
@@ -30,43 +30,43 @@
    },
    "note": "THE RINGS FROM ABOVE (match from S1's «؟»). Chapter-local component RichatGround (reused in S3, S4, S6, S8, S11): a code-drawn TOP-DOWN Sahara — warm ochre sand with soft dune ripples, dark rock specks, dusk-violet vignette — and 4 concentric, slightly irregular rocky RINGS (dark-brown ridges with a light top edge, pale sandy valleys between; outer Ø≈900, centre x 960 y 540). «دوائر صخرية» 388.16 the OUTER ring draws on (0.5 s, a gold edge that settles to rock; low rumble); «دائرة» 389.38 ring 2; «داخل دائرة» 390.78 ring 3; «داخل دائرة» 391.86 the inner ring + the pale centre. Each ring: quick gold outline → rock (tick). Camera: slow push 1.0 → 1.08",
    "beats": [
-    389.38,
-    390.78,
-    391.86
+    434.69,
+    436.09,
+    437.17
    ]
   },
   {
    "id": "S3",
-   "start": 392.34,
+   "start": 437.65,
    "custom": true,
    "mode": "scene",
    "size": "close",
    "device": "story",
    "note": "the same rings, CLOSE (s 1.25, centred). «كأنها» 392.34 the camera eases in; «عين» 393.24 a GOLD almond EYE outline (two lid curves, 8 px, glow) traces around the outer ring in 0.4 s and the inner ring glints like a pupil (small RevealRing, shimmer); «تطالع في السماء» 394.02 the whole ground tilts back in perspective (≈35°, eased 0.6 s) so the eye faces UP — a strip of night sky with twinkling stars appears above its far edge: the eye looking at the sky. No text",
    "beats": [
-    393.24,
-    394.02
+    438.55,
+    439.33
    ]
   },
   {
    "id": "S4",
-   "start": 394.88,
+   "start": 440.19,
    "custom": true,
    "mode": "diagram",
    "size": "wide",
    "device": "measure",
    "note": "RichatGround flat again (no eye outline), pulled back (s 0.85, ring centre y 500, outer ring y≈120–880). «عَرْضها» 394.88 a gold Measure (kit) spans the outer ring's width just BELOW it (y 935, x 578 → 1342, thin dashed guides up to the ring's sides); «40» 395.98 gold NPill «تقريبًا 40 كيلو» (52) under it (y 1005). «بالسيارة» 397.80 a tiny code-drawn TOP-DOWN white SUV (white body, dark windscreen, roof rack, gold rim glow, ≈80×44) appears at the ring's RIGHT edge (y 500) and drives straight across through the centre with a dust trail (move() 397.8 → 402.0, steady); «تحتاج» 399.18 a stopwatch (code-drawn: white dial, gold bezel, one black hand, Ø 170) pops top-right (x 1690, y 210), its hand sweeps and a gold fill grows behind it — reaching the HALF mark by 402.0 (car arrives); «نُص ساعة» 400.32 gold NPill «قريب نُص ساعة» (52) under the stopwatch (tick); «لطرف» 401.96 the SUV reaches the left edge — dust puff + ding",
    "beats": [
-    395.98,
-    397.8,
-    399.18,
-    400.32,
-    401.96
+    441.29,
+    443.11,
+    444.49,
+    445.63,
+    447.27
    ]
   },
   {
    "id": "S5",
-   "start": 402.66,
+   "start": 447.97,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -75,78 +75,77 @@
    "fallback": "SunsetWorld skyline desert (dusk, low sun) + code-drawn foreground of low dark rocky ridges and sandy hollows",
    "note": "GROUND LEVEL — PlateWorld natural bg/richat-ground.jpg (slow push 1.0 → 1.06 to the centre) + PlateFx dust (light wind). «والمشكلة» 402.66 the EXPLORER (StoryPerson explorer + safari hat, gold rim, h≈380, never named) walks in from the right (walk, move() → x 1250) and stops at «وقفت جنبها» 403.81, looking around (pose think). «لو وقفت» 403.48 RuleTablet (shared; text «لو وقفت جنبها», w 620, h 250, x 560, y 250) rises top-left with a stone thud. «ما راح تفهم» 405.00 a small Bubble with a gold «؟» (icon only) from his head; «صخور» 406.11 Callout to a dark rock ridge (left-mid) «صخور» (48); «وتلال» 406.80 Callout to a low hill (right-mid) «تلال» (48); «وبس» 407.68 both callouts go grey and the Bubble shrinks back into him — nothing special in sight",
    "beats": [
-    403.48,
-    403.81,
-    405,
-    406.11,
-    406.8,
-    407.68
+    448.79,
+    449.12,
+    450.31,
+    451.42,
+    452.11,
+    452.99
    ]
   },
   {
    "id": "S6",
-   "start": 408.38,
+   "start": 453.69,
    "custom": true,
    "mode": "scene",
    "size": "wide",
    "device": "space",
-   "signature": true,
+   "signature": false,
    "flow": "plate",
    "fallback": "the S5 fallback ground, then RichatGround top-down",
-   "idea": "from plain rocks at the explorer's feet the camera rises through the clouds into orbit — and the rings below OPEN like an eye looking back at space",
    "note": "★ SIGNATURE (brief). One continuous RISE. «شكلها» 408.38 the explorer looks UP (pose up); the camera starts to rise — the richat-ground plate tilts down and drops away (eased in), dusk sky fills the frame; «الحقيقي» 408.99 dissolve to RichatGround TOP-DOWN very close (s≈4: rocks, one dark ridge, the explorer a tiny dot with a gold ring); the rise accelerates (s 4 → 0.6 by 410.6, ease in-out); «ما يبان» 409.80 two layers of thin cloud wisps rush past toward the camera (whoosh). NEAR-SILENCE 409.9–410.58 (only the wind). PAYOFF «فوق» 410.58: the full rings are in frame — THE EYE OPENS: two gold lid curves part from the centre line outward (0.45 s), the rings glow warm, RevealRing with TAIL at the centre + Flash 0.3 + shimmer. Keep rising: 411.2 → 412.5 the Sahara curves into the planet — kit Earth (y 1480, r 620, lon -11.4, lat 21.12) fades in beneath, the eye shrinks to a small glowing ring mark on it, stars appear",
    "beats": [
-    408.99,
-    409.8,
-    410.58,
-    411.2
+    454.3,
+    455.11,
+    455.89,
+    456.51
    ]
   },
   {
    "id": "S7",
-   "start": 412.56,
+   "start": 457.87,
    "custom": true,
    "mode": "scene",
    "size": "wide",
    "device": "space",
    "note": "ORBIT: SpaceWorld + kit Earth (y 1480, r 620, lon -11.4, lat 21.12, slow spin) — the eye = a small glowing ring on the Sahara (gold pulse, x 960 y≈900). «الرحلات للفضاء» 412.56 an EARLY space capsule (code-drawn: small cone capsule, dark metal, gold rim, tiny antenna, h≈150) glides across the top right → left (move(), 2.4 s); «صارت» 413.54 its window glints as it passes over the eye; «علامة» 414.28 a gold map-pin marker drops onto the eye ring (thump) + gold NPill «علامة» (48) beside it; «رُوّاد الفضاء» 415.12 an astronaut (library astronaut art as HeroObject h≈300, glow white-gold) floats in at right (x 1500, y 420) and turns to the mark",
    "beats": [
-    413.54,
-    414.28,
-    415.12
+    458.85,
+    459.59,
+    460.43
    ]
   },
   {
    "id": "S8",
-   "start": 415.9,
+   "start": 461.21,
    "custom": true,
    "mode": "scene",
    "size": "close",
    "device": "space",
    "note": "INSIDE THE CAPSULE: a round PORTHOLE (Ø≈760, thick dark metal rim, gold bolts, glass glint) at x 1150 y 520; through it RichatGround (small, top-down) slides by right → left. An astronaut from BEHIND (StoryPerson astronaut, gold rim, h≈560, x 450, back to us) leans at the glass. «يمرّون فوق الصحراء» 415.90 the desert drifts past; «يشوفون» 417.30 he leans closer; «هالعين» 418.02 the rings slide into the porthole's centre; «ويعرفون» 418.54 a cyan crosshair locks onto them (two tightening rings, beep); «بالضبط» 419.64 a gold pin pops on the eye + gold NPill «موريتانيا» (48) beside it, he points (point)",
    "beats": [
-    417.3,
-    418.02,
-    418.54,
-    419.64
+    462.61,
+    463.33,
+    463.85,
+    464.95
    ]
   },
   {
    "id": "S9",
-   "start": 420.14,
+   "start": 465.45,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "compare",
    "note": "CALLBACK on the violet stage (NightSky + GridFloor). «الوعبة» 420.68 the wahbah-crater-tile (C02 art, h≈330) pops at x 1560 + white NPill «الوعبة» (48) under it, with C02's small grey meteor + red ✖ badge beside it (the old myth, already struck); «نفس» 421.10 the eye-of-sahara-tile (h≈330) pops at x 1080 + white NPill «عين الصحراء» (48); «السالفة» 421.40 a gold double-headed arrow links them + gold NPill «نفس السالفة» (52) above, centred between them",
    "beats": [
-    420.68,
-    421.1,
-    421.4
+    465.99,
+    466.41,
+    466.71
    ],
    "host": [
     {
-     "at": 420.14,
+     "at": 465.45,
      "spot": "sideLeft",
      "pose": "you",
      "why": "«وتذكر الوعبة؟» — asks the viewer"
@@ -155,55 +154,55 @@
   },
   {
    "id": "S10",
-   "start": 422.06,
+   "start": 467.37,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "story",
    "note": "THE MYTH AGAIN — same stage: the wahbah tile flies out; the eye tile glides to x 1130 and grows (h 430). «العلماء» 422.06 two scientists (StoryPerson scientist + labcoat + glasses, cyan rim, h≈360) pop at x 1580 and 1750; «حسبوها» 423.26 one raises a Bubble with the flaming-meteor icon; «نيزك» 424.28 the FLAMING METEOR (flaming-meteor art, h≈200 — the same as C02) streaks in from the top-right toward the eye (fire trail, whoosh) and hangs just above it; «الدائري» 425.54 a dashed gold circle traces the eye's round outline (the reason); «بس» 426.02 MYTH STRUCK ✖ — Flash 0.3 + a big red ✖ slams onto the meteor (Stamp press 1.64 → 1), the meteor cracks, goes grey and drops away (thump); the bubble pops",
    "beats": [
-    423.26,
-    424.28,
-    425.54,
-    426.02
+    468.57,
+    469.59,
+    470.85,
+    471.33
    ],
    "host": [
     {
-     "at": 423.26,
+     "at": 468.57,
      "pose": "skeptical",
      "why": "they thought it was a meteor"
     },
     {
-     "at": 426.02,
+     "at": 471.33,
      "pose": "react",
      "why": "the meteor myth struck a second time"
     },
     {
-     "at": 426.98,
+     "at": 472.29,
      "off": true
     }
    ]
   },
   {
    "id": "S11",
-   "start": 426.98,
+   "start": 472.29,
    "custom": true,
    "mode": "diagram",
    "size": "medium",
    "device": "story",
    "note": "EarthSlice (shared, ≈1500×760, centre) — the true story under the eye. «قبة» 426.98 a DOME of rock layers bulges up under the Sahara surface (4 bands ochre/brown/rust, thick outlines) + white NPill «قبة صخرية قديمة» (48) top-right; «طبقاتها» 428.28 the layers light up one by one (gold rim pulse, ticks); «انكشفت» 429.26 erode starts; «ملايين السنين» 429.94 the sky band flickers day ↔ night fast (time-lapse, the sun arcs over) + white NPill «ملايين السنين» (48); «الرياح» 431.32 wind streaks blow across the surface carrying sand (wind whoosh); «والتعرية» 431.94 the dome's top wears down into concentric bowls (erode); «لين صار شكلها كده» 433.13 the camera tilts from the side cut to straight DOWN (0.8 s) — the eroded bowls become the RINGS from above (dissolve into RichatGround); a gold eye outline flickers once at 434.0",
    "beats": [
-    428.28,
-    429.26,
-    429.94,
-    431.32,
-    431.94,
-    433.13
+    473.59,
+    474.57,
+    475.25,
+    476.63,
+    477.25,
+    478.44
    ]
   },
   {
    "id": "S12",
-   "start": 434.58,
+   "start": 479.89,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -214,27 +213,27 @@
    },
    "note": "THE GLOBE — GlobeBoard (stations + mystery from globe.json, all pins so far lit), NightSky + GridFloor wide. focus richat at 434.58 (turn from hitan, ≥ 0.9 s); «عندك» 434.98 the gold route draws hitan → richat (0.8 s); «كوكبنا» 435.90 PIN DROP: gold pin + ground ring + icon disc (eye-of-sahara-tile) + gold name pill «عين الصحراء» (boom). «تشوفه» 436.44 the RuleTablet (front «لو وقفت جنبها», w 700, h 300, x 1450, y 300 — clear of the globe's pins) rises in front (thud). NEAR-SILENCE 436.9–437.56. «الفضاء» 437.56 it CRACKS (cracks race, gold light, chips, thump + Flash 0.35); «أوضح» 437.98 it flips to the truth «من الفضاء أوضح» (gold); «واقف عليه» 439.36 it shrinks and flies onto the richat pin (lands ≈ 439.8, clink) — the cracked chip stays on the pin (globe rule.at 439.8). OUT: stripe wipe into C09, the globe still turning",
    "beats": [
-    434.98,
-    435.9,
-    436.44,
-    437.56,
-    437.98,
-    439.36
+    480.29,
+    481.21,
+    481.75,
+    482.87,
+    483.29,
+    484.67
    ],
    "host": [
     {
-     "at": 434.58,
+     "at": 479.89,
      "spot": "sideLeft",
      "pose": "present",
      "why": "back on the globe"
     },
     {
-     "at": 436.1,
+     "at": 481.41,
      "pose": "point",
      "why": "the 7th pin drops"
     },
     {
-     "at": 437.98,
+     "at": 483.29,
      "pose": "wow",
      "why": "the rule cracks: clearer from space"
     }

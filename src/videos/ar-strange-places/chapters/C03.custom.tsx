@@ -21,22 +21,22 @@ import GLOBE from '../../../../videos/ar-strange-places/globe.json';
 
 // ---------------------------------------------------------------- times (ALL absolute — the director shifts them by Δ)
 const T = {
-  s1: 56.59, haf: 56.62, mush: 57.15, //                «الحفرة المشتعلة»
-  s2: 57.96, year: 58.0, turk: 60.7, team: 62.4, drill: 63.2, gas: 64.45, oil: 64.85, // «سنة 1971 … تركمانستان … فريق … يحفر … غاز ونفط»
-  s3: 65.28, shake: 65.35, collapse: 67.1, rig: 67.7, sink: 67.9, fall: 69.15, hole: 69.7, // «وفجأة … انهارت، والحفّارة … طاحت في حفرة كبيرة»
-  s4: 70.62, wisps: 71.25, gasPill: 72.3, //             «والحفرة بدت تطلّع غاز»
-  s5: 72.84, ask: 73.4, swell: 74.7, flare: 75.85, toss: 76.45, boom: 76.95, // «وش تسوي … حفرة تطلّع غاز؟ قرروا يوَلّعونه»
-  s6: 77.12, nod: 78.0, burn: 78.45, tablet: 79.45, leave: 81.6, // «بسيطة: نحرق الغاز، وخلال كم أسبوع … تِطْفى لحالها»
-  s7: 82.46, page2: 82.85, page3: 83.2, years: 83.5, crack: 84.45, fifty: 85.1, sana: 85.65, // «الكم أسبوع هذي… صارت أكثر من 50 سنة»
-  s8: 86.12, width: 86.6, pitch: 87.85, pitchPill: 88.15, // «عَرْضها تقريبًا بعَرْض ملعب كورة»
-  s9: 88.82, night: 90.3, day: 90.7, //                   «والنار فيها شغّالة ليل ونهار»
-  s10: 91.3, stop: 92.3, dark: 93.0, //                  «وضَوّها يبان من بعيد في الليل»
-  s11: 93.63, q: 94.15, say: 94.45, still: 95.5, where: 96.75, under: 97.75, // «والحفّارة اللي طاحت؟ يقولون … للحين هناك، في مكان ما تحت النار»
-  s12: 98.3, news: 98.9, live: 100.25, notOut: 101.15, // «آخر الأخبار … للحين ما انطفت»
-  s13: 101.7, stamp: 102.0, tourists: 103.05, flashes: 104.36, more: 105.1, // «غلطة حفر، صارت مكان يجيه السياح من كل مكان»
-  s14: 105.9, wahbahFocus: 103.9, turn: 105.8, // «والأسابيع اللي كانوا متوقعينها» (pin/route/fly/chip times: globe.json)
-  s15: 109.52, engineer: 110.45, //                       «بس هذي الحفرة سوّاها الإنسان»
-  s16: 111.44, route: 112.1, red: 113.0, harsh: 114.3, end: 115.74, // «خلنا نروح لمكان سوّته الطبيعة نفسها، وهو أقسى بكثير»
+  s1: 101.9, haf: 101.93, mush: 102.46, //                «الحفرة المشتعلة»
+  s2: 103.27, year: 103.31, turk: 106.01, team: 107.71, drill: 108.51, gas: 109.76, oil: 110.16, // «سنة 1971 … تركمانستان … فريق … يحفر … غاز ونفط»
+  s3: 110.59, shake: 110.66, collapse: 112.41, rig: 113.01, sink: 113.21, fall: 114.46, hole: 115.01, // «وفجأة … انهارت، والحفّارة … طاحت في حفرة كبيرة»
+  s4: 115.93, wisps: 116.56, gasPill: 117.61, //             «والحفرة بدت تطلّع غاز»
+  s5: 118.15, ask: 118.71, swell: 120.01, flare: 121.16, toss: 121.76, boom: 122.26, // «وش تسوي … حفرة تطلّع غاز؟ قرروا يوَلّعونه»
+  s6: 122.43, nod: 123.31, burn: 123.76, tablet: 124.76, leave: 126.91, // «بسيطة: نحرق الغاز، وخلال كم أسبوع … تِطْفى لحالها»
+  s7: 127.77, page2: 128.16, page3: 128.51, years: 128.81, crack: 129.76, fifty: 130.41, sana: 130.96, // «الكم أسبوع هذي… صارت أكثر من 50 سنة»
+  s8: 131.43, width: 131.91, pitch: 133.16, pitchPill: 133.46, // «عَرْضها تقريبًا بعَرْض ملعب كورة»
+  s9: 134.13, night: 135.61, day: 136.01, //                   «والنار فيها شغّالة ليل ونهار»
+  s10: 136.61, stop: 137.61, dark: 138.31, //                  «وضَوّها يبان من بعيد في الليل»
+  s11: 138.94, q: 139.46, say: 139.76, still: 140.81, where: 142.06, under: 143.06, // «والحفّارة اللي طاحت؟ يقولون … للحين هناك، في مكان ما تحت النار»
+  s12: 143.61, news: 144.21, live: 145.56, notOut: 146.46, // «آخر الأخبار … للحين ما انطفت»
+  s13: 147.01, stamp: 147.31, tourists: 148.36, flashes: 149.67, more: 150.41, // «غلطة حفر، صارت مكان يجيه السياح من كل مكان»
+  s14: 151.21, wahbahFocus: 149.21, turn: 151.11, // «والأسابيع اللي كانوا متوقعينها» (pin/route/fly/chip times: globe.json)
+  s15: 154.83, engineer: 155.76, //                       «بس هذي الحفرة سوّاها الإنسان»
+  s16: 156.75, route: 157.41, red: 158.31, harsh: 159.61, end: 161.05, // «خلنا نروح لمكان سوّته الطبيعة نفسها، وهو أقسى بكثير»
 };
 
 const SLUG = 'ar-strange-places';
@@ -159,7 +159,7 @@ const IconDisc: React.FC<{x: number; y: number; r: number; kind: 'gas' | 'oil'; 
   );
 };
 
-// ================================================================= S1 · 56.59 · «الحفرة المشتعلة» — the station sign
+// ================================================================= S1 · 101.9 · «الحفرة المشتعلة» — the station sign
 export const S1: React.FC<{t: number}> = ({t}) => {
   const right = 960 + textWidth('الحفرة المشتعلة', 130) / 2;
   cueSfx('fire', 'c3-s1-fire', t >= T.haf && t < T.haf + 0.3, 960, {at: T.haf, hit: 0.3});
@@ -177,7 +177,7 @@ export const S1: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S2 · 57.96 · «سنة 1971، في صحراء تركمانستان … فريق سوفييتي يحفر … غاز ونفط»
+// ================================================================= S2 · 103.27 · «سنة 1971، في صحراء تركمانستان … فريق سوفييتي يحفر … غاز ونفط»
 const RIG = {at: T.s2, dur: 7.4, from: {x: 0.5, y: 0.5, s: 1.0}, to: {x: 0.62, y: 0.52, s: 1.2}};
 export const S2: React.FC<{t: number}> = ({t}) => {
   const cam = plateCam(t, RIG.at, RIG.dur, RIG.from, RIG.to);
@@ -228,7 +228,7 @@ export const S2: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S3 · 65.28 · «وفجأة، الأرض اللي تحتهم انهارت، والحفّارة كلها طاحت في حفرة كبيرة»
+// ================================================================= S3 · 110.59 · «وفجأة، الأرض اللي تحتهم انهارت، والحفّارة كلها طاحت في حفرة كبيرة»
 const SL3 = {x: 960, y: 560, w: 1720, h: 880, surface: 0.38, gas: {at: T.shake}, collapse: {at: T.sink, rigX: 0.5}};
 export const S3: React.FC<{t: number}> = ({t}) => {
   const A = sliceAnchors(SL3);
@@ -342,7 +342,7 @@ const DuskDesert: React.FC<{t: number; gasK: number; swell: number; id: string}>
 /** world zoom around a point */
 const zoomT = (z: number, cx: number, cy: number) => `translate(${cx} ${cy}) scale(${z.toFixed(4)}) translate(${-cx} ${-cy})`;
 
-// S4 · 70.62 · «والحفرة بدت تطلّع غاز»
+// S4 · 115.93 · «والحفرة بدت تطلّع غاز»
 export const S4: React.FC<{t: number}> = ({t}) => {
   const gasK = clamp01((t - T.wisps) / 0.6) * (1 + 0.4 * clamp01((t - T.gasPill) / 0.6));
   cueSfx('wind', 'c3-s4-hiss', t >= T.wisps && t < T.wisps + 0.3, 960, {at: T.wisps, hit: 0.4, gain: 0.6});
@@ -356,7 +356,7 @@ export const S4: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// S5 · 72.84 · «طيب، وش تسوي إذا عندك حفرة تطلّع غاز؟ قرروا يوَلّعونه»
+// S5 · 118.15 · «طيب، وش تسوي إذا عندك حفرة تطلّع غاز؟ قرروا يوَلّعونه»
 const CREW: {x: number; y: number; dir: number}[] = [{x: 430, y: 930, dir: -1}, {x: 600, y: 965, dir: -1}, {x: 1330, y: 965, dir: 1}, {x: 1500, y: 930, dir: 1}];
 export const S5: React.FC<{t: number}> = ({t}) => {
   const z = lerp(1.3, 1.0, ease.inOut(clamp01((t - T.s5) / 0.8)));
@@ -417,7 +417,7 @@ const Tablet: React.FC<{t: number}> = ({t}) => (
   <RuleTablet t={t} id="c3-rule" x={TAB.x} y={TAB.y} w={TAB.w} h={TAB.h} text={RULE.front} truth={RULE.truth} textSize={70} at={T.tablet} crackAt={T.crack} flipAt={T.fifty} />
 );
 
-// S6 · 77.12 · «الفكرة كانت بسيطة: نحرق الغاز، وخلال كم أسبوع يخلص والنار تِطْفى لحالها»
+// S6 · 122.43 · «الفكرة كانت بسيطة: نحرق الغاز، وخلال كم أسبوع يخلص والنار تِطْفى لحالها»
 export const S6: React.FC<{t: number}> = ({t}) => {
   const cam = plateCam(t, PIT.at, PIT.dur, PIT.from, PIT.to);
   const [cx, cy] = cam.pt(0.51, 0.6);
@@ -519,7 +519,7 @@ const TearCalendar: React.FC<{t: number; target: P2}> = ({t, target}) => {
   );
 };
 
-// S7 ★ · 82.46 · «الكم أسبوع هذي… صارت أكثر من 50 سنة»
+// S7 ★ · 127.77 · «الكم أسبوع هذي… صارت أكثر من 50 سنة»
 export const S7: React.FC<{t: number}> = ({t}) => {
   const cam = plateCam(t, PIT.at, PIT.dur, PIT.from, PIT.to);
   const [cx, cy] = cam.pt(0.51, 0.6);
@@ -555,7 +555,7 @@ export const S7: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S8 · 86.12 · «الحفرة عَرْضها تقريبًا بعَرْض ملعب كورة» — the pitch over the crater
+// ================================================================= S8 · 131.43 · «الحفرة عَرْضها تقريبًا بعَرْض ملعب كورة» — the pitch over the crater
 const WIDE = {at: T.s8 - 0.3, dur: 3.2, from: {x: 0.5, y: 0.47, s: 1.0}, to: {x: 0.5, y: 0.47, s: 1.03}};
 const PIT_UV = {l: 0.11, r: 0.9, top: 0.25, cy: 0.47};
 export const S8: React.FC<{t: number}> = ({t}) => {
@@ -600,7 +600,7 @@ export const S8: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S9 · 88.82 · «والنار فيها شغّالة ليل ونهار» — time-lapse on the plate
+// ================================================================= S9 · 134.13 · «والنار فيها شغّالة ليل ونهار» — time-lapse on the plate
 const LOW = {at: T.s9 - 0.3, dur: 3.2, from: {x: 0.42, y: 0.3, s: 1.2}, to: {x: 0.58, y: 0.3, s: 1.24}};
 export const S9: React.FC<{t: number}> = ({t}) => {
   const cam = plateCam(t, LOW.at, LOW.dur, LOW.from, LOW.to);
@@ -636,7 +636,7 @@ export const S9: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S10 · 91.30 · «وضَوّها يبان من بعيد في الليل» — the far glow
+// ================================================================= S10 · 136.61 · «وضَوّها يبان من بعيد في الليل» — the far glow
 const FAR: P2 = [1240, 690];
 const Truck: React.FC<{x: number; y: number; s: number; lights: number}> = ({x, y, s, lights}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -680,7 +680,7 @@ export const S10: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S11 · 93.63 · «والحفّارة اللي طاحت؟ يقولون إنها للحين هناك، في مكان ما تحت النار»
+// ================================================================= S11 · 138.94 · «والحفّارة اللي طاحت؟ يقولون إنها للحين هناك، في مكان ما تحت النار»
 const SL11 = {x: 960, y: 560, w: 1720, h: 880, surface: 0.3, collapse: {at: T.s11 - 30, rigX: 0.42}};
 export const S11: React.FC<{t: number}> = ({t}) => {
   const A = sliceAnchors(SL11);
@@ -752,7 +752,7 @@ export const S11: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S12 · 98.30 · «على حسب آخر الأخبار … للحين ما انطفت»
+// ================================================================= S12 · 143.61 · «على حسب آخر الأخبار … للحين ما انطفت»
 const NEWS = {x: 600, y: 520, h: 880};
 export const S12: React.FC<{t: number}> = ({t}) => {
   const g = uid('c3s12', 'bg');
@@ -797,7 +797,7 @@ export const S12: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S13 · 101.70 · «يعني غلطة حفر، صارت مكان يجيه السياح من كل مكان»
+// ================================================================= S13 · 147.01 · «يعني غلطة حفر، صارت مكان يجيه السياح من كل مكان»
 const RIM = {at: T.s13, dur: 4.6, from: {x: 0.6, y: 0.55, s: 1.15}, to: {x: 0.44, y: 0.55, s: 1.2}};
 export const S13: React.FC<{t: number}> = ({t}) => {
   const cam = plateCam(t, RIM.at, RIM.dur, RIM.from, RIM.to);
@@ -897,7 +897,7 @@ const discBoard = (t: number): P2 | null => {
 
 const Globe: React.FC<{t: number}> = ({t}) => <GlobeScene t={t} {...GP} />;
 
-// S14 · 105.90 · «والأسابيع اللي كانوا متوقعينها، صارت عشرات السنين»
+// S14 · 151.21 · «والأسابيع اللي كانوا متوقعينها، صارت عشرات السنين»
 export const S14: React.FC<{t: number}> = ({t}) => {
   const flyAt = DV.flyAt as number, chipAt = DV.chipAt as number;
   const dur = chipAt - flyAt;
@@ -918,7 +918,7 @@ export const S14: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// S15 · 109.52 · «بس هذي الحفرة سوّاها الإنسان»
+// S15 · 154.83 · «بس هذي الحفرة سوّاها الإنسان»
 export const S15: React.FC<{t: number}> = ({t}) => {
   const d = discBoard(t);
   const glowK = t >= T.s15 ? 0.6 + 0.3 * Math.sin((t - T.s15) * 4) : 0;
@@ -941,7 +941,7 @@ export const S15: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// S16 · 111.44 · «خلنا نروح لمكان سوّته الطبيعة نفسها، وهو أقسى بكثير» — tease: East Africa glows red
+// S16 · 156.75 · «خلنا نروح لمكان سوّته الطبيعة نفسها، وهو أقسى بكثير» — tease: East Africa glows red
 export const S16: React.FC<{t: number}> = ({t}) => {
   const P = {t, ...GP};
   const a = globePinXY(t, P, 'darvaza'), b = globePinXY(t, P, 'natron');

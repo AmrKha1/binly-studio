@@ -11,3 +11,5 @@
 | C09 | opus | 4 | 1 | 00:05 → 02:00 |
 | C08 | opus | 4 | 1 | 23:50 → 01:35 |
 | C10 | opus | 4 | 1 | 00:25 → 01:45 |
+| C02 | opus | 4 | 1 | day 2 accepted |
+| C11 | opus | 3.5 | 2 | day 2 accepted |

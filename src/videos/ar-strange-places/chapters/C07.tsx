@@ -6,46 +6,46 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C07.custom';
 
-// C07 · 318.08–382.87 s · "حيتان في الصحراء" · 14 shots (0 template, 14 custom)
+// C07 · 363.39–428.18 s · "حيتان في الصحراء" · 14 shots (0 template, 14 custom)
 export const C07: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 318.08–323.70 · custom: PLACE: title WordPop «وادي الحيتان» (140, gold «الحيتان», top-right, y≈150) pops 318.20 as the wipe clears; Ni
-      {start: 318.08, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 323.70–328.00 · custom: PlateWorld natural bg/wadi-hitan.jpg (slow pan right→left) + PlateFx dust (wind). «لا بحر قريب» 323.78 RuleTab
-      {start: 323.7, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 328.00–331.20 · custom: AERIAL top-down sand (code-drawn golden sand, wind-ripple lines, long rock shadows, warm dusk light). «هيكل» 3
-      {start: 328, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 331.20–335.00 · custom: SunsetWorld skyline desert (dusk) with a flat sand floor. WhaleSkeleton (fossil, side view, length ≈ 1300 px) 
-      {start: 331.2, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 335.00–337.60 · custom: SunsetWorld skyline desert, a big dune at right. «حوت» 336.40 the ancient-whale art (h≈240, x 1250) drops onto
-      {start: 335, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 337.60–342.30 · custom: NightMap mode paper, region bbox [[-17,12],[40,38]] (North Africa + the Mediterranean). «قبل حوالي 40 مليون سن
-      {start: 337.6, render: (t: number) => <Custom.S6 t={t} />},
-      // S7 · 342.30–349.30 · custom: ★ SIGNATURE (brief). SIDE VIEW, full frame (EarthSlice framed edge to edge, rim off-screen): bottom 30 % = tod
-      {start: 342.3, render: (t: number) => <Custom.S7 t={t} />},
-      // S8 · 349.30–353.70 · custom: ★ SIGNATURE (brief). Same side view: the water DRAINS (level drops 349.32–349.90), the whale sinks to the sand
-      {start: 349.3, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S8 t={t} />},
-      // S9 · 353.70–357.20 · custom: same skeleton, camera eases back to medium; an ancient-sea tint washes in (EarthSlice sea band / blue-green gr
-      {start: 353.7, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S9 t={t} />},
-      // S10 · 357.20–361.50 · custom: LAND → SEA strip (reads RIGHT → LEFT): right third = sandy shore under a dusk sky, middle = the waterline, lef
-      {start: 357.2, render: (t: number) => <Custom.S10 t={t} />},
-      // S11 · 361.50–365.60 · custom: PlateWorld natural bg/wadi-hitan.jpg (wide, golden, slow push) + PlateFx dust. «صار الوادي» 362.38 a gold MEDA
-      {start: 361.5, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 365.60–371.00 · custom: same plate, low angle (s 1.25). «يعني الأرض» 365.66 the S2 RuleTablet «لا بحر قريب، ولا نهر» drops in, standin
-      {start: 365.6, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S12 t={t} />},
-      // S13 · 371.00–373.50 · custom: CLOSE: «والحوت» 371.12 the camera tilts down from the explorer to the WhaleSkeleton fossil half-buried at his 
-      {start: 371, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S13 t={t} />},
-      // S14 · 373.50–382.87 · custom: THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: h
-      {start: 373.5, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
+      // S1 · 363.39–369.01 · custom: PLACE: title WordPop «وادي الحيتان» (140, gold «الحيتان», top-right, y≈150) pops 318.20 as the wipe clears; Ni
+      {start: 363.39, in: {"kind":"wipe"}, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 369.01–373.31 · custom: PlateWorld natural bg/wadi-hitan.jpg (slow pan right→left) + PlateFx dust (wind). «لا بحر قريب» 323.78 RuleTab
+      {start: 369.01, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 373.31–376.51 · custom: AERIAL top-down sand (code-drawn golden sand, wind-ripple lines, long rock shadows, warm dusk light). «هيكل» 3
+      {start: 373.31, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 376.51–380.31 · custom: SunsetWorld skyline desert (dusk) with a flat sand floor. WhaleSkeleton (fossil, side view, length ≈ 1300 px) 
+      {start: 376.51, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 380.31–382.91 · custom: SunsetWorld skyline desert, a big dune at right. «حوت» 336.40 the ancient-whale art (h≈240, x 1250) drops onto
+      {start: 380.31, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 382.91–387.61 · custom: NightMap mode paper, region bbox [[-17,12],[40,38]] (North Africa + the Mediterranean). «قبل حوالي 40 مليون سن
+      {start: 382.91, render: (t: number) => <Custom.S6 t={t} />},
+      // S7 · 387.61–394.61 · custom: ★ SIGNATURE (brief). SIDE VIEW, full frame (EarthSlice framed edge to edge, rim off-screen): bottom 30 % = tod
+      {start: 387.61, render: (t: number) => <Custom.S7 t={t} />},
+      // S8 · 394.61–399.01 · custom: ★ SIGNATURE (brief). Same side view: the water DRAINS (level drops 349.32–349.90), the whale sinks to the sand
+      {start: 394.61, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S8 t={t} />},
+      // S9 · 399.01–402.51 · custom: same skeleton, camera eases back to medium; an ancient-sea tint washes in (EarthSlice sea band / blue-green gr
+      {start: 399.01, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S9 t={t} />},
+      // S10 · 402.51–406.81 · custom: LAND → SEA strip (reads RIGHT → LEFT): right third = sandy shore under a dusk sky, middle = the waterline, lef
+      {start: 402.51, render: (t: number) => <Custom.S10 t={t} />},
+      // S11 · 406.81–410.91 · custom: PlateWorld natural bg/wadi-hitan.jpg (wide, golden, slow push) + PlateFx dust. «صار الوادي» 362.38 a gold MEDA
+      {start: 406.81, render: (t: number) => <Custom.S11 t={t} />},
+      // S12 · 410.91–416.31 · custom: same plate, low angle (s 1.25). «يعني الأرض» 365.66 the S2 RuleTablet «لا بحر قريب، ولا نهر» drops in, standin
+      {start: 410.91, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S12 t={t} />},
+      // S13 · 416.31–418.81 · custom: CLOSE: «والحوت» 371.12 the camera tilts down from the explorer to the WhaleSkeleton fossil half-buried at his 
+      {start: 416.31, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S13 t={t} />},
+      // S14 · 418.81–428.18 · custom: THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: h
+      {start: 418.81, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 335.35 && t < 338.00 && <HostTrack t={t} id="host-C07-0" {...({"spots":[{"at":335.4,"spot":"sideLeft"}],"poses":[[335.4,"shrug"]],"enter":{"kind":"riseSoft","at":335.4},"exit":{"kind":"fadeOut","at":337.6,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 373.51 && t < 383.00 && <HostTrack t={t} id="host-C07-1" {...({"spots":[{"at":373.56,"spot":"sideLeft"}],"poses":[[373.56,"present"],[375.6,"point"],[378.24,"think"],[381.48,"higher"]],"enter":{"kind":"riseSoft","at":373.56},"exit":{"kind":"fadeOut","at":382.6,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 380.66 && t < 383.31 && <HostTrack t={t} id="host-C07-0" {...({"spots":[{"at":380.71,"spot":"sideLeft"}],"poses":[[380.71,"shrug"]],"enter":{"kind":"riseSoft","at":380.71},"exit":{"kind":"fadeOut","at":382.91,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 418.82 && t < 428.31 && <HostTrack t={t} id="host-C07-1" {...({"spots":[{"at":418.87,"spot":"sideLeft"}],"poses":[[418.87,"present"],[420.91,"point"],[423.55,"think"],[426.79,"higher"]],"enter":{"kind":"riseSoft","at":418.87},"exit":{"kind":"fadeOut","at":427.91,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

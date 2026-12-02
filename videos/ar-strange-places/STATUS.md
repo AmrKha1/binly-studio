@@ -9,9 +9,9 @@ Owner: full autonomy ("you are the director… I leave you in charge"). Flow con
 - voice gate PASS + locked (current, with the duplicate) · timing ready · chapters.json (10, C02 = Wahbah slot) · scaffold
 - plan.md, briefs/COMMON.md, SHARED.md, PLANNER.md, globe.json
 - Flow: 19 images queued (project art-ar-strange-places, 14 plates + 5 sheets) → ingest when done
-## State (2026-12-02 night)
-- C01 + C03–C10 BUILT, reviewed, accepted. sync-check clean (all flags = the C02 duplicate slot), sfx density 32/min (QUIET only in C02 slot), layout scan OK on 0–28 and 56.7–556 after fixes (GlobeBoard keep-out fade added). check.mjs PASS.
-- BLOCKED ONLY ON: the real Al-Wahbah recording (2.wav). Then: procedure below → plan+build C02 → render gate → preview → final.
+## State (2026-12-02)
+- Voice REBUILT with the real Al-Wahbah (2.wav) + recap (8b.wav): 625.97 s, gate PASS, locked. Times shifted (C03–C08 +45.31, C09–C10 +74.65); new chapter C11 = recap (485.49–514.83). plan-check PASS (155 shots, 8 signatures).
+- ALL 11 chapters built + accepted (C02, C11 day 2). sfx density 33/min, no QUIET. Next: sync/sfx/layout → render gate → C01 preview → final.
 ## Done since
 - planners done: briefs + shots C01, C03–C10 (127 shots, 8 signatures), plan-check PASS except HOOK (C02 slot empty)
 - art ingested (14 plates + 28 objects; salt-crystals refused, flock missing, alien planet = Earth → kit Planet) · compile-shots done
@@ -35,3 +35,12 @@ Owner: full autonomy ("you are the director… I leave you in charge"). Flow con
    chapter's window in C03–C10.custom.tsx) → set C02 end = C03 start in chapters.json → compile-shots + scaffold →
    check.mjs → sync-check C03 + spot sheets.
 5. Plan C02 (planner, PLANNER.md + plan.md "C02 Al-Wahbah") → build → set globe.json wahbah times → recompile all.
+- C02 S7 52.8–54.2: snowflake/✖ beats on a plain indigo field — keep the crater floor visible behind
+
+## RESUME HERE (2026-12-02, owner closed for the night)
+- All 11 chapters built + accepted on the NEW voice (625.97 s). C02 + C03 + C09 sync-checked after the shift: clean. sfx 33/min.
+- The render gate was started when the session closed — RE-RUN it: node tools/render-gate.mjs --reviewed "<review>" →
+  fix real issues (deliberate: C11 «؟» on the big tablet 513–515 s, C02 S13 push-in "off-frame" 80–84 s → gate-ok.json).
+- Then: chapter-1 preview (cloud.mjs render ar-strange-places --from 0 --to 28.17 --scale 0.5) → owner watches (STOP 2)
+  → full render → QA → Short (STOP 4) → upload pack.
+- Polish list above (raft icon C01, small icons C06 S13, C07 S5 start, C02 S7 empty beats) — optional, after the gate.

@@ -2,7 +2,7 @@
  "shots": [
   {
    "id": "S1",
-   "start": 318.08,
+   "start": 363.39,
    "custom": true,
    "mode": "map",
    "size": "medium",
@@ -12,15 +12,15 @@
    },
    "note": "PLACE: title WordPop «وادي الحيتان» (140, gold «الحيتان», top-right, y≈150) pops 318.20 as the wipe clears; NightMap mode neon, region bbox [[27,26.5],[34.5,32]] (northern Egypt + the Nile), outlines draw on cyan, the Nile a thin cyan line. 319.40 a white dot on Cairo (31.24E 30.04N); «150 كيلو» 319.82 a gold dashed Measure draws south-west from Cairo to Wadi Al-Hitan (30.04E 29.27N) (0.6 s) + label «تقريبًا 150 كيلو» (52); «القاهرة» 321.42 white NPill «القاهرة» (48) at the dot; «الفيوم» 322.33 a gold pin drops at the end + gold NPill «الفيوم» (48); «قلب الصحراء» 323.11 a warm sand wash spreads over the map around the pin + 3 small dune glyphs rise",
    "beats": [
-    319.82,
-    321.42,
-    322.33,
-    323.11
+    365.13,
+    366.73,
+    367.64,
+    368.42
    ]
   },
   {
    "id": "S2",
-   "start": 323.7,
+   "start": 369.01,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -29,30 +29,30 @@
    "fallback": "SunsetWorld skyline desert (dusk) with wind-carved sandstone rocks drawn on the horizon",
    "note": "PlateWorld natural bg/wadi-hitan.jpg (slow pan right→left) + PlateFx dust (wind). «لا بحر قريب» 323.78 RuleTablet text «لا بحر قريب، ولا نهر» (w 1200, h 360, text 72 — the biggest tablet yet) rises at x 960 y 330 over the empty sand (thud); «ولا نهر» 325.15 its rim glints; «بس على الرمل» 325.70 the tablet flies up out of frame (flyOut) and the camera TILTS DOWN to the sand; «هياكل حيتان» 326.94 wind sweeps the sand away (sand streaks) uncovering a WhaleSkeleton (shared, fossil, s≈0.9, half-buried, across the foreground) + white NPill «هياكل حيتان» (48) top",
    "beats": [
-    323.78,
-    325.15,
-    325.7,
-    326.94
+    369.09,
+    370.46,
+    371.01,
+    372.25
    ]
   },
   {
    "id": "S3",
-   "start": 328,
+   "start": 373.31,
    "custom": true,
    "mode": "scene",
    "size": "wide",
    "device": "count",
    "note": "AERIAL top-down sand (code-drawn golden sand, wind-ripple lines, long rock shadows, warm dusk light). «هيكل» 328.32 ONE top-down fossil glyph (cream spine + rib pairs + skull, w≈260) pops centre; «اثنين» 328.98 a second one beside it; «أكثر من» 329.32 the camera pulls up much higher (1.0→0.45) — «400» 330.12 dozens of small fossil glyphs (seeded scatter, ≈ 70 visible, each w≈60) pop across the sand in a fast ripple (tick roll) + gold NPill «أكثر من 400 هيكل» (56) top-centre",
    "beats": [
-    328.32,
-    328.98,
-    329.32,
-    330.12
+    373.63,
+    374.29,
+    374.63,
+    375.43
    ]
   },
   {
    "id": "S4",
-   "start": 331.2,
+   "start": 376.51,
    "custom": true,
    "mode": "diagram",
    "size": "medium",
@@ -61,15 +61,15 @@
    "fallback": "a code-drawn side-view city bus (no text)",
    "note": "SunsetWorld skyline desert (dusk) with a flat sand floor. WhaleSkeleton (fossil, side view, length ≈ 1300 px) lying on the sand at y 600. «طوله» 332.14 a gold Measure draws along its whole length (x 310 → 1610, y 430); «15 متر» 332.94 label «قريب من 15 متر» (52); «يعني أطول» 333.94 the city-bus art (w≈1040 — clearly shorter than the whale) drives in from the right in front (y 840, move(), stops) — dashed tick lines at the bus's two ends show the whale overhanging; «باص» 334.74 gold NPill «أطول من باص» (48) at the bus's left (thump)",
    "beats": [
-    332.14,
-    332.94,
-    333.94,
-    334.74
+    377.45,
+    378.25,
+    379.25,
+    380.05
    ]
   },
   {
    "id": "S5",
-   "start": 335,
+   "start": 380.31,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -78,25 +78,25 @@
    "fallback": "WhaleSkeleton flesh=1 (code-drawn living whale) lying on the dune",
    "note": "SunsetWorld skyline desert, a big dune at right. «حوت» 336.40 the ancient-whale art (h≈240, x 1250) drops onto the dune crest (thump) — stranded, tilting a little (slow rock); «الصحراء؟» 336.94 a big gold «؟» (GlowText 180) pops above it (pop)",
    "beats": [
-    336.4,
-    336.94
+    381.71,
+    382.25
    ],
    "host": [
     {
-     "at": 335.4,
+     "at": 380.71,
      "spot": "sideLeft",
      "pose": "shrug",
      "why": "what brought a whale to the desert?"
     },
     {
-     "at": 337.6,
+     "at": 382.91,
      "off": true
     }
    ]
   },
   {
    "id": "S6",
-   "start": 337.6,
+   "start": 382.91,
    "custom": true,
    "mode": "map",
    "size": "wide",
@@ -104,14 +104,14 @@
    "spoken": "قبل حوالي 40 مليون سنة",
    "note": "NightMap mode paper, region bbox [[-17,12],[40,38]] (North Africa + the Mediterranean). «قبل حوالي 40 مليون سنة» 337.71 a gold rewind ring spins BACKWARD at top-centre and CountNumber «40 مليون سنة» (120) counts up inside it, lands gold 338.95; white pill «قبل حوالي» (48) above it; «هالمنطقة كلها» 339.30 the Fayoum pin (30.04E 29.27N) pops + ring pulse; «أغلب شمال أفريقيا» 340.93 a gold dashed outline draws around most of North Africa (Egypt → Morocco) and its land starts to tint blue at the coast (spread from [20,33])",
    "beats": [
-    337.71,
-    339.3,
-    340.93
+    383.02,
+    384.61,
+    386.24
    ]
   },
   {
    "id": "S7",
-   "start": 342.3,
+   "start": 387.61,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -122,17 +122,17 @@
    "fallback": "EarthSlice sea band alone (blue, light rays, wave line) over the desert floor",
    "note": "★ SIGNATURE (brief). SIDE VIEW, full frame (EarthSlice framed edge to edge, rim off-screen): bottom 30 % = today's desert floor (sand, a thin asphalt road, 2 fossil bones peeking out), the white-desert-suv art (w≈260) parked at x 1450 on the road; above = dusk desert sky. «كانت تحت» 342.46 the SEA floods in: EarthSlice sea level rises from the ground to above the top of frame in 1.0 s, bright wave line on top, bubbles (whoosh + underwater ambience); inside the water the tethys-sea plate fades in (light shafts, seagrass, blue-green); the car stays dry and sharp (a double exposure of two times); «محيط قديم» 343.48 light rays sway; «تيثس» 344.68 cyan NPill «تيثس» (56) top-right; «والحيتان كانت تسبح» 345.16 the ancient whale (WhaleSkeleton flesh=1 + swim, or ancient-whale art, length ≈ 620) swims in from the left at mid-height (move(), 2.2 s), body wave, whale call; «فوق نفس المكان» 346.82 a gold dashed vertical line drops from the whale's belly to the road + gold NPill «نفس المكان» (48); PAYOFF «السيارات اليوم» 348.30 the SUV drives along the road right UNDER the whale (headlights on, move(), car pass) — car and whale in one frame. Camera: slow push 1.0→1.08",
    "beats": [
-    342.46,
-    343.48,
-    344.68,
-    345.16,
-    346.82,
-    348.3
+    387.77,
+    388.79,
+    389.99,
+    390.47,
+    392.13,
+    393.61
    ]
   },
   {
    "id": "S8",
-   "start": 349.3,
+   "start": 394.61,
    "custom": true,
    "mode": "scene",
    "size": "close",
@@ -140,11 +140,11 @@
    "signature": false,
    "note": "★ SIGNATURE (brief). Same side view: the water DRAINS (level drops 349.32–349.90), the whale sinks to the sand and returns to bones (WhaleSkeleton flesh 1→0, fossil look), lying across the frame at y 620; the car is gone. «مو أغرب شي» 349.61 the camera pushes toward the tail half (1.0→1.5, centre on the hind legs); NEAR-SILENCE 350.00–350.48; «الهياكل هذي» 350.48 a light sweep runs along the vertebrae; PAYOFF «رِجُول» 351.80 legsAt: the two TINY HIND LEGS light up gold + ring pulse + slight wiggle + RevealRing + Flash 0.3 (boom); «خلفية» 352.56 Callout from the legs «رِجُول خلفية» (48); «صغيرة» 353.22 a Magnifier (r 170) pops over the legs: thigh, shin and toes big inside",
    "beats": [
-    349.61,
-    350.48,
-    351.8,
-    352.56,
-    353.22
+    394.92,
+    395.79,
+    397.11,
+    397.87,
+    398.53
    ],
    "in": {
     "kind": "dissolve"
@@ -152,15 +152,15 @@
   },
   {
    "id": "S9",
-   "start": 353.7,
+   "start": 399.01,
    "custom": true,
    "mode": "scene",
    "size": "medium",
    "device": "story",
    "note": "same skeleton, camera eases back to medium; an ancient-sea tint washes in (EarthSlice sea band / blue-green gradient, light rays, no plate). «حيتان» 354.50 the bones FILL into the living animal (WhaleSkeleton flesh 0→1 over 1.2 s) — the tiny legs stay outlined gold; «الحيتان» 356.22 it lifts off the floor and starts to swim (swim on, body wave), bubbles",
    "beats": [
-    354.5,
-    356.22
+    399.81,
+    401.53
    ],
    "in": {
     "kind": "dissolve"
@@ -168,22 +168,22 @@
   },
   {
    "id": "S10",
-   "start": 357.2,
+   "start": 402.51,
    "custom": true,
    "mode": "diagram",
    "size": "wide",
    "device": "timeline",
    "note": "LAND → SEA strip (reads RIGHT → LEFT): right third = sandy shore under a dusk sky, middle = the waterline, left two thirds = shallow sea (blue-green, rays). «مرحلة التحول» 357.32 gold NPill «مرحلة التحول» (56) top-centre; «حيوانات تمشي على البر» 358.84 a four-legged WHALE ANCESTOR (wolf-sized, long snout, long tail, gold rim; PhyloPic Pakicetus silhouette filled dark, or code-drawn) walks on the sand at right (walk cycle) + white NPill «تمشي على البر» (48) above it; «لحيوانات تعيش في البحر» 360.06 a gold arrow sweeps left: at the waterline a middle form (short legs, half in water — Ambulocetus silhouette or code-drawn) pops, then the ancient whale (flesh, tiny legs gold) swims at left + white NPill «تعيش في البحر» (48) 360.76",
    "beats": [
-    357.32,
-    358.84,
-    360.06,
-    360.76
+    402.63,
+    404.15,
+    405.37,
+    406.07
    ]
   },
   {
    "id": "S11",
-   "start": 361.5,
+   "start": 406.81,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -193,14 +193,14 @@
    "ok": "same Wadi Al-Hitan plate continues in S12–S13 (12 s in total)",
    "note": "PlateWorld natural bg/wadi-hitan.jpg (wide, golden, slow push) + PlateFx dust. «صار الوادي» 362.38 a gold MEDALLION (code-drawn: round gold medal, laurel ring, a tiny whale-skeleton glyph in the middle — NOT any real logo) drops in centre-top (x 960 y 330) + RevealRing (boom); «مواقع التراث العالمي» 363.56 gold NPill «من مواقع التراث العالمي» (52) under it; «سنة 2005» 365.04 YearBadge «2005» (from 2026 counting back, label «سنة», size 110) at the right (x 1560 y 330)",
    "beats": [
-    362.38,
-    363.56,
-    365.04
+    407.69,
+    408.87,
+    410.35
    ]
   },
   {
    "id": "S12",
-   "start": 365.6,
+   "start": 410.91,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -210,11 +210,11 @@
    "ok": "same Wadi Al-Hitan plate as S11, low angle (s 1.25)",
    "note": "same plate, low angle (s 1.25). «يعني الأرض» 365.66 the S2 RuleTablet «لا بحر قريب، ولا نهر» drops in, standing on the sand right of centre (x 1180 y 480, w 1000; thud); «تمشي عليها اليوم» 366.90 a faceless EXPLORER (StoryPerson explorer, safari hat, gold rim, h≈330) walks in from the left leaving footprints; «كانت» 368.36 crackAt (cracks, gold light, chips, thump) — blue WATER CAUSTICS spill out of the cracks across the sand; «في يوم من الأيام» 369.30 the caustic light ripples over the whole plate (the ghost of the sea) + 3 small fish silhouettes glide past; «قاع بحر» 370.30 flipAt → truth «كانت قاع بحر» (gold, swish)",
    "beats": [
-    365.66,
-    366.9,
-    368.36,
-    369.3,
-    370.3
+    410.97,
+    412.21,
+    413.67,
+    414.61,
+    415.61
    ],
    "in": {
     "kind": "dissolve"
@@ -222,7 +222,7 @@
   },
   {
    "id": "S13",
-   "start": 371,
+   "start": 416.31,
    "custom": true,
    "mode": "scene",
    "size": "close",
@@ -232,10 +232,10 @@
    "ok": "payoff hold — the same plate, the echo of the chapter's reveal",
    "note": "CLOSE: «والحوت» 371.12 the camera tilts down from the explorer to the WhaleSkeleton fossil half-buried at his feet; «قدامك» 371.90 he crouches (pose think); NEAR-SILENCE 372.10–372.50; «كان عنده» 372.50 the ghost of the living whale (flesh, translucent cyan) lifts out of the bones and swims up past him; «رِجُول» 373.10 its tiny legs flash gold (legsAt 373.10) + WordPop «كان عنده رِجُول» (130, gold «رِجُول», top)",
    "beats": [
-    371.12,
-    371.9,
-    372.5,
-    373.1
+    416.43,
+    417.21,
+    417.81,
+    418.41
    ],
    "in": {
     "kind": "dissolve"
@@ -243,7 +243,7 @@
   },
   {
    "id": "S14",
-   "start": 373.5,
+   "start": 418.81,
    "custom": true,
    "mode": "map",
    "size": "wide",
@@ -257,37 +257,37 @@
    },
    "note": "THE GLOBE (GlobeBoard on NightSky + GridFloor wide, globeCamT; x 1120 y 500 r 330; earlier pins lit). focus: hitan from 373.56. The cracked tablet (truth «كانت قاع بحر», w 560) in front-right. Route dallol → hitan draws 373.56–374.30; «الحيتان» 374.40 PIN DROP: pin + ring, icon disc (whale-fossil art) + name NPill «وادي الحيتان» (48); 375.00 the tablet flyTo the pin → rule chip lands 375.60 (clink); «كيف كانت الأرض» 376.30 a translucent blue ancient-sea tint washes over North Africa on the globe, then recedes by 377.60; «فالمحطة الجاية» 378.24 the globe turns west to Mauritania (focus richat, 1.2 s); «تفهمها» 380.18 a faint grey ghost pin «؟» (no drop) flickers there; «طلعت من الأرض نفسها» 381.48 pullUp (dur 1.4): the camera RISES — the globe shrinks toward the bottom, stars rush past (riser soft) → whoosh out into C08",
    "beats": [
-    374.4,
-    375.6,
-    376.3,
-    378.24,
-    380.18,
-    381.48
+    419.71,
+    420.91,
+    421.61,
+    423.55,
+    425.49,
+    426.79
    ],
    "host": [
     {
-     "at": 373.56,
+     "at": 418.87,
      "spot": "sideLeft",
      "pose": "present",
      "why": "back on the globe"
     },
     {
-     "at": 375.6,
+     "at": 420.91,
      "pose": "point",
      "why": "the cracked rule joins the whale pin"
     },
     {
-     "at": 378.24,
+     "at": 423.55,
      "pose": "think",
      "why": "the next place can't be understood from the ground"
     },
     {
-     "at": 381.48,
+     "at": 426.79,
      "pose": "higher",
      "why": "you have to leave the Earth"
     },
     {
-     "at": 382.6,
+     "at": 427.91,
      "off": true
     }
    ]

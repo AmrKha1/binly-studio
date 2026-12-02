@@ -6,30 +6,30 @@ import {HostTrack, NightScreen} from '../../../kit/night';
 import {NightShots} from '../../../kit/night-scenes';
 import * as Custom from './C10.custom';
 
-// C10 · 524.26–551.32 s · "أقرب جيرانك" · 6 shots (0 template, 6 custom)
+// C10 · 598.91–625.97 s · "أقرب جيرانك" · 6 shots (0 template, 6 custom)
 export const C10: React.FC<{t: number}> = ({t}) => (
   <Stage bg="#0F062B">
     <NightScreen>
       <NightShots
         t={t}
         shots={[
-      // S1 · 524.26–527.84 · custom: THE WHOLE JOURNEY — GlobeBoard, camera framed wide, NightSky + GridFloor wide; all 8 pins lit with their icon 
-      {start: 524.26, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 527.84–531.96 · custom: THE RULE-BREAKERS FLY PAST — the globe dims behind; three icon discs lift off their pins and fly toward the ca
-      {start: 527.84, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S2 t={t} />},
-      // S3 · 531.96–536.74 · custom: «بس يمكن» 531.96 the three tiles step back (shrink 0.85, y 560); WordPop top (y 170, size 110): «أغرب» GOLD 53
-      {start: 531.96, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
-      // S4 · 536.74–543.66 · custom: THE THESIS — from the raft to the planet (the last 'seen from above'). «يمكن هو المكان» 536.74 dissolve to Nem
-      {start: 536.74, drift: false, render: (t: number) => <Custom.S4 t={t} />},
-      // S5 · 543.66–545.40 · custom: SIGN-OFF — «وإلى هنا يخلص مقطعنا»: the globe + the ISS stay (lines faded), Rays dark behind + Bokeh, the camer
-      {start: 543.66, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S5 t={t} />},
-      // S6 · 545.40–551.32 · custom: CTA (= CtaShot: NightSky + GridFloor + kit CtaBoard {at 545.6, like 547.32 (اللايك), sub 547.84 (واشترك), bell
-      {start: 545.4, render: (t: number) => <Custom.S6 t={t} />},
+      // S1 · 598.91–602.49 · custom: THE WHOLE JOURNEY — GlobeBoard, camera framed wide, NightSky + GridFloor wide; all 8 pins lit with their icon 
+      {start: 598.91, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
+      // S2 · 602.49–606.61 · custom: THE RULE-BREAKERS FLY PAST — the globe dims behind; three icon discs lift off their pins and fly toward the ca
+      {start: 602.49, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S2 t={t} />},
+      // S3 · 606.61–611.39 · custom: «بس يمكن» 531.96 the three tiles step back (shrink 0.85, y 560); WordPop top (y 170, size 110): «أغرب» GOLD 53
+      {start: 606.61, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
+      // S4 · 611.39–618.31 · custom: THE THESIS — from the raft to the planet (the last 'seen from above'). «يمكن هو المكان» 536.74 dissolve to Nem
+      {start: 611.39, drift: false, render: (t: number) => <Custom.S4 t={t} />},
+      // S5 · 618.31–620.05 · custom: SIGN-OFF — «وإلى هنا يخلص مقطعنا»: the globe + the ISS stay (lines faded), Rays dark behind + Bokeh, the camer
+      {start: 618.31, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S5 t={t} />},
+      // S6 · 620.05–625.97 · custom: CTA (= CtaShot: NightSky + GridFloor + kit CtaBoard {at 545.6, like 547.32 (اللايك), sub 547.84 (واشترك), bell
+      {start: 620.05, render: (t: number) => <Custom.S6 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 524.21 && t < 537.14 && <HostTrack t={t} id="host-C10-0" {...({"spots":[{"at":524.26,"spot":"smallLeft"}],"poses":[[524.26,"present"],[527.84,"list"],[531.96,"think"]],"enter":{"kind":"riseSoft","at":524.26},"exit":{"kind":"fadeOut","at":536.74,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 543.61 && <HostTrack t={t} id="host-C10-1" {...({"spots":[{"at":543.66,"spot":"sideLeft"}],"poses":[[543.66,"awe"],[546.8,"higher"],[548.3,"lower"],[550.04,"welcome"]],"enter":{"kind":"riseSoft","at":543.66}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 598.86 && t < 611.79 && <HostTrack t={t} id="host-C10-0" {...({"spots":[{"at":598.91,"spot":"smallLeft"}],"poses":[[598.91,"present"],[602.49,"list"],[606.61,"think"]],"enter":{"kind":"riseSoft","at":598.91},"exit":{"kind":"fadeOut","at":611.39,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 618.26 && <HostTrack t={t} id="host-C10-1" {...({"spots":[{"at":618.31,"spot":"sideLeft"}],"poses":[[618.31,"awe"],[621.45,"higher"],[622.95,"lower"],[624.69,"welcome"]],"enter":{"kind":"riseSoft","at":618.31}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

@@ -1,23 +1,98 @@
 [
-  {"t": 323.7, "kind": "wind", "dur": 4.2, "gain": 0.5},
-  {"t": 326.94, "kind": "whoosh"},
-  {"t": 330.15, "kind": "tick"},
-  {"t": 330.38, "kind": "tick"},
-  {"t": 330.6, "kind": "tick"},
-  {"t": 330.82, "kind": "tick"},
-  {"t": 336.4, "kind": "thump"},
-  {"t": 336.94, "kind": "tease"},
-  {"t": 338.95, "kind": "boom", "gain": 0.8},
-  {"t": 342.46, "kind": "whoosh"},
-  {"t": 342.7, "kind": "water", "dur": 6.4, "gain": 0.5},
-  {"t": 345.16, "kind": "low_drone", "dur": 1.6, "gain": 0.6},
-  {"t": 348.3, "kind": "swoosh"},
-  {"t": 349.32, "kind": "whoosh"},
-  {"t": 362.38, "kind": "thump"},
-  {"t": 368.36, "kind": "impact", "gain": 0.8},
-  {"t": 372.5, "kind": "low_drone", "dur": 1.2, "gain": 0.6},
-  {"t": 374.4, "kind": "boom", "gain": 0.8},
-  {"t": 375.6, "kind": "ding"},
-  {"t": 380.7, "kind": "riser", "dur": 0.8},
-  {"t": 381.48, "kind": "whoosh"}
+ {
+  "t": 369.01,
+  "kind": "wind",
+  "dur": 4.2,
+  "gain": 0.5
+ },
+ {
+  "t": 372.25,
+  "kind": "whoosh"
+ },
+ {
+  "t": 375.46,
+  "kind": "tick"
+ },
+ {
+  "t": 375.69,
+  "kind": "tick"
+ },
+ {
+  "t": 375.91,
+  "kind": "tick"
+ },
+ {
+  "t": 376.13,
+  "kind": "tick"
+ },
+ {
+  "t": 381.71,
+  "kind": "thump"
+ },
+ {
+  "t": 382.25,
+  "kind": "tease"
+ },
+ {
+  "t": 384.26,
+  "kind": "boom",
+  "gain": 0.8
+ },
+ {
+  "t": 387.77,
+  "kind": "whoosh"
+ },
+ {
+  "t": 388.01,
+  "kind": "water",
+  "dur": 6.4,
+  "gain": 0.5
+ },
+ {
+  "t": 390.47,
+  "kind": "low_drone",
+  "dur": 1.6,
+  "gain": 0.6
+ },
+ {
+  "t": 393.61,
+  "kind": "swoosh"
+ },
+ {
+  "t": 394.63,
+  "kind": "whoosh"
+ },
+ {
+  "t": 407.69,
+  "kind": "thump"
+ },
+ {
+  "t": 413.67,
+  "kind": "impact",
+  "gain": 0.8
+ },
+ {
+  "t": 417.81,
+  "kind": "low_drone",
+  "dur": 1.2,
+  "gain": 0.6
+ },
+ {
+  "t": 419.71,
+  "kind": "boom",
+  "gain": 0.8
+ },
+ {
+  "t": 420.91,
+  "kind": "ding"
+ },
+ {
+  "t": 426.01,
+  "kind": "riser",
+  "dur": 0.8
+ },
+ {
+  "t": 426.79,
+  "kind": "whoosh"
+ }
 ]
