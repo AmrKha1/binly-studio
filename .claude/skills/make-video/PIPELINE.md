@@ -402,7 +402,7 @@ this reminder.
 Run `node tools/upload-pack.mjs` → `videos/<slug>/youtube/` (description draft with clickable
 chapter timestamps — so give chapters viewer-friendly titles in chapters.json: curiosity, never spoilers ("The king's
 report", not "Doctors thought baths let the plague in"; a title must never give away an open loop or a reveal) — subtitles `captions.srt` with the exact
-script, image credits). Then run `node tools/seo-pack.mjs` after upload-pack → `youtube/seo.md` (keyword research from
+script, image credits). Then run `node tools/seo-pack.mjs` after upload-pack (and LAST, after the thumbnails + Shorts: `node tools/publish-checklist.mjs` → `youtube/CHECKLIST.md`, the owner's upload steps) → `youtube/seo.md` (keyword research from
 YouTube autocomplete, 5 checked titles, SEO description, tags, 5 hashtags); improve its titles if you can and re-check
 yours with `--titles "a|b|c"`; fill its SOURCES lines. Tell the user to paste the description and upload the .srt in YouTube Studio. Write `videos/<slug>/REPORT.md` (≤ 400 words: video path, chapters, style decisions,
 QA results with numbers, render settings, honest limitations). Append 1–5 reusable lessons to
