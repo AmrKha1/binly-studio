@@ -1,9 +1,9 @@
 {
  "go": true,
  "slug": "ar-strange-places",
- "at": "2026-12-02T17:19:28.408Z",
- "fingerprint": "1142c10e4c955a70b9df1ce99012983b83a1463c",
- "reviewed": "Director reviewed every chapter on contact sheets (desktop + phone) against the reference night look; layout flags reviewed on sheets and accepted with reasons; short story sfx at 1.0 (ambience beds low); C11 host smoothed; Natron as spoken. Sync-check passed in gate round 2 and layout-scan passed standalone (631 looks, OK) on this exact unchanged code — skipped here only because the in-gate scan crashed once; YouTube-safe (no gore, no real faces)",
+ "at": "2026-12-02T20:28:35.477Z",
+ "fingerprint": "8a2985206c99b2da8a7880ce781a1ca63b3e0523",
+ "reviewed": "After the first full render: QA near-empty 0.8 s at 330.5 (C06 S10 ocean gradient slid off-screen) fixed (surface → seabed dive, rays fade, seabed) — stills 329.6–334.8 checked; owner's new censor rule (2026-12-02): «الجثث» muted in the voice by the mix, on-screen pill now «تحفظ الطيور» (still checked at 205/206.8). Changed C04/C06 only: sync-check C06 PASS, layout-scan 298–364 and 200–208 OK, run just now; all other chapters unchanged since the full sync (gate round 2) + full layout scan (OK). Night look, YouTube-safe.",
  "accepted": [
   {
    "match": "c2slice12 is",
@@ -158,6 +158,18 @@
   },
   {
    "at": "2026-12-02T17:19:28.409Z",
+   "issues": 0
+  },
+  {
+   "at": "2026-12-02T20:20:36.202Z",
+   "issues": 5
+  },
+  {
+   "at": "2026-12-02T20:23:06.439Z",
+   "issues": 5
+  },
+  {
+   "at": "2026-12-02T20:28:35.478Z",
    "issues": 0
   }
  ]

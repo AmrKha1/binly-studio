@@ -35,7 +35,7 @@ export const C04: React.FC<{t: number}> = ({t}) => (
       {start: 192.65, in: {"kind":"cut"}, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 196.31–203.13 · custom: ★ SIGNATURE (brief). bg/natron-lake.jpg (shore, dusk). Starts INSIDE the famous photo (the S2 composition fill
       {start: 196.31, render: (t: number) => <Custom.S11 t={t} />},
-      // S12 · 203.13–207.09 · custom: drawn red lake at dusk, two halves: LEFT the stone bird on its rock — ≈159.05 «تحفظ الجثث» green MarkPill ✔ «ت
+      // S12 · 203.13–207.09 · custom: drawn red lake at dusk, two halves: LEFT the stone bird on its rock — ≈159.05 «تحفظ الطيور» green MarkPill ✔ «
       {start: 203.13, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 207.09–211.47 · custom: RE-HOOK: drawn red lake, low angle at dusk; ≈161.70 «والأغرب» near-silence beat, the camera rises slowly over 
       {start: 207.09, render: (t: number) => <Custom.S13 t={t} />},

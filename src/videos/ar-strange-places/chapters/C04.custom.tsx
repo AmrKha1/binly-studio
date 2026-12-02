@@ -34,7 +34,7 @@ const T = {
   s9: 189.37, decay: 190.86, dust: 191.41, usual: 191.81, keepRing: 191.51, // «ما تتحلل مثل العادة»
   s10: 192.65, dry: 193.11, keep: 193.71, stoneLike: 195.31, //        «الأملاح تنشّفها وتحفظها، فتبقى بشكل يشبه الحجر»
   s11: 196.31, border: 197.41, famous: 198.11, photog: 199.06, photogPill: 199.31, lift: 200.91, walk: 201.26, stand: 202.06, click: 202.56, // ★
-  s12: 203.13, keeps: 204.36, fly: 205.21, freeze: 205.76, shed: 206.26, flying: 206.46, // «تحفظ الجثث فعلًا، بس ما تجمّد طير وهو طاير»
+  s12: 203.13, keeps: 204.36, fly: 205.21, freeze: 205.76, shed: 206.26, flying: 206.46, // «تحفظ الطيور فعلًا، بس ما تجمّد طير وهو طاير»
   s13: 207.09, weird: 207.16, weird2: 207.61, ghosts: 209.41, x1: 210.31, //   «والأغرب من كذا … أغلب الكائنات ما تقدر تعيش فيها»
   s14: 211.47, pink: 212.16, quarter: 212.66, lesser: 213.41, world: 214.51, // «تقريبًا ثلاث أرباع طيور الفلامنغو الصغير في العالم كله»
   s15: 215.09, hatch: 215.56, edges: 216.11, why: 216.71, band: 217.41, hyena: 219.76, dip: 221.01, safe: 222.26, // «تنولد على أطرافها. ليش؟ …»
@@ -871,7 +871,7 @@ export const S11: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ================================================================= S12 · 203.13 · «يعني البحيرة تحفظ الجثث فعلًا، بس ما تجمّد طير وهو طاير»
+// ================================================================= S12 · 203.13 · «يعني البحيرة تحفظ الطيور فعلًا، بس ما تجمّد طير وهو طاير»
 const S12K: PK[] = [[T.s12, 0.45, 0.5, 1.15], [T.s13, 0.5, 0.5, 1.2]];
 export const S12: React.FC<{t: number}> = ({t}) => {
   const [fx, fy] = t < T.fly + 1.0 ? move(t, T.fly, [2200, 300], [1360, 400], 1.0, ease.out) : move(t, T.fly + 1.0, [1360, 400], [1180, 380], 1.0);
@@ -885,7 +885,7 @@ export const S12: React.FC<{t: number}> = ({t}) => {
       <PlateFx t={t} kind="dust" density={0.6} color="#FFC0CC" seed={12} />
       <Glow x={540} y={640} rx={320} color="#FFFFFF" o={0.22} id="c4s12g" />
       <Pic src={EL('stone-flamingo')} x={540} y={630} h={560} ar={AR.stone} id="c4s12stone" />
-      <MarkPill t={t} at={T.keeps} text="تحفظ الجثث" x={540} y={250} mark="check" size={56} id="c4s12ok" />
+      <MarkPill t={t} at={T.keeps} text="تحفظ الطيور" x={540} y={250} mark="check" size={56} id="c4s12ok" />
       {t >= T.fly && <FlyingFlamingo x={fx} y={fy} s={1.6} t={t} stone={stone} shed={shed} id="c4s12fly" />}
       <MarkPill t={t} at={T.flying} text="ما تجمّد طير وهو طاير" x={1300} y={820} mark="cross" size={56} id="c4s12no" />
     </g>

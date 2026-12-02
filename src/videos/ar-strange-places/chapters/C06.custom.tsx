@@ -772,7 +772,8 @@ const TubeWorm: React.FC<{x: number; y: number; h: number; t: number; seed: numb
 };
 export const S10: React.FC<{t: number}> = ({t}) => {
   const g = uid('c06s10', 'g');
-  const cy = lerp(1300, 0, ease.inOut(clamp01((t - T.descend) / 1.25)));
+  // the camera dives: we start near the bright surface (gradient top) and end in the deep (gradient bottom fills the frame)
+  const cy = lerp(1250, 0, ease.inOut(clamp01((t - T.descend) / 1.25)));
   const rise = ease.out(clamp01((t - T.vents + 0.1) / 0.7));
   const ventY = 1080 + 40 + (1 - rise) * 560;
   const shake = t >= T.vents && t < T.vents + 0.6 ? Math.sin((t - T.vents) * 60) * 5 * (1 - (t - T.vents) / 0.6) : 0;
@@ -780,11 +781,17 @@ export const S10: React.FC<{t: number}> = ({t}) => {
   return (
     <g transform={`translate(${shake} 0)`}>
       <defs>
-        <linearGradient id={g} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1E6AB8" /><stop offset="0.45" stopColor="#0A2A5E" /><stop offset="1" stopColor="#020818" /></linearGradient>
+        <linearGradient id={g} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1E6AB8" /><stop offset="0.45" stopColor="#0A2A5E" /><stop offset="1" stopColor="#051640" /></linearGradient>
+        <linearGradient id={g + 'r'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#BFE6FF" stopOpacity={1} /><stop offset="1" stopColor="#BFE6FF" stopOpacity={0} /></linearGradient>
       </defs>
-      <g transform={`translate(0 ${-1300 + cy})`}>
+      <g transform={`translate(0 ${cy})`}>
         <rect x={0} y={-1300} width={W} height={2400} fill={`url(#${g})`} />
-        {[300, 760, 1200, 1600].map((x, i) => <path key={i} d={`M${x} -1300 L${x + 120} -1300 L${x + 380} -200 L${x + 80} -200 Z`} fill="#BFE6FF" opacity={0.08 + 0.03 * Math.sin(t * 1.5 + i)} />)}
+        {[300, 760, 1200, 1600].map((x, i) => <path key={i} d={`M${x} -1300 L${x + 120} -1300 L${x + 380} -200 L${x + 80} -200 Z`} fill={`url(#${g}r)`} opacity={0.1 + 0.04 * Math.sin(t * 1.5 + i)} />)}
+        {/* the seabed comes into view as the camera reaches the deep */}
+        <path d="M-20 1110 L-20 930 Q160 860 380 905 T820 890 T1260 915 T1700 875 T1940 900 L1940 1110 Z" fill="#0C1B42" stroke={OUT} strokeWidth={6} />
+        {[[230, 905, 70], [610, 900, 46], [1380, 905, 58], [1760, 885, 80]].map(([x, y, r], i) => (
+          <path key={i} d={`M${x - r} ${y + 10} Q${x - r * 0.6} ${y - r * 0.8} ${x} ${y - r * 0.9} Q${x + r * 0.7} ${y - r * 0.7} ${x + r} ${y + 10} Z`} fill="#13254F" stroke={OUT} strokeWidth={5} />
+        ))}
         <path d={`M-20 -1300 Q480 -1320 960 -1300 T1940 -1300`} fill="none" stroke="#BFE6FF" strokeWidth={10} opacity={0.6} />
       </g>
       {/* marine snow */}

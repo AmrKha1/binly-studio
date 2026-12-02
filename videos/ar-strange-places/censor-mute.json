@@ -1,0 +1,9 @@
+{
+ "about": "tools/censor.mjs → mute windows (s) for the final mix",
+ "windows": [
+  {
+   "s": 204.666,
+   "e": 204.87
+  }
+ ]
+}
