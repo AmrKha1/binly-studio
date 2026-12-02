@@ -65,8 +65,13 @@ if (fs.existsSync(sdir)) for (const f of fs.readdirSync(sdir).filter((x) => /^sh
   const id = f.match(/\d+/)[0];
   const p = js(path.join(sdir, f));
   const file = path.join(out, `${slug}-short-${id}.mp4`);
-  const words = (p.words ?? []).filter((w) => w.s >= p.from - 0.05).map((w) => w.w); // only words that START inside the Short
-  const first = words.join(' ').split(/(?<=[.؟?!…])\s+/).slice(0, 2).join(' ');
+  let heard = (p.words ?? []).filter((w) => w.s >= p.from - 0.05 && w.s < (p.audioTo ?? p.to)); // words that START inside the Short
+  if (p.audioTo) { const k = heard.reduce((j, w, i) => (/[.!؟?…]["”»']?$/.test(w.w) && w.e <= p.audioTo + 0.1 ? i : j), -1); if (k >= 0) heard = heard.slice(0, k + 1); } // same cut as the Short's subtitles
+  const words = heard.map((w) => w.w);
+  const sents = words.join(' ').split(/(?<=[.؟?!…])\s+/).filter(Boolean);
+  // the story's first line + the Short's OWN open question (docs/SHORTS.md: the reason to tap through to the full video)
+  const question = /[؟?]$/.test(sents[sents.length - 1] ?? '') ? sents[sents.length - 1] : (AR ? 'وش صار بعدها؟' : 'What happened next?');
+  const first = `${sents.slice(0, 2).join(' ')} … ${question}`;
   const sTitle = `${(p.title ?? []).join(' ')}`.replace(/\s+/g, ' ').trim();
   const sTags = hashtags.filter((h) => !/ازتيكا|ODDESTORY/i.test(h)).slice(0, 2); // topic-level tags (a story name may belong to another Short)
   const sDesc = AR

@@ -13,7 +13,7 @@ import {FPS} from '../kit/theme';
 import {setLang} from '../kit/lang';
 import {nightFont, textWidth} from '../kit/night';
 
-export type ShortProps = {from: number; to: number; title: [string, string]; words: {w: string; s: number; e: number}[]; freeze?: number; pill?: string; outroDelay?: number; holdAt?: number};
+export type ShortProps = {from: number; to: number; title: [string, string]; words: {w: string; s: number; e: number}[]; freeze?: number; pill?: string; outroDelay?: number; holdAt?: number; audioTo?: number};
 /** the outro voice starts this long into the freeze (owner: a breath before the call); the pill swells with it */
 export const OUTRO_DELAY = 0.5;
 export const SW = 1080, SH = 1920;
@@ -45,12 +45,16 @@ const phrases = (words: ShortProps['words']) => {
  *  little (1 → 1.12 → 1 in 0.22 s, one smooth swell — owner 2026-11-12: "a slight pop and settle"). The gaps leave room
  *  for the swell, so neighbours never move or touch. */
 const SUB = 74;
+/** the largest size ≤ max at which the text fits 90 % of the Short's width */
+const fitW = (text: string, max: number) => Math.min(max, (SW * 0.9 * max) / Math.max(1, textWidth(text ?? '', max)));
 const SubLine: React.FC<{words: ShortProps['words']; t: number}> = ({words, t}) => {
   const ws = words.map((w) => textWidth(w.w, SUB));
   const gaps = ws.map((w, i) => (i < ws.length - 1 ? Math.max(SUB * 0.3, 0.08 * (w + ws[i + 1])) : 0));
-  let right = SW / 2 + (ws.reduce((a, b) => a + b, 0) + gaps.reduce((a, b) => a + b, 0)) / 2;
+  const total = ws.reduce((a, b) => a + b, 0) + gaps.reduce((a, b) => a + b, 0);
+  let right = SW / 2 + total / 2;
+  const fit = Math.min(1, (SW * 0.92) / Math.max(1, total * 1.12)); // a long phrase (with its swell) shrinks to fit
   return (
-    <g>
+    <g transform={`translate(${SW / 2} ${SHORT_LAYOUT.subs}) scale(${fit}) translate(${-SW / 2} ${-SHORT_LAYOUT.subs})`}>
       {words.map((w, i) => {
         const cx = right - ws[i] / 2;
         right -= ws[i] + gaps[i];
@@ -70,7 +74,7 @@ const SubLine: React.FC<{words: ShortProps['words']; t: number}> = ({words, t}) 
   );
 };
 
-export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.5, pill = 'الفيديو الكامل في القناة', outroDelay = OUTRO_DELAY, holdAt}) => {
+export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.5, pill = 'الفيديو الكامل في القناة', outroDelay = OUTRO_DELAY, holdAt, audioTo}) => {
   setLang(active.meta.lang);
   const frame = useCurrentFrame();
   const local = frame / FPS;
@@ -80,7 +84,14 @@ export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.
   const tv = Math.min(t, holdAt ?? to);
   const V = active.Video;
   const L = SHORT_LAYOUT, k = SW / 1920;
-  const groups = phrases(words.filter((w) => w.e > from && w.s < to));
+  // audioTo: the sound stops there, so no word that starts after it is shown either (owner test 2026-12-02: «بعد» leaked)
+  let shown = words.filter((w) => w.e > from && w.s < Math.min(to, audioTo ?? to));
+  if (audioTo) {
+    // word timings can overlap at a cut: keep the words up to the LAST SENTENCE END heard before audioTo
+    const lastEnd = shown.reduce((k, w, i) => (/[.!؟?…]["”»']?$/.test(w.w) && w.e <= audioTo + 0.1 ? i : k), -1);
+    if (lastEnd >= 0) shown = shown.slice(0, lastEnd + 1);
+  }
+  const groups = phrases(shown);
   const g = frozen ? null : groups.find((p, i) => t >= p[0].s - 0.05 && (t < (groups[i + 1]?.[0].s ?? to + 1) - 0.05));
   const pu = local - (to - from) - outroDelay; // the pill swells when the outro voice says its words
   // a gentle swell (1 → 1.12 → 1): the pill is ALREADY on screen, so it must not shrink first like an appearing pop
@@ -100,8 +111,9 @@ export const Short: React.FC<ShortProps> = ({from, to, title, words, freeze = 3.
         <rect x={0} y={L.clipTop - 3} width={SW} height={3} fill="#000" opacity={0.6} />
         <rect x={0} y={L.clipTop + L.clipH} width={SW} height={3} fill="#000" opacity={0.6} />
         {/* the hook title — pinned for the whole Short */}
-        <Txt y={L.title1} size={92}>{title[0]}</Txt>
-        <Txt y={L.title2} size={118} fill={GOLD}>{title[1]}</Txt>
+        {/* each line shrinks to fit 90 % of the width (owner test 2026-12-02: a long gold line ran off both edges) */}
+        <Txt y={L.title1} size={fitW(title[0], 92)}>{title[0]}</Txt>
+        <Txt y={L.title2} size={fitW(title[1], 118)} fill={GOLD}>{title[1]}</Txt>
         {/* the spoken words: white, the word being said lights up gold */}
         {g && <SubLine words={g} t={t} />}
         {/* the red pill — pinned for the whole Short (it swells once when the outro voice says it) */}

@@ -2,6 +2,9 @@
 
 Made by `node tools/publish-checklist.mjs` on 2026-12-02. Tick each box in YouTube Studio, top to bottom.
 
+## ⚠ Fix before publishing
+- Short 3 is not rendered yet (node tools/short.mjs render --id 3)
+
 ## 1 · Upload (keep it PRIVATE)
 - [ ] Upload `output/اغلي.mp4` (2560×1440 60 fps, 10:45, 1.11 GB) — leave it **Private** until HD processing is done
 
@@ -94,7 +97,7 @@ Made by `node tools/publish-checklist.mjs` on 2026-12-02. Tick each box in YouTu
 ```
 - [ ] **Description**
 ```text
-بغداد، 18 مارس 2003. الساعة 4 الفجر.
+بغداد، 18 مارس 2003. الساعة 4 الفجر. … وش صار بعدها؟
 القصة كاملة في الفيديو الكامل على القناة 👆
 
 #shorts #أكبر_السرقات #سرقة #ازتيكا
@@ -110,7 +113,23 @@ Made by `node tools/publish-checklist.mjs` on 2026-12-02. Tick each box in YouTu
 ```
 - [ ] **Description**
 ```text
-شاحنة نقل أثاث توقف تحت شبّاك من شبابيك متحف اللوفر عليها سلّم يطلع لفوق. ورجال لابسين لبس عمّال.
+شاحنة نقل أثاث توقف تحت شبّاك من شبابيك متحف اللوفر عليها سلّم يطلع لفوق. ورجال لابسين لبس عمّال. … وش صار بعدها؟
+القصة كاملة في الفيديو الكامل على القناة 👆
+
+#shorts #أكبر_السرقات #سرقة #ازتيكا
+```
+- [ ] **Related video** → the long video (this is what sends Short viewers to it)
+- [ ] Schedule it 1–2 days after the previous one, evening Saudi time
+
+### Short 3 — 3:08–3:53 of the long video
+- [ ] render it first
+- [ ] **Title** (check it, ≤ 100 chars; start with the action)
+```text
+خزنة بعشر طبقات أمان وطيّحهم شي ما تتوقعه!
+```
+- [ ] **Description**
+```text
+أنتويرب، بلجيكا. المدينة اللي يمر فيها جزء ضخم من ألماس العالم. … طيب، كيف انمسكوا؟
 القصة كاملة في الفيديو الكامل على القناة 👆
 
 #shorts #أكبر_السرقات #سرقة #ازتيكا

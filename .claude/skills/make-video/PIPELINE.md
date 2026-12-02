@@ -390,8 +390,10 @@ chapter, never on a title card: the viewer is in the story in the first second. 
 a shocking number, a strange situation) · **stands alone** (no context needed) · **STOPS BEFORE THE ANSWER** (the payoff
 is in the long video — never spoil the reveal) · a strong picture on a phone · **length follows the story** (owner 2026-11-21: good context + a whole story beats a short clip — never cut a story to hit a length; a 66 s Short is fine). Recommend ONE (moment + its hook
 title: a white line + a gold line, numbers exactly as spoken, no spoilers); only if a second moment is truly as strong,
-say so and let the owner decide. After his OK: `node tools/short.mjs make --from a --to b --title "white|gold"` →
-`preview` (look at the stills: title, subtitles, pill, the freeze) → `render` (picture in the cloud, sealed words; sound =
+say so and let the owner decide. **HOW each Short hooks, holds and sends viewers to the full video: `docs/SHORTS.md`
+(owner 2026-12-02) — read it before picking.** After his OK: `node tools/short.mjs make --from a --to b --title
+"white|gold" [--audioTo s] [--holdAt s]` → `node tools/short.mjs check` (fix every WARN) → `preview --at "0.2,<end>"`
+(look at the stills: title, subtitles, pill, the first frame, the freeze) → `render` (picture in the cloud, sealed words; sound =
 the long master + library/vo/short-outro.* over the 3.5 s freeze) → `videos/<slug>/output/<slug>-short-1.mp4`. Tell the
 owner: publish it AFTER the long video and link it to the long video in YouTube Studio ("Related video").
 
