@@ -483,9 +483,9 @@ for (const [f, arr, push] of [['tags.txt', tags, pushT], ['hashtags.txt', hs, nu
 // ---------------------------------------------------------------- description
 // THE OPENING = SEO, NEVER THE NARRATION (owner 2026-12-03: "don't repeat what is in the video, specially in the first
 // 2 paragraphs — they must be high SEO for search and for YouTube to understand what the video is about").
-// The director writes youtube/description-top.md (2 short paragraphs, ~300–600 chars): paragraph 1 opens with the main
-// searched keyword and NAMES the subjects (places + countries / people / events); paragraph 2 says what the viewer
-// learns in searchable words (topic, phenomena, questions people type) without the twist's answer. Checked below:
+// The director writes youtube/description-top.md (2 short paragraphs, ~300–600 chars): paragraph 1 = ALWAYS the
+// strongest SEO (owner 2026-12-03): the main searched keyword first + the topic + what the viewer learns, in search words;
+// paragraph 2 NAMES the subjects (places + countries / people / events). No twist answer, never the narration. Checked below:
 // keyword in the first line, no copied narration, the names present, no spoilers / sensitive / Latin / unspoken numbers.
 const okLine = (s) => !sensitive(s).length && !(AR && LATIN.test(s)) && !spoils(s).length && !numIssues(s).length;
 const topText = read(path.join('youtube', 'description-top.md')).trim();
