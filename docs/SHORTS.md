@@ -39,6 +39,10 @@ auto-shrink to fit, but short lines stay big: aim ≤ ~24 characters each.
 - **Freeze frame:** the picture OF the open question (the robber in the forest under «كيف انمسكوا؟», the case file with
   «وينه؟»), then the outro voice + the red pill «الفيديو الكامل في القناة».
 
+**Render once (owner 2026-12-03, limited internet):** `short.mjs render` downloads the finished Short (~60 MB) — run it
+only after `check` and the preview stills (local, no internet) are right, so the Short that comes down is the one that
+gets published. Never render/download a Short again just to look at it.
+
 ## 5 · Publishing (youtube/CHECKLIST.md writes the text)
 - YouTube title = the curiosity + the story's name people search; description = the first line of the story + the
   Short's open question + «القصة كاملة في الفيديو الكامل على القناة 👆» + #shorts and 2 topic hashtags.
