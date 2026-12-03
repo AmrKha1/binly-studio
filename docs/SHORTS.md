@@ -44,6 +44,12 @@ only after `check` and the preview stills (local, no internet) are right, so the
 gets published. Never render/download a Short again just to look at it.
 
 ## 5 · Publishing (youtube/CHECKLIST.md writes the text)
+- **SEO text per Short (owner 2026-12-03, same rule as the long video):** write `youtube/short-N.json`
+  `{title, top, hashtags, tags}` — **title** = the story's SEARCHED name (place + country) + the curiosity, ≤ 100 chars
+  («فوهة الوعبة في السعودية: حفرة عرضها 2 كيلومتر… والسبب مو اللي تتوقعه!») · **top** = paragraph 1 ALWAYS the strongest
+  SEO (place + country + what it is + its known name, the words people type), paragraph 2 the hook + the Short's open
+  question — never the narration (5 words in a row are flagged), never the answer · 3 topic **hashtags** (the tool adds
+  #shorts + the channel tag) · **tags** = the story's search phrases + spellings. `publish-checklist` checks them.
 - YouTube title = the curiosity + the story's name people search; description = the first line of the story + the
   Short's open question + «القصة كاملة في الفيديو الكامل على القناة 👆» + #shorts and 2 topic hashtags.
 - **Related video = the long video** (every Short). Post AFTER the long video, the strongest Short first, one every

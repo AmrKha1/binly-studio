@@ -73,13 +73,31 @@ if (fs.existsSync(sdir)) for (const f of fs.readdirSync(sdir).filter((x) => /^sh
   // the story's first line + the Short's OWN open question (docs/SHORTS.md: the reason to tap through to the full video)
   const question = /[؟?]$/.test(sents[sents.length - 1] ?? '') ? sents[sents.length - 1] : (AR ? 'وش صار بعدها؟' : 'What happened next?');
   const first = `${sents.slice(0, 2).join(' ')} … ${question}`;
-  const sTitle = `${(p.title ?? []).join(' ')}`.replace(/\s+/g, ' ').trim();
-  const sTags = hashtags.filter((h) => !/ازتيكا|ODDESTORY/i.test(h)).slice(0, 2); // topic-level tags (a story name may belong to another Short)
-  const sDesc = AR
-    ? `${first}\nالقصة كاملة في الفيديو الكامل على القناة 👆\n\n#shorts ${sTags.join(' ')} ${AR ? '#ازتيكا' : ''}`.trim()
-    : `${first}\nThe full story is in the full video on the channel 👆\n\n#shorts ${sTags.join(' ')} #ODDESTORY`.trim();
-  if (sens(sTitle + ' ' + sDesc).length) warn.push(`Short ${id}: sensitive word in its text (${sens(sTitle + ' ' + sDesc).join(', ')})`);
-  shorts.push({id, file: fs.existsSync(file) ? path.relative(vdir, file) : null, info: fs.existsSync(file) ? probe(file) : null, title: sTitle, desc: sDesc, span: `${mmss(p.from)}–${mmss(p.to)}`});
+  // SEO TEXT PER SHORT (owner 2026-12-03, the same rule as the long video): the director writes youtube/short-N.json
+  // {title, top, hashtags, tags} — title = the searched name of the story + the curiosity; top = paragraph 1 the
+  // strongest SEO (place + country + what it is, the words people type), paragraph 2 the hook + the Short's open
+  // question; never the narration, never the answer. Without the file the old narration-based text is used (warned).
+  const own = js(path.join(ydir, `short-${id}.json`));
+  const CTA = AR ? 'القصة كاملة في الفيديو الكامل على القناة 👆' : 'The full story is in the full video on the channel 👆';
+  const chan = AR ? '#ازتيكا' : '#ODDESTORY';
+  let sTitle, sDesc, sTagList = [];
+  if (own?.top) {
+    sTitle = (own.title ?? (p.title ?? []).join(' ')).replace(/\s+/g, ' ').trim();
+    sDesc = `${own.top.trim()}\n${CTA}\n\n${['#shorts', ...(own.hashtags ?? []).slice(0, 3), chan].join(' ')}`;
+    sTagList = own.tags ?? [];
+    const w5 = (s) => s.replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const said = new Set(); const sw = w5(words.join(' ')); for (let i = 0; i + 5 <= sw.length; i++) said.add(sw.slice(i, i + 5).join(' '));
+    const tw = w5(own.top); for (let i = 0; i + 5 <= tw.length; i++) if (said.has(tw.slice(i, i + 5).join(' '))) { warn.push(`Short ${id}: the description copies the narration («${tw.slice(i, i + 5).join(' ')}») — write it in search words`); break; }
+    if ([...sTitle].length > 100) warn.push(`Short ${id}: title over 100 characters`);
+    if (sTagList.join(', ').length > 500) warn.push(`Short ${id}: tags over 500 characters`);
+  } else {
+    sTitle = `${(p.title ?? []).join(' ')}`.replace(/\s+/g, ' ').trim();
+    const sTags = hashtags.filter((h) => !/ازتيكا|ODDESTORY/i.test(h)).slice(0, 2); // topic-level tags (a story name may belong to another Short)
+    sDesc = `${first}\n${CTA}\n\n#shorts ${sTags.join(' ')} ${chan}`.trim();
+    warn.push(`Short ${id}: no youtube/short-${id}.json — its text is the narration; write the SEO title/description/tags (same rule as the long video)`);
+  }
+  if (sens(sTitle + ' ' + sDesc + ' ' + sTagList.join(' ')).length) warn.push(`Short ${id}: sensitive word in its text (${sens(sTitle + ' ' + sDesc + ' ' + sTagList.join(' ')).join(', ')})`);
+  shorts.push({id, file: fs.existsSync(file) ? path.relative(vdir, file) : null, info: fs.existsSync(file) ? probe(file) : null, title: sTitle, desc: sDesc, tags: sTagList, span: `${mmss(p.from)}–${mmss(p.to)}`});
   if (!fs.existsSync(file)) warn.push(`Short ${id} is not rendered yet (node tools/short.mjs render --id ${id})`);
 }
 
@@ -110,7 +128,8 @@ if (shorts.length) {
   for (const s of shorts) {
     L.push('', `### Short ${s.id} — ${s.span} of the long video`);
     L.push(box(s.file ? `Upload \`${s.file}\`${s.info ? ` (${s.info.w}×${s.info.h}, ${s.info.dur.toFixed(1)} s)` : ''}` : 'render it first'));
-    L.push(box('**Title** (check it, ≤ 100 chars; start with the action)'), code(s.title), box('**Description**'), code(s.desc));
+    L.push(box('**Title** (≤ 100 chars)'), code(s.title), box('**Description**'), code(s.desc));
+    if (s.tags.length) L.push(box(`**Tags** (${s.tags.join(', ').length} chars)`), code(s.tags.join(', ')));
     L.push(box('**Related video** → the long video (this is what sends Short viewers to it)'), box('Schedule it 1–2 days after the previous one, evening Saudi time'));
   }
 }
