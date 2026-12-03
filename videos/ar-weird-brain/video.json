@@ -1,0 +1,14 @@
+{
+ "slug": "ar-weird-brain",
+ "title": "شرح لكل شعور غريب يصير في مخك",
+ "lang": "ar",
+ "duration": 782.46,
+ "sampleRate": 48000,
+ "channels": 1,
+ "codec": "pcm_s24le",
+ "audio": "voiceover.wav",
+ "source": "12 parts",
+ "voPrep": true,
+ "tail": 5,
+ "created": "2026-12-03T21:34:58.842Z"
+}
