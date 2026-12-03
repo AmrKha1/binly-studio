@@ -16,7 +16,8 @@ full ffmpeg, …) → ask the user first. Never use network resources at render 
 ## The cloud (GitHub Actions, free, repo AmrKha1/binly-studio)
 - `node tools/cloud.mjs analyze <slug>` → Ubuntu runner, Python 3.12 + **faster-whisper** transcription + script alignment.
 - `node tools/cloud.mjs render <slug>` → parallel chunked Remotion render, **full ffmpeg** (concat, audio mix, QA filters),
-  music/SFX generation, QA report + contact sheets. Large media lives in GitHub **release** assets (`vo-<slug>`).
+  music/SFX generation, QA report + contact sheets. Downloads ONLY the QA report; the video stays in the cloud until
+  `node tools/cloud.mjs fetch <slug>` — only for the final version (owner 2026-12-03: never download a version we won't use). Large media lives in GitHub **release** assets (`vo-<slug>`).
 
 ## npm libraries in the project (import directly)
 - `remotion` (core), `@remotion/cli|bundler|renderer` (tools use them)

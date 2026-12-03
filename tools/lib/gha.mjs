@@ -18,8 +18,17 @@ export async function dispatch(workflow, fields) {
 export async function wait(id, label) {
   const t0 = Date.now();
   let last = '';
+  let netFails = 0;
   for (;;) {
-    const r = JSON.parse(gh('run', 'view', String(id), '--json', 'status,conclusion,jobs'));
+    // a network drop (TLS timeout, DNS…) must not kill the wait — the cloud run goes on; retry for up to ~15 min
+    let r;
+    try { r = JSON.parse(gh('run', 'view', String(id), '--json', 'status,conclusion,jobs')); netFails = 0; }
+    catch (e) {
+      if (++netFails > 45) throw e;
+      if (netFails === 1) console.log(`[network] cannot reach GitHub (${String(e.message).split('\n').pop().slice(0, 80)}) — retrying; the cloud run continues`);
+      await sleep(20000);
+      continue;
+    }
     const done = (r.jobs ?? []).filter((j) => j.status === 'completed').length;
     const line = `${r.status}${r.conclusion ? ' / ' + r.conclusion : ''} · jobs ${done}/${(r.jobs ?? []).length}`;
     if (line !== last) {

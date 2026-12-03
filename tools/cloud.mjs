@@ -2,7 +2,9 @@
 //   node tools/cloud.mjs push ["message"]                 commit + push the studio (code, plans, timing)
 //   node tools/cloud.mjs analyze <slug> [--model small.en] transcribe + align → videos/<slug>/timing/
 //   node tools/cloud.mjs render <slug> [--scale 0.5] [--from 120 --to 210] [--yt 1440]   (the 2560×1440 master, drawn at real 2K)
-//        → videos/<slug>/output/<file>.mp4 + videos/<slug>/qa/<label>/ (qa_report.md, sheet-NN.png)
+//        → videos/<slug>/qa/<label>/ (qa_report.md, sheet-NN.png) ONLY — the video stays in the cloud (owner 2026-12-03)
+//   node tools/cloud.mjs fetch <slug> [--run id]          download the video of the last render → videos/<slug>/output/
+//        ONLY for the version that will be uploaded (QA clean + owner OK) or a small preview the owner watches
 //   node tools/cloud.mjs runs                             recent runs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -90,21 +92,56 @@ async function render() {
   fs.mkdirSync(outDir, {recursive: true});
   const prev = Number(scale) < 1; // only a smaller-than-1080p render is a preview (real 2K = 4/3 is the final)
   const base = from || to ? `${slug}-part-${from || 0}-${to || 'end'}${prev ? '-preview' : ''}` : `${slug}${prev ? '-preview' : ''}`;
-  let name = `${base}.mp4`;
-  for (let v = 2; fs.existsSync(path.join(outDir, name)); v++) name = `${base}-v${v}.mp4`;
-  const tmp = path.join(ROOT, '.cache', `dl-${id}`);
-  fs.rmSync(tmp, {recursive: true, force: true});
-  gh('run', 'download', String(id), '-n', `${slug}-video`, '-D', tmp);
-  fs.renameSync(path.join(tmp, 'video.mp4'), path.join(outDir, name));
-  const qaDir = path.join(ROOT, 'videos', slug, 'qa', name.replace(/\.mp4$/, ''));
-  fs.rmSync(qaDir, {recursive: true, force: true});
-  gh('run', 'download', String(id), '-n', `${slug}-qa`, '-D', qaDir);
+  // QA FIRST, VIDEO ONLY WHEN FINAL (owner 2026-12-03: "only download the final final version that is uploaded to
+  // YouTube — don't waste the internet quota on a version we are not going to use"). The render downloads ONLY the
+  // small QA report (a few MB); the video stays in the cloud until `node tools/cloud.mjs fetch <slug>` — run that only
+  // for the version that will be uploaded (QA clean, owner OK) or a small preview the owner will watch.
+  const qaDir = path.join(ROOT, 'videos', slug, 'qa', base);
+  dl(id, `${slug}-qa`, qaDir);
+  fs.writeFileSync(path.join(outDir, '.last-render.json'), JSON.stringify({run: id, base, scale, from, to, at: new Date().toISOString()}, null, 1));
   const report = fs.readFileSync(path.join(qaDir, 'qa_report.md'), 'utf8');
-  console.log(`\nVIDEO: videos/${slug}/output/${name}\nQA:    ${path.relative(ROOT, qaDir)}/ (qa_report.md, sheet-NN.png)\n\n${report}`);
+  const mb = artifactMB(id, `${slug}-video`);
+  console.log(`\nQA:    ${path.relative(ROOT, qaDir)}/ (qa_report.md, sheet-NN.png)\nVIDEO: still in the cloud (run ${id}${mb ? `, ${mb} MB` : ''}) — NOT downloaded.\n       Fix anything the QA finds first; when THIS is the version to keep: node tools/cloud.mjs fetch ${slug}\n\n${report}`);
+}
+
+/** Download one artifact of a run, retrying through network drops (a failed try restarts from zero — so retry, don't loop forever). */
+function dl(id, name, dir, tries = 6) {
+  for (let i = 1; ; i++) {
+    fs.rmSync(dir, {recursive: true, force: true});
+    try { gh('run', 'download', String(id), '-n', name, '-D', dir); return; }
+    catch (e) { if (i >= tries) throw e; console.log(`[network] download of ${name} failed (try ${i}/${tries}) — retrying in 20 s`); sh('node', ['-e', 'setTimeout(()=>{},20000)']); }
+  }
+}
+/** Size of a run's artifact in MB (null when GitHub can't be asked). */
+function artifactMB(id, name) {
+  const r = sh('gh', ['api', `repos/{owner}/{repo}/actions/runs/${id}/artifacts`, '-q', `.artifacts[] | select(.name=="${name}") | .size_in_bytes`], {allowFail: true});
+  return r ? Math.round(Number(r) / 1048576) : null;
+}
+
+// fetch: download the video of the last render (or --run <id>) — ONLY the version that will be uploaded / watched.
+// It REPLACES the file of the same name (an older version of it is obsolete — never keep v2/v3 copies on disk).
+async function fetchVideo() {
+  const outDir = path.join(ROOT, 'videos', slug, 'output');
+  const lastFile = path.join(outDir, '.last-render.json');
+  const last = fs.existsSync(lastFile) ? JSON.parse(fs.readFileSync(lastFile, 'utf8')) : {};
+  const id = a.run ?? last.run;
+  if (!id) { console.log('no render to fetch — run node tools/cloud.mjs render <slug> first (or pass --run <id>)'); process.exit(1); }
+  const base = a.run && String(a.run) !== String(last.run) ? `${slug}-run-${id}` : last.base;
+  const mb = artifactMB(id, `${slug}-video`);
+  console.log(`downloading the video of run ${id}${mb ? ` (${mb} MB)` : ''} → videos/${slug}/output/${base}.mp4`);
+  const tmp = path.join(ROOT, '.cache', `dl-${id}`);
+  dl(id, `${slug}-video`, tmp);
+  fs.mkdirSync(outDir, {recursive: true});
+  const dest = path.join(outDir, `${base}.mp4`);
+  fs.rmSync(dest, {force: true});
+  fs.renameSync(path.join(tmp, 'video.mp4'), dest);
+  fs.rmSync(tmp, {recursive: true, force: true});
+  console.log(`VIDEO: videos/${slug}/output/${base}.mp4`);
 }
 
 if (cmd === 'push') push(slug ?? a.m ?? 'studio update');
 else if (cmd === 'analyze' && slug) await analyze();
 else if (cmd === 'render' && slug) await render();
+else if (cmd === 'fetch' && slug) await fetchVideo();
 else if (cmd === 'runs') console.log(gh('run', 'list', '--limit', '10'));
-else console.log('usage: node tools/cloud.mjs push|analyze <slug>|render <slug> [--scale 0.5] [--from s --to s]|runs');
+else console.log('usage: node tools/cloud.mjs push|analyze <slug>|render <slug> [--scale 0.5] [--from s --to s]|fetch <slug> [--run id]|runs');

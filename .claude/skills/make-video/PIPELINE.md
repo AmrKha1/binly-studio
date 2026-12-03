@@ -377,6 +377,10 @@ reference video?", YouTube-safe). NOT READY → fix the REAL issues (THE ROAD) �
 --to <C01 end> --scale 0.5` → read its QA report's **Motion vs the reference** section first (cuts, full-frame sweeps,
 stillness, sudden starts — fix anything outside the reference's range before showing it) → ⏸ **STOP 2**: the owner watches the FEEL at full speed; feel fixes go into every chapter
 (then the gate again). Then the full render `node tools/cloud.mjs render <slug>` in the background (~10–20 min).
+**DOWNLOAD ONLY THE FINAL (owner 2026-12-03 — his internet is limited):** `render` downloads ONLY the QA report (~13 MB);
+the video (~2 GB) stays in the cloud. Read the QA, fix what it finds and render again — and only when THIS render is the
+one to upload (QA clean): `node tools/cloud.mjs fetch <slug>` (it replaces the old file — never keep v1/v2 copies). The
+chapter-1 preview: `fetch` it (~20 MB) only because the owner watches it. Never download a version that will be replaced.
 
 **7 · QA** → ⏸ **STOP 3** (the owner watches the final) — read `videos/<slug>/qa/<name>/qa_report.md` (Arabic: its "Sound effects vs the
 reference" table too) and look at every `sheet-NN.png` (one tile per 3 s).

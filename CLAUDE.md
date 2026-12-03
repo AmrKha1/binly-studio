@@ -91,7 +91,8 @@ final render only in the cloud (this PC is too slow; local = stills/sheets only)
 | `node tools/check.mjs` | typecheck + determinism lint |
 | `node tools/sheet.mjs --from a --to b [--n 20 --cols 5]` / `--times a,b,c` [`--phone`] | contact sheet → .cache/sheets/ (`--phone` = upright-phone-size tiles) |
 | `node tools/still.mjs --at 12.5[,13]` | full-res stills → .cache/stills/ |
-| `node tools/cloud.mjs render <slug> [--scale 0.5] [--from a --to b]` | cloud render + QA download |
+| `node tools/cloud.mjs render <slug> [--scale 0.5] [--from a --to b]` | cloud render → downloads ONLY the QA report (the video stays in the cloud) |
+| `node tools/cloud.mjs fetch <slug> [--run id]` | download the rendered video — ONLY the final version to upload (owner 2026-12-03: limited internet, never a version we won't use) |
 | `node tools/cloud.mjs analyze <slug>` · `push` · `runs` | cloud timing · commit+push · recent runs |
 | `node tools/short.mjs make --from a --to b --title "white|gold" [--audioTo s --holdAt s]` · `check` · `preview` · `render` | THE HOOK SHORT (Stop 4): vertical 1080×1920 — title pinned on top, the long video's moment, gold word-by-word subtitles, red «الفيديو الكامل في القناة» pill, then a freeze: the outro voice + 3 full seconds to act. HOW every Short hooks/holds/sends to the full video: docs/SHORTS.md; `check` tests each Short against it |
 | `node tools/youtube-export.mjs <in.mp4> [out.mp4] [--res 1440] [--copy]` | make ANY video YouTube-ready (same master + loudness) and check it |
