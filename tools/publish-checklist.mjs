@@ -34,6 +34,7 @@ if (sources) description = description.replace(/(المصادر:|Sources:)\n(•
 const tags = (seo.tags ?? []).filter((t) => !sens(t).length);
 const hashtags = (seo.hashtags ?? []).filter((h) => !sens(h).length);
 for (const [what, s] of [['title', title], ['description', description], ['tags', tags.join(', ')]]) { const w = sens(s); if (w.length) warn.push(`sensitive word in the ${what}: ${w.join(', ')} — change it before publishing`); }
+if (/description-top\.md/.test(description)) warn.push('the description has no SEO opening yet — write youtube/description-top.md (2 paragraphs: main keyword first, name the places/people, never the narration) and run node tools/seo-pack.mjs again');
 if (/\[(المصدر|Source) \d/.test(description)) warn.push('the description still has source PLACEHOLDERS — add youtube/sources.md (real links) and run again, or delete the lines');
 
 // ---------- files

@@ -1,0 +1,126 @@
+# Publish checklist — ar-strange-places
+
+Made by `node tools/publish-checklist.mjs` on 2026-12-03. Tick each box in YouTube Studio, top to bottom.
+
+## 1 · Upload (keep it PRIVATE)
+- [ ] Upload `output/ar-strange-places.mp4` (2560×1440 60 fps, 10:31, 1.93 GB) — leave it **Private** until HD processing is done
+
+## 2 · Details
+- [ ] **Title**
+```text
+أغرب مكان على وجه الأرض… أقرب ناس لك مو عليها!
+```
+- [ ] **Description**
+```text
+أغرب الأماكن على وجه الأرض في رحلة وحدة: فوهة الوعبة في السعودية، حفرة دارفازا المشتعلة في تركمانستان، بحيرة نيترون في تنزانيا، جزيرة سقطرى في اليمن، دالول في إثيوبيا، وادي الحيتان في مصر، عين الصحراء في موريتانيا، ومكان واحد ما تتوقعه أبدًا.
+
+فيديو عن أغرب الظواهر الطبيعية في العالم وأسرارها: فوهة أرضيتها بيضاء في قلب الصحراء، نار مشتعلة من سنة 1971، حقيقة صور الطيور المتحجرة، شجرة دم الأخوين وسائلها الأحمر، برك ملونة ما فيها حياة، حيتان لها أرجل وسط الصحراء، ودوائر صخرية عملاقة تشوفها من الفضاء.
+
+الفصول:
+0:00 أقرب ناس لك… مو على الأرض
+0:28 فوهة الوعبة – السعودية
+1:41 حفرة دارفازا المشتعلة – تركمانستان
+2:41 بحيرة نيترون – تنزانيا
+3:55 جزيرة سقطرى وشجرة دم الأخوين – اليمن
+4:58 دالول – إثيوبيا
+6:03 وادي الحيتان – مصر
+7:08 عين الصحراء – موريتانيا
+8:05 وين وصلنا؟
+8:34 نقطة نيمو – المحيط الهادئ
+9:58 أقرب جيرانك
+
+المصادر:
+• فوّهة الوعبة — الاتحاد الدولي للعلوم الجيولوجية (IUGS): https://iugs-geoheritage.org/?p=10739
+• الحفرة المشتعلة (دارفازا) — Smithsonian: https://www.smithsonianmag.com/travel/giant-hole-ground-has-been-fire-more-40-years-180951247/
+• بحيرة نيترون — Smithsonian: https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/
+• بحيرة نيترون (صور الطيور) — National Geographic: https://www.nationalgeographic.com/science/article/lake-that-turns-animals-to-stone-not-so-deadly-as-photos-suggest
+• سقطرى — اليونسكو: https://whc.unesco.org/en/list/1263
+• دالول (دراسة 2019) — Nature Ecology & Evolution: https://pmc.ncbi.nlm.nih.gov/articles/PMC6837875
+• وادي الحيتان — اليونسكو: https://whc.unesco.org/en/list/1186
+• عين الصحراء — ناسا: https://science.nasa.gov/earth/earth-observatory/eyeing-the-richat-structure/
+• نقطة نيمو — Sky at Night Magazine: https://www.skyatnightmagazine.com/earth-from-space/point-nemo
+
+إذا عجبك المقطع اضغط زر اللايك واشترك في القناة 🔔
+
+#أغرب_الأماكن #أغرب_الأماكن_على_الأرض #فوهة_الوعبة
+```
+- [ ] **Thumbnail** — main: `youtube/thumbnail-MAIN.jpg` (owner pick: AZTIKA pointing at the dark spot on the Earth, «وش هنا؟») · A/B Testing (Test & compare) with `thumbnail-N1-raft.jpg` and `thumbnail-N2-aztika-fire.jpg` · backup: `thumbnail-N5-polished.jpg`
+- [ ] **Playlist** — add it to the playlist of its series (or make one: playlists autoplay the next video)
+- [ ] **Audience** — No, it is not made for kids
+
+## 3 · Show more
+- [ ] **Altered or synthetic content** — "No" for our illustrated style. Say **Yes** only if a picture looks like a REAL photo/film of a real person, place or event (YouTube requires it then)
+- [ ] **Tags** (266 chars)
+```text
+أغرب الأماكن على الأرض, اغرب الاماكن في العالم, أغرب الأماكن على وجه الأرض, اغرب الاماكن على كوكب الارض, اغرب الاماكن, فوهة الوعبة, الوعبة, الحفرة المشتعلة تركمانستان, بحيرة نيترون, بحيرة ناترون, جزيرة سقطرى, شجرة دم الأخوين, دالول إثيوبيا, وادي الحيتان, عين الصحراء
+```
+- [ ] **Language** — Arabic · **Caption certification** — none
+- [ ] **Category** — Education · **Type** — None · leave "Problems" empty
+- [ ] **Comments** — on, "Hold potentially inappropriate comments for review"
+- [ ] **Remixing** — allow video and audio remixing
+
+## 4 · Video elements
+- [ ] **Subtitles** — upload `youtube/captions.srt` as Arabic
+- [ ] **End screen** — the last 5 s: Subscribe + "Best for viewer" video (+ a playlist when there is one)
+- [ ] **Cards** — when the story mentions a topic of another video of ours, add a card there
+
+## 5 · Before it goes public
+- [ ] Open the video link (signed in) → ⚙ → Quality: **1440p60** must be in the list (HD processing done)
+- [ ] Visibility → **Schedule** ≈ 9 PM Saudi time (Thu/Fri evening is the Gulf weekend) — or publish by hand then
+
+## 6 · Right after it goes public
+- [ ] **Pinned comment**:
+```text
+أي قصة صدمتك أكثر؟ 👇
+```
+- [ ] Reply to the first comments in the first hour
+
+## 7 · The Shorts (one per day or two, AFTER the long video)
+
+### Short 1 — 1:43–2:20 of the long video
+- [ ] Upload `output\ar-strange-places-short-1.mp4` (1080×1920, 41.9 s)
+- [ ] **Title** (check it, ≤ 100 chars; start with the action)
+```text
+حفرة غاز من سنة 1971 وتوقعوا تطفى بعد كم أسبوع
+```
+- [ ] **Description**
+```text
+سنة 1971، في صحراء تركمانستان، كان فيه فريق سوفييتي يحفر ويدوّر على غاز ونفط. وفجأة، الأرض اللي تحتهم انهارت، والحفّارة كلها طاحت في حفرة كبيرة، والحفرة بدت تطلّع غاز. … والحفّارة اللي طاحت؟
+القصة كاملة في الفيديو الكامل على القناة 👆
+
+#shorts #أغرب_الأماكن #أغرب_الأماكن_على_الأرض #ازتيكا
+```
+- [ ] **Related video** → the long video (this is what sends Short viewers to it)
+- [ ] Schedule it 1–2 days after the previous one, evening Saudi time
+
+### Short 2 — 2:44–3:38 of the long video
+- [ ] Upload `output\ar-strange-places-short-2.mp4` (1080×1920, 59.2 s)
+- [ ] **Title** (check it, ≤ 100 chars; start with the action)
+```text
+بحيرة تحوّل الطيور لحجر؟ الصور المشهورة فيها سر!
+```
+- [ ] **Description**
+```text
+طيور واقفة على صخرة، بس مو حيّة. متحجرة، كأنها تماثيل. … ليش؟
+القصة كاملة في الفيديو الكامل على القناة 👆
+
+#shorts #أغرب_الأماكن #أغرب_الأماكن_على_الأرض #ازتيكا
+```
+- [ ] **Related video** → the long video (this is what sends Short viewers to it)
+- [ ] Schedule it 1–2 days after the previous one, evening Saudi time
+
+### Short 3 — 0:29–1:13 of the long video
+- [ ] Upload `output\ar-strange-places-short-3.mp4` (1080×1920, 48.9 s)
+- [ ] **Title** (check it, ≤ 100 chars; start with the action)
+```text
+حفرة عرضها 2 كيلومتر والسبب مو اللي تتوقعه!
+```
+- [ ] **Description**
+```text
+تخيل إنك ماشي بالسيارة في صحراء مستوية، ما فيها شي، وفجأة الأرض قدامك تختفي. حفرة عَرْضها تقريبًا 2 كيلومتر، وعمقها حوالي 250 متر. … وش صار بعدها؟
+القصة كاملة في الفيديو الكامل على القناة 👆
+
+#shorts #أغرب_الأماكن #أغرب_الأماكن_على_الأرض #ازتيكا
+```
+- [ ] **Related video** → the long video (this is what sends Short viewers to it)
+- [ ] Schedule it 1–2 days after the previous one, evening Saudi time

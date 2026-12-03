@@ -33,7 +33,12 @@ for (const c of chapters) {
   if (!marks.length) marks.push({t: 0, title});
   else if (c.start - marks[marks.length - 1].t >= 10 && meta.duration - c.start >= 10) marks.push({t: c.start, title});
 }
-const chapterLines = marks.length >= 3 ? marks.map((m) => `${mmss(m.t)} ${m.title}`) : [];
+// SEARCHABLE CHAPTER NAMES (owner 2026-12-03): YouTube indexes chapter titles — the director writes
+// youtube/chapters-seo.txt with the names people SEARCH (place + country, person, event), not the video's poetic
+// chapter titles («بحيرة نيترون – تنزانيا», never «بحيرة الحجر»). When it exists it wins.
+const seoChapters = fs.existsSync(path.join(out, 'chapters-seo.txt')) ? fs.readFileSync(path.join(out, 'chapters-seo.txt'), 'utf8').trim().split('\n').filter(Boolean) : [];
+const chapterLines = seoChapters.length >= 3 ? seoChapters : marks.length >= 3 ? marks.map((m) => `${mmss(m.t)} ${m.title}`) : [];
+if (!seoChapters.length && chapterLines.length) console.log('chapters: write youtube/chapters-seo.txt with SEARCHABLE names (place + country / person / event) — the video\'s own chapter titles are used for now');
 fs.writeFileSync(path.join(out, 'chapters.txt'), chapterLines.join('\n') + '\n');
 
 // ---------- captions (≤ 2 lines × 42 chars, ≤ 6 s, break after sentence ends / long pauses)

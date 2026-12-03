@@ -33,3 +33,14 @@ birds are stone statues).
 12 builder runs (shared + 11 chapters), average score 3.9/5, 12 fix rounds in total (C05 0 · C01/C11 2 · the rest 1).
 Voice: re-ingested once (part 2 was a copy of part 1; Al-Wahbah + the recap recorded on day 2) — times shifted by
 script, no chapter rebuilt. Renders: 1 hook preview + 2 full renders (one discarded) + 3 Shorts.
+
+## Fact-check against sources (2026-12-03, youtube/sources.md)
+Confirmed: Al-Wahbah 2 km / 250 m / steam explosion / ~1 million years / IUGS top-100 geoheritage · Darvaza 1971, lit to
+burn off quickly, still burning 50+ years · Natron up to 60 °C, ~75 % of lesser flamingos, ammonia-like alkalinity, the
+photographer posed the birds · Socotra 825 plants, 37 % / 90 % / 95 % (UNESCO) · Dallol 2019 study: no life in the pools
+· Wadi Al-Hitan UNESCO 2005, hind legs, ~40 million years, hundreds of skeletons (sources say 500+), Basilosaurus 15–18 m
+· Eye of the Sahara ~40 km, astronaut landmark since Gemini, eroded dome · Point Nemo 2,688 km, ISS ~400 km.
+Soft spots (in the voice, cannot change): Dallol «حتى في الشتاء… تتعدى 45 درجة» — sources give 46.7 °C as the HOTTEST
+month's average high, not winter · Al-Wahbah «شمال شرق الطائف» — sources say north / north-north-east (~250 km by road)
+· Darvaza's 1971 date is the common account (Soviet records are incomplete) · the Dallol finding was disputed by
+another 2019 study.

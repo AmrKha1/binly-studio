@@ -7,8 +7,9 @@
 //   2. 5 title options (≤ 60 chars, counted) built ONLY from spoken phrases + researched keywords, checked: numbers
 //      exactly as in the transcript, no twist/answer words, no Latin letters on the Arabic channel. --titles = check
 //      your own titles with the same rules (they are listed first).
-//   3. description (hook + keywords in the first 2 lines, short paragraph, chapter timestamps, SOURCES placeholders —
-//      never invented — and the hashtags line) · 4. ~15 tags ≤ 500 chars · 5. exactly 5 hashtags (best 3 first)
+//   3. description: the 2 SEO opening paragraphs from youtube/description-top.md (written by the director: keyword first,
+//      the places/people named, never the narration — checked) + chapters (youtube/chapters-seo.txt: searchable names),
+//      SOURCES (youtube/sources.md), CTA, hashtags · 4. ~15 tags ≤ 500 chars · 5. exactly 5 hashtags (best 3 first)
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -470,24 +471,36 @@ if (tags.length < 12) {
   for (const n of names) if (!n.spoiler) pushT(n.word);
   for (const c of chapters) if (c.id !== hookId && !endIds.has(c.id) && !spoilerIds.has(c.id)) pushT((c.title ?? '').replace(/[؟?]/g, ''));
 } // fewer tags beat off-topic ones
+// DIRECTOR'S PICK (2026-12-03): autocomplete can drag in off-topic phrases (a game, a film) — the director reviews the
+// list once and writes youtube/tags.txt (one per line or comma-separated) / youtube/hashtags.txt; re-runs keep them.
+for (const [f, arr, push] of [['tags.txt', tags, pushT], ['hashtags.txt', hs, null]]) {
+  const own = read(path.join('youtube', f)).split(/[\n,]+/).map((x) => x.trim()).filter(Boolean);
+  if (!own.length) continue;
+  arr.length = 0;
+  if (push) { tagChars = 0; own.forEach(push); } else own.slice(0, 5).forEach((h) => arr.push(h.startsWith('#') ? h : '#' + h.replace(/\s+/g, '_')));
+}
 
 // ---------------------------------------------------------------- description
+// THE OPENING = SEO, NEVER THE NARRATION (owner 2026-12-03: "don't repeat what is in the video, specially in the first
+// 2 paragraphs — they must be high SEO for search and for YouTube to understand what the video is about").
+// The director writes youtube/description-top.md (2 short paragraphs, ~300–600 chars): paragraph 1 opens with the main
+// searched keyword and NAMES the subjects (places + countries / people / events); paragraph 2 says what the viewer
+// learns in searchable words (topic, phenomena, questions people type) without the twist's answer. Checked below:
+// keyword in the first line, no copied narration, the names present, no spoilers / sensitive / Latin / unspoken numbers.
 const okLine = (s) => !sensitive(s).length && !(AR && LATIN.test(s)) && !spoils(s).length && !numIssues(s).length;
-const line1Src = hookSentences.find(okLine) ?? '';
-const line1 = len(line1Src) > 160 ? cutClause(line1Src, 150) + '…' : line1Src;
-const kwStems = new Set(usable.slice(0, 5).flatMap((k) => content(k.phrase).map(stem)));
-const line2 =
-  hookSentences
-    .filter((s) => s !== line1Src && okLine(s))
-    .map((s) => ({s, n: content(s).map(stem).filter((x) => kwStems.has(x) || x === topicStem).length}))
-    .sort((x, y) => y.n - x.n)
-    .find((x) => x.n > 0)?.s ?? (sensitive(TITLE).length ? '' : `${TITLE}.`);
-const line2Short = len(line2) > 160 ? cutClause(line2, 150) + '…' : line2;
-const stops = chapters.filter((c) => c.id !== hookId && !endIds.has(c.id) && !spoilerIds.has(c.id) && okLine(c.title ?? '')).map((c) => c.title.trim());
-const para = AR
-  ? `في هالفيديو: ${sensitive(TITLE).length ? '' : TITLE + '، '}قصة ورا قصة: ${stops.slice(0, 6).join('، ')}${ladder || twistTease ? `… ${fem ? 'والأخيرة' : 'والأخير'} ما تتوقع${fem ? 'ها' : 'ه'}.` : '.'}`
-  : `In this video: ${TITLE}, story by story: ${stops.slice(0, 6).join(', ')}${ladder || twistTease ? "… and the last one you won't expect." : '.'}`;
-let chapterLines = read(path.join('youtube', 'chapters.txt')).trim().split('\n').filter(Boolean);
+const topText = read(path.join('youtube', 'description-top.md')).trim();
+const PLACEHOLDER = AR ? '[اكتب أول فقرتين للبحث في youtube/description-top.md — مو كلام الفيديو]' : '[write the 2 SEO opening paragraphs in youtube/description-top.md — not the narration]';
+const top = topText || PLACEHOLDER;
+const topLines = top.split('\n').filter((l) => l.trim());
+const line1 = topLines[0] ?? '';
+const line2Short = topLines[1] ?? '';
+// copied narration: any 5 words in a row that also stand in the transcript or the script
+const normW = (s) => s.replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const spokenGrams = new Set();
+for (const src of [tLines.map((l) => l.text).join(' '), script]) { const w = normW(src); for (let i = 0; i + 5 <= w.length; i++) spokenGrams.add(w.slice(i, i + 5).join(' ')); }
+const copiedFrom = (s) => { const w = normW(s); for (let i = 0; i + 5 <= w.length; i++) { const g = w.slice(i, i + 5).join(' '); if (spokenGrams.has(g)) return g; } return null; };
+let chapterLines = read(path.join('youtube', 'chapters-seo.txt')).trim().split('\n').filter(Boolean);
+if (chapterLines.length < 3) chapterLines = read(path.join('youtube', 'chapters.txt')).trim().split('\n').filter(Boolean);
 if (!chapterLines.length) {
   const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const marks = [];
@@ -500,8 +513,21 @@ if (!chapterLines.length) {
 const L = AR
   ? {chapters: 'الفصول:', sources: 'المصادر:', src: (i) => `• [المصدر ${i}: اسم المصدر — الرابط]`, cta: 'إذا عجبك المقطع اضغط زر اللايك واشترك في القناة 🔔'}
   : {chapters: 'Chapters:', sources: 'Sources:', src: (i) => `• [Source ${i}: name — link]`, cta: 'If you enjoyed it, like and subscribe 🔔'};
-const description = [line1, line2Short, '', para, '', ...(chapterLines.length ? [L.chapters, ...chapterLines, ''] : []), L.sources, L.src(1), L.src(2), L.src(3), '', L.cta, '', hs.slice(0, 3).join(' ')].join('\n');
+const description = [top, '', ...(chapterLines.length ? [L.chapters, ...chapterLines, ''] : []), L.sources, L.src(1), L.src(2), L.src(3), '', L.cta, '', hs.slice(0, 3).join(' ')].join('\n');
 const descIssues = [];
+if (!topText) descIssues.push('no youtube/description-top.md — write the 2 SEO opening paragraphs (keyword first, name the places/people, never the narration)');
+else {
+  const cp = copiedFrom(top);
+  if (cp) descIssues.push(`the opening copies the narration («${cp}…») — rewrite it in search words`);
+  const kw = usable[0]?.phrase ?? TITLE;
+  const first = normW(line1).join(' ');
+  if (!normW(kw).every((w) => first.includes(w.slice(0, Math.max(3, w.length - 2))))) descIssues.push(`the first line should contain the main searched keyword «${kw}»`);
+  const nm = names.filter((n) => !n.spoiler).map((n) => n.word);
+  const missing = nm.filter((w) => !normW(top).join(' ').includes(normW(w).join(' ')));
+  if (nm.length && missing.length > nm.length / 2) descIssues.push(`the opening names too few of the video's subjects (missing: ${missing.slice(0, 6).join('، ')})`);
+  for (const l of topLines) if (!okLine(l)) { const why = [...sensitive(l).map((w) => `sensitive word ${w}`), ...spoils(l).map((w) => `gives away the ending: ${w}`), ...(AR && LATIN.test(l) ? ['Latin letters'] : []), ...numIssues(l).map((n) => `number not spoken: ${n}`)]; descIssues.push(`opening line «${l.slice(0, 40)}…»: ${why.join('; ')}`); }
+}
+for (const c of chapterLines) if (!read(path.join('youtube', 'chapters-seo.txt')).trim()) { descIssues.push('chapters use the video\'s own titles — write youtube/chapters-seo.txt with SEARCHABLE names (place + country / person / event)'); break; }
 for (const c of chapterLines) { const sw = sensitive(c); if (sw.length) descIssues.push(`chapter line has a sensitive word (${sw.join(', ')}): «${c}» — rename that chapter`); }
 if (AR && LATIN.test(description.replace(/https?:\/\/\S+/g, ''))) descIssues.push('Latin letters outside source links');
 const dn = numIssues(description.split(L.chapters)[0]);

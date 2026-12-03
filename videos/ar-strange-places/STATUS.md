@@ -48,3 +48,5 @@ Owner: full autonomy ("you are the director… I leave you in charge"). Flow con
 ## 2026-12-02 — gate GO (round 3), chapter-1 preview rendered (videos/ar-strange-places/output/ar-strange-places-part-0-28.17-preview.mp4). STOP 2: waiting for the owner on the feel → then full render `node tools/cloud.mjs render ar-strange-places`.
 
 ## 2026-12-03 — FINAL MASTER v2: videos/ar-strange-places/output/ar-strange-places.mp4 (2560×1440 60, 2.08 GB, −14.0 LUFS / −1.4 dBTP, QA clean: no empty/black/frozen; motion inside the reference). v1 = superseded (empty ocean frame 330.5 + unmuted «الجثث»). Fixed: C06 S10 dive, C04 pill «تحفظ الطيور», censor mute 204.67. Open QA notes (kit-wide, for /improve-studio): small cues (ding/ping/glass/water/tick) 2–5 dB under target; slam/sparkle loud on phone. STOP 3: owner watches → then Short + upload pack.
+
+## 2026-12-03 — DELIVERED: master + 3 Shorts (Darvaza 41.9 s · Natron 59.2 s · Al-Wahbah 48.9 s) + 7 thumbnails (A1 main) + seo.md + captions.srt + CHECKLIST.md + REPORT.md. Open: description SOURCES placeholders (owner adds real links or deletes them).
