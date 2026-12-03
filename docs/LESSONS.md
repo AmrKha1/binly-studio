@@ -5,7 +5,7 @@
 every fix, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
 delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
-**ARABIC VIDEOS FINISHED: 3** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
+**ARABIC VIDEOS FINISHED: 4** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30, ar-strange-places 2026-12-03) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
 > Where one contradicts PLAYBOOK / RETENTION / BUILDER, the docs win — lines marked (old style) are history only.
 
@@ -96,3 +96,11 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - ASR can drop the first seconds of the voice (0–7.7 s here): hand-time the hook and add the missing lines to captions.srt.
 - Short: when the story ends on a chapter wipe, use `holdAt` to freeze the last good frame while the voice finishes.
 - (reverted 2026-11-30) A lighter master (higher CRF) was tried on ar-biggest-heists; the owner wants the CRF 12 master — never raise the CRF.
+
+## ar-strange-places (2026-12-03)
+- A recorded part can be a byte-copy of another (2.wav = 1.wav): check part durations/hashes at ingest. A late re-recorded part was absorbed WITHOUT rebuilding chapters: every absolute time in a `const T = {…}` table + a two-delta shift script (videos/ar-strange-places/shift-times.mjs) + recompile → 0 weak on sync-check.
+- A GLOBE as the game board (GlobeBoard: pins, route, rule-tablet chips) + one motif object (the cracked RuleTablet: expectation → crack → truth) gave a 7-place list one spine; reusable for any "places" video.
+- QA "near-empty" caught a camera move that slid a background layer OFF screen (C06 deep-ocean dive): any translated background must still cover the frame at both ends of the move — check both end stills.
+- (owner 2026-12-03, limited internet) cloud.mjs render now downloads ONLY the QA report; `node tools/cloud.mjs fetch <slug>` downloads the video only when it is the final upload. Never download a master that will be replaced (v1 + a failed retry wasted ~4 GB here).
+- Shorts: a Short that starts on a chapter's spoken title opens on the StripeWipe (first frame = yellow stripes) and the subtitles carry the word before `from` → start on the first real sentence after the title and drop words with s < from; check first + freeze frames on preview stills before rendering.
+

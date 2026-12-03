@@ -1,6 +1,7 @@
 # plan — «أغرب الأماكن على الأرض» (ar-strange-places · AZTIKA night look)
 
-**Logline:** a journey across the strangest places on our planet, each one breaking a bigger rule of how Earth should
+**Logline:** رحلة لأغرب الأماكن على كوكبنا، وكل مكان يكسر قاعدة: حفرة في نص الصحراء فتحتها المويه، نار توقعوا تطفى بعد كم أسبوع وصارت أكثر من 50 سنة، بحيرة تحوّل الطيور لحجر، جزيرة كأنها كوكب ثاني، مويه ما فيها شي حي، حيتان لها رِجُول في قلب الصحراء، وعين ضخمة ما يبان شكلها إلا من فوق… وفي الآخر المكان اللي أقرب ناس لك فيه مو على الأرض.
+**Logline (en, director):** a journey across the strangest places on our planet, each one breaking a bigger rule of how Earth should
 work: a desert crater opened by WATER, a fire that was meant to last weeks and burns for 50 years, a lake that kills yet is
 the safest nursery, an island of life found nowhere else, coloured pools where life refuses to live, whales with legs in
 the Sahara, an eye you can only see from space — and at the end, a point in the ocean where the nearest humans are above
