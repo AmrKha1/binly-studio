@@ -1,0 +1,289 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 741.44,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "recap",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "THE RECAP — NightSky + GridFloor wide + BrainBoard (all 10 icons in their sockets, each with its red «خلل؟» tag, from board.json), the camera pulled back to the WHOLE arc (zoom ≈0.9). ≈741.40 «عشرة» WordPop (y≈110, size 120) «عشرة» GOLD 741.40 · «أشياء» 742.00 · «يسويها» 742.70 · «مخك» 743.25; BrainBoard recapAt 741.60: every socket pulses in order 1 → 10, 0.35 s apart, its name pill pops again (a tick each; ends 745.10)",
+   "beats": [
+    741.6,
+    742.7
+   ],
+   "host": [
+    {
+     "at": 741.44,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents the full board — small, so the arc stays clear"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 743.96,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "recap",
+   "drift": false,
+   "note": "the camera HOPS along the arc on the spoken verbs (brainCamT focus, eased 0.5 s each, zoom 1.3; the recap pulses keep running underneath): ≈743.85 «ينسّيك» → sockets 1–2 (door, tongue) flare together; ≈744.80 «ويوهمك» → sockets 5–6 (red car, eye) flare; ≈745.90 «ويخترع لك اهتزازات» → socket 4: the phone icon BUZZES (shake + buzz)",
+   "beats": [
+    744.8,
+    745.9
+   ],
+   "host": [
+    {
+     "at": 744.8,
+     "pose": "list",
+     "why": "counts the brain's tricks on his fingers"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 747.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "drift": false,
+   "flow": "object",
+   "fallback": "retro-tv missing → drawn boxy old TV with a gold rim and two antennae, a red-tinted glowing screen",
+   "note": "≈747.50 «ويعرض لك أفلام إحراج» the camera lands on socket 9 (moon): a small retro-tv (art, h≈280) pops up out of the socket playing a tiny red-tinted scene (the C10 cashier moment, drawn tiny: a figure waving «بالعافية»-style); ≈749.60 «2 الفجر» red NPill «الساعة 2 الفجر» (48) pops under the TV (pop) and a tiny clock tick",
+   "beats": [
+    749.6
+   ],
+   "host": [
+    {
+     "at": 748.9,
+     "pose": "shrug",
+     "why": "the 2 AM embarrassment — a shrug, the joke"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 750.54,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "twist",
+   "drift": false,
+   "note": "THE FLIP — NEAR-SILENCE 750.54–751.40 (ambience out, only a low hum): the camera pulls back to the WHOLE board; all 10 red «خلل؟» tags glitch together once (RGB flicker, ONE soft glitch buzz 750.60) — the case against your brain. ≈751.45 «ولا وحدة» WordPop (y≈110, size 120) «ولا» GOLD 751.45 · «وحدة» 751.75 · «منها» 752.40 · «خلل» 752.62; ≈752.72 THE CASCADE: BrainBoard flipAt = items 1→10 at 752.72 · 752.87 · 753.02 · 753.17 · 753.32 · 753.47 · 753.62 · 753.77 · 753.92 · 754.07 (right → left): each red tag flips (scaleX through 0, swish + ding) to its truth — gold shield ✔ «يحميك» or green battery «يوفر» (board.json tag)",
+   "beats": [
+    751.45,
+    752.72
+   ],
+   "host": [
+    {
+     "at": 750.54,
+     "pose": "think",
+     "why": "near-silence — look at all those «خلل؟» tags"
+    },
+    {
+     "at": 752.72,
+     "pose": "wow",
+     "why": "every tag flips"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 753.08,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "thesis",
+   "drift": false,
+   "note": "the flips keep landing to 754.07 while the camera pushes slowly in toward the brain (1.0 → 1.15). ≈753.30 «مخك» the brain's glow turns warm gold (shimmer); ≈754.55 «يحميك» the 5 shields (sockets 4 · 6 · 8 · 9 · 10) pulse gold together + gold NPill «يحميك» (52) under the brain's left side; ≈755.25 «يوفر طاقته» the 5 batteries (1 · 2 · 3 · 5 · 7) charge up green together (fill + power-up chime) + green NPill «يوفر طاقته» (52) under the right side",
+   "beats": [
+    753.3,
+    754.55,
+    755.25
+   ],
+   "host": [
+    {
+     "at": 754.55,
+     "pose": "joy",
+     "why": "the thesis lands — your brain protects you"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 756.24,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "drift": false,
+   "note": "THE TURN — the warm light DRAINS: the sockets dim, Rays dark (cold red-violet) behind, the camera pushes in on the brain alone (1.15 → 1.45, eased). ≈756.40 «السؤال الخطير» WordPop (y≈120, size 130) «السؤال» white 756.40 · «الخطير» RED 756.95 (one low boom, no flash); ≈758.15 «ينخدع بهالسهولة» the brain wobbles woozily — its glow flickers gold ↔ red twice and a small grey «؟» bobs over it",
+   "beats": [
+    756.95,
+    758.15
+   ],
+   "host": [
+    {
+     "at": 756.24,
+     "spot": "sideRight",
+     "pose": "doubt",
+     "why": "«السؤال الخطير» — suspicious"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 759.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "flow": "object",
+   "fallback": "puppet-cross missing → drawn wooden marionette control bar (a gold-rimmed cross) with four thin gold strings; money-pile = library art",
+   "note": "THE PUPPET STRINGS (BrainBoard stringsAt 759.40) — ≈759.40 «تتوقع» the puppet-cross (art, h≈300) slides DOWN into the top of frame and four thin gold strings drop onto the brain (swish); the brain sways once like a marionette; ≈760.80 «يستغل» the cross tilts — the brain tilts with it (creak); ≈761.85 «شركات» three cold glass office towers rise behind the stage (NightCity front layer, red-violet windows, no logos, no letters); ≈762.75 «ملايين» a money-pile (library art, h≈220) rises at the towers' feet with coin glints (coin clinks); ≈763.70 «علماء نفس» two faceless figures appear at the top edge HOLDING the cross: a businessman (suit, red tie, red rim) and a scientist (labcoat, clipboard, red rim) — upper bodies only",
+   "beats": [
+    760.8,
+    761.85,
+    762.75,
+    763.7
+   ],
+   "host": [
+    {
+     "at": 760.8,
+     "pose": "scared",
+     "why": "someone is pulling the strings"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 764.52,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "the camera follows the strings DOWN (move() 0.7 s): YouPerson stands in front of the dim board (h≈520, x≈900); one gold string from the cross is tied to his wrist. ≈765.20 «تلعب» the string tugs — his arm jerks up (eased, not snapped); ≈766.45 «وتخليك تصرف» his hand opens a wallet (prop money); ≈767.30 «فلوس أكثر» bills burst out and flutter up toward the towers (FlyingBills, cash sound) + red NPill «فلوس أكثر» (48)",
+   "beats": [
+    765.2,
+    766.45,
+    767.3
+   ],
+   "host": [
+    {
+     "at": 764.52,
+     "pose": "point",
+     "why": "points at «you» on the strings"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 768.06,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "THE TEASE — the scene darkens; a MysteryBox «؟» (kit, size 260) drops onto the floor in front (thump), the puppet-cross silhouette glowing faintly behind its «؟»; ≈768.80 «الفيديو الجاي» white NPill «الفيديو الجاي» (52) pops under it",
+   "beats": [
+    768.8
+   ],
+   "host": [
+    {
+     "at": 768.06,
+     "pose": "higher",
+     "why": "«موضوع الفيديو الجاي» — points up at the box"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 769.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "list",
+   "note": "THE COMMENT PROMPT — home stage purple: ≈769.50 «اكتب لي» a glossy comment panel (night-ui MessageCard kind chat, w≈820, x≈760, y≈420) pops with a faceless avatar (gold rim) and a blinking typing cursor; ≈770.10 white NPill «التعليقات» (48) on the panel's top; ≈771.60 «من العشرة» the 10 board icons pop under the panel as a row of small glass chips (0.06 s apart, ticks); ≈772.50 «اليوم أو أمس» two chips light gold and fly into the panel (the avatar's answer, pop pop); ≈774.45 «أكثر من واحد» two more chips light and fly in (pop pop)",
+   "beats": [
+    771.6,
+    772.5,
+    774.45
+   ],
+   "host": [
+    {
+     "at": 769.56,
+     "pose": "you",
+     "why": "asks the viewer"
+    },
+    {
+     "at": 773.7,
+     "pose": "viewer",
+     "why": "«وأنا متأكد» — a knowing wink"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 775.38,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "signoff",
+   "drift": false,
+   "note": "SIGN-OFF — back to the BrainBoard, all 10 sockets glowing their truths (gold shields, green batteries), Rays dark + Bokeh, the camera pulls back slowly with the board raised (zoom ≈0.8, so AZTIKA's head stays BELOW socket 10); ≈776.30 «مقطعنا» the nerve lines glow one last time (soft shimmer)",
+   "beats": [
+    776.3
+   ],
+   "host": [
+    {
+     "at": 775.38,
+     "spot": "sideLeft",
+     "pose": "awe",
+     "why": "back view, looks up at the glowing brain (the ending)"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 776.86,
+   "custom": true,
+   "cta": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "signoff",
+   "drift": false,
+   "ok": "custom CtaBoard + «في أمان الله» per the voice (CTA standard, the LAST shot, holds the 5 s tail)",
+   "note": "CTA (= CtaShot: NightSky + GridFloor + kit CtaBoard {at 776.90, like 778.56 («اللايك» 778.66), sub 779.02 («واشترك» 779.12), bell 779.50 («القناة» 779.58)}) — like + «اشترك» on golden podiums, each PRESSED on its word, the bell rings, gold arrows point DOWN. ≈781.15 «في أمان الله» WordPop GOLD «في أمان الله» (size 120, y 170, centred over the board — never over the buttons): «في» 781.15 · «أمان» 781.38 · «الله» 781.68. Holds to the end + the 5 s tail (video.json tail 5), silent after the last sound",
+   "beats": [
+    778.56,
+    779.02,
+    779.5,
+    781.15
+   ],
+   "host": [
+    {
+     "at": 778.4,
+     "pose": "higher",
+     "why": "«اضغط زر اللايك» — points at the like button"
+    },
+    {
+     "at": 779.7,
+     "pose": "lower",
+     "why": "the arrows point down to the real buttons"
+    },
+    {
+     "at": 781.15,
+     "pose": "welcome",
+     "why": "«في أمان الله» — waves goodbye"
+    }
+   ]
+  }
+ ]
+}

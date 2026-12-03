@@ -1,0 +1,344 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 425.22,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (chapter 7 title): NightSky + GridFloor wide + BrainBoard (board.json — sockets 1–6 filled + red tags), brainCamT focus {at: 425.22, n: 7} (continues C07's glide); socket 7 glows an empty gold «؟» (titleAt 425.22, ring pulse); WordPop (y≈190, size 130): «التشبع» gold 425.22 · «الدلالي» white 426.30",
+   "beats": [
+    426.3
+   ],
+   "host": [
+    {
+     "at": 425.22,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents chapter 7's socket"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 426.98,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "drawn evening library: a long wooden table, warm desk lamps, tall dark bookshelves",
+   "note": "PlateWorld natural bg/study-table.jpg (slow push, s 1.05 → 1.12) + PlateFx dust (lamp motes). YouPerson sits at the table (sit, x≈1250) with a cup in front of him. ≈427.15 «جرب معي» (AZTIKA turns to the viewer); ≈428.20 «قل كلمة» YouPerson lifts a spoon out of the cup (silver-spoon art in hand, a gleam + glint sound); ≈428.85 «ملعقة» a speech Bubble «ملعقة» (64) pops from him + a bright cyan 'meaning' thread (NeuronPath, full strength) lights between the bubble and the spoon; ≈429.30 «عادي» a small green ✔ on the bubble (ding); ≈430.20 «قلها بسرعة» the camera starts pushing INTO the bubble",
+   "beats": [
+    427.15,
+    428.2,
+    428.85,
+    429.3,
+    430.2
+   ],
+   "host": [
+    {
+     "at": 427.15,
+     "pose": "you",
+     "why": "«جرب معي الحين» — invites the viewer to try it"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 431,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "count",
+   "in": {
+    "kind": "cut"
+   },
+   "flow": "object",
+   "fallback": "silver-spoon missing → drawn shiny silver spoon (bevel, highlight stripe)",
+   "note": "INSIDE THE BUBBLE (continues the push, no dissolve): a clean dark silver-cyan stage (soft cyan bokeh). The word «ملعقة» big (GlowText 150, x≈820 y≈480) and the silver-spoon HeroObject on a HoloRing (x≈1350, h≈380), joined by the bright cyan meaning thread. ≈431.00 «عشرين» gold NPill «عشرين مرة» (56) top; ≈432.60 / 433.30 / 434.05 / 434.85 «ملعقة» ×4: the word STAMPS again each time (press 1.3 → 1, a stamp thud) leaving a fading ghost echo trail behind it; a small tick counter under the pill (48) clicks ×1 ×2 ×3 ×4 and then keeps ticking faster after 434.85 (passing values only — it never holds a number); with each stamp the meaning thread to the spoon flickers dimmer (weak 0 → 0.5)",
+   "beats": [
+    431,
+    432.6,
+    433.3,
+    434.05,
+    434.85
+   ],
+   "host": [
+    {
+     "at": 433.3,
+     "pose": "list",
+     "why": "counts the repetitions on his fingers"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 435.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "signature": true,
+   "idea": "the word «ملعقة» repeated until its meaning thread to the spoon snaps and its letters drift apart into meaningless sound-wave shapes",
+   "note": "★ SIGNATURE (brief). Same stage continues. ≈435.40 «عند المرة» the tick counter races; ≈436.20 «الخمسطعش» it is REPLACED by a gold NPill «المرة الخمسطعش تقريباً» (48) — the spoken words, no held number; ≈437.30 «شي غريب» the word shivers, the meaning thread SNAPS (crackle), the spoon greys out and dims; ≈439.05 «تفقد معناها» PAYOFF: the letters of «ملعقة» come apart — each letter its own glyph, drifting away from the others, turning slowly, losing their glow; ≈440.20 «مجرد أصوات» the drifting letters melt into cyan sound-wave squiggles and abstract shapes — nothing readable left",
+   "beats": [
+    436.2,
+    437.3,
+    439.05,
+    440.2
+   ],
+   "host": [
+    {
+     "at": 437.3,
+     "pose": "react",
+     "why": "something strange happens to the word"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 441.32,
+   "custom": true,
+   "mode": "text",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "Same stage: the squiggles snap back into two halves as the voice splits the word: ≈441.25 «مِل» (right side, x≈1150, 130) · ≈441.60 «عَقة» (left side, x≈700, 130) — a gap between them, each wobbling on its own; the grey spoon turns over slowly like an alien object; ≈442.75 «وش هذي الكلمة أصلاً؟» a big gold «؟» (160) pops in the gap",
+   "beats": [
+    441.25,
+    441.6,
+    442.75
+   ],
+   "host": [
+    {
+     "at": 442.75,
+     "pose": "doubt",
+     "why": "«وش هذي الكلمة أصلاً؟» — the word looks alien"
+    }
+   ],
+   "ok": "the word itself splitting in two is the point («مِل… عَقة» spoken in halves) — the chapter's one word-led shot"
+  },
+  {
+   "id": "S6",
+   "start": 444.06,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "reveal",
+   "note": "the halves and squiggles are sucked into a tall glass (silver-cyan, on a HoloRing, x≈1180): ≈444.30 «ظاهرة» the glass fills fast with many tiny «ملعقة» words (fill sound); ≈445.30 «التشبع» it is FULL — new words overflow and slide off the rim (saturated) + WordPop (y≈190, size 130) «التشبع» gold 445.30 · «الدلالي» white 445.90",
+   "beats": [
+    444.3,
+    445.3,
+    445.9
+   ],
+   "host": [
+    {
+     "at": 445.3,
+     "pose": "present",
+     "why": "presents the name of the effect"
+    },
+    {
+     "at": 446.5,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 446.5,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "SunsetWorld town (warm orange). The gold «التشبع الدلالي» carried from S6 shrinks to a gold NPill floating right. ≈448.65 «ليون جاكوبوفيتس جيمس» StoryPerson scientist (labcoat, glasses, cyan rim, x≈900) walks in + white NPill «ليون جاكوبوفيتس جيمس» (48); ≈450.45 «رسالة الدكتوراه» a thick bound thesis (HeroObject draw: dark-blue book, gold-embossed spine, h≈260) drops into his hands and a grad cap pops onto his head (sparkle); ≈451.95 «سنة 1962» YearBadge «1962» counts back from 2026 (accelerating) and lands ≈452.36 at x≈1560 y≈230; the gold term pill slides onto the thesis cover",
+   "beats": [
+    448.65,
+    450.45,
+    451.95
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 452.9,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "note": "opens on a drawn close of YouPerson's head + shoulders at the study lamp (no plate) — ≈452.85 «ومن التفسيرات» HeadPortal (at 452.85, dur 0.9) → MindWorld tone teal (silver-cyan accents). PARTS FIRST: ≈455.65 «الخلايا العصبية» a cluster of 5 glowing neurons lights up centre + cyan NPill «الخلايا العصبية» (48); ≈457.45 «معنى الكلمة» a small silver spoon icon glows inside the cluster (the meaning); the word «ملعقة» arrives from the right as a bright pulse along a NeuronPath → the cluster flashes, the spoon icon lights (meaning delivered, soft zap)",
+   "beats": [
+    452.85,
+    455.65,
+    457.45
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 458.4,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "story",
+   "note": "same cluster, close. ≈458.30 «تتعب من التكرار» pulses arrive faster and faster (a zap each); the neurons droop — their glow dims, tiny sweat drops, a sleepy «z» icon; ≈459.45 «فإشارتها تضعف» every new pulse is weaker (NeuronPath weak 0.2 → 0.9), its arrival flash smaller; ≈460.85 «شوي شوي» the spoon icon fades in 3 steps (a soft tick each); ≈462.30 «بدون معنى» the last pulse arrives as a bare grey sound-wave squiggle — the spoon icon is gone, the cluster dark, a grey «؟»",
+   "beats": [
+    458.3,
+    459.45,
+    460.85,
+    462.3
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 463.94,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "a calm therapy room (RoomWorld, soft evening, a plant, two armchairs): a therapist (StoryPerson woman + hijab, glasses, clipboard, cyan rim, left-centre x≈820) and a client (StoryPerson man, cyan rim, x≈1350). ≈465.40 «في العلاج» green NPill «العلاج» (48) top; ≈466.50 «المشاعر السلبية» over the client's head a heavy dark-red spiky cloud with a jagged scribble word-shape inside (unreadable), trembling; ≈468.60 «كلمات معينة» he repeats it — 3 pulses, each shrinks the cloud and turns it lighter, red → calm cyan; ≈470.20 «تأتأة» white NPill «تأتأة» (48) beside him; his speech line's stutter-wave smooths into a calm line",
+   "beats": [
+    465.4,
+    466.5,
+    468.6,
+    470.2
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 471.16,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn library, wider",
+   "note": "bg/study-table.jpg again, wider (glide along the table). ≈472.55 «كريس مولان» StoryPerson scientist (man, labcoat, glasses, clipboard, cyan rim) at the table's end + white NPill «كريس مولان» (48); ≈473.95 «يكتبون نفس الكلمة» three participants (StoryPerson man / woman / man, cyan rim) write — on each paper identical handwriting rows appear line by line (the same scribble shape, nothing readable), pen-scratch ticks; ≈475.50 «مرة ورا مرة» the rows multiply fast, pages stack up beside them",
+   "beats": [
+    472.55,
+    473.95,
+    475.5
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 476.84,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "lineup",
+   "note": "the three participants as round glowing portrait frames in a row (Lineup look, StoryPerson busts, x 640 / 960 / 1280). ≈476.75 «وحوالي ثلثين» TWO of the three light gold with a swirl «؟!» over their heads, the third stays grey (the ⅔ as a picture); ≈477.60 gold NPill «حوالي ثلثين» (56) above; ≈479.40 «حسوا بشي غريب» the two shiver, the handwriting under their frames wobbles",
+   "beats": [
+    476.75,
+    477.6,
+    479.4
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 480.42,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "a participant's page, close: one handwritten word-shape (scribble, unreadable) glowing warm gold with a tiny home icon (familiar). ≈480.30 «كلمة يعرفونها» the warm glow breathes; ≈482.65 «فجأة غريبة» a Magnifier slides over it: inside the lens the strokes twist into alien cyan glyph shapes, the warm glow drains; ≈483.95 «لأول مرة» the participant's head (edge of frame) pops a sparkle and leans back + white NPill «لأول مرة» (48)",
+   "beats": [
+    480.3,
+    482.65,
+    483.95
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 485.48,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "note": "NightSky + cyan Rays; NEAR-SILENCE 485.10–486.60. ≈486.60 «جامي فو» WordPop «جامي فو» gold (140, x≈1300) + RevealRing, a ✦ 'new' icon beside it; ≈487.55 «عكس الديجافو» a vertical glowing mirror line drops at x≈960 and on the other side a white «ديجافو» card (100) with a ⟳ 'seen before' icon appears as its reflection; ⇄ arrows between them; ≈488.60 «بالضبط» the mirror line flashes (ding)",
+   "beats": [
+    486.6,
+    487.55,
+    488.6
+   ],
+   "host": [
+    {
+     "at": 485.4,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the new name «جامي فو»"
+    },
+    {
+     "at": 488.6,
+     "pose": "point",
+     "why": "points at the mirror — exactly the opposite"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 489.24,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "flow": "object",
+   "fallback": "gold-trophy (library) missing → HeroObject draw: a gold cup trophy",
+   "note": "gold Rays + Bokeh. ≈489.15 «وأبحاث مولان» the gold-trophy (library art, h≈420, x≈1150) rises on a HoloRing; ≈491.50 «إيغ نوبل» gold NPill «جائزة إيغ نوبل» (56) under it + RevealRing; ≈494.20 «تضحكك» a small StoryCrowd along the bottom (cyan rim) bursts out laughing (cheer, bouncing, sparkles); ≈495.30 «تخليك تفكر» they freeze — a small gold lightbulb pops over every head (pop pop pop)",
+   "beats": [
+    491.5,
+    494.2,
+    495.3
+   ],
+   "host": [
+    {
+     "at": 493.5,
+     "pose": "joy",
+     "why": "laughs with the crowd"
+    },
+    {
+     "at": 495.3,
+     "pose": "think",
+     "why": "«تخليك تفكر»"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 496.18,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BOARD RETURN: NightSky + GridFloor wide + BrainBoard (board.json), brainCamT focus {at: 496.18, n: 7}. ≈496.70 «وصلنا» the silver-spoon icon flies out of the brain and SNAPS into socket 7 (pressIn, thump, ring pulse, nerve line flashes) + NPill «التشبع الدلالي» (48) — board item 7 at = 496.70; ≈497.40 «لعكس الديجافو» the red «خلل؟» GlitchTag (mini) hangs on socket 7 (glitch buzz) — tagAt = 497.40; ≈498.80 «للديجافو» the camera glides toward socket 8 (empty «؟», a faint ⟳ shimmer over it) — C09 opens there",
+   "beats": [
+    496.7,
+    497.4,
+    498.8
+   ],
+   "host": [
+    {
+     "at": 496.9,
+     "pose": "point",
+     "why": "points at the newly filled socket 7"
+    }
+   ],
+   "in": "match"
+  }
+ ]
+}

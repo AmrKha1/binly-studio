@@ -1,0 +1,270 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 108.98,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (title): NightSky + GridFloor wide + BrainBoard (board.json — #1 already snapped with its red tag, #10 padlocked, the rest ghost «؟»). brainCamT focus n=2 at 108.98 (eased travel from socket 1, 0.8 s, zoom ≈1.25 — socket 2 right of centre). titleAt 108.98: socket 2 glows teal #4FE3C1 «؟» + ring pulse. WordPop (size 120, bottom band y≈950, never over a socket or the brain): «على» white 108.98 · «طرف» white 109.41 · «لساني» gold 109.80. Exit: flyOut of the title 110.20",
+   "beats": [
+    109.41,
+    109.8
+   ],
+   "host": [
+    {
+     "at": 109.55,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the next socket"
+    },
+    {
+     "at": 110.32,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 110.32,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "cafe-evening missing → RoomWorld warm with drawn string lights (gold bulbs), a round table and two chairs, plants; film-clapper missing → drawn black/white clapper with no writing",
+   "note": "PlateWorld natural bg/cafe-evening.jpg (slow push 1.0 → 1.08, pan slightly R → L) + PlateFx dust (light, warm). At the round table: YouPerson sit (x≈760, facing right) and the FRIEND (StoryPerson man + ghutra, cyan rim #7FD8FF, sit, x≈1220, flip). 110.32 «تسولف» they talk (YouPerson pose talk, friend nods). 111.48 «ذاك الممثل» a THOUGHT bubble (dotted tail) grows from YouPerson's head (x≈760, y≈300, w≈420): inside, a faceless actor silhouette (StoryPerson man, gold glint star beside him) in a gold film frame. 113.20 «ذاك الفيلم» film-clapper (art, h≈120) claps inside the bubble. 114.84 «يبدا بحرف» YouPerson pose point-up + speech Bubble (size 64) «يبدا بحرف السين!»; 115.18 a big gold «س» (GlowText 150, gold) pops beside the bubble",
+   "beats": [
+    111.48,
+    113.2,
+    114.84,
+    115.18
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 115.88,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn cafe, blurred",
+   "note": "same cafe plate, PUSH IN on YouPerson (waist-up, x≈900); the friend soft at the right edge waiting (a tiny «…» bubble 118.0). 115.88 «الاسم موجود» a GOLD glowing capsule (w≈360, h≈90) floats above his head — inside it only BLURRED glowing strokes (no readable letters), it flickers in and out (shimmer). 116.94 «تحسه» his hand rises toward it (pose up). 117.97 «تلمسه» fingertips stop just short — sparks crackle in the tiny gap (zap). 118.64 «تقريباً» the capsule jiggles teasingly. 119.46 «مو راضي يطلع» it sinks DOWN into his head like a submarine (move, eased, 0.5 s, blub); 119.76 facepalm",
+   "beats": [
+    116.94,
+    117.97,
+    118.64,
+    119.46
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 120.32,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "note": "REVEAL: teal Rays (tone cyan, slow spin) + MindWorld-teal haze. 121.76 «علم النفس» white NPill «علم النفس» (48) drops at the top (y≈160). 122.42 «حالة» HeroObject draw = BrainBoard's 'bubble-sin' icon (a glossy teal speech bubble with a gold «س» on it — export the draw from BrainBoard), x≈1100, y≈470, h≈420, glow #4FE3C1, enter rise + RevealRing (teal). WordPop (size 120, y≈900): «حالة» white 122.42 · «طرف» white 123.18 · «اللسان» gold 123.52",
+   "beats": [
+    121.76,
+    122.42,
+    123.18,
+    123.52
+   ],
+   "host": [
+    {
+     "at": 120.32,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the name of the feeling"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 124,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "note": "same teal stage, the camera slides LEFT: the bubble-«س» hero slides to the right edge (move, 0.6 s) and calms (glow steadies). 125.44 «بداية زهايمر» at centre-right (x≈1150) a GREY dim brain (drawn, flat grey, faded, no cracks/gore) + grey NPill «زهايمر» (48) under it pop in. 125.72 «زهايمر» a red ✖ Stamp presses onto it (thump) and the grey card flies out down (flyOut) — the teal bubble glows brighter",
+   "beats": [
+    125.44,
+    125.72
+   ],
+   "host": [
+    {
+     "at": 124,
+     "pose": "welcome",
+     "why": "«وتطمّن» — reassures the viewer"
+    },
+    {
+     "at": 126.16,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 126.16,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "chart",
+   "note": "dark teal stage + GridFloor. 127.16 «إنها تجي» a long row of 12 faceless people (StoryCrowd mixed: man, woman, oldMan, child, sheikh, worker; cyan rim) pops in along y≈780. 127.78 «لكل البشر» over each head a tiny teal speech bubble with «س…» pops one after another right → left (popcorn ticks); 128.64 «تقريباً» the last one (left end) stays without a bubble and shrugs. 129.26 «بمعدل» a strip of 7 rounded day tiles (no names, just tiles, w≈700) slides in at the top (y≈250); 130.00 «مرة في الأسبوع» ONE tile lights teal with the bubble-«س» icon (ding) + white NPill «مرة في الأسبوع» (48) under the strip",
+   "beats": [
+    127.16,
+    127.78,
+    128.64,
+    129.26,
+    130
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 130.74,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "measure",
+   "note": "close, dark teal: the gold name CAPSULE from S3, big (w≈900), now with 5 slots right → left: the right slot dim. 132.56 «أول حرف» the right slot lights gold with «س» (pop) — the other 4 stay dim glowing bars (no letters). 133.54 «حوالي نص» left of it a round disc (r≈120) fills exactly HALF teal (ease.out 0.5 s) + gold NPill «حوالي نص المرات» (48) under the disc. 135.20 «تطلع لحالها» the 4 dim slots light one by one by themselves (ticks) and the capsule pops free upward with a ding + sparkles",
+   "beats": [
+    132.56,
+    133.54,
+    135.2
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 136.28,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "match"
+   },
+   "note": "the DIVE: YouPerson close (waist-up, x≈960, head y≈360) on a soft warm cafe BOKEH (code: blurred gold string-light dots on dark brown — no plate). 136.28 «اللي يصير» his head rim glows; 136.52 «يصير» HeadPortal at 136.52 (dur 0.9, x 960, y 360, r≈110) — the camera pushes INTO the head, the MindWorld (tone teal) opens. 137.48 «يخزن» a gold word card (the blurred-name capsule) floats in the centre of the mind (pop)",
+   "beats": [
+    136.52,
+    137.48
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 138.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "ONE MindWorld (teal, floor line) for S9–S12 — the camera travels inside it. 138.48 «مرحلتين» the word card SPLITS in two halves that fly apart (swish). 139.10 «معناها» RIGHT: a floating MEANING ISLAND rises (x≈1450: a rock island with a glowing gold picture frame on it, empty for now) + white NPill «المعنى» (48) 139.30. 140.18 «وصوتها» LEFT: a SOUND ISLAND rises (x≈470: a rock island with a small glowing doorway and sound-wave bars pulsing above it) + white NPill «الصوت» (48) 140.40. A glowing plank BRIDGE (NeuronPath, teal) draws between them 140.80",
+   "beats": [
+    138.48,
+    139.1,
+    140.18,
+    140.8
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 141.48,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "same MindWorld. 141.48 «انت وصلت» a tiny YouPerson (h≈180) walks onto the MEANING island (walk, move eased). 142.74 «تعرف مين» the frame lights: the faceless actor (StoryPerson man, gold glint) appears in it; 143.92 «وشكله» a gold outline traces him; 144.56 «ووش مثّل» film-clapper (art) claps beside the frame. 145.66 «بس الجسر» the camera pans LEFT along the bridge (camAt, ease.inOut 1.2 s) as a NeuronPath pulse runs from the meaning island toward the sound island; 147.66 «انقطع» the pulse reaches the middle and the bridge SNAPS (NeuronPath fail 147.66: two planks drop into the dark, crack); 148.20 «لحظياً» the gap flickers on/off (momentary)",
+   "beats": [
+    142.74,
+    143.92,
+    144.56,
+    145.66,
+    147.66,
+    148.2
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 148.74,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "medium on the broken bridge, tiny-you at the gap (right), the sound island door (left). 150.14 «ضغطت» you strain: fists clenched, red strain lines + a steam puff from his head; the pulse fires again, red and harder, at the gap. 151.36 «يطلع لك اسم ثاني» at the sound-island DOOR a DECOY pops up (StoryPerson, RED rim #FF5A4E, a red sash with blurred glyphs) — wrong buzz. 152.64 «قريب منه» a ghost gold outline flickers over him — almost the same shape. 153.26 «ويسد الطريق» he steps into the doorway and spreads his arms (thud)",
+   "beats": [
+    150.14,
+    151.36,
+    152.64,
+    153.26
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 154.04,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "idea": "inside your head the right name is squashed behind a wrong-name bouncer who blocks the door to its sound",
+   "note": "★ SIGNATURE (brief). PUSH from the island into the doorway (1.0 → 1.35, slight tilt down at the end). fg = the door frame edges (dark stone, glow line); mid = the DECOY big (h≈700), red rim, arms crossed, red blurred-glyph sash — a bouncer; bg = sound-wave glow + teal MindWorld. 154.38 «واقف» he plants his feet (thud). 155.76 «والاسم الصح» behind him a small GOLD-rim figure (h≈380) with the GOLD sash bobs up trying to see past. PAYOFF 156.84 «محشور» it is SQUASHED between his back and the door frame (squash scale, squeak), its gold sash glinting through the gap. 157.10 «وراه» a tiny gold hand waves over his shoulder",
+   "beats": [
+    154.38,
+    155.76,
+    156.84,
+    157.1
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 157.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "bedroom-2am missing → RoomWorld dark navy (winX right) with moonlight through curtains, a drawn bed with a crumpled blanket; alarm-clock missing → drawn red twin-bell clock with tick marks only",
+   "note": "HeadPortal reverse at 157.30 (the MindWorld shrinks back into a head) → PlateWorld natural bg/bedroom-2am.jpg (slow push 1.0 → 1.06) + PlateFx dust (sparse, blue): YouPerson lie in bed, asleep. NEAR-SILENCE 157.64–160.10 (the cafe ambience is gone; only a clock tick). alarm-clock (art, h≈170) on the bedside table. 158.62 «الاسم» a tiny gold glow wriggles at his temple. 160.10 «الساعة» gold NPill «3 الفجر» (48, gold «3») pops by the clock. 160.28 «3» the gold capsule BURSTS out of his head like a popped cork (pop + small Flash 0.3) — he sits bolt upright (toss → sit up) + Bubble «!». 161.02 «بعد ما خلاص» he looks around: a thought bubble shows the empty cafe table and chairs, the friend gone",
+   "beats": [
+    157.64,
+    158.62,
+    160.1,
+    160.28,
+    161.02
+   ],
+   "ok": "the punchline plate is held 4.1 s, opened by the reverse portal"
+  },
+  {
+   "id": "S14",
+   "start": 161.4,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BOARD (return): BrainBoard, brainCamT focus n=2. Item 2 at 161.45: the bubble-«س» icon flies from the brain and SNAPS into socket 2 (pressIn, thump), teal ring pulse, nerve line flashes, name NPill «طرف اللسان» (48) pops under it. tagAt 162.00 «محد يحتاجه»: the red mini «خلل؟» GlitchTag hangs on socket 2 (glitch buzz). The board continues into C04 (same camera)",
+   "beats": [
+    161.45,
+    162
+   ],
+   "host": [
+    {
+     "at": 161.4,
+     "spot": "sideLeft",
+     "pose": "shrug",
+     "why": "the 3 AM joke — nobody needs the name now"
+    }
+   ]
+  }
+ ]
+}

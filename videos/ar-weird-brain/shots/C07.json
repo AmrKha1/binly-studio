@@ -1,0 +1,293 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 360.9,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (chapter 6 title): NightSky + GridFloor wide + BrainBoard (board.json — sockets 1–5 filled + red tags), brainCamT focus {at: 360.90, n: 6} (continues C06's glide); socket 6 glows an empty gold «؟» (titleAt 360.90, ring pulse); WordPop (y≈190, size 120): «الإحساس» 360.90 · «إن» 361.90 · «أحد» 362.00 · «يطالعك» gold 362.30",
+   "beats": [
+    361.9,
+    362.3
+   ],
+   "host": [
+    {
+     "at": 360.9,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents chapter 6's socket"
+    },
+    {
+     "at": 362.96,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 362.96,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "drawn mall: violet tiled floor with reflections, two levels of glowing shop fronts, hanging lights, an escalator",
+   "note": "PlateWorld natural bg/shopping-mall.jpg (track R → L along the walkway, s 1.05 → 1.15) + PlateFx dust (light motes). StoryCrowd shoppers mid-ground (cyan rim, a few walking). YouPerson walks (walk, move()) right → left in the mid-foreground (x 1500 → 1100). ≈364.30 «بنظرة» thin violet ripples tingle on the back of his neck (3 small arcs + a sparkle), he slows; ≈365.65 «تلتفت» he turns his head over the shoulder (glance) — whoosh; ≈366.55 «وفعلاً» the camera pans to a man by a shop window (StoryPerson man + cap, cyan rim, x≈1550) who IS looking — a dashed violet eye-line draws between them; ≈367.70 «يطالعك!» a gold «!» pops over YouPerson + a small giant-eye icon (90 px) blinks over the man",
+   "beats": [
+    364.3,
+    365.65,
+    366.55,
+    367.7
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 368.38,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn mall, close",
+   "note": "same plate, pushed in close on YouPerson (x≈1250, head + shoulders). ≈368.90 «تسميها» a mystic violet aura blooms around his head with a glowing sparkle sigil above it (no face) and slow swirling motes; ≈369.40 «الحاسة السادسة» white NPill «الحاسة السادسة» (48) with a shimmer, above-right of him; ≈370.55 «خلني أخرّب» (AZTIKA peeks in left) ; ≈371.40 «عليك اللحظة» the aura POPS like a soap bubble (pop + a record-scratch), the motes drop and the pill greys out",
+   "beats": [
+    368.9,
+    369.4,
+    370.55,
+    371.4
+   ],
+   "host": [
+    {
+     "at": 370.55,
+     "spot": "peekLeft",
+     "pose": "you",
+     "why": "«خلني أخرّب عليك اللحظة» — the spoiler joke to the viewer"
+    },
+    {
+     "at": 372.26,
+     "off": true
+    }
+   ],
+   "ok": "the shopping-mall plate is carried from S1–S2 (same place, pushed in) — total hold ≥ 9 s"
+  },
+  {
+   "id": "S4",
+   "start": 372.26,
+   "custom": true,
+   "mode": "map",
+   "size": "wide",
+   "device": "map",
+   "note": "NightSky. ≈372.45 «2013» YearBadge «2013» counts back from 2026 (one per 0.1 s) and lands at x≈1560 y≈220; ≈373.00 «باحثين» NightMap neon (whole-world bbox, glowing outlines, x≈900 y≈600, w≈1400) fades in; ≈374.45 «جامعة سيدني» a gold pin drops on Sydney (Australia) + white NPill «جامعة سيدني» (48); ≈375.25 «وكامبريدج» a gold pin drops on Cambridge (Britain) + white NPill «كامبريدج» (48); a dotted gold arc draws between the pins (whoosh)",
+   "beats": [
+    372.45,
+    373,
+    374.45,
+    375.25
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 376.42,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "THE TEST: a dark violet lab (ScienceWorld violet tint, HoloRing glow on the floor). Over-the-shoulder: YouPerson (the front volunteer, gold rim) sits facing a big glowing monitor (x≈1150). ≈377.05 «متطوعين» two more volunteers (StoryPerson man + woman, cyan rim) at smaller screens behind; ≈377.85 «صور وجوه» the monitor shows a simple line-drawn stimulus face (grey oval card, two eyes, nose line — a lab diagram, not a character); it cycles 3 cards (click each); ≈379.30 «اتجاه العيون» the pupils slide left / right; ≈380.20 «غامض ومشوّش» the eyes smear into blurry ghost pupils (wobble), a «؟» pops over YouPerson's head",
+   "beats": [
+    377.05,
+    377.85,
+    379.3,
+    380.2
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 381.42,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "note": "≈381.30 «والنتيجة» HeadPortal into YouPerson's head (at 381.30, dur 0.9) → MindWorld tone violet: THE DECIDER — the blurry face card rides in on a beam (left, x≈600); centre a gauge needle between two lamps: LEFT lamp = an eye looking away (dashed line off to the side), RIGHT lamp = an eye whose line hits a small YouPerson icon. ≈383.60 «متأكد» the needle wobbles between them (ticks), a «؟» flickers; ≈386.00 «تلقائياً» the needle SNAPS to the 'looking at you' lamp (thump) — it blazes violet-gold; ≈387.20 «يطالعك انت» PAYOFF: the card's blurred pupils snap sharp and turn straight to the CAMERA — looking at the viewer — gold NPill «يطالعك انت» (48) + RevealRing",
+   "beats": [
+    381.3,
+    383.6,
+    386,
+    387.2
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 388.04,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "compare",
+   "flow": "object",
+   "fallback": "sunglasses missing → drawn black aviators with a shiny highlight",
+   "note": "same decider, close on the face card + the lamp. ≈388.65 «في الظلام» the MindWorld lights dim — the card goes dark (only the eyes' glints), the needle pushes deeper into 'you', the lamp burns brighter; ≈390.85 «نظارة شمسية» sunglasses (art) drop onto the card (clack) — the lamp flares to max + a second ring",
+   "beats": [
+    388.65,
+    390.85
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 391.78,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "object",
+   "fallback": "siren-light missing → drawn red siren dome on a small base, glowing",
+   "note": "≈391.70 «ليش؟» a gold «؟» pops; the MindWorld floor sinks — the camera DESCENDS into the oldest layer of the brain: a dark prehistoric savanna inside the head (tall dark grass, a low moon, violet mist); ≈394.10 «آلية بقاء قديمة» white NPill «آلية بقاء قديمة» (48) + an ancient hunter (StoryPerson man, simple robe, cyan rim) crouched by a small campfire; ≈395.45 «النظرة المباشرة» two glowing yellow eyes open in the grass and lock STRAIGHT ahead (at him and at us); ≈397.40 «تهديد» the siren-light (art) flashes red above his head + red ring, he springs up (shock)",
+   "beats": [
+    391.7,
+    394.1,
+    395.45,
+    397.4
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 398,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "note": "THE SCALE: in the MindWorld (violet) a big gold balance (beam x≈960, two pans). ≈398.30 «فوّت تهديد حقيقي» on the LEFT pan: a real threat — the yellow eyes slip past a dozing hunter icon; a heavy red weight with a ⚠ drops onto the pan → ≈399.60 it SLAMS down (heavy thump) + red NPill «تهديد حقيقي» (48) under it, a red ⚠ beacon pulses (no skull, no body); ≈400.60 «بس لو تخيلت» on the RIGHT pan: a harmless bush with ghostly dashed fake eyes; ≈401.55 white NPill «تهديد مو موجود» (48) under it",
+   "beats": [
+    398.3,
+    399.6,
+    400.6,
+    401.55
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 402.76,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "compare",
+   "note": "same scale, close on the RIGHT pan. ≈402.70 «تنحرج شوي» a tiny YouPerson on the pan does a facepalm with a pink blush glow; the pan barely dips (a feather-light ding) + white NPill «تنحرج شوي» (48); ≈403.85 «فمخك اختار» a gold arrow sweeps over both pans and stops on the right; ≈405.30 «الأرخص» a gold PriceTag «الأرخص» swings onto the right pan; ≈405.80 «يتوهم» a gold ✔ stamps on it and the 'looking at you' lamp (from S6) switches ON beside it",
+   "beats": [
+    402.7,
+    403.85,
+    405.3,
+    405.8
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 406.64,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn mall",
+   "note": "HeadPortal reverse at 406.55 (the mind shrinks into YouPerson's head) → bg/shopping-mall.jpg at S2's turn moment (YouPerson x≈1150, the man x≈1550). ≈407.50 «ألتفت ألقاه» the S2 moment REPLAYS: a ⟲ rewind icon + soft scan lines (tape rewind), the man looking, «؟» over YouPerson; ≈409.65 «تفسير بسيط» the replay pauses (‖ icon); NEAR-SILENCE 410.30–410.80; ≈410.80 «لأنك انت التفتّ» the camera swaps to behind the man (over his shoulder): YouPerson TURNS sharply — gold speed lines burst around him; ≈411.90 the man's head snaps toward him",
+   "beats": [
+    407.5,
+    409.65,
+    410.8,
+    411.9
+   ],
+   "host": [
+    {
+     "at": 407.3,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "asks the viewer's question «ليش ألقاه يطالعني؟»"
+    },
+    {
+     "at": 410.8,
+     "pose": "point",
+     "why": "«لأنك انت» — points at YouPerson turning"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 412.56,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn mall, wide",
+   "note": "mall, pulled back wide (shoppers mid and right, the left third clear for AZTIKA). ≈412.45 «الحركة المفاجئة» YouPerson's gold motion burst spreads like a ripple across the walkway; ≈413.90 «تجذب عين أي أحد» 5–6 shoppers turn their heads toward him one by one (dashed gaze lines converge on him, ticks); ≈416.25 «طالعك لأنك تحركت» a gold arrow draws from YouPerson's motion burst → to the man's eye (cause → effect); ≈417.80 «مو العكس» a reversed arrow (eye → YouPerson) appears and gets a red ✖ (thump)",
+   "beats": [
+    412.45,
+    413.9,
+    416.25,
+    417.8
+   ],
+   "host": [
+    {
+     "at": 414,
+     "pose": "present",
+     "why": "presents the heads turning toward the movement"
+    },
+    {
+     "at": 417.8,
+     "pose": "sure",
+     "why": "«مو العكس» — settled"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 418.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S2 drawn mall, high wide",
+   "note": "the camera rises high over the mall. ≈419.35 «القاسية؟» all gaze lines fade out; ≈420.50 «ما يطالعونك» every shopper now looks elsewhere (phones, shop windows) — the small eye icon over YouPerson gets a red ✖; ≈421.80 «كل واحد منهم» over EVERY shopper's head a small violet thought bubble pops (one by one, ticks) — each holds a tiny eye looking back at THAT person himself (an eye with a curling arrow to its owner); YouPerson gets one too",
+   "beats": [
+    419.35,
+    420.5,
+    421.8
+   ],
+   "host": [
+    {
+     "at": 421.8,
+     "pose": "shrug",
+     "why": "everyone is busy with himself"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 423.04,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BOARD RETURN: NightSky + GridFloor wide + BrainBoard (board.json), brainCamT focus {at: 423.04, n: 6}. ≈423.55 «مشغول» the giant-eye icon flies out of the brain and SNAPS into socket 6 (pressIn, thump, ring pulse, nerve line flashes) + NPill «أحد يطالعك» (48) — board item 6 at = 423.55; ≈424.55 «تطالعه» the red «خلل؟» GlitchTag (mini) hangs on socket 6 (glitch buzz) — tagAt = 424.55; the eye icon glances left-right once; ≈425.10 the camera starts gliding toward socket 7 (soft whoosh) — C08 opens there",
+   "beats": [
+    423.55,
+    424.55
+   ],
+   "host": [
+    {
+     "at": 423.55,
+     "pose": "point",
+     "why": "points at the newly filled socket 6"
+    }
+   ]
+  }
+ ]
+}

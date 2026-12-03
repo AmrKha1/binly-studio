@@ -1,0 +1,343 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 277.1,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (chapter 5 title): NightSky + GridFloor wide + BrainBoard (import videos/ar-weird-brain/board.json — sockets 1–4 filled with their red «خلل؟» tags, #10 padlocked); brainCamT focus {at: 277.10, n: 5}; socket 5 glows an empty gold «؟» (titleAt 277.10, ring pulse); WordPop (y≈190, size 130) «بادر-ماينهوف» gold 277.10 (one word = the key word)",
+   "beats": [
+    277.3
+   ],
+   "ok": "0.9 s title sting: the spoken title on the board (every chapter opens this way)"
+  },
+  {
+   "id": "S2",
+   "start": 277.98,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "red-car missing → drawn chunky glossy hatchback (thick outline, one highlight stripe), starts grey",
+   "note": "CAR PICKER: NightSky (warm dusk tint) + HoloRing turntable x≈1180 y≈760. YouPerson (phoneHand, x≈560, standing, gold rim) scrolls his phone. ≈279.50 «سيارة» the red-car art rises on the turntable DESATURATED grey (h≈300) and turns slowly; ≈280.55 «بلون» four colour discs pop in a row above it (white, blue, black, red; Ø 70, each a pop) — the car paint cycles white → blue → black; ≈280.90 «معين» the RED disc gets a gold ring tap: the car floods red + RevealRing + glint. Mine.",
+   "beats": [
+    279.5,
+    280.55,
+    280.9
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 281.78,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "drawn dusk crossroads: violet-orange sky, a row of lit towers, a traffic light on a pole, a lane of simple car silhouettes",
+   "note": "PlateWorld natural bg/traffic-light.jpg (pan R → L, s 1.05 → 1.15) + PlateFx dust (warm). YouPerson waist-up at RIGHT front (x≈1500, glance). ≈282.35 «تلقاها» a red-car (art, h≈170) rolls to the stop line centre (move()) and stops — gold ring pulses on it; ≈283.30 «إشارة» the light flicks red and TWO more red cars roll into the queue behind it (each a gold ring); ≈284.00 «كأن البلد كلها» camera pulls back + rises (s → 0.95): at the far crossings tiny red glints each with a gold ring pop one after another (8–10, ticks, 284.40–285.90); ≈286.00 «نفس الأسبوع» white NPill «نفس الأسبوع» (48) top-right over a small 7-box week strip, every box ticked red (no digits)",
+   "beats": [
+    282.35,
+    283.3,
+    284,
+    286
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 286.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "object",
+   "fallback": "retro-tv missing → drawn boxy TV with a glowing screen and two antennas",
+   "note": "RoomWorld at night (lamp glow, window at right). YouPerson sits on a sofa edge (sit) with an open book. ≈287.40 «كلمة جديدة» a GOLD word-chip (gold capsule «✦ كلمة جديدة ✦», 48) rises out of the book and floats over his head (pop + sparkle); ≈288.50 «وبكرة» the window turns from night to morning (sun peeks, warm light sweep) + a tear-off card flips to a white pill «بكرة» (48); ≈289.60 «مسلسل» a TV (retro-tv art) on the wall clicks on — the SAME gold chip on its screen; ≈290.45 «مقطع» a phone on the sofa lights up with the chip; ≈291.30 «لسان خويك» the friend (StoryPerson man + ghutra, cyan rim) leans in from the right, a speech bubble carrying the same chip. Each copy: a soft ping",
+   "beats": [
+    287.4,
+    288.5,
+    289.6,
+    290.45,
+    291.3
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 292.2,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close: YouPerson head + shoulders (dark room, TV glow on one side). ≈292.45 «سبحان الله» he slowly looks up; a tiny red-car icon and the gold word-chip orbit his head; ≈293.70 «صدفة؟» a thought Bubble «صدفة؟» (64) pops over him with a big gold «؟»",
+   "beats": [
+    292.45,
+    293.7
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 294.68,
+   "custom": true,
+   "mode": "text",
+   "size": "medium",
+   "device": "reveal",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "NightSky + violet Rays. Opens on the «صدفة؟» bubble big at centre: ≈294.68 «لا» a red ✖ Mark slams on it (thump); ≈295.20 «ظاهرة لها اسم» the bubble shrinks away and a MysteryTile (dark tile, gold «؟», w≈520 h≈300, x≈1160) drops in centre-right; ≈297.70 «الغريب» the tile wobbles; ≈298.40 «بادر-ماينهوف» it FLIPS → WordPop «بادر-ماينهوف» gold (140, centred over the tile's place) + RevealRing + sparkles on the hyphen. Keep the left third free for AZTIKA",
+   "beats": [
+    294.68,
+    295.2,
+    297.7,
+    298.4
+   ],
+   "host": [
+    {
+     "at": 296.4,
+     "spot": "sideLeft",
+     "pose": "higher",
+     "why": "«وانتبه» — pay attention, a strange name is coming"
+    },
+    {
+     "at": 298.4,
+     "pose": "present",
+     "why": "presents the name"
+    },
+    {
+     "at": 299.2,
+     "off": true
+    }
+   ],
+   "ok": "the strange name itself is the point («وانتبه للاسم الغريب») — the one word-led shot of the chapter, a mystery tile flips to it"
+  },
+  {
+   "id": "S7",
+   "start": 299.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "old-envelope missing → drawn cream envelope with a red wax seal",
+   "note": "SunsetWorld skyline city (1990s evening). ≈299.75 «1994» YearBadge «1994» counts back from 2026 (accelerating) and lands at x≈1560 y≈230; ≈302.25 «تيري مولين» StoryPerson man (glasses, pen in hand, gold rim) at a lamp-lit desk centre-left (x≈820) + white NPill «تيري مولين» (48); ≈303.35 «رسالة» he writes, folds, an envelope (old-envelope art) seals with a red wax pop; ≈303.85 «لجريدة أمريكية» the envelope flies (move(), whoosh) right into a newspaper front page standing at x≈1450 + white NPill «جريدة أمريكية» (48)",
+   "beats": [
+    299.75,
+    302.25,
+    303.35,
+    303.85
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 305.04,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "THE LETTER, close: a cream letter page fills the frame (paper texture, warm lamp), handwriting lines write themselves (scribble strokes, nothing readable). ≈306.75 «جماعة ألمانية» grey NPill «جماعة ألمانية» (48) beside a highlighted line; ≈308.20 «بادر-ماينهوف» the WORD «بادر-ماينهوف» inks itself into the middle line (dark ink, 90, then a gold underline) — a word only, no pictures, no flags; ≈309.20 «مرة وحدة» gold NPill «مرة وحدة» (48); ≈310.70 «وبعدها صار يلاقي» pull back to Terry (S7) in his room: the word pops on a newspaper in his hand, a TV caption, a book spine, a radio bubble (311.00 / 311.45 / 311.90 / 312.30, pop + tick) — he turns his head to each (shock pose)",
+   "beats": [
+    306.75,
+    308.2,
+    309.2,
+    310.7,
+    311.45
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 312.68,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "news",
+   "flow": "object",
+   "fallback": "drawn cream envelopes",
+   "note": "Newspapers + PaperStorm on NightSky. Along the bottom a row of small readers (StoryCrowd, cyan rim) each holding a letter. ≈313.70 «يرسلون» envelopes (old-envelope) fly up from them into a growing mail pile at centre (swish each); ≈314.35 «قصص مشابهة» little «!» bubbles pop over 4 readers; ≈315.75 «والاسم لصق» a front page slaps in (Newspapers headline «بادر-ماينهوف», 64) and a strip of gold tape PRESSES across it (stamp press, thump) — it stuck",
+   "beats": [
+    313.7,
+    314.35,
+    315.75
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 316.37,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "reveal",
+   "note": "≈316.85 «بسنين» calendar leaves rip off and fly across the frame (no digits, page flips) revealing a drawn university arch (cyan-lit columns, night); ≈317.40 «عالم لغويات» StoryPerson scientist (suit, glasses, a thick book, cyan rim) at a chalkboard; ≈318.65 «ستانفورد» white NPill «ستانفورد» (48) on the arch; ≈319.65 «أرنولد زويكي» white NPill «أرنولد زويكي» (48) under him; ≈320.55 «أعطاها» the scruffy front page «بادر-ماينهوف» drifts in to him; ≈322.35 «وهم التكرار» he pins a gold-framed plaque on the chalkboard: gold NPill «وهم التكرار» (60) slides in (ding + sparkle), the clipping tucked under its corner",
+   "beats": [
+    316.85,
+    317.4,
+    318.65,
+    319.65,
+    320.55,
+    322.35
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 323.64,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "the S3 drawn crossroads",
+   "note": "bg/traffic-light.jpg again (S3 framing, the queue). ≈324.30 «ما زادت» two of the three red cars turn back to white/grey (colour wipe) — only ONE red car is left; red MarkPill ✖ «ما زادت» (48); ≈324.80 «والكلمة» a passer-by's phone shows the gold word-chip with a trend arrow that drops flat; ≈325.95 «ترند» red MarkPill ✖ «ما صارت ترند» (48); NEAR-SILENCE 325.95–326.35; ≈326.35 «اللي تغيّر هو انت» the camera swings to YouPerson (right front): a gold spotlight lands on him + gold ring, his rim brightens; ≈328.05 «مخك» HeadPortal on his head (at 328.05, dur 0.9) — the S12 MindWorld grows inside",
+   "beats": [
+    324.3,
+    324.8,
+    325.95,
+    326.35,
+    328.05
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 329.18,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "INSIDE (continues the portal, no dissolve): MindWorld tone gold + SignalGate kind 'filter' (mesh x≈1000): a stream of tiny chips from the RIGHT — cars of many colours, signs, birds, leaves, shoes, blank faces — hit the amber mesh and bounce off; the brain core (small glowing brain) glows calm at left behind it. ≈330.20 «التفاصيل» the stream doubles (soft ticks); ≈331.60 «عشان ما ينفجر» the mesh flickers OFF 0.3 s — chips flood, the core swells red and shakes — mesh back ON, the core calms (relief puff)",
+   "beats": [
+    330.2,
+    331.6
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 332.62,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "signature": true,
+   "idea": "the brain's filter cuts a red-car-shaped door: only red cars pass and turn gold — then every red car at every crossing of the city lights up",
+   "note": "★ SIGNATURE (brief). Same MindWorld, closer on the mesh. ≈333.80 «شي معين» one red-car chip in the stream gets a gold glow; ≈334.60 «مهم لك» gold NPill «مهم» (48) pops over it (heartbeat thump); ≈335.30 «يفتح له الفلتر» a RED-CAR-SHAPED door cuts open in the mesh (light spills, unlock click) — SignalGate openFor {key: 'red-car', at: 335.30}: every red-car chip now passes and turns GOLD (ding each), everything else still bounces; ≈336.45 «يلقطه في كل مكان» PAYOFF: the camera rides one gold chip THROUGH the door and out — the city at dusk from above (drawn street grid, 12 crossings, warm windows): at every crossing a red car lights with a gold ring, one after another across the city (337.00–338.10, accelerating dings)",
+   "beats": [
+    333.8,
+    334.6,
+    335.3,
+    336.45,
+    337
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 338.16,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "compare",
+   "in": {
+    "kind": "match"
+   },
+   "note": "back in the MindWorld (gold): two glass jars on a glowing shelf — LEFT jar with a gold ✔ disc, RIGHT jar with a grey ✖ disc. ≈339.20 «انحياز التأكيد» white NPill «انحياز التأكيد» (48) top; ≈340.85 «تشوفها» red-car chips drop into the ✔ jar one by one (clink + ding) and tally strokes scratch on its label (strokes, no digits); ≈341.55 «شفت؟» Bubble «شفت؟ في كل مكان!» (64) from the top-right (the voice in your head); ≈343.05 «والمرات اللي ما شفتها» grey ghost chips (an empty street, a grey car, a blank day) float toward the ✖ jar; ≈344.85 «ما تنحسب» a trapdoor under them snaps open — they drop away and vanish (poof); the ✖ jar stays EMPTY, a red ✖ thumps on its lid",
+   "beats": [
+    339.2,
+    340.85,
+    341.55,
+    343.05,
+    344.85
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 345.76,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "idea": "the word «بادر-ماينهوف» itself starts appearing everywhere on screen — even stuck on our own video frame — the viewer is now inside the effect",
+   "flow": "plate",
+   "fallback": "the S3 drawn crossroads",
+   "note": "★ SIGNATURE (brief). HeadPortal reverse at 345.76 (the mind shrinks into YouPerson's head) → bg/traffic-light.jpg, YouPerson right front; slow push 1.0 → 1.12. ≈347.80 «بادر-ماينهوف» the word pops ONCE, small, on a billboard (white-gold, 56); ≈348.55 «يعني من اليوم» on the red car's number plate; ≈349.30 on a bus side, a shop sign, a passer-by's phone, a coffee cup (0.2 s apart, ticks); ≈350.20 «في كل مكان» PAYOFF: a cascade of 12+ copies all over the middle and right (accelerating pops), the last one stuck at an angle on OUR frame's corner like a sticker. Keep the left third clear for AZTIKA",
+   "beats": [
+    347.8,
+    348.55,
+    349.3,
+    350.2
+   ],
+   "host": [
+    {
+     "at": 346.7,
+     "spot": "sideLeft",
+     "pose": "you",
+     "why": "«توك عرفت الاسم» — grins at the viewer, the joke is on him"
+    },
+    {
+     "at": 350.2,
+     "pose": "joy",
+     "why": "laughs as the name floods the screen"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 350.82,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "rays",
+   "note": "MID-VIDEO LIKE BEAT (custom, NOT a CtaShot — the CtaShot is only the video's last shot): NightSky + gold Rays (x≈1150). ≈351.60 «الأشياء اللي تشوفها» the «بادر-ماينهوف» copies (carried from S15) flip one by one (scaleX through 0) into small gold ThumbIcons, swirl to centre-right; ≈353.05 «زر اللايك» they merge into ONE big LikeButton (kit night-cta LikeButton, size 230, x≈1150 y≈470, press 355.14) + RevealRing; ≈354.25 «تحت المقطع» gold DownArrows under it (to the real button under the video); ≈355.05 «طقه الحين» the Finger taps — the like fills gold, sparkles (click + ding); ≈356.00 «يوصّل المقطع لغيرك» 6 gold arcs fly out from the pressed like to small faceless viewers in phone frames on the right half and top (StoryPerson heads, cyan rim) — each lights gold one by one (356.60–357.70, soft dings)",
+   "beats": [
+    351.6,
+    353.05,
+    354.25,
+    355.05,
+    356
+   ],
+   "host": [
+    {
+     "at": 353.5,
+     "pose": "lower",
+     "why": "points down to the real like button under the video"
+    },
+    {
+     "at": 356.7,
+     "pose": "viewer",
+     "why": "thanks the viewer as the like spreads the video"
+    }
+   ],
+   "ok": "mid-video like request (owner: the CtaShot is ONLY the last shot of the video) — custom LikeButton press beat"
+  },
+  {
+   "id": "S17",
+   "start": 358.2,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BOARD RETURN: NightSky + GridFloor wide + BrainBoard (board.json), brainCamT focus {at: 358.20, n: 5}. ≈358.40 «نكمل» the red-car icon flies out of the brain and SNAPS into socket 5 (pressIn, thump, ring pulse, nerve line flashes) + NPill «بادر-ماينهوف» (48) under it — board item 5 at = 358.40; ≈359.20 «لأن اللي جاي» the red «خلل؟» GlitchTag (mini) hangs on socket 5 (glitch buzz) — tagAt = 359.20; ≈360.30 «أغرب» the camera starts gliding toward socket 6 (empty «؟»), soft whoosh — C07 opens there",
+   "beats": [
+    358.4,
+    359.2,
+    360.3
+   ],
+   "host": [
+    {
+     "at": 358.4,
+     "pose": "point",
+     "why": "points at the newly filled socket 5"
+    }
+   ]
+  }
+ ]
+}

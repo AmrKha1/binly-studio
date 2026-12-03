@@ -274,7 +274,8 @@ Flow balance (${seq.filter((y) => y.flow).length} shot(s) use Flow art):`);
     // CTA (owner 2026-11-12: the ending = the yellow CTA "C", the video ENDS on it — our own addition, the reference shows
     // no buttons): when the voice asks for a like/subscribe, that line is a CtaShot (presses ON the spoken words) and it
     // is the LAST shot (it holds to the end; it is the sign-off)
-    const ctaWord = words.find((w) => /اشترك|لايك/.test(w.w));
+    // the CLOSING request (a mid-video «like» beat is a custom shot — owner: the CtaShot is only the last shot)
+    const ctaWord = words.findLast((w) => /اشترك|لايك/.test(w.w));
     if (ctaWord && !seq.some((x) => x.kind === 'CtaShot' && x.start <= ctaWord.s + 0.5 && x.end >= ctaWord.s)) rl.push(`  CTA the voice asks for like/subscribe at ${mmss(ctaWord.s)} («${ctaWord.w}») → a CtaShot on that line ("like" / "sub" = the spoken times of «اللايك» / «اشترك»)`);
     if (ctaWord && seq.length && seq[seq.length - 1].kind !== 'CtaShot') rl.push('  CTA the video ends on the CTA → the CtaShot is the LAST shot (it holds to the end)');
     // CHAPTER: every reveal joins the board
