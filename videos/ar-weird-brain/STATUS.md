@@ -18,3 +18,13 @@
 - C09 BUILT + reviewed: ok (no fixes)
 - ALL 12 CHAPTERS BUILT + REVIEWED. Fix round 1 done (C02 C03 C04 C06 C10 C11 C12). Now: full-video passes (sfx density PASS 32/min · sync-check running) → polish list → render gate
 - LESSON candidates: (1) empty arrivals; (2) check.mjs language guard missed a 1-letter Latin "z" (GlowText text="z") — suggest the guard check GlowText/WordPop text props for any Latin letter; (3) the board host default sideLeft covered the brain in every chapter — the planner template should default board shots to smallRight; (4) art approved after `use` is never copied — re-run `art.mjs use` after approvals.
+- GATE round 1: 145 items → fixed: host vs socket 1 (C12 off during recap+flip, C06 smallLeft), story sound gains, host jitter; accepted in gate-ok.json (board by design, prefix spellings); fixer moving 7 labels (C03 C05 C06 C08 C12)
+
+## ▶ RESUME HERE (paused 2026-12-04, owner: "continue tomorrow")
+State: ALL 12 CHAPTERS BUILT + REVIEWED + fix rounds done; gate round 1 fixes + 7 label nudges committed.
+Gate round 2 was started in the background at pause time (it may or may not have finished — its result is NOT trusted):
+1. Run `node tools/render-gate.mjs --reviewed "<what was reviewed>"` again (~25 min, run in background). Fix only real issues; accept deliberate ones in gate-ok.json. Max 3 rounds.
+2. On GO: chapter-1 preview → `node tools/cloud.mjs render ar-weird-brain --scale 0.5 --from 0 --to 33.5` (background) → read the QA report (check: no blank art frames — plain SVG <image> plates; motion; sound).
+3. Full render (real 2560×1440 60 fps, trial) → read QA → `cloud.mjs fetch` ONLY the final master.
+4. Deliver: hook Short (best mini-story, docs/SHORTS.md) · upload-pack · youtube/description-top.md + chapters-seo.txt · seo-pack · tags/hashtags · publish-checklist · REPORT.md (real-2K trial + usage report from builders.md, ask about Sonnet) · LESSONS.md (lesson candidates above) · ASSETS.md · "ARABIC VIDEOS FINISHED" → 5.
+Owner rules this session: full autonomy; keep changes to Studio tools minimal and explained (owner is careful about project changes); suggested-not-done: art.mjs ingest should refuse to overwrite a library name (owner not yet answered).
