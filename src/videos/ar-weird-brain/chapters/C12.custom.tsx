@@ -4,7 +4,7 @@
 // world at the same time. S8 follows the string down to «you», S9 the tease box, S10 the comment panel, S11 the board
 // glowing its truths, S12 the CTA (the last shot, holds the 5 s tail).
 import React from 'react';
-import {clamp01, ease, flyOut, lerp, popRef, rand} from '../../../kit/anim';
+import {clamp01, ease, flyOut, lerp, phaseOf, popRef, rand} from '../../../kit/anim';
 import {uid} from '../../../kit/stage';
 import {GlowText, GridFloor, NPill, NightSky, RevealRing, Sparkle, WordPop, textWidth} from '../../../kit/night';
 import type {PopWord} from '../../../kit/night';
@@ -44,6 +44,11 @@ const T = {
   wahda: 751.75, // «وحدة»
   minha: 752.4, // «منها»
   khalal: 752.62, // «خلل»
+  khalalIn: 752.66, // «خلل» spoken 752.72 — pops red with a glitch
+  strike: 752.98, // the gold strike, as the cascade runs
+  thesisOut: 754.4, // the line leaves for the two answers
+  ayy: 770.82, // «أي واحد من العشرة» — the chips light one by one
+  happened: 772.08, // «صار لك»
   flip0: 752.72, // the cascade starts (board.json flipAt)
   flip9: 754.07, // the last tag flips
   s5: 753.08, // «كلها مخك»
@@ -436,12 +441,43 @@ export const S3: React.FC<{t: number}> = ({t}) => (
 );
 
 // ─────────────────────────────── S4 · 750.54 · THE FLIP — near-silence, the tags glitch, «ولا وحدة منها خلل», cascade
+const NF = {y: 935, size: 130, cx: 960, words: ['ولا', 'وحدة', 'منها', 'خلل']};
+const nfLayout = () => {
+  const ws = NF.words.map((w) => textWidth(w, NF.size));
+  const gaps = ws.slice(0, -1).map((w, i) => Math.max(NF.size * 0.2, 0.085 * (w + ws[i + 1])));
+  const total = ws.reduce((a, b) => a + b, 0) + gaps.reduce((a, b) => a + b, 0);
+  const right = NF.cx + total / 2, left = NF.cx - total / 2;
+  return {right, kx: left + ws[3] / 2, kw: ws[3]};
+};
+/** «ولا وحدة منها خلل» — «خلل» lands red with a glitch, then a gold strike slashes through it as the tags flip */
 const NoFault: React.FC<{t: number; out?: number}> = ({t, out}) => {
   const fo = flyOut(t, out, 0, 1);
+  const L = nfLayout();
+  const e = t - T.khalalIn;
+  const q = popRef(clamp01(e / 0.3));
+  const gl = e >= 0 && e < 0.3 ? Math.floor(e * 30) : -1;
+  const jx = gl >= 0 ? (rand(gl * 7 + 3) - 0.5) * 26 : 0;
+  const st = ease.out(clamp01((t - T.strike) / 0.22));
+  cueSfx('glitch', 'c12-khalal', e >= 0 && e < 0.2, L.kx, {at: T.khalalIn, hit: 0.05});
+  cueSfx('swish', 'c12-strike', t >= T.strike && t < T.strike + 0.2, L.kx, {at: T.strike, hit: 0.1});
+  const x0 = L.kx + L.kw / 2 + 4, x1 = L.kx - L.kw / 2 - 26;
   return (
     <g transform={`translate(${fo.dx} ${fo.dy})`} opacity={fo.o}>
-      <Centered t={t} id="c12t4" y={940} size={120}
-        words={[{w: 'ولا', at: T.wala, tone: 'gold'}, {w: 'وحدة', at: T.wahda}, {w: 'منها', at: T.minha}, {w: 'خلل', at: T.khalal}]} />
+      <WordPop t={t} id="c12t4" words={[{w: 'ولا', at: T.wala, tone: 'gold'}, {w: 'وحدة', at: T.wahda}, {w: 'منها', at: T.minha}]} y={NF.y} size={NF.size} right={L.right} />
+      {e >= 0 && (
+        <g transform={`translate(${L.kx} ${NF.y}) scale(${q.s})`} opacity={q.o}>
+          {gl >= 0 && <g opacity={0.7} transform={`translate(${jx} 0)`}><GlowText text="خلل" x={0} y={0} size={NF.size} tone="cyan" id="c12kc" /></g>}
+          {gl >= 0 && <g opacity={0.7} transform={`translate(${-jx} 0)`}><GlowText text="خلل" x={0} y={0} size={NF.size} tone="red" id="c12kr" /></g>}
+          <GlowText text="خلل" x={gl >= 0 && gl % 3 === 1 ? jx * 0.5 : 0} y={0} size={NF.size} tone="red" id="c12k" />
+        </g>
+      )}
+      {st > 0 && (
+        <g>
+          <line x1={x0} y1={NF.y + 18} x2={lerp(x0, x1, st)} y2={NF.y - 18 * (2 * st - 1)} stroke={GOLD} strokeWidth={30} strokeLinecap="round" opacity={0.35} style={{filter: 'blur(8px)'}} />
+          <line x1={x0} y1={NF.y + 18} x2={lerp(x0, x1, st)} y2={NF.y - 18 * (2 * st - 1)} stroke={OUT} strokeWidth={22} strokeLinecap="round" />
+          <line x1={x0} y1={NF.y + 18} x2={lerp(x0, x1, st)} y2={NF.y - 18 * (2 * st - 1)} stroke={GOLD} strokeWidth={13} strokeLinecap="round" />
+        </g>
+      )}
     </g>
   );
 };
@@ -459,6 +495,28 @@ const WarmBack: React.FC<{t: number; warm: number; red?: number}> = ({t, warm, r
     {warm > 0 && <ellipse cx={BRAIN.x} cy={BRAIN.y} rx={560} ry={420} fill={GOLD} opacity={0.22 * warm} style={{filter: 'blur(60px)'}} />}
   </g>
 );
+/** a BIG answer: the art (glowing) + a 110 px word beside it, popping on its spoken word, flying out before «السؤال» */
+const Answer: React.FC<{t: number; at: number; x: number; art: string; ar: number; text: string; tone: 'gold' | 'green'; glow: string; id: string}> = ({t, at, x, art, ar, text, tone, glow, id}) => {
+  const e = t - at;
+  if (e < 0) return null;
+  const q = popRef(clamp01(e / 0.3)), fo = flyOut(t, 756.05, 0, 1);
+  const size = 110, tw = textWidth(text, size), ih = 190, iw = ih * ar;
+  const w = iw + 30 + tw;
+  // Arabic reading order: the icon on the right, the word to its left
+  const ix = x + w / 2 - iw / 2, txx = x - w / 2 + tw / 2, y = 860;
+  const fl = Math.sin(t * 2.2 + phaseOf(id)) * 5;
+  cueSfx('pop', `c12-ans-${id}`, e < 0.2, x, {at, hit: 0.125});
+  return (
+    <g transform={`translate(${fo.dx} ${fo.dy})`} opacity={fo.o * q.o}>
+      <g transform={`translate(${x} ${y}) scale(${q.s}) translate(${-x} ${-y})`}>
+        <ellipse cx={ix} cy={y - 10} rx={iw * 0.9} ry={ih * 0.62} fill={glow} opacity={0.4} style={{filter: 'blur(26px)'}} />
+        <g transform={`translate(${ix} ${y - 10 + fl})`}><ArtIcon name={art} s={ih} /></g>
+        <Sparkle x={ix + iw * 0.45} y={y - ih * 0.45 + fl} r={18 + 8 * Math.sin(t * 3 + phaseOf(id))} o={0.9} color="#FFF4C8" />
+        <GlowText text={text} x={txx} y={y} size={size} tone={tone} id={`${id}-t`} />
+      </g>
+    </g>
+  );
+};
 export const S5: React.FC<{t: number}> = ({t}) => {
   const warm = ease.out(clamp01((t - T.warm) / 0.7));
   return (
@@ -474,8 +532,9 @@ export const S5: React.FC<{t: number}> = ({t}) => {
       screen={
         <g>
           <Flash t={t} at={T.flip9 + 0.05} strength={0.22} color="#FFE7A0" />
-          <NPill text="يحميك" x={640} y={880} size={52} kind="gold" id="c12protect" p={p3(t, T.protect - 0.1)} />
-          <NPill text="يوفر طاقته" x={1250} y={880} size={52} kind="green" id="c12save" p={p3(t, T.save - 0.1)} />
+          <NoFault t={t} out={T.thesisOut} />
+          <Answer t={t} at={T.protect - 0.12} x={560} art="golden-shield" ar={0.858} text="يحميك" tone="gold" glow={GOLD} id="c12protect" />
+          <Answer t={t} at={T.save - 0.12} x={1240} art="green-battery" ar={0.568} text="يوفر طاقته" tone="green" glow={GREEN} id="c12save" />
         </g>
       } />
   );
@@ -618,11 +677,11 @@ export const S9: React.FC<{t: number}> = ({t}) => {
 };
 
 // ─────────────────────────────── S10 · 769.56 · THE COMMENT PROMPT — a comment box, the 10 chips, your answer
-const PANEL = {x: 860, y: 360, w: 920, h: 300};
-const SLOTS = [1140, 1010, 880, 750];
-const PICKS: {n: number; at: number}[] = [{n: 4, at: T.today}, {n: 2, at: T.today + 0.22}, {n: 1, at: T.more}, {n: 3, at: T.more + 0.22}];
-const chipX = (n: number) => 860 + (5.5 - n) * 132;
-const CHIP_Y = 760;
+const PANEL = {x: 900, y: 370, w: 1100, h: 380};
+const SLOTS = [1180, 1035, 890, 745];
+const PICKS: {n: number; at: number}[] = [{n: 4, at: T.happened}, {n: 2, at: T.happened + 0.3}, {n: 1, at: T.more}, {n: 3, at: T.more + 0.25}];
+const chipX = (n: number) => 850 + (5.5 - n) * 138;
+const CHIP_Y = 790;
 const CommentPanel: React.FC<{t: number}> = ({t}) => {
   const at = T.s10 - 0.04;
   const q = popRef(clamp01((t - at) / 0.3));
@@ -641,10 +700,10 @@ const CommentPanel: React.FC<{t: number}> = ({t}) => {
       <rect x={L + 4} y={Tp + 4} width={PANEL.w - 8} height={PANEL.h - 8} rx={40} fill="none" stroke={GOLD} strokeWidth={4} opacity={0.8} />
       <path d={`M${L + 60} ${Tp + 30} H${L + PANEL.w * 0.55}`} stroke="#FFFFFF" strokeWidth={8} strokeLinecap="round" opacity={0.25} />
       {/* the input field */}
-      <rect x={L + 50} y={PANEL.y - 30} width={PANEL.w - 220} height={130} rx={65} fill="#0B0726" stroke="#5A4AA8" strokeWidth={5} />
+      <rect x={L + 50} y={PANEL.y - 40} width={PANEL.w - 230} height={150} rx={75} fill="#0B0726" stroke="#5A4AA8" strokeWidth={5} />
       <rect x={curX - 4} y={PANEL.y - 2} width={8} height={74} rx={4} fill="#FFFFFF" opacity={blink} />
       {/* faceless avatar (gold rim) on the start side */}
-      <g transform={`translate(${L + PANEL.w - 90} ${PANEL.y + 35})`}>
+      <g transform={`translate(${L + PANEL.w - 95} ${PANEL.y + 35})`}>
         <circle r={62} fill="#2A2E5A" stroke={OUT} strokeWidth={6} />
         <clipPath id={`${g}av`}><circle r={58} /></clipPath>
         <g clipPath={`url(#${g}av)`}>
@@ -659,7 +718,7 @@ const CommentPanel: React.FC<{t: number}> = ({t}) => {
 const Chip: React.FC<{n: number; s?: number; lit?: number}> = ({n, s = 1, lit = 0}) => {
   const it = ITEMS[n - 1];
   return (
-    <g transform={`scale(${s * 1.2})`}>
+    <g transform={`scale(${s * 1.25})`}>
       {lit > 0 && <circle r={70} fill={GOLD} opacity={0.5 * lit} style={{filter: 'blur(14px)'}} />}
       <circle r={52} fill={lit > 0.5 ? GOLD : '#8A6A1A'} stroke={OUT} strokeWidth={6} />
       <circle r={44} fill="#1E1650" />
@@ -675,18 +734,21 @@ export const S10: React.FC<{t: number}> = ({t}) => (
     <g opacity={0.55}><Rays t={t} id="c12rays10" x={860} y={420} tone="violet" /></g>
     <GridFloor id="c12s10floor" t={t} />
     <Bokeh t={t} n={16} color="#B27CFF" seed={10} />
+    <rect x={chipX(10) - 90} y={CHIP_Y + 40} width={chipX(1) - chipX(10) + 180} height={26} rx={13} fill="#B27CFF" opacity={0.25} style={{filter: 'blur(10px)'}} />
     <CommentPanel t={t} />
     <NPill text="التعليقات" x={PANEL.x} y={PANEL.y - PANEL.h / 2} size={48} kind="gold" id="c12com" p={p3(t, T.comments)} />
     {ITEMS.map((it, i) => {
-      const n = it.n, pop = T.ten + (n - 1) * 0.06;
+      const n = it.n, pop = T.s10 + 0.25 + (n - 1) * 0.06;
       const q = popRef(clamp01((t - pop) / 0.3));
       if (q.o <= 0) return null;
       if (n % 3 === 1) cueSfx('tick', `c12-chip-${n}`, t >= pop && t < pop + 0.15, chipX(n), {at: pop, hit: 0.1});
       const pk = PICKS.findIndex((p) => p.n === n);
-      let x = chipX(n), y = CHIP_Y, sc = q.s, lit = 0;
+      const sweepAt = T.ayy + (n - 1) * 0.07, sw = t - sweepAt;
+      let x = chipX(n), y = CHIP_Y, sc = q.s * (sw >= 0 && sw < 0.35 ? 1 + 0.12 * Math.sin((Math.PI * sw) / 0.35) : 1), lit = sw >= 0 && sw < 0.5 ? Math.sin((Math.PI * sw) / 0.5) * 0.8 : 0;
+      if (n % 2 === 1) cueSfx('tick', `c12-sweep-${n}`, sw >= 0 && sw < 0.15, x, {at: sweepAt, hit: 0.05});
       if (pk >= 0) {
         const P = PICKS[pk];
-        lit = clamp01((t - P.at) / 0.15);
+        lit = Math.max(lit, clamp01((t - P.at) / 0.15));
         [x, y] = move(t, P.at + 0.2, [chipX(n), CHIP_Y], [SLOTS[pk], PANEL.y + 35], 0.45);
         sc = q.s * lerp(1, 0.95, clamp01((t - P.at - 0.2) / 0.45));
         cueSfx('pop', `c12-pick-${n}`, t >= P.at && t < P.at + 0.2, x, {at: P.at, hit: 0.05});

@@ -243,6 +243,11 @@
      "why": "asks the viewer"
     },
     {
+     "at": 770.3,
+     "pose": "point",
+     "why": "points at the comment box: «أي واحد من العشرة»"
+    },
+    {
      "at": 773.7,
      "pose": "viewer",
      "why": "«وأنا متأكد» — a knowing wink"
