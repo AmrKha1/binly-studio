@@ -16,3 +16,5 @@
 - C07 BUILT + reviewed: no fixes (AZTIKA present through the S11–S13 punchline in the mall — ok, he's beside the story, not over it)
 - C08 BUILT + reviewed: ok. polish: 8:04 a dark head half off the bottom-right edge (S13 magnifier)
 - C09 BUILT + reviewed: ok (no fixes)
+- ALL 12 CHAPTERS BUILT. Fix round 1 running: C10 (busy day road, shorter leader) · C11 (S11 window: thinker sitting not lying, off the railing, no Latin "z", readable race) · C12 (finish «…خلل», big «يحميك / يوفر طاقته», big comment prompt)
+- LESSON candidates: (1) empty arrivals; (2) check.mjs language guard missed a 1-letter Latin "z" (GlowText text="z") — suggest the guard check GlowText/WordPop text props for any Latin letter; (3) the board host default sideLeft covered the brain in every chapter — the planner template should default board shots to smallRight; (4) art approved after `use` is never copied — re-run `art.mjs use` after approvals.
