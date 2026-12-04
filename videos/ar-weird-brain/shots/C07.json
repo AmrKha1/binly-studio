@@ -74,7 +74,11 @@
      "off": true
     }
    ],
-   "ok": "the shopping-mall plate is carried from S1–S2 (same place, pushed in) — total hold ≥ 9 s"
+   "ok": "the shopping-mall plate is carried from S1–S2 (same place, pushed in) — total hold ≥ 9 s",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S4",
@@ -119,7 +123,11 @@
     383.6,
     386,
     387.2
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S7",
@@ -134,7 +142,11 @@
    "beats": [
     388.65,
     390.85
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S8",
@@ -151,7 +163,11 @@
     394.1,
     395.45,
     397.4
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S9",
@@ -181,7 +197,11 @@
     403.85,
     405.3,
     405.8
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S11",
@@ -240,7 +260,11 @@
      "pose": "sure",
      "why": "«مو العكس» — settled"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S13",
@@ -263,7 +287,11 @@
      "pose": "shrug",
      "why": "everyone is busy with himself"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S14",

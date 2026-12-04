@@ -8,6 +8,7 @@
 | C04 | opus | 265k | 40 | NoteRing, Worm, Ear, Tongue, Jaw, MindStage (promote) |
 | C05 | opus | 246k | 39 | Buzz, Ripple, ThoughtCloud local |
 | C06 | opus | 287k | 50 | CarImg, NameSticker, WordChip, GoldRing |
-| C07 | opus | … | … | building |
+| C07 | opus | ~250k | ? | GazeLine, ArcArrow, EyeGlyph, FaceCard, TapeFx |
 | C08 | opus | … | … | building |
 | C09 | opus | … | … | building |
+| C10 | opus | … | … | building |

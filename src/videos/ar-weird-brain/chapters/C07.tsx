@@ -18,27 +18,27 @@ export const C07: React.FC<{t: number}> = ({t}) => (
       // S2 · 362.96–368.38 · custom: PlateWorld natural bg/shopping-mall.jpg (track R → L along the walkway, s 1.05 → 1.15) + PlateFx dust (light m
       {start: 362.96, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 368.38–372.26 · custom: same plate, pushed in close on YouPerson (x≈1250, head + shoulders). ≈368.90 «تسميها» a mystic violet aura blo
-      {start: 368.38, render: (t: number) => <Custom.S3 t={t} />},
+      {start: 368.38, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 372.26–376.42 · custom: NightSky. ≈372.45 «2013» YearBadge «2013» counts back from 2026 (one per 0.1 s) and lands at x≈1560 y≈220; ≈37
       {start: 372.26, render: (t: number) => <Custom.S4 t={t} />},
       // S5 · 376.42–381.42 · custom: THE TEST: a dark violet lab (ScienceWorld violet tint, HoloRing glow on the floor). Over-the-shoulder: YouPers
       {start: 376.42, render: (t: number) => <Custom.S5 t={t} />},
       // S6 · 381.42–388.04 · custom: ≈381.30 «والنتيجة» HeadPortal into YouPerson's head (at 381.30, dur 0.9) → MindWorld tone violet: THE DECIDER 
-      {start: 381.42, render: (t: number) => <Custom.S6 t={t} />},
+      {start: 381.42, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S6 t={t} />},
       // S7 · 388.04–391.78 · custom: same decider, close on the face card + the lamp. ≈388.65 «في الظلام» the MindWorld lights dim — the card goes 
-      {start: 388.04, render: (t: number) => <Custom.S7 t={t} />},
+      {start: 388.04, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S7 t={t} />},
       // S8 · 391.78–398.00 · custom: ≈391.70 «ليش؟» a gold «؟» pops; the MindWorld floor sinks — the camera DESCENDS into the oldest layer of the b
-      {start: 391.78, render: (t: number) => <Custom.S8 t={t} />},
+      {start: 391.78, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 398.00–402.76 · custom: THE SCALE: in the MindWorld (violet) a big gold balance (beam x≈960, two pans). ≈398.30 «فوّت تهديد حقيقي» on 
       {start: 398, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 402.76–406.64 · custom: same scale, close on the RIGHT pan. ≈402.70 «تنحرج شوي» a tiny YouPerson on the pan does a facepalm with a pin
-      {start: 402.76, render: (t: number) => <Custom.S10 t={t} />},
+      {start: 402.76, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 406.64–412.56 · custom: HeadPortal reverse at 406.55 (the mind shrinks into YouPerson's head) → bg/shopping-mall.jpg at S2's turn mome
       {start: 406.64, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 412.56–418.70 · custom: mall, pulled back wide (shoppers mid and right, the left third clear for AZTIKA). ≈412.45 «الحركة المفاجئة» Yo
-      {start: 412.56, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 412.56, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 418.70–423.04 · custom: the camera rises high over the mall. ≈419.35 «القاسية؟» all gaze lines fade out; ≈420.50 «ما يطالعونك» every s
-      {start: 418.7, render: (t: number) => <Custom.S13 t={t} />},
+      {start: 418.7, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 423.04–425.22 · custom: BOARD RETURN: NightSky + GridFloor wide + BrainBoard (board.json), brainCamT focus {at: 423.04, n: 6}. ≈423.55
       {start: 423.04, drift: false, render: (t: number) => <Custom.S14 t={t} />},
         ]}

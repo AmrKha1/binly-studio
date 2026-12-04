@@ -365,7 +365,7 @@ export const S4: React.FC<{t: number}> = ({t}) => {
   const pj = nightProj('world', MAPB.w, MAPB.h, MAPB.x, MAPB.y);
   const [syx, syy] = pj(151.2, -33.87);
   const [cbx, cby] = pj(0.12, 52.2);
-  const mapIn = ease.out(clamp01((t - T.res) / 0.5));
+  const mapIn = 0.35 * ease.out(clamp01((t - T.s4 - 0.05) / 0.3)) + 0.65 * ease.out(clamp01((t - T.res) / 0.5));
   const arcP = clamp01((t - T.camb - 0.35) / 0.9);
   const z = moveTo(t, T.s4, 1.0, 1.06, 4.2);
   sfx('pop', 'c07-pin1', t, T.sydney - 0.1, syx, 0.3);
@@ -517,7 +517,7 @@ const SAV = {top: 1180, cy: 1720, hunter: {x: 720, y: 2040}, eyes: {x: 1420, y: 
 const MIND_CAM: [number, number, number, number][] = [
   [T.s6, 960, 540, 1.0], [T.unsure - 0.4, 1000, 540, 1.0], [T.unsure + 0.4, 1080, 520, 1.08], [T.you - 0.25, 1060, 520, 1.1],
   [T.you + 0.25, 560, 480, 1.55], [T.s7, 560, 480, 1.58], [T.s7 + 0.75, 1000, 470, 1.28], [T.s8 + 0.3, 1010, 470, 1.32],
-  [T.s8 + 1.6, 960, SAV.cy, 1.0], [T.s9, 980, SAV.cy, 1.04],
+  [T.s8 + 1.6, 1060, SAV.cy + 150, 1.28], [T.threat - 0.4, 1000, SAV.cy + 60, 1.25], [T.s9, 990, SAV.cy + 55, 1.27],
 ];
 const needleAng = (t: number) => {
   if (t < T.unsure) return 0;
@@ -660,8 +660,8 @@ const Savanna: React.FC<{t: number}> = ({t}) => {
       {/* the hunter */}
       {hQ.o > 0 && (
         <g transform={`translate(${H.x} ${H.y - jump}) scale(${hQ.s}) translate(${-H.x} ${-H.y})`} opacity={hQ.o}>
-          <circle cx={H.x} cy={H.y - 180} r={200} fill="#FF9A2A" opacity={0.1} filter="blur(30px)" />
-          <StoryPerson t={t} id="c07hunter" x={H.x} y={H.y} s={0.95} role="man" outfit="robe" body="#7A5A3A" hair="long" hairColor="#2A1A12" beard="#2A1A12" rim={CYANRIM} pose={shock ? 'shock' : 'hold'} prop={shock ? 'none' : 'cane'} />
+          <circle cx={H.x + 80} cy={H.y - 180} r={260} fill="#FF9A2A" opacity={0.22} filter="blur(30px)" />
+          <StoryPerson t={t} id="c07hunter" x={H.x} y={H.y} s={0.95} role="man" outfit="robe" body="#C08A4A" hair="long" hairColor="#2A1A12" beard="#2A1A12" rim={CYANRIM} pose={shock ? 'shock' : 'hold'} prop={shock ? 'none' : 'cane'} />
         </g>
       )}
       {siren.o > 0 && (
@@ -777,7 +777,7 @@ const Weight: React.FC<{x: number; y: number; t: number; glow: number}> = ({x, y
 );
 const SCALE_CAM: [number, number, number, number][] = [
   [T.s9, 960, 520, 1.0], [T.s9 + 4.6, 960, 520, 1.03],
-  [T.s10, 960, 520, 1.03], [T.s10 + 0.55, 1360, 560, 1.55], [T.chose - 0.15, 1360, 560, 1.58], [T.chose + 0.6, 1060, 500, 1.1], [T.s11, 1080, 500, 1.13],
+  [T.s10, 960, 520, 1.03], [T.s10 + 0.55, 1360, 560, 1.55], [T.chose - 0.15, 1360, 560, 1.58], [T.chose + 0.6, 1100, 500, 1.1], [T.s11, 1150, 500, 1.13],
 ];
 const ScaleStage: React.FC<{t: number}> = ({t}) => {
   const cam = camKeys(t, SCALE_CAM);
@@ -854,14 +854,14 @@ const ScaleStage: React.FC<{t: number}> = ({t}) => {
           )}
         </Pan>
         {chk && (
-          <g transform={`translate(${rx + 200} ${ry - 220}) scale(${chk.s})`} opacity={chk.o}>
+          <g transform={`translate(${rx - 210} ${ry - 330}) scale(${chk.s})`} opacity={chk.o}>
             <circle r={70} fill={GOLD} opacity={0.35} filter="blur(14px)" />
             <Mark kind="check" x={0} y={0} r={58} />
           </g>
         )}
         {lampOn > 0 && (
           <g opacity={lampOn}>
-            <Lamp x={rx + 290} y={ry - 470} on={lampOn} kind="you" t={t} />
+            <Lamp x={rx + 360} y={ry - 110} on={lampOn} kind="you" t={t} />
           </g>
         )}
         <ArcArrow x1={lx} y1={ly - 360} x2={rx - 20} y2={ry - 330} bulge={180} p={arrowP} o={1 - clamp01((t - T.cheap - 0.3) / 0.3)} />
