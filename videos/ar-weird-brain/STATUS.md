@@ -12,3 +12,4 @@
 - C03 polish note: 2:17.0–2:18.3 the arrival in the mind world is nearly empty (small capsule only) — give it a first element sooner or a bigger capsule (editor pass)
 - C02 BUILT + reviewed → fix round 1 (black episode TV 1:17, black archived TV 1:25, empty arrival 1:32). C03 fix round 1 (empty arrival 2:17). Building: C04, C05, C06.
 - LESSON (for LESSONS.md): empty arrivals — the first element of every shot must be visible within 0.3 s (seen in C02 + C03 after dives/new sentences); sent to all builders.
+- polish: C05 4:30 «إنذار!» pill clipped at the top edge

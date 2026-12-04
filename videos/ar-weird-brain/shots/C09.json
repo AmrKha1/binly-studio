@@ -16,7 +16,7 @@
    "host": [
     {
      "at": 499.86,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents socket 8's title"
     },
@@ -312,7 +312,7 @@
    "host": [
     {
      "at": 570.72,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "think",
      "why": "«تخيل» — imagine it"
     },

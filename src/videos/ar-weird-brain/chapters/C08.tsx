@@ -48,8 +48,8 @@ export const C08: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 425.17 && t < 446.90 && <HostTrack t={t} id="host-C08-0" {...({"spots":[{"at":425.22,"spot":"sideLeft"}],"poses":[[425.22,"present"],[427.15,"you"],[433.3,"list"],[437.3,"react"],[442.75,"doubt"],[445.3,"present"]],"enter":{"kind":"riseSoft","at":425.22},"exit":{"kind":"fadeOut","at":446.5,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 485.35 && <HostTrack t={t} id="host-C08-1" {...({"spots":[{"at":485.4,"spot":"sideLeft"}],"poses":[[485.4,"present"],[488.6,"point"],[493.5,"joy"],[495.3,"think"],[496.9,"point"]],"enter":{"kind":"riseSoft","at":485.4}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 425.17 && t < 446.90 && <HostTrack t={t} id="host-C08-0" {...({"spots":[{"at":425.22,"spot":"smallRight"}],"poses":[[425.22,"present"],[427.15,"you"],[433.3,"list"],[437.3,"react"],[442.75,"doubt"],[445.3,"present"]],"enter":{"kind":"riseSoft","at":425.22},"exit":{"kind":"fadeOut","at":446.5,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 485.35 && <HostTrack t={t} id="host-C08-1" {...({"spots":[{"at":485.4,"spot":"sideLeft"},{"at":496.9,"spot":"smallRight"}],"poses":[[485.4,"present"],[488.6,"point"],[493.5,"joy"],[495.3,"think"],[496.9,"point"]],"enter":{"kind":"riseSoft","at":485.4}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

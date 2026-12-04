@@ -19,7 +19,7 @@
    "host": [
     {
      "at": 360.9,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents chapter 6's socket"
     },
@@ -285,7 +285,8 @@
     {
      "at": 423.55,
      "pose": "point",
-     "why": "points at the newly filled socket 6"
+     "why": "points at the newly filled socket 6",
+     "spot": "smallRight"
     }
    ]
   }

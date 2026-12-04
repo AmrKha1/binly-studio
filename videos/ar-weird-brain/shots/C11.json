@@ -20,7 +20,8 @@
     {
      "at": 653.96,
      "pose": "present",
-     "why": "socket 10 — the padlock from the hook"
+     "why": "socket 10 — the padlock from the hook",
+     "spot": "smallRight"
     },
     {
      "at": 655.5,
@@ -289,7 +290,7 @@
    "host": [
     {
      "at": 728.94,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "the answer to the hook's padlock"
     },

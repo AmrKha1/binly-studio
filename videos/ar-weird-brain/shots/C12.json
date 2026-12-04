@@ -85,7 +85,8 @@
     {
      "at": 750.54,
      "pose": "think",
-     "why": "near-silence — look at all those «خلل؟» tags"
+     "why": "near-silence — look at all those «خلل؟» tags",
+     "spot": "smallRight"
     },
     {
      "at": 752.72,
@@ -159,7 +160,8 @@
     {
      "at": 760.8,
      "pose": "scared",
-     "why": "someone is pulling the strings"
+     "why": "someone is pulling the strings",
+     "spot": "smallRight"
     }
    ]
   },
@@ -244,7 +246,7 @@
    "host": [
     {
      "at": 775.38,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "awe",
      "why": "back view, looks up at the glowing brain (the ending)"
     }

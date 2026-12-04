@@ -1,102 +1,312 @@
 {
  "shots": [
   {
-   "id": "S1", "start": 574.32, "custom": true, "mode": "scene", "size": "wide", "device": "stage",
-   "in": {"kind": "match"}, "drift": false,
+   "id": "S1",
+   "start": 574.32,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
    "note": "BOARD (title): continues C09's board — focus [{at 574.32, n 9, zoom 1.3}], the camera travels from socket 8 to socket 9 (0.6 s); socket 9 glows «؟» (titleAt 574.32, tone #7F8CFF). WordPop y≈150 size 140: «الإحراج» white 574.40 · «الليلي» gold 575.10.",
-   "beats": [575.10],
-   "host": [{"at": 574.32, "pose": "present", "why": "presents socket 9's title"}, {"at": 575.64, "off": true}]
+   "beats": [
+    575.1
+   ],
+   "host": [
+    {
+     "at": 574.32,
+     "pose": "present",
+     "why": "presents socket 9's title",
+     "spot": "smallRight"
+    },
+    {
+     "at": 575.64,
+     "off": true
+    }
+   ]
   },
   {
-   "id": "S2", "start": 575.64, "custom": true, "mode": "scene", "size": "wide", "device": "story",
-   "flow": "plate", "fallback": "RoomWorld at night: dark navy wall, a bed with a crumpled blanket, a window with blue moonlight, a bedside table + small lamp; alarm-clock missing → drawn red twin-bell clock (hero finish)",
+   "id": "S2",
+   "start": 575.64,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "RoomWorld at night: dark navy wall, a bed with a crumpled blanket, a window with blue moonlight, a bedside table + small lamp; alarm-clock missing → drawn red twin-bell clock (hero finish)",
    "note": "OUTSIDE. PlateWorld natural bg/bedroom-2am.jpg (slow push toward the bed) + PlateFx dust in the moonlight. YouPerson lies in bed (lie). 575.70 «الساعة 2» alarm-clock art (h≈170) pops on the bedside table, its hands at 2 + gold NPill «2 الفجر» (48) (soft tick-tock starts); 577.00 «الأنوار طافية» the bedside lamp clicks off — the room drops a step darker, the moon shaft brightens (click); 578.00 «جسمك مرتاح» the blanket rises and falls slowly (breathing), a soft blue calm glow; 580.20 «بديت تغفى» three soft dots «…» float up from the pillow and fade.",
-   "beats": [577.00, 578.00, 580.20]
+   "beats": [
+    577,
+    578,
+    580.2
+   ]
   },
   {
-   "id": "S3", "start": 581.04, "custom": true, "mode": "scene", "size": "medium", "device": "story",
-   "flow": "plate", "fallback": "classroom-old missing → inside the screen: RoomWorld warm afternoon + a drawn green chalkboard (blank) + 4 small wooden desks; film-clapper missing → drawn clapperboard",
+   "id": "S3",
+   "start": 581.04,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "classroom-old missing → inside the screen: RoomWorld warm afternoon + a drawn green chalkboard (blank) + 4 small wooden desks; film-clapper missing → drawn clapperboard",
    "note": "THE 2 AM DOCUMENTARY — MemoryReel projector mode: the room goes black; YouPerson's silhouette in bed in the foreground bottom-left (blanket to the chin); 581.00 «وفجأة» a projector beam switches on from behind his head onto a big screen on the wall (TV-on click + hum); 582.70 «فيلم وثائقي» red pill «وثائقي» (48) on the screen's top edge + a film-clapper (art, small) claps in its corner (clap); 583.55 «الموقف» the screen plays the classroom (bg/classroom-old.jpg inside it, warm): the teacher (woman + hijab + glasses) at the chalkboard, a small child in a teal hoodie (YouPerson look, child size) raises his hand; 585.25 «ماما» Bubble «ماما» (64) from the child to the teacher — 5 small classmates (StoryCrowd) turn and laugh (shake); 585.80 «ثالث ابتدائي» white NPill «ثالث ابتدائي» (48) under the screen.",
-   "beats": [582.70, 583.55, 585.25, 585.80]
+   "beats": [
+    582.7,
+    583.55,
+    585.25,
+    585.8
+   ]
   },
   {
-   "id": "S4", "start": 586.74, "custom": true, "mode": "character", "size": "medium", "device": "story",
+   "id": "S4",
+   "start": 586.74,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
    "note": "Same projector — the next episode slides onto the screen (film-strip move, swish): a drawn shop counter (till, shelves); 587.30 «الكاشير» the cashier (man + cap + vest) hands a bag to grown-up YouPerson; 588.20 «بالعافية» Bubble «بالعافية» (64) from the cashier; 589.55 «وانت بعد» Bubble «وانت بعد» (64) from YouPerson — he freezes; 590.10 a red cringe flush floods the screen (glitch buzz); in the foreground the YouPerson in bed yanks the blanket up.",
-   "beats": [587.30, 588.20, 589.55, 590.10]
+   "beats": [
+    587.3,
+    588.2,
+    589.55,
+    590.1
+   ]
   },
   {
-   "id": "S5", "start": 590.50, "custom": true, "mode": "scene", "size": "medium", "device": "count",
+   "id": "S5",
+   "start": 590.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "count",
    "spoken": "قبل 12 سنة",
-   "flow": "plate", "fallback": "the S2 drawn bedroom",
+   "flow": "plate",
+   "fallback": "the S2 drawn bedroom",
    "note": "Back in the bedroom (bg/bedroom-2am.jpg, closer on the bed): 590.40 «وتتقلب» he TOSSES (lie + toss 0→1 590.40–591.40, back 591.40–592.20, blanket rustle ×2); 592.45 «تدفن نفسك» he pulls the blanket over his head — the lump shivers (rustle); 594.70 «قبل 12 سنة» a CalendarCard above the bed counts 0 → 12 (label «قبل», pill «سنة»); 595.60 «ومحد متذكره غيرك» three small round bubbles pop around the room — the teacher, the cashier, a classmate — each with a grey «؟» (they don't remember); only the lump glows red.",
-   "beats": [592.45, 594.70, 595.60]
+   "beats": [
+    592.45,
+    594.7,
+    595.6
+   ]
   },
   {
-   "id": "S6", "start": 597.18, "custom": true, "mode": "scene", "size": "wide", "device": "story",
+   "id": "S6",
+   "start": 597.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
    "note": "INSIDE: HeadPortal at 597.18 (dur 0.9) into the blanket lump's head → MindWorld (tone teal, DAY): a glowing ROAD of neurons running to the horizon. 597.40 «ليش الليل بالذات؟» a gold «؟» pops over the road; 598.70 «في النهار» a small sun rises at the horizon, the road brightens; busy traffic: 600.05 «بالدوام» a briefcase-shaped car + white NPill «الدوام» (48); 600.70 «والجوال» a phone-shaped car + «الجوال»; 601.55 «والناس» a little bus full of tiny heads + «الناس» — each pops on its word, horns.",
-   "beats": [597.40, 598.70, 600.05, 600.70, 601.55]
+   "beats": [
+    597.4,
+    598.7,
+    600.05,
+    600.7,
+    601.55
+   ]
   },
   {
-   "id": "S7", "start": 602.44, "custom": true, "mode": "scene", "size": "medium", "device": "compare",
+   "id": "S7",
+   "start": 602.44,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
    "note": "Same road, closer: 602.40 «والذكريات» small RED glowing memory cards (the «ماما» classroom, the cashier) pop up at the roadside, trying to merge; 604.20 «تنكتم» the traffic roars past and the cards get squashed flat and greyed (dull thud); 605.10 «بس في الليل» the sun sinks in 0.6 s, the tone drops to deep navy and the traffic drains away — the road is EMPTY and silent (ambience drops); 606.75 «فاضي لها» the red cards roll out onto the empty road one by one, glowing, toward the camera (soft whoosh each).",
-   "beats": [604.20, 605.10, 606.75]
+   "beats": [
+    604.2,
+    605.1,
+    606.75
+   ]
   },
   {
-   "id": "S8", "start": 608.26, "custom": true, "mode": "character", "size": "medium", "device": "story",
-   "flow": "object", "fallback": "karaoke-mic missing → drawn silver mic with a glowing purple ring (hero finish)",
+   "id": "S8",
+   "start": 608.26,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "karaoke-mic missing → drawn silver mic with a glowing purple ring (hero finish)",
    "note": "ScienceWorld (navy) + HoloRing: Eus van Someren (man + labcoat, headphones around his neck = his detail, cyan rim) pops in (x≈1200); 609.55 «الهولندي» a small Dutch Flag (red-white-blue, horizontal) rises beside him; 609.70 white NPill «إيوس فان سومرين» (48); 611.10 «تجربة عبقرية» a karaoke-mic (art, HeroObject h≈260, glow #B27CFF) pops onto the ring beside him (pop + sparkle).",
-   "beats": [609.55, 609.70, 611.10]
+   "beats": [
+    609.55,
+    609.7,
+    611.1
+   ]
   },
   {
-   "id": "S9", "start": 612.18, "custom": true, "mode": "scene", "size": "medium", "device": "story",
-   "flow": "plate", "fallback": "LabWorld at night: a bed with white sheets, two monitors with glowing wave lines, a mic stand; headphones missing → drawn teal headphones",
+   "id": "S9",
+   "start": 612.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "LabWorld at night: a bed with white sheets, two monitors with glowing wave lines, a mic stand; headphones missing → drawn teal headphones",
    "note": "PlateWorld natural bg/sleep-lab.jpg (slow pan) + PlateFx dust. 612.40 «متطوعين» two volunteers (man + woman, cyan rim) pop in at the mic stand, headphones on; 613.80 «كاريوكي» they sing into the karaoke-mic — pink music notes float out; 614.40 «بدون ما يسمعون» a red ✖ muted-speaker badge pops on their headphones (thump) — they sing on happily, the notes wobble off-key; 616.45 «شغّل لهم تسجيلاتهم» a monitor speaker plays back: crooked, wobbly notes blast out (feedback squeal); 617.40 both freeze and cover their faces (facepalm), red blush glow; 618.30 «إحراج مصنوع في المختبر» WordPop y≈160 size 120: «إحراج» white · «مصنوع» gold · «في المختبر» white. AZTIKA peekRight, clear of the volunteers (centre-left).",
-   "beats": [612.40, 613.80, 614.40, 616.45, 617.40, 618.30],
-   "host": [{"at": 618.30, "spot": "peekRight", "pose": "joy", "why": "laughs at the lab-made embarrassment"}]
+   "beats": [
+    612.4,
+    613.8,
+    614.4,
+    616.45,
+    617.4,
+    618.3
+   ],
+   "host": [
+    {
+     "at": 618.3,
+     "spot": "peekRight",
+     "pose": "joy",
+     "why": "laughs at the lab-made embarrassment"
+    }
+   ]
   },
   {
-   "id": "S10", "start": 619.98, "custom": true, "mode": "data", "size": "medium", "device": "compare",
+   "id": "S10",
+   "start": 619.98,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "compare",
    "note": "Night-blue lab corner: a volunteer asleep in the lab bed (side view, calm); a red SHAME tube (NGauge-style, h≈360) beside him, full red. 621.70 «نومهم زين» the moon arcs across the window, his breathing slow (calm glow); 623.20 «يخف في الصباح» the sun rises (warm light) and the red tube drains down to a low level (drain sound); 625.20 «بان في صور المخ» two brain-scan cards pop (glowing brain outlines, side view): left «الليل» with a red hot spot → right «الصباح» with the spot faded to calm blue (pop ×2, white NPills 48).",
-   "beats": [621.70, 623.20, 625.20],
-   "host": [{"at": 619.98, "off": true}]
+   "beats": [
+    621.7,
+    623.2,
+    625.2
+   ],
+   "host": [
+    {
+     "at": 619.98,
+     "off": true
+    }
+   ]
   },
   {
-   "id": "S11", "start": 626.44, "custom": true, "mode": "diagram", "size": "close", "device": "story",
+   "id": "S11",
+   "start": 626.44,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "story",
    "note": "INSIDE: HeadPortal (626.44, dur 0.9) into the sleeper's head → MindWorld tone blue (navy). 626.90 «مرحلة» a glowing sleep-stage wave (hypnogram) draws right → left across the frame; 628.00 «نوم حركة العين السريعة» one segment lights bright cyan — inside it two closed eyelids dart left-right (flicker) + cyan NPill «نوم حركة العين السريعة» (48).",
-   "beats": [626.90, 628.00]
+   "beats": [
+    626.9,
+    628
+   ]
   },
   {
-   "id": "S12", "start": 629.82, "custom": true, "mode": "diagram", "size": "medium", "device": "story",
-   "flow": "object", "fallback": "washing-machine missing → drawn white front-loader (round glass door, chrome rim, two knobs, hero finish)",
+   "id": "S12",
+   "start": 629.82,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "flow": "object",
+   "fallback": "washing-machine missing → drawn white front-loader (round glass door, chrome rim, two knobs, hero finish)",
    "note": "The camera glides along the wave into the cyan REM segment: the WASHING MACHINE (art washing-machine, HeroObject h≈470, x≈1060, glow #5AD0FF, enter rise, shimmer). PARTS FIRST: 630.70 «جزء صغير في مخك» a tiny red glowing node (r≈40) pops above it, a red tube runs down into the drum, red drops dripping; 632.25 «يوقف إفراز» a valve on the tube turns shut (clunk) — the drip stops; 634.00 «النورأدرينالين» red NPill «النورأدرينالين» (48) on the tube, then the tube greys out.",
-   "beats": [630.70, 632.25, 634.00]
+   "beats": [
+    630.7,
+    632.25,
+    634
+   ]
   },
   {
-   "id": "S13", "start": 635.08, "custom": true, "mode": "scene", "size": "close", "device": "reveal",
-   "signature": true, "idea": "a red, burning embarrassing memory goes into a washing machine inside the sleeping brain and comes out the same picture, calm and blue",
-   "flow": "object", "fallback": "the S12 drawn washing machine",
+   "id": "S13",
+   "start": 635.08,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "signature": true,
+   "idea": "a red, burning embarrassing memory goes into a washing machine inside the sleeping brain and comes out the same picture, calm and blue",
+   "flow": "object",
+   "fallback": "the S12 drawn washing machine",
    "note": "★ SIGNATURE — THE WASH (see brief). Close on the machine: 635.00 the «ماما» memory card (the S3 classroom picture, gold frame) with a RED FLAME on it, chained to the flame by a thin red chain, flies into the drum, door shuts (thud); 635.75 «يفك الارتباط» the chain SNAPS (clink), the drum spins — blue water swirling (washing swirl); 636.90 «الذكرى والشعور» the red bleeds out of the picture into the water and spirals down a glowing drain (gurgle) — the picture keeps turning, whole; NEAR-SILENCE 638.20–638.45; 638.45 «الذكرى تبقى» PAYOFF: the door swings open and the SAME picture floats out clean, in calm BLUE light, gold frame shining (RevealRing, shimmer) + white NPill «الذكرى تبقى» (48); 639.80 «بس الحرقة تروح» the last red ember drops off it and puffs into steam (hiss), cool blue sparkles.",
-   "beats": [635.75, 636.90, 638.45, 639.80]
+   "beats": [
+    635.75,
+    636.9,
+    638.45,
+    639.8
+   ]
   },
   {
-   "id": "S14", "start": 640.62, "custom": true, "mode": "scene", "size": "medium", "device": "compare",
-   "flow": "object", "fallback": "alarm-clock missing → drawn red twin-bell clock",
+   "id": "S14",
+   "start": 640.62,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "flow": "object",
+   "fallback": "alarm-clock missing → drawn red twin-bell clock",
    "note": "Same machine, wider: a second card (the cashier, red flame) goes in, the drum turns, a cycle bar on the panel fills; 641.50 «متقطع» an alarm-clock (art) jolts in top-left and RINGS (ring) — the machine judders and STOPS mid-cycle, the bar freezes and cracks (thump); 643.35 «ما تكتمل» the door pops open: the card comes out still RED and burning (whoosh); 644.90 «يعيد نفسه» it is pulled onto a red ⟳ loop track and circles back into the drum, again and again (loop swish ×2).",
-   "beats": [641.50, 643.35, 644.90]
+   "beats": [
+    641.5,
+    643.35,
+    644.9
+   ]
   },
   {
-   "id": "S15", "start": 646.04, "custom": true, "mode": "scene", "size": "medium", "device": "reveal",
-   "flow": "plate", "fallback": "the S2 drawn bedroom",
+   "id": "S15",
+   "start": 646.04,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "flow": "plate",
+   "fallback": "the S2 drawn bedroom",
    "note": "OUTSIDE PUNCHLINE: HeadPortal reverse (646.04, 0.8 s): the mind shrinks back — YouPerson asleep peacefully in bg/bedroom-2am.jpg (calm moonlight, bed centre-right); in his head a small ROUND glowing window stays: the machine's drum turning in blue (the round head = the machine's door). 646.30 «النوم» white NPill «راحة» (48) pops above the bed; 646.90 «مو بس» it slides aside, small; 647.40 «غسالة للمشاعر» WordPop y≈170 size 130: «النوم» white · «غسالة» gold · «للمشاعر» white (soft whoosh + shimmer), the round window glows brighter, a few blue bubbles float up from it. AZTIKA sideLeft, clear of the bed.",
-   "beats": [646.30, 646.90, 647.40],
-   "host": [{"at": 647.40, "spot": "sideLeft", "pose": "wow", "why": "the washing-machine reveal"}]
+   "beats": [
+    646.3,
+    646.9,
+    647.4
+   ],
+   "host": [
+    {
+     "at": 647.4,
+     "spot": "sideLeft",
+     "pose": "wow",
+     "why": "the washing-machine reveal"
+    }
+   ]
   },
   {
-   "id": "S16", "start": 650.18, "custom": true, "mode": "scene", "size": "medium", "device": "stage",
-   "in": {"kind": "match"}, "drift": false, "out": {"kind": "fly"},
+   "id": "S16",
+   "start": 650.18,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "out": {
+    "kind": "fly"
+   },
    "note": "BOARD (socket 9): BrainBoard focus [{at 650.18, n 9, zoom 1.5}]. 650.10 «والحل العلمي» socket 9 glows; 652.30 «يطاردك» a small red flaming memory card (the «ماما» card) hovers beside socket 9, shaking; 653.20 «تنام عليه» item 9 (code-drawn moon: glossy crescent + 2 stars, blue-gold glow) flies from the brain and SNAPS into socket 9 (board.json items[8].at = 653.20) — the red card turns calm blue and drifts away; name pill «الإحراج الليلي» (48); 653.75 the red «خلل؟» tag (tagAt 653.75). OUT: C11 opens on this board, travelling to socket 10.",
-   "beats": [652.30, 653.20, 653.75],
-   "host": [{"at": 650.18, "pose": "present", "why": "socket 9 — the scientific fix"}, {"at": 652.30, "pose": "viewer", "why": "wink: the punchline «تنام عليه»"}]
+   "beats": [
+    652.3,
+    653.2,
+    653.75
+   ],
+   "host": [
+    {
+     "at": 650.18,
+     "pose": "present",
+     "why": "socket 9 — the scientific fix",
+     "spot": "smallRight"
+    },
+    {
+     "at": 652.3,
+     "pose": "viewer",
+     "why": "wink: the punchline «تنام عليه»"
+    }
+   ]
   }
  ]
 }
