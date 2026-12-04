@@ -14,34 +14,41 @@ type Draw = (s: number) => React.ReactNode;
 const sc = (s: number, el: React.ReactNode) => <g transform={`scale(${s / 150})`}>{el}</g>;
 const hl = (d: string, w = 6) => <path d={d} fill="none" stroke="#FFFFFF" strokeWidth={w} strokeLinecap="round" opacity={0.55} />;
 
-/** a glossy two-lobed brain, ≈ 300 × 240 at s = 240 (h) — the board's code fallback for `glowing-brain` */
-export const drawBrain = (h: number, c1 = '#F7A6E0', c2 = '#B45CE6', line = '#6E2596') => {
+/** a glossy brain (scalloped outline, a fissure from the top, gyri), ≈ 310 × 240 at h = 240 — the board's code
+ *  fallback for `glowing-brain` */
+export const drawBrain = (h: number, c1 = '#F9B4E6', c2 = '#B45CE6', line = '#7A2CA4') => {
   const k = h / 240;
-  const lobe = 'M-6 -118 C-62 -132 -150 -102 -152 -24 C-154 50 -112 102 -44 104 C-22 104 -10 96 -8 84 C-14 40 -2 -10 -10 -60 Z';
+  // scalloped outline: 18 bumps around a squashed oval (flatter bottom)
+  const N = 18, rx = 150, ry = 116;
+  const pt = (a: number, m = 1): [number, number] => {
+    const y = Math.sin(a) * ry * m;
+    return [Math.cos(a) * rx * m, y > 0 ? y * 0.8 : y];
+  };
+  let d = '';
+  for (let i = 0; i < N; i++) {
+    const a0 = -Math.PI / 2 + (i / N) * Math.PI * 2, a1 = -Math.PI / 2 + ((i + 1) / N) * Math.PI * 2, am = (a0 + a1) / 2;
+    const p0 = pt(a0), p1 = pt(a1), c = pt(am, 1.13);
+    d += (i === 0 ? `M${p0[0].toFixed(1)} ${p0[1].toFixed(1)}` : '') + ` Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${p1[0].toFixed(1)} ${p1[1].toFixed(1)}`;
+  }
+  d += ' Z';
   const gyri = [
-    'M-128 -40 q16 -26 38 -12 t38 -10 t34 2',
-    'M-104 -86 q18 -20 38 -6 t42 -8',
-    'M-138 16 q18 -18 40 -4 t40 -8 t40 6',
-    'M-112 62 q16 -18 36 -6 t38 -4',
-    'M-70 -10 q10 14 28 6',
+    'M-118 -46 q14 -22 32 -8 t32 -8 t26 4', 'M-96 -88 q16 -16 32 -2 t34 -6', 'M-130 6 q16 -18 34 -4 t34 -6 t32 6',
+    'M-104 56 q14 -14 30 -4 t32 -4', 'M-62 -14 q10 14 26 4', 'M-40 84 q12 -10 26 0',
   ];
   return (
     <g transform={`scale(${k})`}>
       <defs>
-        <linearGradient id="wbBrainG" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor={c1} />
-          <stop offset="1" stopColor={c2} />
-        </linearGradient>
+        <linearGradient id="wbBrainG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c1} /><stop offset="1" stopColor={c2} /></linearGradient>
       </defs>
-      <path d="M-20 84 L-16 132 Q0 142 16 132 L20 84 Z" fill={c2} stroke={OUT} strokeWidth={9} strokeLinejoin="round" />
+      <path d={d} fill="url(#wbBrainG)" stroke={OUT} strokeWidth={10} strokeLinejoin="round" />
       {[1, -1].map((sd) => (
         <g key={sd} transform={`scale(${sd} 1)`}>
-          <path d={lobe} fill="url(#wbBrainG)" stroke={OUT} strokeWidth={10} strokeLinejoin="round" />
-          {gyri.map((d, i) => <path key={i} d={d} fill="none" stroke={line} strokeWidth={7} strokeLinecap="round" opacity={0.75} />)}
+          {gyri.map((g, i) => <path key={i} d={g} fill="none" stroke={line} strokeWidth={7} strokeLinecap="round" opacity={0.7} />)}
         </g>
       ))}
-      <path d="M-108 -70 Q-90 -104 -46 -110" fill="none" stroke="#FFFFFF" strokeWidth={12} strokeLinecap="round" opacity={0.7} />
-      <path d="M40 -104 Q70 -100 90 -86" fill="none" stroke="#FFFFFF" strokeWidth={8} strokeLinecap="round" opacity={0.45} />
+      <path d="M0 -128 Q-10 -96 2 -70 Q12 -44 -2 -18 Q-8 0 0 14" fill="none" stroke={OUT} strokeWidth={9} strokeLinecap="round" />
+      <path d="M-116 -66 Q-96 -104 -46 -114" fill="none" stroke="#FFFFFF" strokeWidth={12} strokeLinecap="round" opacity={0.7} />
+      <path d="M44 -110 Q76 -102 98 -84" fill="none" stroke="#FFFFFF" strokeWidth={8} strokeLinecap="round" opacity={0.45} />
     </g>
   );
 };
@@ -197,6 +204,10 @@ export const BRAIN_ICONS: Record<string, Draw> = {
   'puppet-cross': puppetCross, 'filing-cabinet': filingCabinet, 'siren-light': sirenLight, 'phone-charger': phoneCharger,
   'glowing-brain': (s) => drawBrain(s * 0.78), question,
 };
+
+/** the tip-of-the-tongue speech bubble («س…») as a hero object: {x, y, s (diameter, e.g. 420), glow?} — the Flow-free
+ *  hero for C03; wrap it in HeroObject (draw={(h) => <BubbleSin s={h} />}) for the full hero finish. */
+export const BubbleSin: React.FC<{x?: number; y?: number; s: number}> = ({x = 0, y = 0, s}) => <g transform={`translate(${x} ${y})`}>{bubbleSin(s)}</g>;
 
 /** icon spec of the board (board.json): {src} (path or bare art name) | {draw} (a BRAIN_ICONS key or a function) */
 export type IconSpec = {src?: string; ar?: number; draw?: string | Draw};

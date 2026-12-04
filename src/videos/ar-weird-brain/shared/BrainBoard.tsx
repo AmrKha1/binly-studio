@@ -27,7 +27,7 @@
 import React from 'react';
 import {clamp01, ease, lerp, pressIn} from '../../../kit/anim';
 import {lb, uid} from '../../../kit/stage';
-import {GridFloor, NPill, NightSky, Sparkle, nightFont} from '../../../kit/night';
+import {GridFloor, NPill, NightSky, Sparkle, nightFont, textWidth} from '../../../kit/night';
 import {HeroObject} from '../../../kit/night-fx';
 import {HoloRing} from '../../../kit/night-worlds';
 import {cueSfx} from '../../../kit/sfx';
@@ -49,10 +49,22 @@ const GOLD = '#FCC018';
 const ARC = {rx: 698, ry: 378, dy: 70, a0: 4, a1: 176, r: 58};
 const live = (v: number | undefined) => (v !== undefined && v > 0 ? v : undefined);
 
+/** the 10 socket angles, spaced by EQUAL arc length along the ellipse (even gaps at the sides and the top) */
+const PHI: number[] = (() => {
+  const M = 600, cum = [0];
+  const at = (i: number) => (ARC.a0 + ((ARC.a1 - ARC.a0) * i) / M) * RAD;
+  for (let i = 1; i <= M; i++) cum.push(cum[i - 1] + Math.hypot(ARC.rx * (Math.cos(at(i)) - Math.cos(at(i - 1))), ARC.ry * (Math.sin(at(i)) - Math.sin(at(i - 1)))));
+  return Array.from({length: 10}, (_, n) => {
+    const L = (cum[M] * n) / 9;
+    let i = 0;
+    while (i < M && cum[i + 1] < L) i++;
+    return at(i);
+  });
+})();
 /** a socket's centre (board coordinates, without the camera) */
 export const socketXY = (n: number, P: {x?: number; y?: number; s?: number}): [number, number] => {
   const x = P.x ?? 960, y = P.y ?? 470, s = P.s ?? 1;
-  const phi = (ARC.a0 + ((n - 1) * (ARC.a1 - ARC.a0)) / 9) * RAD;
+  const phi = PHI[Math.max(0, Math.min(9, n - 1))];
   return [x + s * ARC.rx * Math.cos(phi), y + s * (ARC.dy - ARC.ry * Math.sin(phi))];
 };
 const ghostT = (n: number, P: BrainBoardProps) => {
@@ -151,7 +163,7 @@ export const BrainBoard: React.FC<BrainBoardProps> = (P) => {
   const fl = Math.sin(t * 1.3) * 8 * s;
   const strT = stringsAt !== undefined ? t - stringsAt : -1;
   const sway = stringsAt !== undefined ? swingKick(t, stringsAt + 1.25, 7, 4.2, 1.1) + (strT > 1.25 ? Math.sin((t - stringsAt - 1.25) * 1.6) * 1.2 * clamp01(strT - 2.5) : 0) : 0;
-  const pivotY = y - h * 0.5 - 300 * s;
+  const pivotY = y - h * 0.5 - 190 * s;
   const brainFile = artFile(brainSrc);
   const brainDraw = (hh: number) => (brainFile ? <image href={brainFile} x={(-hh * brainAr) / 2} y={-hh / 2} width={hh * brainAr} height={hh} preserveAspectRatio="xMidYMid meet" /> : drawBrain(hh));
 
@@ -240,18 +252,19 @@ export const BrainBoard: React.FC<BrainBoardProps> = (P) => {
     );
     // the number badge on the outer rim
     {
-      const phi = (ARC.a0 + ((n - 1) * (ARC.a1 - ARC.a0)) / 9) * RAD;
+      const phi = PHI[n - 1];
       const bx = sx + Math.cos(phi) * R * 0.95, by = sy - Math.sin(phi) * R * 0.95 + 0.0;
       sockets.push(
         <g key={'b' + n} transform={`translate(${bx} ${by}) scale(${q.s})`} opacity={q.o}>
-          <circle r={24 * s} fill="#1A1240" stroke={lit ? GOLD : '#8A6A1A'} strokeWidth={5 * s} />
-          <text x={0} y={2 * s} fontSize={34 * s} fontWeight={800} fontFamily={nightFont()} textAnchor="middle" dominantBaseline="central" fill="#FFFFFF">{n}</text>
+          <circle r={27 * s} fill="#1A1240" stroke={lit ? GOLD : '#8A6A1A'} strokeWidth={5 * s} />
+          <text x={0} y={2 * s} fontSize={36 * s} fontWeight={800} fontFamily={nightFont()} textAnchor="middle" dominantBaseline="central" fill="#FFFFFF">{n}</text>
         </g>,
       );
     }
     // padlock (#10)
     if (lockOn) {
-      cueSfx('boom', `wbb-lock-${id}`, t >= (lockAt as number) && t < (lockAt as number) + 0.2, sx, {at: lockAt, hit: 0.05});
+      const la = lockAt as number;
+      cueSfx('boom', `wbb-lock-${id}`, Math.abs(t - la - 0.1) <= 0.1, sx, {at: la, hit: 0.05});
       const pin = pressIn((t - (lockAt as number)) / 0.165);
       const swing = swingKick(t, (lockAt as number) + 0.12, 9, 6, 2.2);
       let open = 0, drop = 0, lo = 1;
@@ -281,11 +294,14 @@ export const BrainBoard: React.FC<BrainBoardProps> = (P) => {
       );
     }
     // name pill
-    if (it && labels !== 'none' && !inRecap) {
+    if (it && labels !== 'none' && !inRecap && (recap === undefined || t < recap)) {
       const from = live(it.titleAt) ?? iat;
       if (from !== undefined && t >= from && (labels === 'all' || n === focusN)) {
         const hasTag = live(it.tagAt) !== undefined && t >= (it.tagAt as number);
-        pills.push(<NPill key={'p' + n} text={it.name} x={sx} y={sy + R + (hasTag ? 104 : 46) * s} size={48 * s} kind="gold" id={`${id}-pill${n}`} p={(t - from) / 0.3} />);
+        const phi = PHI[n - 1], sideways = Math.abs(Math.cos(phi)) > 0.55;
+        const pw = textWidth(it.name, 48 * s) + 64 * s, side = Math.cos(phi) >= 0 ? 1 : -1;
+        const px = sideways ? sx - side * (R + 26 * s + pw / 2) : sx, py = sideways ? sy : sy + R + (hasTag ? 104 : 46) * s;
+        pills.push(<NPill key={'p' + n} text={it.name} x={px} y={py} size={48 * s} kind="gold" id={`${id}-pill${n}`} p={(t - from) / 0.3} />);
       }
     }
   }
@@ -301,8 +317,8 @@ export const BrainBoard: React.FC<BrainBoardProps> = (P) => {
   if (stringsAt !== undefined && strT >= 0) {
     cueSfx('swish', `wbb-strings-${id}`, strT < 0.25, x, {at: stringsAt, hit: 0.3});
     cueSfx('whoosh', `wbb-strings2-${id}`, strT >= 0.7 && strT < 0.95, x, {at: stringsAt + 0.72, hit: 0.2});
-    const cy = lerp(-260 * s, y - h * 0.5 - 290 * s, ease.out(clamp01(strT / 0.8)));
-    const crossW = 360 * s;
+    const cy = lerp(-260 * s, y - h * 0.5 - 205 * s, ease.out(clamp01(strT / 0.8)));
+    const crossW = 300 * s;
     const ends: [number, number][] = [[-0.42 * crossW, 0], [0.42 * crossW, 0], [0, -0.32 * crossW], [0, 0.32 * crossW]];
     const att: [number, number][] = [[-h * 0.48, -h * 0.18], [h * 0.48, -h * 0.18], [-h * 0.16, -h * 0.42], [h * 0.16, -h * 0.42]];
     const crossRot = -sway * 0.6;
@@ -357,10 +373,10 @@ export const BrainBoard: React.FC<BrainBoardProps> = (P) => {
         <g transform={`rotate(${sway} ${x} ${pivotY})`}>
           <HeroObject t={t} at={-10} draw={brainDraw} x={x} y={y + fl} h={h} ar={brainAr} glow={glow} float={false} sparkles={5} id={`${id}-brain`} />
         </g>
+        {strings}
         {sockets}
         {tags}
         {flyers}
-        {strings}
         {pills}
       </g>
     </g>
