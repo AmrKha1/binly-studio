@@ -18,7 +18,7 @@
    "host": [
     {
      "at": 163.05,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents socket 3"
     },
@@ -255,7 +255,10 @@
     209.52,
     210.91,
     212.3
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S13",
@@ -273,7 +276,10 @@
     213.96,
     215.12,
     216.54
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S14",
@@ -315,7 +321,7 @@
    "host": [
     {
      "at": 220.95,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "you",
      "why": "grins at the viewer: a 2-riyal cure"
     }

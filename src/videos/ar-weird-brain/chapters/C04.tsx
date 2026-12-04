@@ -36,9 +36,9 @@ export const C04: React.FC<{t: number}> = ({t}) => (
       // S11 · 202.74–205.20 · custom: the DIVE: YouPerson close (waist-up, head y≈360) on the pink/cyan aisle bokeh, the pink note ring orbiting his
       {start: 202.74, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 205.20–213.22 · custom: the camera follows the loop down to a TINY THEATRE STAGE in the mind (a glowing wooden stage + a spotlight + a
-      {start: 205.2, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 205.2, in: {"kind":"cut"}, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 213.22–217.50 · custom: ★ SIGNATURE (brief). Back in on the stage (from S12's pull-back), slow push to the jaw 1.0 → 1.25. fg = the mu
-      {start: 213.22, render: (t: number) => <Custom.S13 t={t} />},
+      {start: 213.22, in: {"kind":"cut"}, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 217.50–220.95 · custom: HeadPortal reverse at 217.50 → YouPerson close on the aisle bokeh, chewing (chew). 218.22 «الحل العلمي» he pul
       {start: 217.5, render: (t: number) => <Custom.S14 t={t} />},
       // S15 · 220.95–221.50 · custom: BOARD (return): BrainBoard, brainCamT focus n=3. Item 3 at 221.00: the headphones icon (art) flies from the br
@@ -46,11 +46,11 @@ export const C04: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 163.00 && t < 164.44 && <HostTrack t={t} id="host-C04-0" {...({"spots":[{"at":163.05,"spot":"sideLeft"}],"poses":[[163.05,"present"]],"enter":{"kind":"riseSoft","at":163.05},"exit":{"kind":"fadeOut","at":164.04,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 163.00 && t < 164.44 && <HostTrack t={t} id="host-C04-0" {...({"spots":[{"at":163.05,"spot":"smallRight"}],"poses":[[163.05,"present"]],"enter":{"kind":"riseSoft","at":163.05},"exit":{"kind":"fadeOut","at":164.04,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 175.37 && t < 180.82 && <HostTrack t={t} id="host-C04-1" {...({"spots":[{"at":175.42,"spot":"sideLeft"}],"poses":[[175.42,"present"],[176.94,"wow"],[178.7,"point"]],"enter":{"kind":"riseSoft","at":175.42},"exit":{"kind":"fadeOut","at":180.42,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 186.77 && t < 189.26 && <HostTrack t={t} id="host-C04-2" {...({"spots":[{"at":186.82,"spot":"peekRight"}],"poses":[[186.82,"sure"],[188.4,"you"]],"enter":{"kind":"riseSoft","at":186.82},"exit":{"kind":"fadeOut","at":188.86,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 196.59 && t < 203.14 && <HostTrack t={t} id="host-C04-3" {...({"spots":[{"at":196.64,"spot":"sideLeft"}],"poses":[[196.64,"present"],[201.04,"wow"]],"enter":{"kind":"riseSoft","at":196.64},"exit":{"kind":"fadeOut","at":202.74,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 220.90 && <HostTrack t={t} id="host-C04-4" {...({"spots":[{"at":220.95,"spot":"sideLeft"}],"poses":[[220.95,"you"]],"enter":{"kind":"riseSoft","at":220.95}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 220.90 && <HostTrack t={t} id="host-C04-4" {...({"spots":[{"at":220.95,"spot":"smallRight"}],"poses":[[220.95,"you"]],"enter":{"kind":"riseSoft","at":220.95}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

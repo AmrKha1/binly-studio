@@ -3,7 +3,7 @@
 // One MIND world (MindWorld violet, id 'c02mind') runs S11–S18 so the match dissolves are seamless; the episode reel
 // (MemoryReel, x 960 · y 500 · w 1100) is the same in S12–S15 so the camera simply travels over it.
 import React from 'react';
-import {staticFile} from 'remotion';
+import {Img, staticFile} from 'remotion';
 import {clamp01, ease, lerp, popRef, pressIn, rand} from '../../../kit/anim';
 import {GlowText, GridFloor, NPill, NightSky, RevealRing, Sparkle, WordPop, textWidth} from '../../../kit/night';
 import {Bubble, Flash, HeroObject, Mark, Rays} from '../../../kit/night-fx';
@@ -65,7 +65,7 @@ const T = {
   long: 75.1,       // «كفيديو واحد طويل»
   snip: 76.45,      // «يقطّعه»
   s12: 76.54,
-  epA: 77.2,        // «حلقات» (title pill pops 0.1 s earlier)
+  epA: 76.9,        // «حلقات» (the picture is on as the strip piece lands; title pill 0.1 s earlier)
   clap: 78.05,      // «زي حلقات المسلسل»
   s13: 79.22,       // «والباب»
   glowDoor: 79.8,
@@ -150,7 +150,11 @@ const Plate: React.FC<{t: number; id: string; name: string; v: PV}> = ({t, id, n
   </g>
 );
 /** a plate as a plain SVG image (inside the episode screens — scaled + clipped by the reel) */
-const PlateImg: React.FC<{name: string}> = ({name}) => <image href={staticFile(BG(name))} x={0} y={0} width={1920} height={1080} preserveAspectRatio="xMidYMid slice" />;
+const PlateImg: React.FC<{name: string; dim?: boolean}> = ({name, dim}) => (
+  <foreignObject x={0} y={0} width={1920} height={1080}>
+    <Img src={staticFile(BG(name))} style={{width: 1920, height: 1080, objectFit: 'cover', display: 'block', filter: dim ? 'brightness(0.35) saturate(0.6)' : undefined}} />
+  </foreignObject>
+);
 
 /** the charger thought bubble (cloud + two trailing dots toward the head at (hx, hy)) */
 const ThoughtBubble: React.FC<{x: number; y: number; hx: number; hy: number; s?: number; icon?: boolean; glow?: number}> = ({x, y, hx, hy, s = 1, icon = true, glow = 0}) => (
@@ -770,6 +774,7 @@ const EpisodeHall: React.FC<{t: number}> = ({t}) => {
     return (
       <g>
         <rect x={0} y={0} width={1920} height={1080} fill="#020108" />
+        <g opacity={ease.out(clamp01((t - T.shut - 0.3) / 0.25))}><PlateImg name="living-room-door" dim /></g>
         <circle cx={960} cy={540} r={18 * dot} fill="#FFFFFF" opacity={dot} />
         <circle cx={960} cy={540} r={60 * dot} fill="#BFD8FF" opacity={0.3 * dot} />
       </g>
@@ -1061,8 +1066,8 @@ const Study: React.FC<{t: number; docOut?: number}> = ({t, docOut}) => {
       <HoloRing x={SIT16.x} y={SIT16.y + 5} rx={300} t={t} />
       {(docOut === undefined || t < docOut + 0.3) && (
         <g opacity={docOut !== undefined ? 1 - clamp01((t - docOut) / 0.25) : 1} transform={`translate(${docOut !== undefined ? -700 * ease.in(clamp01((t - docOut) / 0.3)) : 0} 0)`}>
-          <RevealRing t={t} at={T.study} x={560} y={470} r={220} boom={false} />
-          <HeroObject t={t} at={T.study} draw={documentArt()} ar={0.74} x={560} y={470} h={340} glow="#FFFFFF" enter="pop" id="c02doc" />
+          <RevealRing t={t} at={T.s16 + 0.04} x={560} y={470} r={220} boom={false} />
+          <HeroObject t={t} at={T.s16 + 0.04} draw={documentArt()} ar={0.74} x={560} y={470} h={340} glow="#FFFFFF" enter="pop" id="c02doc" />
           <NPill text="دراسة ثانية" x={560} y={720} size={52} kind="white" id="c02-study" p={p3(t, T.study + 0.15)} />
         </g>
       )}
