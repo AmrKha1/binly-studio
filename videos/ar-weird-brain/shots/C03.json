@@ -19,7 +19,7 @@
    "host": [
     {
      "at": 109.55,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents the next socket"
     },
@@ -169,7 +169,11 @@
     139.1,
     140.18,
     140.8
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S10",
@@ -186,7 +190,11 @@
     145.66,
     147.66,
     148.2
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S11",
@@ -201,7 +209,11 @@
     151.36,
     152.64,
     153.26
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S12",
@@ -217,7 +229,8 @@
     155.76,
     156.84,
     157.1
-   ]
+   ],
+   "drift": false
   },
   {
    "id": "S13",
@@ -236,7 +249,10 @@
     160.28,
     161.02
    ],
-   "ok": "the punchline plate is held 4.1 s, opened by the reverse portal"
+   "ok": "the punchline plate is held 4.1 s, opened by the reverse portal",
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S14",

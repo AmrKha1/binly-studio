@@ -30,21 +30,21 @@ export const C03: React.FC<{t: number}> = ({t}) => (
       // S8 · 136.28–138.40 · custom: the DIVE: YouPerson close (waist-up, x≈960, head y≈360) on a soft warm cafe BOKEH (code: blurred gold string-l
       {start: 136.28, in: {"kind":"match"}, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 138.40–141.48 · custom: ONE MindWorld (teal, floor line) for S9–S12 — the camera travels inside it. 138.48 «مرحلتين» the word card SPL
-      {start: 138.4, render: (t: number) => <Custom.S9 t={t} />},
+      {start: 138.4, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 141.48–148.74 · custom: same MindWorld. 141.48 «انت وصلت» a tiny YouPerson (h≈180) walks onto the MEANING island (walk, move eased). 1
-      {start: 141.48, render: (t: number) => <Custom.S10 t={t} />},
+      {start: 141.48, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 148.74–154.04 · custom: medium on the broken bridge, tiny-you at the gap (right), the sound island door (left). 150.14 «ضغطت» you stra
-      {start: 148.74, render: (t: number) => <Custom.S11 t={t} />},
+      {start: 148.74, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 154.04–157.30 · custom: ★ SIGNATURE (brief). PUSH from the island into the doorway (1.0 → 1.35, slight tilt down at the end). fg = the
-      {start: 154.04, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 154.04, drift: false, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 157.30–161.40 · custom: HeadPortal reverse at 157.30 (the MindWorld shrinks back into a head) → PlateWorld natural bg/bedroom-2am.jpg 
-      {start: 157.3, render: (t: number) => <Custom.S13 t={t} />},
+      {start: 157.3, in: {"kind":"cut"}, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 161.40–162.82 · custom: BOARD (return): BrainBoard, brainCamT focus n=2. Item 2 at 161.45: the bubble-«س» icon flies from the brain an
       {start: 161.4, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
         ]}
           hud={(t: number) => (
             <>
-              {t >= 109.50 && t < 110.72 && <HostTrack t={t} id="host-C03-0" {...({"spots":[{"at":109.55,"spot":"sideLeft"}],"poses":[[109.55,"present"]],"enter":{"kind":"riseSoft","at":109.55},"exit":{"kind":"fadeOut","at":110.32,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 109.50 && t < 110.72 && <HostTrack t={t} id="host-C03-0" {...({"spots":[{"at":109.55,"spot":"smallRight"}],"poses":[[109.55,"present"]],"enter":{"kind":"riseSoft","at":109.55},"exit":{"kind":"fadeOut","at":110.32,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 120.27 && t < 126.56 && <HostTrack t={t} id="host-C03-1" {...({"spots":[{"at":120.32,"spot":"sideLeft"}],"poses":[[120.32,"present"],[124,"welcome"]],"enter":{"kind":"riseSoft","at":120.32},"exit":{"kind":"fadeOut","at":126.16,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 161.35 && <HostTrack t={t} id="host-C03-2" {...({"spots":[{"at":161.4,"spot":"sideLeft"}],"poses":[[161.4,"shrug"]],"enter":{"kind":"riseSoft","at":161.4}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>

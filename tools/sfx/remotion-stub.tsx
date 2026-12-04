@@ -9,3 +9,4 @@ export const continueRender = () => undefined;
 export const cancelRender = () => undefined;
 export const getRemotionEnvironment = () => ({isStudio: false, isRendering: true, isPlayer: false});
 export const useCurrentFrame = () => 0;
+export const getStaticFiles = () => [] as {name: string}[]; // the scan never loads art
