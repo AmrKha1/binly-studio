@@ -32,7 +32,7 @@ const T = {
   s3: 581.04, // «وفجأة مخك يقرر يعرض لك»
   doc: 582.8, // «فيلم وثائقي»
   clap: 582.95,
-  scene: 583.58, // «الموقف»
+  scene: 582.25, // the episode starts ~1.2 s after «وفجأة» (director fix 1)
   raise: 584.4,
   mama: 585.32, // «ماما»
   grade3: 585.86, // «ثالث ابتدائي»
@@ -670,16 +670,16 @@ const Car: React.FC<{kind: CarKind; w: number; col?: string; t: number; seed?: n
   );
 };
 const KEYCARS: {kind: CarKind; at: number; lane: number; d: number; label: string}[] = [
-  {kind: 'case', at: T.work, lane: 0.55, d: 1.75, label: 'الدوام'},
-  {kind: 'phone', at: T.phone, lane: -0.05, d: 2.6, label: 'الجوال'},
-  {kind: 'bus', at: T.people, lane: -0.58, d: 1.6, label: 'الناس'},
+  {kind: 'case', at: T.work, lane: 0.5, d: 1.45, label: 'الدوام'},
+  {kind: 'phone', at: T.phone, lane: 0, d: 2.0, label: 'الجوال'},
+  {kind: 'bus', at: T.people, lane: -0.52, d: 1.4, label: 'الناس'},
 ];
 const roadOffset = (t: number) => (t < T.night ? 1.6 * t : 1.6 * T.night + 0.5 * (t - T.night) + 1.1 * Math.min(0.6, t - T.night) * 0.5);
 const RoadWorld: React.FC<{t: number}> = ({t}) => {
   const dayK = ramp(t, T.day, 0.8);
   const nightK = ramp(t, T.night, 0.6);
   const day = dayK * (1 - nightK);
-  const traffic = day;
+  const traffic = 1 - nightK;
   const sunY = lerp(560, 330, dayK) + 260 * nightK;
   const off = roadOffset(t);
   const [cx, cy, z] = camKeys(t, [[T.s7, 960, 540, 1], [T.s7 + 0.8, 960, 690, 1.24], [T.night, 960, 690, 1.24], [T.night + 1.2, 960, 720, 1.3]]);
@@ -741,13 +741,13 @@ const RoadWorld: React.FC<{t: number}> = ({t}) => {
           return <path key={i} d={`M${960 - w1} ${yAt(d)} L${960 + w1} ${yAt(d)} L${960 + w2} ${yAt(d2)} L${960 - w2} ${yAt(d2)} Z`} fill="#E8FFF8" opacity={0.75 * Math.min(1, (24 - d) / 6)} />;
         })}
         {/* day traffic stream */}
-        {traffic > 0.01 && Array.from({length: 9}, (_, i) => {
-          const lane = [-0.62, -0.25, 0.22, 0.6][i % 4];
-          const d = 1.1 + (((rand(i * 7) * 22 - t * 2.6) % 22) + 22) % 22;
+        {traffic > 0.01 && Array.from({length: 22}, (_, i) => {
+          const lane = [-0.62, 0.22, -0.25, 0.6][i % 4];
+          const d = 1.1 + ((((i / 22 + rand(i * 7) * 0.03) * 7 - t * 1.6) % 7) + 7) % 7;
           const cols = ['#E23A4E', '#3B82F6', '#22C55E', '#F59E0B', '#A855F7', '#EC4899'];
           return (
-            <g key={i} transform={`translate(${960 + lane * hwAt(d)} ${yAt(d)})`} opacity={traffic * Math.min(1, (22 - d) / 4)}>
-              <Car kind="small" w={210 / d} col={cols[i % 6]} t={t} seed={i} />
+            <g key={i} transform={`translate(${960 + lane * hwAt(d)} ${yAt(d)})`} opacity={traffic * Math.min(1, (8.1 - d) / 1.5)}>
+              <Car kind="small" w={330 / d} col={cols[i % 6]} t={t} seed={i} />
             </g>
           );
         })}
@@ -759,7 +759,7 @@ const RoadWorld: React.FC<{t: number}> = ({t}) => {
           let d = c.d - 0.25 * ramp(t, c.at, 3) + (i === 2 ? 0 : 5 * gone);
           let lane = c.lane;
           if (i === 2 && t >= T.bus) { d = lerp(c.d - 0.25 * ramp(t, c.at, 3), 0.55, ease.in(busU)); lane = lerp(c.lane, -0.05, busU); }
-          const x = 960 + lane * hwAt(d), y = yAt(d), w = 440 / d;
+          const x = 960 + lane * hwAt(d), y = yAt(d), w = 520 / d;
           const o = q.o * (i === 2 ? 1 - clamp01((busU - 0.85) / 0.15) : 1 - gone);
           if (o <= 0.01) return null;
           return (
@@ -779,7 +779,8 @@ const RoadWorld: React.FC<{t: number}> = ({t}) => {
           if (q.o <= 0) return null;
           const rollK = ramp(t, c.rollAt, 0.75);
           const nudge = t < T.squash ? Math.sin((t - c.at) * 6 + i) * 10 : 0;
-          const x = lerp(c.x0 + (i ? -nudge : nudge), c.x1, rollK), y = lerp(c.y0, c.y1, rollK);
+          const push = (i ? 1 : -1) * 170 * ramp(t, T.squash, 0.3, ease.out) * (1 - rollK);
+          const x = lerp(c.x0 + (i ? -nudge : nudge), c.x1, rollK) + push, y = lerp(c.y0, c.y1, rollK);
           const w = 230 * lerp(1, 1.45, rollK);
           const rot = c.rot + (rollK > 0 && rollK < 1 ? Math.sin(rollK * Math.PI) * (i ? -14 : 14) : 0);
           const syq = lerp(1, 0.22, sq);
@@ -1123,7 +1124,7 @@ const Drum: React.FC<{t: number; id: string; cx: number; cy: number; r: number; 
       <g clipPath={`url(#${cid})`}>
         <rect x={cx - r} y={cy - r} width={r * 2} height={r * 2} fill="#1A2444" />
         <g transform={`rotate(${spin} ${cx} ${cy})`}>
-          {Array.from({length: 18}, (_, i) => {
+          {Array.from({length: 22}, (_, i) => {
             const a = (i / 18) * Math.PI * 2;
             return <circle key={i} cx={cx + Math.cos(a) * r * 0.82} cy={cy + Math.sin(a) * r * 0.82} r={r * 0.04} fill="#0C1430" />;
           })}
