@@ -14,3 +14,5 @@
 - LESSON (for LESSONS.md): empty arrivals — the first element of every shot must be visible within 0.3 s (seen in C02 + C03 after dives/new sentences); sent to all builders.
 - polish: C05 4:30 «إنذار!» pill clipped at the top edge
 - C07 BUILT + reviewed: no fixes (AZTIKA present through the S11–S13 punchline in the mall — ok, he's beside the story, not over it)
+- C08 BUILT + reviewed: ok. polish: 8:04 a dark head half off the bottom-right edge (S13 magnifier)
+- C09 BUILT + reviewed: ok (no fixes)
