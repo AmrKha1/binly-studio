@@ -47,8 +47,8 @@ const T = {
   weird: 297.7, // «الغريب»
   name: 298.4, // «بادر-ماينهوف»
   s7: 299.2, // «سنة»
-  year: 299.75, // «1994»
-  terry: 302.25, // «تيري مولين»
+  year: 299.7, // badge slams in (spoken «1994» 299.88)
+  terry: 302.25, // «تيري مولين» (spoken 302.40; desk slides in 301.65–302.2)
   letter: 303.35, // «رسالة»
   paper: 303.85, // «لجريدة أمريكية»
   s8: 305.04, // «يقول فيها»
@@ -590,7 +590,11 @@ const FrontPage: React.FC<{x: number; y: number; w: number; rot?: number; headli
   );
 };
 export const S7: React.FC<{t: number}> = ({t}) => {
-  const terryQ = popRef(p3(t, T.terry));
+  const slideX = moveTo(t, T.terry - 0.6, -900, 0, 0.55, ease.out);
+  const badgeK = ease.inOut(clamp01((t - (T.year + 1.1)) / 0.6));
+  const [bx, by] = [lerp(960, 1560, badgeK), lerp(480, 230, badgeK)];
+  const bs = lerp(1.9, 1, badgeK);
+  cueSfx("whoosh", "c06-desk-in", t >= T.terry - 0.6 && t < T.terry - 0.3, 400, {at: T.terry - 0.6, hit: 0.3});
   const write = t >= T.terry + 0.3 && t < T.letter;
   const envQ = clamp01((t - T.letter) / 0.3);
   const [ex, ey] = move(t, T.paper, [DESK.x + 210, DESK.y - 40], [1450, 640], 0.55, ease.inOut);
@@ -602,9 +606,9 @@ export const S7: React.FC<{t: number}> = ({t}) => {
   return (
     <g>
       <SunsetWorld t={t} id="c06sun7" skyline="city" sunX={1250} sunY={560} />
-      <YearBadge t={t} at={T.year} year={1994} from={2026} x={1560} y={230} id="c06yr" size={130} label="سنة" />
-      {t >= T.terry && (
-        <g transform={`translate(${DESK.x} ${DESK.y}) scale(${terryQ.s}) translate(${-DESK.x} ${-DESK.y})`} opacity={terryQ.o}>
+      <g transform={`translate(${bx} ${by}) scale(${bs})`}><YearBadge t={t} at={T.year} year={1994} x={0} y={0} id="c06yr" size={130} label="سنة" /></g>
+      {t >= T.terry - 0.6 && (
+        <g transform={`translate(${slideX} 0)`}>
           <DeskLamp x={DESK.x - 260} y={DESK.y - 20} />
           <Terry t={t} x={DESK.x} y={DESK.y + 150} s={1.15} pose={write ? 'hold' : t >= T.paper ? 'talk' : 'idle'} />
           <StoryTable x={DESK.x} y={DESK.y} w={680} />
