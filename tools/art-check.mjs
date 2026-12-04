@@ -171,6 +171,7 @@ export const reviewSheet = (results, out) => {
     }
   });
   const fc = [chain, ...parts].join(';');
+  fs.mkdirSync(path.dirname(out), {recursive: true});
   execFileSync(FF, ['-v', 'error', '-y', ...inputs, '-filter_complex', fc, '-map', `[${last}]`, '-frames:v', '1', out]);
   return out;
 };

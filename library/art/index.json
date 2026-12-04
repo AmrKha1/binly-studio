@@ -925,15 +925,15 @@
  "open-door": {
   "kind": "el",
   "tags": [
-   "egypt",
-   "money",
-   "story",
+   "brain",
+   "mind",
+   "home",
    "night"
   ],
   "file": "el/open-door.png",
-  "w": 609,
-  "h": 728,
-  "from": "ar-costly-mistakes"
+  "w": 474,
+  "h": 698,
+  "from": "ar-weird-brain"
  },
  "netflix-tower": {
   "kind": "el",
@@ -2695,5 +2695,471 @@
   "w": 615,
   "h": 649,
   "from": "ar-strange-places"
+ },
+ "balcony-night": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/balcony-night.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "living-room-door": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/living-room-door.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "kitchen-inside": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/kitchen-inside.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "cafe-evening": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/cafe-evening.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "supermarket-aisle": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/supermarket-aisle.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "bedroom-2am": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/bedroom-2am.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "study-table": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/study-table.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "traffic-light": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/traffic-light.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "shopping-mall": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/shopping-mall.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "new-place": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/new-place.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "classroom-old": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/classroom-old.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "sleep-lab": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/sleep-lab.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "bridge-night": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/bridge-night.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "highway-night": {
+  "kind": "bg",
+  "tags": [
+   "night"
+  ],
+  "file": "bg/highway-night.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "ar-weird-brain"
+ },
+ "glowing-brain": {
+  "kind": "el",
+  "tags": [
+   "brain",
+   "mind",
+   "home",
+   "night"
+  ],
+  "file": "el/glowing-brain.png",
+  "w": 667,
+  "h": 587,
+  "from": "ar-weird-brain"
+ },
+ "phone-charger": {
+  "kind": "el",
+  "tags": [
+   "brain",
+   "mind",
+   "home",
+   "night"
+  ],
+  "file": "el/phone-charger.png",
+  "w": 717,
+  "h": 580,
+  "from": "ar-weird-brain"
+ },
+ "filing-cabinet": {
+  "kind": "el",
+  "tags": [
+   "brain",
+   "mind",
+   "home",
+   "night"
+  ],
+  "file": "el/filing-cabinet.png",
+  "w": 556,
+  "h": 671,
+  "from": "ar-weird-brain"
+ },
+ "vr-headset": {
+  "kind": "el",
+  "tags": [
+   "brain",
+   "mind",
+   "home",
+   "night"
+  ],
+  "file": "el/vr-headset.png",
+  "w": 703,
+  "h": 597,
+  "from": "ar-weird-brain"
+ },
+ "film-clapper": {
+  "kind": "el",
+  "tags": [
+   "brain",
+   "mind",
+   "home",
+   "night"
+  ],
+  "file": "el/film-clapper.png",
+  "w": 540,
+  "h": 656,
+  "from": "ar-weird-brain"
+ },
+ "alarm-clock": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/alarm-clock.png",
+  "w": 501,
+  "h": 647,
+  "from": "ar-weird-brain"
+ },
+ "ceiling-speaker": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/ceiling-speaker.png",
+  "w": 593,
+  "h": 580,
+  "from": "ar-weird-brain"
+ },
+ "chewing-gum": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/chewing-gum.png",
+  "w": 569,
+  "h": 596,
+  "from": "ar-weird-brain"
+ },
+ "headphones": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/headphones.png",
+  "w": 605,
+  "h": 678,
+  "from": "ar-weird-brain"
+ },
+ "smartphone": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/smartphone.png",
+  "w": 337,
+  "h": 665,
+  "from": "ar-weird-brain",
+  "check": [
+   "HOLE (1 white gap, 0.5 % of the object)"
+  ],
+  "approved": "2026-12-03"
+ },
+ "red-car": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "sound",
+   "phone",
+   "night"
+  ],
+  "file": "el/red-car.png",
+  "w": 881,
+  "h": 460,
+  "from": "ar-weird-brain"
+ },
+ "siren-light": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/siren-light.png",
+  "w": 521,
+  "h": 611,
+  "from": "ar-weird-brain"
+ },
+ "old-envelope": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/old-envelope.png",
+  "w": 744,
+  "h": 584,
+  "from": "ar-weird-brain"
+ },
+ "sunglasses": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/sunglasses.png",
+  "w": 842,
+  "h": 348,
+  "from": "ar-weird-brain"
+ },
+ "giant-eye": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/giant-eye.png",
+  "w": 677,
+  "h": 464,
+  "from": "ar-weird-brain"
+ },
+ "silver-spoon": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/silver-spoon.png",
+  "w": 661,
+  "h": 624,
+  "from": "ar-weird-brain"
+ },
+ "karaoke-mic": {
+  "kind": "el",
+  "tags": [
+   "everyday",
+   "eye",
+   "word",
+   "night"
+  ],
+  "file": "el/karaoke-mic.png",
+  "w": 596,
+  "h": 624,
+  "from": "ar-weird-brain"
+ },
+ "washing-machine": {
+  "kind": "el",
+  "tags": [
+   "mind",
+   "sleep",
+   "ending",
+   "night"
+  ],
+  "file": "el/washing-machine.png",
+  "w": 572,
+  "h": 698,
+  "from": "ar-weird-brain"
+ },
+ "steering-wheel": {
+  "kind": "el",
+  "tags": [
+   "mind",
+   "sleep",
+   "ending",
+   "night"
+  ],
+  "file": "el/steering-wheel.png",
+  "w": 654,
+  "h": 656,
+  "from": "ar-weird-brain"
+ },
+ "puppet-cross": {
+  "kind": "el",
+  "tags": [
+   "control",
+   "puppet",
+   "strings"
+  ],
+  "file": "el/puppet-cross.png",
+  "w": 984,
+  "h": 1387,
+  "from": "manual"
+ },
+ "retro-tv": {
+  "kind": "el",
+  "tags": [
+   "mind",
+   "sleep",
+   "ending",
+   "night"
+  ],
+  "file": "el/retro-tv.png",
+  "w": 658,
+  "h": 720,
+  "from": "ar-weird-brain"
+ },
+ "golden-shield": {
+  "kind": "el",
+  "tags": [
+   "mind",
+   "sleep",
+   "ending",
+   "night"
+  ],
+  "file": "el/golden-shield.png",
+  "w": 580,
+  "h": 676,
+  "from": "ar-weird-brain"
+ },
+ "green-battery": {
+  "kind": "el",
+  "tags": [
+   "mind",
+   "sleep",
+   "ending",
+   "night"
+  ],
+  "file": "el/green-battery.png",
+  "w": 376,
+  "h": 662,
+  "from": "ar-weird-brain"
+ },
+ "gold-coins": {
+  "kind": "el",
+  "tags": [
+   "money",
+   "coins",
+   "gold"
+  ],
+  "file": "el/gold-coins.png",
+  "w": 1266,
+  "h": 884,
+  "from": "manual"
+ },
+ "hospital-corridor": {
+  "kind": "bg",
+  "tags": [
+   "hospital",
+   "corridor",
+   "night"
+  ],
+  "file": "bg/hospital-corridor.jpg",
+  "w": 2752,
+  "h": 1536,
+  "from": "manual"
  }
 }

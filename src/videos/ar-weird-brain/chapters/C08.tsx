@@ -44,7 +44,7 @@ export const C08: React.FC<{t: number}> = ({t}) => (
       // S15 · 489.24–496.18 · custom: gold Rays + Bokeh. ≈489.15 «وأبحاث مولان» the gold-trophy (library art, h≈420, x≈1150) rises on a HoloRing; ≈4
       {start: 489.24, render: (t: number) => <Custom.S15 t={t} />},
       // S16 · 496.18–499.86 · custom: BOARD RETURN: NightSky + GridFloor wide + BrainBoard (board.json), brainCamT focus {at: 496.18, n: 7}. ≈496.70
-      {start: 496.18, in: {"0":"m","1":"a","2":"t","3":"c","4":"h","kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
+      {start: 496.18, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S16 t={t} />},
         ]}
           hud={(t: number) => (
             <>

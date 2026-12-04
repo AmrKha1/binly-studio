@@ -4,3 +4,8 @@
 - Flow: project art-ar-weird-brain, 18 images queued (14 plates + 4 object sheets) — ingest when done.
 - NEXT: 4 planners write briefs/Cxx.md + shots/Cxx.json → plan-check → STOP 1 owner OK → shared builder → chapters.
 - 2026-12-04: owner OK (full autonomy: 'you are the director'). Shared builder started. Planners ×4 running.
+
+## 2026-12-04 02:15 — art fixed, building started
+- Art fixes: puppet-cross (re-cut, rings open), gold-coins (new), hospital-corridor (new bg, C05 S6) are in the library and copied into the video. All pass the art check.
+- Shared pieces: the builder is finishing MemoryReel; check.mjs OK. C08 S16 `in` fixed to {kind: match}.
+- Chapter builders (opus): C01 building · C03 building · next C02, C04… (max 3 at once incl. shared builder)

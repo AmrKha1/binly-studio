@@ -338,7 +338,7 @@
      "why": "points at the newly filled socket 7"
     }
    ],
-   "in": "match"
+   "in": {"kind": "match"}
   }
  ]
 }
