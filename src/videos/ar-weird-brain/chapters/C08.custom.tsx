@@ -924,11 +924,11 @@ export const S13: React.FC<{t: number}> = ({t}) => {
         </g>
       </Magnifier>
       {/* the participant at the edge leans back: «لأول مرة» */}
-      <g transform={`rotate(${-9 * leanK} 1760 1320)`}>
-        <StoryPerson t={t} x={1760} y={1320} s={1.35} role="woman" rim={CYANRIM} flip pose={leanK > 0.3 ? 'shock' : 'idle'} id="c08part13" />
+      <g transform={`rotate(${-9 * leanK} 1760 1120)`}>
+        <StoryPerson t={t} x={1760} y={1120} s={1.35} role="woman" rim={CYANRIM} flip pose={leanK > 0.3 ? 'shock' : 'idle'} id="c08part13" />
       </g>
-      {leanK > 0 && leanK < 1 && <Sparkle x={1640} y={780} r={34 * Math.sin(Math.PI * leanK)} o={1} color="#FFFFFF" />}
-      <NPill text="لأول مرة" x={1520} y={680} size={48} kind="white" id="c08first" p={clamp01((t - T.first + 0.1) / 0.3)} />
+      {leanK > 0 && leanK < 1 && <Sparkle x={1640} y={580} r={34 * Math.sin(Math.PI * leanK)} o={1} color="#FFFFFF" />}
+      <NPill text="لأول مرة" x={1680} y={490} size={48} kind="white" id="c08first" p={clamp01((t - T.first + 0.1) / 0.3)} />
     </g>
   );
 };

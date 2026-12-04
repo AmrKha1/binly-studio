@@ -345,7 +345,7 @@ export const S4: React.FC<{t: number}> = ({t}) => {
         <StoryPerson x={dx} y={DY} s={DS} role="woman" outfit="labcoat" hair="long" prop="clipboard" rim={CYANRIM} t={t} id="c05drouin"
           pose={walking ? 'walk' : t >= T.saalat ? 'talk' : 'idle'} flip />
       </g>
-      <NPill text="ميشيل دروين" x={1460} y={560} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
+      <NPill text="ميشيل دروين" x={1700} y={780} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
       <Bubble t={t} at={T.saalat} lines={['؟']} x={1000} y={360} tx={1350} ty={620} size={64} />
       <CountNumber t={t} at={T.n290 - 0.1} value="290" x={720} y={220} size={150} id="c05n290" dur={0.9} />
       <NPill text="طالب جامعي" x={720} y={360} size={48} kind="white" id="c05stu" p={(t - T.students + 0.1) / 0.3} />
@@ -564,7 +564,7 @@ const NamedChips: React.FC<{t: number}> = ({t}) => (
           <g transform={`translate(${fx} ${fy}) rotate(${fall * 120}) scale(${s})`} opacity={1 - clamp01((fall - 0.8) / 0.2)}>
             <BigChip r={74} color={n.color} glyph={n.glyph} />
           </g>
-          {fall <= 0.05 && <NPill text={n.name} x={n.x} y={i === 1 ? 390 : 140} size={48} kind="white" id={`c05nm${i}`} p={(t - n.at + 0.05) / 0.3} />}
+          {fall <= 0.05 && <NPill text={n.name} x={n.x} y={i === 1 ? 470 : 390} size={48} kind="white" id={`c05nm${i}`} p={(t - n.at + 0.05) / 0.3} />}
         </g>
       );
     })}
@@ -586,7 +586,9 @@ const LearnChip: React.FC<{t: number}> = ({t}) => {
 };
 /** the guard's nerves: sweat drops + a darting torch flicker; the «إنذار!» pill + the red buzz stamp on the chip */
 const GUARD_HEAD: [number, number] = [GATE.x + 210, GATE.y + 330 - 330 * 0.72];
-const Nerves: React.FC<{t: number}> = ({t}) => {
+/** the «إنذار!» pill's world spot (above the guard's chip) */
+const ALARM_P: [number, number] = [GATE.x + 150 / 2 + 28 * 1.6 + 40, GATE.y - 90 - 130];
+const Nerves: React.FC<{t: number; pill?: boolean}> = ({t, pill = true}) => {
   const on = clamp01((t - T.mutawattir) / 0.2);
   const stamp = t >= T.alarm ? pressIn((t - T.alarm) / 0.165) : {s: 1, o: 0};
   const chipX = GATE.x + 150 / 2 + 28 * 1.6, chipY = GATE.y - 90;
@@ -605,12 +607,12 @@ const Nerves: React.FC<{t: number}> = ({t}) => {
           <path d="M-30 0 L-14 -16 L0 14 L14 -16 L30 0" fill="none" stroke="#FFFFFF" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
         </g>
       )}
-      <NPill text="إنذار!" x={chipX + 40} y={chipY - 130} size={52} kind="red" id="c05alarmp" p={(t - T.alarm) / 0.3} />
+      {pill && <NPill text="إنذار!" x={ALARM_P[0]} y={ALARM_P[1]} size={52} kind="red" id="c05alarmp" p={(t - T.alarm) / 0.3} />}
     </g>
   );
 };
 const MIND_CAM: [number, number, number, number][] = [
-  [T.s9, 960, 540, 1.0], [T.s10, 960, 540, 1.0], [T.s10 + 0.9, 1060, 580, 1.3], [T.s11, 1060, 580, 1.3], [T.s11 + 0.5, 1130, 680, 2.0],
+  [T.s9, 960, 540, 1.0], [T.s10, 960, 540, 1.0], [T.s10 + 0.9, 1060, 470, 1.3], [T.guard - 0.1, 1060, 470, 1.3], [T.guard + 0.6, 1060, 580, 1.3], [T.s11, 1060, 580, 1.3], [T.s11 + 0.5, 1130, 680, 2.0],
 ];
 const Mind: React.FC<{t: number; children?: React.ReactNode}> = ({t, children}) => {
   const [cx, cy, z] = camKeys(t, MIND_CAM);
@@ -653,6 +655,14 @@ export const S10: React.FC<{t: number}> = ({t}) => (
     <Nerves t={t} />
   </Mind>
 );
+/** S11 pushes in to 2×: the «إنذار!» pill follows its world spot on screen, held inside the frame (never cut at the top) */
+const AlarmPillScreen: React.FC<{t: number}> = ({t}) => {
+  const [cx, cy, z] = camKeys(t, MIND_CAM);
+  // it slides right, clear of the thought cloud, as the camera pushes in
+  const k = ease.inOut(clamp01((t - T.s11) / 0.5));
+  const sx = lerp(z * (ALARM_P[0] - cx) + 960, 1200, k), sy = Math.max(200, z * (ALARM_P[1] - cy) + 540);
+  return <NPill text="إنذار!" x={sx} y={sy} size={52 * 1.3} kind="red" id="c05alarmp" p={(t - T.alarm) / 0.3} />;
+};
 // S11 · 270.28 · «بدل ما يفوّت رسالة، يفضّل يخترع وحدة» — close on the guard
 export const S11: React.FC<{t: number}> = ({t}) => {
   const xk = t >= T.yfawwit ? pressIn((t - T.yfawwit) / 0.165) : {s: 1, o: 0};
@@ -667,8 +677,9 @@ export const S11: React.FC<{t: number}> = ({t}) => {
   return (
     <g>
       <Mind t={t}>
-        <Nerves t={t} />
+        <Nerves t={t} pill={false} />
       </Mind>
+      <AlarmPillScreen t={t} />
       <ThoughtCloud id="c05th11" x={620} y={330} w={560} h={360} tx={880} ty={380} p={clamp01((t - T.s11) / 0.33)}>
         <rect x={-300} y={-200} width={600} height={400} fill="#0A1638" />
         <rect x={-30} y={-120} width={60} height={250} rx={14} fill="#1A1240" stroke={OUT} strokeWidth={5} />

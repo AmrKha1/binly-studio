@@ -675,7 +675,7 @@ const MindIslands: React.FC<{t: number}> = ({t}) => {
               </g>
             )}
           </g>
-          <NPill text="المعنى" x={1420} y={meanY - 400} size={48} kind="white" id="c03pm" p={(t - T.meaning - 0.2) / 0.3} />
+          <NPill text="المعنى" x={1180} y={meanY - 195} size={48} kind="white" id="c03pm" p={(t - T.meaning - 0.2) / 0.3} />
         </g>
       )}
       {/* SOUND island (left): a small glowing doorway + sound-wave bars */}

@@ -818,7 +818,7 @@ export const S10: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       <NPill text="ستانفورد" x={1340} y={150} size={52} kind="white" id="c06stan" p={p3(t, T.stanford)} />
-      <NPill text="أرنولد زويكي" x={1700} y={470} size={52} kind="white" id="c06zw" p={p3(t, T.zwicky)} />
+      <NPill text="أرنولد زويكي" x={1600} y={470} size={52} kind="white" id="c06zw" p={p3(t, T.zwicky)} />
       {plaqueO > 0 && (
         <g opacity={plaqueO} transform={`translate(${plaqueX - BOARD_C.x} 0)`}>
           <rect x={BOARD_C.x - 260} y={BOARD_C.y - 80} width={520} height={160} rx={18} fill="#2A1E10" stroke={GOLD} strokeWidth={12} />
