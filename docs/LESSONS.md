@@ -5,7 +5,7 @@
 every fix, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
 delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
-**ARABIC VIDEOS FINISHED: 4** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30, ar-strange-places 2026-12-03) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
+**ARABIC VIDEOS FINISHED: 5** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30, ar-strange-places 2026-12-03, ar-weird-brain 2026-12-05) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
 > Where one contradicts PLAYBOOK / RETENTION / BUILDER, the docs win — lines marked (old style) are history only.
 
@@ -105,3 +105,14 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 - Shorts: a Short that starts on a chapter's spoken title opens on the StripeWipe (first frame = yellow stripes) and the subtitles carry the word before `from` → start on the first real sentence after the title and drop words with s < from; check first + freeze frames on preview stills before rendering.
 
 - (owner 2026-12-03) The YouTube description's first 2 paragraphs are for SEARCH, not a copy of the narration: ① ALWAYS the strongest SEO (keyword first + topic + what the viewer learns), ② every place + country named, no spoiler → `youtube/description-top.md` (seo-pack checks it); chapter names searchable (`youtube/chapters-seo.txt`); reviewed tags in `youtube/tags.txt` (autocomplete dragged in a video-game tag here).
+
+## ar-weird-brain (2026-12-05) — psychology, image-poor
+- An image-poor topic (10 phenomena) held by ONE motif: OUTSIDE (YouPerson in a painted everyday plate) → HeadPortal dive → INSIDE (MindWorld: the mechanism as a machine) → back out; plus a numbered BrainBoard with a red «خلل؟» tag per chapter that ALL flip at the end = the thesis seen. Reusable for any "N things your body/brain does" video.
+- EMPTY ARRIVALS were the #1 review finding (C02–C06): the first element of every shot visible within 0.3 s, especially right after a dive or on a new sentence — put it in every builder prompt.
+- Board host: AZTIKA at sideLeft covers a central board hero; default board visits to smallRight, and OFF while every socket matters (recap / flip). Changing a spot between neighbouring shots trips plan-check's "moves again" — keep the same corner across a chapter join.
+- Big Flow plates inside SVG: a plain `<image>` can render BLACK in a still (late load) → use Remotion `<Img>` (HTML layer / foreignObject).
+- Commit by FOLDER, not by file list: the shared/ pieces were never committed until the gate (the cloud renders from git). Run `git status` before the first cloud render.
+- Art approved AFTER `art.mjs use` is not in public/<slug>/ (4 pieces silently fell back to code drawings) → re-run `use` after every approve; `art.mjs add` on a JPG keeps the white background (cut with tools/cutout.mjs first); `ingest` can overwrite a library name.
+- A preview script that never calls done() keeps node alive forever → render.mjs now closes its browser 90 s after the last still; builders use `sheet.mjs --gallery <page>` for shared pieces.
+- Real 2K (2560×1440 drawn) for 13:07: 1 h 56 m cloud render, 2.57 GB at 25.8 Mb/s; GitHub's artifact download can crawl at 0.1–0.4 MB/s on one connection before speeding up.
+- Shorts: 3 per video (docs/SHORTS.md) — PIPELINE 7b still says one. Word timings run ~0.2 s early: cut `from`/`audioTo` in the MEASURED silence (silencedetect −60 dB), then drop a stray title word from shorts/short-N.json by hand.
