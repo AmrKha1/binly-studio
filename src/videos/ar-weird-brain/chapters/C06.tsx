@@ -51,7 +51,7 @@ export const C06: React.FC<{t: number}> = ({t}) => (
           hud={(t: number) => (
             <>
               {t >= 296.35 && t < 299.60 && <HostTrack t={t} id="host-C06-0" {...({"spots":[{"at":296.4,"spot":"sideLeft"}],"poses":[[296.4,"higher"],[298.4,"present"]],"enter":{"kind":"riseSoft","at":296.4},"exit":{"kind":"fadeOut","at":299.2,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 346.65 && <HostTrack t={t} id="host-C06-1" {...({"spots":[{"at":346.7,"spot":"sideLeft"},{"at":358.4,"spot":"smallRight"}],"poses":[[346.7,"you"],[350.2,"joy"],[353.5,"lower"],[356.7,"viewer"],[358.4,"point"]],"enter":{"kind":"riseSoft","at":346.7}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 346.65 && <HostTrack t={t} id="host-C06-1" {...({"spots":[{"at":346.7,"spot":"sideLeft"},{"at":358.4,"spot":"smallLeft"}],"poses":[[346.7,"you"],[350.2,"joy"],[353.5,"lower"],[356.7,"viewer"],[358.4,"point"]],"enter":{"kind":"riseSoft","at":346.7}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

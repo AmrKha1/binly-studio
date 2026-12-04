@@ -19,9 +19,8 @@
    "host": [
     {
      "at": 741.44,
-     "spot": "smallRight",
-     "pose": "present",
-     "why": "presents the full board — small, so the arc stays clear"
+     "off": true,
+     "why": "the board is the hero of the recap + flip: all 10 sockets clear (AZTIKA covered socket 1)"
     }
    ]
   },
@@ -37,13 +36,6 @@
    "beats": [
     744.8,
     745.9
-   ],
-   "host": [
-    {
-     "at": 744.8,
-     "pose": "list",
-     "why": "counts the brain's tricks on his fingers"
-    }
    ],
    "in": {
     "kind": "cut"
@@ -63,13 +55,6 @@
    "beats": [
     749.6
    ],
-   "host": [
-    {
-     "at": 748.9,
-     "pose": "shrug",
-     "why": "the 2 AM embarrassment — a shrug, the joke"
-    }
-   ],
    "in": {
     "kind": "cut"
    }
@@ -86,19 +71,6 @@
    "beats": [
     751.45,
     752.72
-   ],
-   "host": [
-    {
-     "at": 750.54,
-     "pose": "think",
-     "why": "near-silence — look at all those «خلل؟» tags",
-     "spot": "smallRight"
-    },
-    {
-     "at": 752.72,
-     "pose": "wow",
-     "why": "every tag flips"
-    }
    ],
    "in": {
     "kind": "cut"
@@ -118,13 +90,6 @@
     754.55,
     755.25
    ],
-   "host": [
-    {
-     "at": 754.55,
-     "pose": "joy",
-     "why": "the thesis lands — your brain protects you"
-    }
-   ],
    "in": {
     "kind": "cut"
    }
@@ -141,14 +106,6 @@
    "beats": [
     756.95,
     758.15
-   ],
-   "host": [
-    {
-     "at": 756.24,
-     "spot": "smallRight",
-     "pose": "doubt",
-     "why": "«السؤال الخطير» — suspicious"
-    }
    ],
    "in": {
     "kind": "cut"
@@ -171,14 +128,6 @@
     762.75,
     763.7
    ],
-   "host": [
-    {
-     "at": 760.8,
-     "pose": "scared",
-     "why": "someone is pulling the strings",
-     "spot": "smallRight"
-    }
-   ],
    "in": {
     "kind": "cut"
    }
@@ -200,7 +149,8 @@
     {
      "at": 764.52,
      "pose": "point",
-     "why": "points at «you» on the strings"
+     "why": "points at «you» on the strings",
+     "spot": "smallRight"
     }
    ]
   },
@@ -243,7 +193,7 @@
      "why": "asks the viewer"
     },
     {
-     "at": 770.3,
+     "at": 771.1,
      "pose": "point",
      "why": "points at the comment box: «أي واحد من العشرة»"
     },

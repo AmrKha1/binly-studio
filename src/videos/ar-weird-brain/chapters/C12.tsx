@@ -40,7 +40,7 @@ export const C12: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 741.39 && <HostTrack t={t} id="host-C12-0" {...({"spots":[{"at":741.44,"spot":"smallRight"},{"at":750.54,"spot":"smallRight"},{"at":756.24,"spot":"smallRight"},{"at":760.8,"spot":"smallRight"},{"at":775.38,"spot":"smallRight"}],"poses":[[741.44,"present"],[744.8,"list"],[748.9,"shrug"],[750.54,"think"],[752.72,"wow"],[754.55,"joy"],[756.24,"doubt"],[760.8,"scared"],[764.52,"point"],[768.06,"higher"],[769.56,"you"],[770.3,"point"],[773.7,"viewer"],[775.38,"awe"],[778.4,"higher"],[779.7,"lower"],[781.15,"welcome"]],"enter":{"kind":"riseSoft","at":741.44}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 764.47 && <HostTrack t={t} id="host-C12-0" {...({"spots":[{"at":764.52,"spot":"smallRight"},{"at":775.38,"spot":"smallRight"}],"poses":[[764.52,"point"],[768.06,"higher"],[769.56,"you"],[771.1,"point"],[773.7,"viewer"],[775.38,"awe"],[778.4,"higher"],[779.7,"lower"],[781.15,"welcome"]],"enter":{"kind":"riseSoft","at":764.52}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />
