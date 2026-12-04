@@ -21,9 +21,13 @@ const cols = Number(a.cols ?? Math.min(4, times.length));
 const phone = a.phone !== undefined;
 // --gallery: the Gallery composition instead of the video (use this, never a home-made script: render.mjs needs done() or node never exits)
 const page = typeof a.gallery === 'string' ? a.gallery : null;
-const activeSlug = fs.readFileSync(path.join(ROOT, 'src', 'active.ts'), 'utf8').match(/videos\/([^']+)'/)?.[1];
-const activeLang = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'videos', activeSlug, 'video.json'), 'utf8')).lang ?? 'en'; } catch { return 'en'; } })();
-const comp = page ? {id: 'Gallery', props: {page, lang: a.lang ?? activeLang}} : {id: 'Main', props: {}};
+const activeLang = () => { // only for --gallery: the active video's language (Arabic pages need lang ar)
+  try {
+    const slug = fs.readFileSync(path.join(ROOT, 'src', 'active.ts'), 'utf8').match(/videos\/([^']+)'/)?.[1];
+    return JSON.parse(fs.readFileSync(path.join(ROOT, 'videos', slug, 'video.json'), 'utf8')).lang ?? 'en';
+  } catch { return 'en'; }
+};
+const comp = page ? {id: 'Gallery', props: {page, lang: a.lang ?? activeLang()}} : {id: 'Main', props: {}};
 const out = path.resolve(ROOT, a.out ?? `.cache/sheets/${page ? 'gal-' + page + '-' : 'sheet-'}${from.toFixed(1)}-${to.toFixed(1)}${a.times ? '-t' : ''}${phone ? '-phone' : ''}.png`);
 const tileDir = path.join(ROOT, '.cache', 'sheets', `tiles-${process.pid}`); // per run: parallel builders never overwrite each other's tiles
 fs.rmSync(tileDir, {recursive: true, force: true});

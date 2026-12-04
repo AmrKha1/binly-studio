@@ -3161,5 +3161,20 @@
   "w": 2752,
   "h": 1536,
   "from": "manual"
+ },
+ "ornate-door": {
+  "kind": "el",
+  "tags": [
+   "egypt",
+   "money",
+   "story",
+   "night",
+   "door",
+   "palace"
+  ],
+  "file": "el/ornate-door.png",
+  "w": 609,
+  "h": 728,
+  "from": "ar-costly-mistakes"
  }
 }

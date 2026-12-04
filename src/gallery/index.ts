@@ -49,6 +49,7 @@ import {NightPage21, NightPage22, NightPage23, NightPage24} from './pages/night2
 import {CostlySharedPage} from '../videos/ar-costly-mistakes/shared/_TestSheet';
 import {HeistsSharedPage} from '../videos/ar-biggest-heists/shared/_TestSheet';
 import {LostSharedPage} from '../videos/ar-lost-treasures/shared/_TestSheet';
+import {BrainBoardPage, BrainGatePage, BrainPeoplePage, BrainReelPage} from '../videos/ar-weird-brain/shared/_TestSheet';
 import {StrangeGlobePage, StrangeMiscPage, StrangeNemoPage} from '../videos/ar-strange-places/shared/_TestSheet';
 
 // Kit showcase pages. Render a page: node tools/still.mjs Gallery --props '{"page":"icons"}' --at 2
@@ -82,6 +83,10 @@ export const GALLERY: Record<string, React.FC<{t: number}>> = {
   strange: StrangeGlobePage, // ar-strange-places GlobeBoard (test page)
   strange2: StrangeMiscPage, // ar-strange-places RuleTablet · EarthSlice · WhaleSkeleton · DragonTree
   strange3: StrangeNemoPage, // ar-strange-places NemoPoint
+  brain: BrainBoardPage, // ar-weird-brain BrainBoard (test page)
+  brain2: BrainPeoplePage, // ar-weird-brain YouPerson · HeadPortal · MindWorld · NeuronPath · GlitchTag
+  brain3: BrainGatePage, // ar-weird-brain SignalGate (trash · filter · guard)
+  brain4: BrainReelPage, // ar-weird-brain MemoryReel (tv · credits · archive · replay · projector)
   glow: Glow,
   arabic: Arabic,
   motion: Motion,
