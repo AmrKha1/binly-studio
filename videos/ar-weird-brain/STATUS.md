@@ -28,3 +28,10 @@ Gate round 2 was started in the background at pause time (it may or may not have
 3. Full render (real 2560×1440 60 fps, trial) → read QA → `cloud.mjs fetch` ONLY the final master.
 4. Deliver: hook Short (best mini-story, docs/SHORTS.md) · upload-pack · youtube/description-top.md + chapters-seo.txt · seo-pack · tags/hashtags · publish-checklist · REPORT.md (real-2K trial + usage report from builders.md, ask about Sonnet) · LESSONS.md (lesson candidates above) · ASSETS.md · "ARABIC VIDEOS FINISHED" → 5.
 Owner rules this session: full autonomy; keep changes to Studio tools minimal and explained (owner is careful about project changes); suggested-not-done: art.mjs ingest should refuse to overwrite a library name (owner not yet answered).
+
+## 2026-12-05 — gate GO, renders
+- Render gate: GO (round 3). Found + fixed first: the shared/ pieces were never committed (cloud renders from git) — all committed now.
+- Chapter-1 preview (cloud, 0.5 scale): picture clean (no black/frozen/empty, all art present), voice in sync, −14 LUFS; sound "too quiet" warnings = same values as ar-strange-places / ar-lost-treasures (the mixer's levels, not new).
+- FULL RENDER started (real 2560×1440 60 fps) — background.
+- Hook Short 1 ready (local preview checked): 34.95–73.45, audioTo 73.42, holdAt 53.6 (the glowing door), title «دخلت المطبخ ونسيت ليش؟|العلماء: لوم الباب!». Kept WARN "starts mid-sentence": checker float rounding at 34.95 (subtitles start on «قاعد»); the stray title word «الباب» removed from shorts/short-1.json by hand. Render the Short AFTER the long master.
+- youtube/description-top.md + chapters-seo.txt drafted.
