@@ -3,7 +3,8 @@
 |---|---|---|---|---|
 | shared pieces (6) | opus | 312k | ~76 | long: 4 gallery-sheet runs hung (scratch script didn't exit) |
 | C01 | opus | 269k | 62 | hook; YouBack + HeadGlass local (promote for C11) |
-| C02 | opus | … | … | building |
+| C02 | opus | 294k | 57 | code Cabinet, viewAt/plateXf (promote) |
 | C03 | opus | 255k | 42 | SitPerson, ThoughtCloud local |
 | C04 | opus | … | … | building |
 | C05 | opus | … | … | building |
+| C06 | opus | … | … | building |

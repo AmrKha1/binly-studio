@@ -18,7 +18,7 @@
    "host": [
     {
      "at": 34.45,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents the first socket and its title"
     }
@@ -219,7 +219,10 @@
    "beats": [
     77.1,
     78.05
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S13",
@@ -236,7 +239,10 @@
     80.85,
     81.85,
     83.4
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S14",
@@ -253,7 +259,10 @@
     85.95,
     86.4,
     87.95
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S15",
@@ -266,7 +275,10 @@
    "beats": [
     89.9,
     90.8
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S16",
@@ -357,7 +369,7 @@
    "host": [
     {
      "at": 106.16,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "point",
      "why": "points at socket 1 as the door snaps in"
     },

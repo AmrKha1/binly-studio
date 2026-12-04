@@ -36,13 +36,13 @@ export const C02: React.FC<{t: number}> = ({t}) => (
       // S11 · 72.54–76.54 · custom: OUTSIDE → IN: bg/kitchen-inside.jpg, close on YouPerson scratching his head; ≈72.50 «ليش؟» a gold «؟» pops; ≈7
       {start: 72.54, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 76.54–79.22 · custom: inside the MindWorld: ≈76.45 «يقطّعه» snip! snip! — the long strip is cut (scissor flash + snip ×2) and the pi
-      {start: 76.54, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 76.54, in: {"kind":"cut"}, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 79.22–83.94 · custom: ★ SIGNATURE (brief). The camera pushes into the «الصالة» episode (fills ~70 % of the frame, gold rim, film-str
-      {start: 79.22, render: (t: number) => <Custom.S13 t={t} />},
+      {start: 79.22, in: {"kind":"cut"}, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 83.94–89.08 · custom: THE ARCHIVE (continues the ★) — the camera pulls back: the shut «الصالة» episode shrinks to a card, his though
-      {start: 83.94, render: (t: number) => <Custom.S14 t={t} />},
+      {start: 83.94, in: {"kind":"cut"}, render: (t: number) => <Custom.S14 t={t} />},
       // S15 · 89.08–91.74 · custom: ≈89.00 «وفكرتك؟» in the «المطبخ» episode a gold «؟» bubble pops over him; ≈89.90 «انحفظت» the camera glides le
-      {start: 89.08, render: (t: number) => <Custom.S15 t={t} />},
+      {start: 89.08, in: {"kind":"cut"}, render: (t: number) => <Custom.S15 t={t} />},
       // S16 · 91.74–95.52 · custom: OUT to a second study — dark teal lab (ScienceWorld). ≈91.74 «والأغرب» near-silence half a second (the hum dro
       {start: 91.74, render: (t: number) => <Custom.S16 t={t} />},
       // S17 · 95.52–99.08 · custom: the thought line blooms into a big soft cloud above him (gold rim): ≈95.45 «تتخيل نفسك» a GHOST copy of him (d
@@ -56,10 +56,10 @@ export const C02: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 34.40 && t < 35.30 && <HostTrack t={t} id="host-C02-0" {...({"spots":[{"at":34.45,"spot":"sideLeft"}],"poses":[[34.45,"present"]],"enter":{"kind":"riseSoft","at":34.45},"exit":{"kind":"fadeOut","at":34.9,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 34.40 && t < 35.30 && <HostTrack t={t} id="host-C02-0" {...({"spots":[{"at":34.45,"spot":"smallRight"}],"poses":[[34.45,"present"]],"enter":{"kind":"riseSoft","at":34.45},"exit":{"kind":"fadeOut","at":34.9,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 50.01 && t < 54.36 && <HostTrack t={t} id="host-C02-1" {...({"spots":[{"at":50.06,"spot":"sideLeft"}],"poses":[[50.06,"present"],[52.8,"point"]],"enter":{"kind":"riseSoft","at":50.06},"exit":{"kind":"fadeOut","at":53.96,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 99.03 && t < 102.84 && <HostTrack t={t} id="host-C02-2" {...({"spots":[{"at":99.08,"spot":"peekRight"}],"poses":[[99.08,"wow"]],"enter":{"kind":"riseSoft","at":99.08},"exit":{"kind":"fadeOut","at":102.44,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 106.11 && <HostTrack t={t} id="host-C02-3" {...({"spots":[{"at":106.16,"spot":"sideLeft"}],"poses":[[106.16,"point"],[107.88,"viewer"]],"enter":{"kind":"riseSoft","at":106.16}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 106.11 && <HostTrack t={t} id="host-C02-3" {...({"spots":[{"at":106.16,"spot":"smallRight"}],"poses":[[106.16,"point"],[107.88,"viewer"]],"enter":{"kind":"riseSoft","at":106.16}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />
