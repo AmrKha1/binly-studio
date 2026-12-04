@@ -8,4 +8,4 @@
 ## 2026-12-04 02:15 — art fixed, building started
 - Art fixes: puppet-cross (re-cut, rings open), gold-coins (new), hospital-corridor (new bg, C05 S6) are in the library and copied into the video. All pass the art check.
 - Shared pieces: the builder is finishing MemoryReel; check.mjs OK. C08 S16 `in` fixed to {kind: match}.
-- Chapter builders (opus): C01 building · C03 building · next C02, C04… (max 3 at once incl. shared builder)
+- Shared pieces DONE (6, Gallery brain..brain4). Chapter builders (opus): C01 · C02 · C03 building · queue C04–C12

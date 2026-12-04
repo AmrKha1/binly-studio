@@ -89,7 +89,7 @@ final render only in the cloud (this PC is too slow; local = stills/sheets only)
 | `node tools/scaffold.mjs <slug>` | regenerate index.tsx + placeholders from chapters.json |
 | `node tools/status.mjs` | chapter build status |
 | `node tools/check.mjs` | typecheck + determinism lint |
-| `node tools/sheet.mjs --from a --to b [--n 20 --cols 5]` / `--times a,b,c` [`--phone`] | contact sheet → .cache/sheets/ (`--phone` = upright-phone-size tiles) |
+| `node tools/sheet.mjs --from a --to b [--n 20 --cols 5]` / `--times a,b,c` [`--phone`] | contact sheet → .cache/sheets/ (`--phone` = upright-phone-size tiles; `--gallery <page>` = a Gallery page, e.g. shared pieces) |
 | `node tools/still.mjs --at 12.5[,13]` | full-res stills → .cache/stills/ |
 | `node tools/cloud.mjs render <slug> [--scale 0.5] [--from a --to b]` | cloud render → downloads ONLY the QA report (the video stays in the cloud) |
 | `node tools/cloud.mjs fetch <slug> [--run id]` | download the rendered video — ONLY the final version to upload (owner 2026-12-03: limited internet, never a version we won't use) |

@@ -66,6 +66,9 @@ something essential, build a local helper inside your chapter file and mention i
    size — every label must still read and the subject must fill the tile; if not, make it bigger or push the camera in;
    heed `check.mjs`'s PHONE TEXT warnings). Look like an art director and storyteller-editor (Binly mindset) — would a stranger keep watching? Is it brisk? focal point, readability,
    spacing, palette, nothing clipped/colliding/empty, motion staged clearly, the frame alive.
+   Shared pieces / Gallery pages: `node tools/sheet.mjs --gallery <page> --times a,b,c [--phone]`. Never a home-made
+   render script: tools/lib/render.mjs keeps its browser open until `done()`, so such a script never exits (2026-12-04: four
+   of them hung idle for an hour and the builder waited on them). A render that takes longer than ~5 minutes is stuck: stop it.
 4. Fix and re-check until it's genuinely good. Budget: ≤ ~8 image reads total — spend most on
    ★ SIGNATURE shots (the brief marks them; their payoff must be screenshot-worthy) — make each count; good enough beats endlessly polishing.
 5. Verify the chapter's first ~0.5 s and last ~0.5 s work with the neighbouring chapters as the brief says.

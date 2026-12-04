@@ -1,0 +1,7 @@
+# builders — ar-weird-brain (all Opus 5.5, medium)
+| job | model | tokens | tool uses | notes |
+|---|---|---|---|---|
+| shared pieces (6) | opus | 312k | ~76 | long: 4 gallery-sheet runs hung (scratch script didn't exit) |
+| C01 | opus | … | … | building |
+| C02 | opus | … | … | building |
+| C03 | opus | … | … | building |
