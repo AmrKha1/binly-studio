@@ -11,6 +11,6 @@
 | C07 | opus | 271k | 59 | GazeLine, ArcArrow, EyeGlyph, FaceCard, TapeFx |
 | C08 | opus | 273k | 51 | SpoonLab, tally count |
 | C09 | opus | 286k | 45 | Loop, Plan (floor-plan card) |
-| C10 | opus | … | … | building |
+| C10 | opus | 299k | 45 | code washer, MemCard, Headphones, Flame |
 | C11 | opus | … | … | building |
-| C12 | opus | ? | ? | BoardWorld, camAtK, Puppeteers |
+| C12 | opus | 251k | 47 | BoardWorld, camAtK, Puppeteers |

@@ -20,13 +20,13 @@ export const C10: React.FC<{t: number}> = ({t}) => (
       // S3 · 581.04–586.74 · custom: THE 2 AM DOCUMENTARY — MemoryReel projector mode: the room goes black; YouPerson's silhouette in bed in the fo
       {start: 581.04, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 586.74–590.50 · custom: Same projector — the next episode slides onto the screen (film-strip move, swish): a drawn shop counter (till,
-      {start: 586.74, render: (t: number) => <Custom.S4 t={t} />},
+      {start: 586.74, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S4 t={t} />},
       // S5 · 590.50–597.18 · custom: Back in the bedroom (bg/bedroom-2am.jpg, closer on the bed): 590.40 «وتتقلب» he TOSSES (lie + toss 0→1 590.40–
       {start: 590.5, render: (t: number) => <Custom.S5 t={t} />},
       // S6 · 597.18–602.44 · custom: INSIDE: HeadPortal at 597.18 (dur 0.9) into the blanket lump's head → MindWorld (tone teal, DAY): a glowing RO
       {start: 597.18, render: (t: number) => <Custom.S6 t={t} />},
       // S7 · 602.44–608.26 · custom: Same road, closer: 602.40 «والذكريات» small RED glowing memory cards (the «ماما» classroom, the cashier) pop u
-      {start: 602.44, render: (t: number) => <Custom.S7 t={t} />},
+      {start: 602.44, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S7 t={t} />},
       // S8 · 608.26–612.18 · custom: ScienceWorld (navy) + HoloRing: Eus van Someren (man + labcoat, headphones around his neck = his detail, cyan 
       {start: 608.26, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 612.18–619.98 · custom: PlateWorld natural bg/sleep-lab.jpg (slow pan) + PlateFx dust. 612.40 «متطوعين» two volunteers (man + woman, c
@@ -36,11 +36,11 @@ export const C10: React.FC<{t: number}> = ({t}) => (
       // S11 · 626.44–629.82 · custom: INSIDE: HeadPortal (626.44, dur 0.9) into the sleeper's head → MindWorld tone blue (navy). 626.90 «مرحلة» a gl
       {start: 626.44, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 629.82–635.08 · custom: The camera glides along the wave into the cyan REM segment: the WASHING MACHINE (art washing-machine, HeroObje
-      {start: 629.82, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 629.82, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 635.08–640.62 · custom: ★ SIGNATURE — THE WASH (see brief). Close on the machine: 635.00 the «ماما» memory card (the S3 classroom pict
-      {start: 635.08, render: (t: number) => <Custom.S13 t={t} />},
+      {start: 635.08, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 640.62–646.04 · custom: Same machine, wider: a second card (the cashier, red flame) goes in, the drum turns, a cycle bar on the panel 
-      {start: 640.62, render: (t: number) => <Custom.S14 t={t} />},
+      {start: 640.62, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S14 t={t} />},
       // S15 · 646.04–650.18 · custom: OUTSIDE PUNCHLINE: HeadPortal reverse (646.04, 0.8 s): the mind shrinks back — YouPerson asleep peacefully in 
       {start: 646.04, render: (t: number) => <Custom.S15 t={t} />},
       // S16 · 650.18–653.96 · custom: BOARD (socket 9): BrainBoard focus [{at 650.18, n 9, zoom 1.5}]. 650.10 «والحل العلمي» socket 9 glows; 652.30 
