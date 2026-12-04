@@ -193,5 +193,25 @@
   "kind": "bg",
   "file": "hospital-corridor.jpg",
   "ar": 1.792
+ },
+ "smartphone": {
+  "kind": "el",
+  "file": "smartphone.png",
+  "ar": 0.507
+ },
+ "gold-trophy": {
+  "kind": "el",
+  "file": "gold-trophy.png",
+  "ar": 0.842
+ },
+ "golden-hourglass": {
+  "kind": "el",
+  "file": "golden-hourglass.png",
+  "ar": 0.578
+ },
+ "money-pile": {
+  "kind": "el",
+  "file": "money-pile.png",
+  "ar": 1.3
  }
 }

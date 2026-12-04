@@ -18,7 +18,7 @@
    "host": [
     {
      "at": 222.5,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "present",
      "why": "presents socket 4"
     },
@@ -257,7 +257,7 @@
    "host": [
     {
      "at": 276.2,
-     "spot": "sideLeft",
+     "spot": "smallRight",
      "pose": "scared",
      "why": "comic fright: the phone is inside your skin now"
     }

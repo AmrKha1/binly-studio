@@ -6,6 +6,6 @@
 | C02 | opus | 294k | 57 | code Cabinet, viewAt/plateXf (promote) |
 | C03 | opus | 255k | 42 | SitPerson, ThoughtCloud local |
 | C04 | opus | 265k | 40 | NoteRing, Worm, Ear, Tongue, Jaw, MindStage (promote) |
-| C05 | opus | … | … | building |
+| C05 | opus | 246k | 39 | Buzz, Ripple, ThoughtCloud local |
 | C06 | opus | … | … | building |
 | C07 | opus | … | … | building |

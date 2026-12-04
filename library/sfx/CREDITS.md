@@ -40,3 +40,4 @@ Clips were trimmed to their steadiest section, faded and encoded to Opus 96 kb/s
 - applause-1.wav — code-made (tools/audio/sfx-lab.mjs, group 3 "crowd" v4 applause), owner's pick 2026-11-11. No third-party audio.
 - Old names play the owner's picks (tools/audio/make-audio.mjs ALIAS): error → wrong, confirm/win → correct, rise → riser, powerup → levelup.
 - 2026-11-11: the Kenney pack files that no sound type used any more were removed (licences kept).
+- buzz-1.wav — code-made (ffmpeg aevalsrc: a 168 Hz phone-motor tone with harmonics, two 0.38 s pulses), 2026-12-04, for ar-weird-brain C05. No third-party audio.
