@@ -16,17 +16,17 @@ export const C12: React.FC<{t: number}> = ({t}) => (
       // S1 · 741.44–743.96 · custom: THE RECAP — NightSky + GridFloor wide + BrainBoard (all 10 icons in their sockets, each with its red «خلل؟» ta
       {start: 741.44, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
       // S2 · 743.96–747.60 · custom: the camera HOPS along the arc on the spoken verbs (brainCamT focus, eased 0.5 s each, zoom 1.3; the recap puls
-      {start: 743.96, drift: false, render: (t: number) => <Custom.S2 t={t} />},
+      {start: 743.96, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 747.60–750.54 · custom: ≈747.50 «ويعرض لك أفلام إحراج» the camera lands on socket 9 (moon): a small retro-tv (art, h≈280) pops up out 
-      {start: 747.6, drift: false, render: (t: number) => <Custom.S3 t={t} />},
+      {start: 747.6, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 750.54–753.08 · custom: THE FLIP — NEAR-SILENCE 750.54–751.40 (ambience out, only a low hum): the camera pulls back to the WHOLE board
-      {start: 750.54, drift: false, render: (t: number) => <Custom.S4 t={t} />},
+      {start: 750.54, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S4 t={t} />},
       // S5 · 753.08–756.24 · custom: the flips keep landing to 754.07 while the camera pushes slowly in toward the brain (1.0 → 1.15). ≈753.30 «مخك
-      {start: 753.08, drift: false, render: (t: number) => <Custom.S5 t={t} />},
+      {start: 753.08, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S5 t={t} />},
       // S6 · 756.24–759.50 · custom: THE TURN — the warm light DRAINS: the sockets dim, Rays dark (cold red-violet) behind, the camera pushes in on
-      {start: 756.24, drift: false, render: (t: number) => <Custom.S6 t={t} />},
+      {start: 756.24, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S6 t={t} />},
       // S7 · 759.50–764.52 · custom: THE PUPPET STRINGS (BrainBoard stringsAt 759.40) — ≈759.40 «تتوقع» the puppet-cross (art, h≈300) slides DOWN i
-      {start: 759.5, drift: false, render: (t: number) => <Custom.S7 t={t} />},
+      {start: 759.5, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S7 t={t} />},
       // S8 · 764.52–768.06 · custom: the camera follows the strings DOWN (move() 0.7 s): YouPerson stands in front of the dim board (h≈520, x≈900);
       {start: 764.52, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 768.06–769.56 · custom: THE TEASE — the scene darkens; a MysteryBox «؟» (kit, size 260) drops onto the floor in front (thump), the pup
@@ -40,7 +40,7 @@ export const C12: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 741.39 && <HostTrack t={t} id="host-C12-0" {...({"spots":[{"at":741.44,"spot":"smallRight"},{"at":750.54,"spot":"smallRight"},{"at":756.24,"spot":"sideRight"},{"at":760.8,"spot":"smallRight"},{"at":775.38,"spot":"smallRight"}],"poses":[[741.44,"present"],[744.8,"list"],[748.9,"shrug"],[750.54,"think"],[752.72,"wow"],[754.55,"joy"],[756.24,"doubt"],[760.8,"scared"],[764.52,"point"],[768.06,"higher"],[769.56,"you"],[773.7,"viewer"],[775.38,"awe"],[778.4,"higher"],[779.7,"lower"],[781.15,"welcome"]],"enter":{"kind":"riseSoft","at":741.44}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 741.39 && <HostTrack t={t} id="host-C12-0" {...({"spots":[{"at":741.44,"spot":"smallRight"},{"at":750.54,"spot":"smallRight"},{"at":756.24,"spot":"smallRight"},{"at":760.8,"spot":"smallRight"},{"at":775.38,"spot":"smallRight"}],"poses":[[741.44,"present"],[744.8,"list"],[748.9,"shrug"],[750.54,"think"],[752.72,"wow"],[754.55,"joy"],[756.24,"doubt"],[760.8,"scared"],[764.52,"point"],[768.06,"higher"],[769.56,"you"],[773.7,"viewer"],[775.38,"awe"],[778.4,"higher"],[779.7,"lower"],[781.15,"welcome"]],"enter":{"kind":"riseSoft","at":741.44}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

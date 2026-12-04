@@ -44,7 +44,10 @@
      "pose": "list",
      "why": "counts the brain's tricks on his fingers"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S3",
@@ -66,7 +69,10 @@
      "pose": "shrug",
      "why": "the 2 AM embarrassment — a shrug, the joke"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S4",
@@ -93,7 +99,10 @@
      "pose": "wow",
      "why": "every tag flips"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S5",
@@ -115,7 +124,10 @@
      "pose": "joy",
      "why": "the thesis lands — your brain protects you"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S6",
@@ -133,11 +145,14 @@
    "host": [
     {
      "at": 756.24,
-     "spot": "sideRight",
+     "spot": "smallRight",
      "pose": "doubt",
      "why": "«السؤال الخطير» — suspicious"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S7",
@@ -163,7 +178,10 @@
      "why": "someone is pulling the strings",
      "spot": "smallRight"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S8",

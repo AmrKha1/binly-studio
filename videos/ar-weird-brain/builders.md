@@ -13,4 +13,4 @@
 | C09 | opus | 286k | 45 | Loop, Plan (floor-plan card) |
 | C10 | opus | … | … | building |
 | C11 | opus | … | … | building |
-| C12 | opus | … | … | building |
+| C12 | opus | ? | ? | BoardWorld, camAtK, Puppeteers |

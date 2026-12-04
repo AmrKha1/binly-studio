@@ -1,0 +1,23 @@
+[
+  {"t": 745.9, "kind": "buzz"},
+  {"t": 747.5, "kind": "click"},
+  {"t": 749.62, "kind": "clock"},
+  {"t": 750.6, "kind": "glitch"},
+  {"t": 751.5, "kind": "riser", "dur": 1.2},
+  {"t": 753.3, "kind": "sparkle"},
+  {"t": 755.25, "kind": "powerup"},
+  {"t": 756.95, "kind": "boom"},
+  {"t": 758.15, "kind": "tease"},
+  {"t": 760.8, "kind": "suspense"},
+  {"t": 761.9, "kind": "rise"},
+  {"t": 762.8, "kind": "coins"},
+  {"t": 763.72, "kind": "swoosh"},
+  {"t": 764.55, "kind": "swish"},
+  {"t": 765.22, "kind": "thump"},
+  {"t": 766.47, "kind": "click"},
+  {"t": 767.32, "kind": "cash"},
+  {"t": 769.5, "kind": "typing", "dur": 1.0},
+  {"t": 773.75, "kind": "ping"},
+  {"t": 776.3, "kind": "sparkle"},
+  {"t": 781.2, "kind": "sparkle"}
+]
