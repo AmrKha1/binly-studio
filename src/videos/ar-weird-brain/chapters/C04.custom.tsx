@@ -619,9 +619,13 @@ export const S5: React.FC<{t: number}> = ({t}) => {
 // ─────────────────────────────── S6 · 180.42 · «أكثر من 90% … مرة في الأسبوع على الأقل»
 const ROW: StoryRole[] = ['man', 'woman', 'student', 'arabWoman', 'oldMan', 'worker', 'businessman', 'teacher', 'child', 'arabMan'];
 export const S6: React.FC<{t: number}> = ({t}) => {
-  const clipX = moveTo(t, T.s6 - 0.1, -260, 300, 0.45, ease.out);
+  // the clipboard: big and centred while its ticks fill, then aside for «أكثر من 90%»
+  const cq = pop(t, T.s6 - 0.05);
+  const ck = ease.inOut(clamp01((t - (T.more - 0.35)) / 0.45));
+  const clipX = lerp(960, 300, ck), clipY = lerp(560, 470, ck), clipS = lerp(3.1, 2.3, ck);
   const n = ROW.length, x0 = 1690, x1 = 250;
-  sfx('pop', 'c04-row', t, T.people, 960);
+  sfx('pop', 'c04-row', t, T.s6, 960);
+  sfx('swoosh', 'c04-clipaside', t, T.more - 0.35, 600, 0.2);
   return (
     <g>
       <NightSky t={t} id="c04sky6" />
@@ -629,8 +633,8 @@ export const S6: React.FC<{t: number}> = ({t}) => {
       <circle cx={980} cy={330} r={380} fill={PINK} opacity={0.18} filter="blur(60px)" />
       <GridFloor id="c04floor6" t={t} />
       {/* the survey clipboard with ticks being filled */}
-      {t >= T.s6 - 0.1 && (
-        <g transform={`translate(${clipX} 470) rotate(${-8 + 8 * clamp01((t - T.s6 + 0.1) / 0.45)}) scale(2.3)`}>
+      {cq.o > 0 && (
+        <g transform={`translate(${clipX} ${clipY}) rotate(${-6 * ck}) scale(${clipS * cq.s})`} opacity={cq.o}>
           <StoryPropIcon prop="clipboard" id="c04clip" />
           {[0, 1, 2, 3].map((k) => {
             const tk = clamp01((t - T.survey - k * 0.25) / 0.15);
@@ -642,7 +646,7 @@ export const S6: React.FC<{t: number}> = ({t}) => {
       <CountNumber t={t} at={T.n90} value="90%" x={1010} y={340} size={170} tone="gold" id="c04n90" />
       {ROW.map((role, i) => {
         const x = x0 - (i * (x0 - x1)) / (n - 1);
-        const q = pop(t, T.people + i * 0.04);
+        const q = pop(t, T.s6 + i * 0.065);
         if (q.o <= 0) return null;
         const hy = 880 - 330 * 0.62;
         const rAt = T.stick + i * 0.12;
@@ -679,15 +683,26 @@ export const S7: React.FC<{t: number}> = ({t}) => (
 // ─────────────────────────────── S8 + S9 · the lab of «فيل بيمان»
 const LabTable: React.FC<{t: number; x: number; glow: number; s?: number}> = ({t, x, glow, s = 1}) => (
   <g transform={`translate(${x} 720) scale(${s})`}>
-    {glow > 0 && <g transform="translate(0 -6)"><HoloRing x={0} y={0} rx={300} t={t} /></g>}
-    <rect x={-330} y={0} width={660} height={34} rx={10} fill="#2C6E7A" stroke={OUT} strokeWidth={8} />
-    <rect x={-310} y={34} width={24} height={200} fill="#1C4A54" stroke={OUT} strokeWidth={6} />
-    <rect x={286} y={34} width={24} height={200} fill="#1C4A54" stroke={OUT} strokeWidth={6} />
-    <rect x={-322} y={6} width={644} height={8} rx={4} fill="#FFFFFF" opacity={0.25} />
-    {[-190, 0, 190].map((hx, i) => (
+    {glow > 0 && <g transform="translate(40 -6)"><HoloRing x={0} y={0} rx={250} t={t} /></g>}
+    <rect x={-250} y={0} width={500} height={34} rx={10} fill="#2C6E7A" stroke={OUT} strokeWidth={8} />
+    <rect x={-230} y={34} width={24} height={200} fill="#1C4A54" stroke={OUT} strokeWidth={6} />
+    <rect x={206} y={34} width={24} height={200} fill="#1C4A54" stroke={OUT} strokeWidth={6} />
+    <rect x={-242} y={6} width={484} height={8} rx={4} fill="#FFFFFF" opacity={0.25} />
+    {/* the speaker playing the stuck songs */}
+    <g transform={`translate(-170 -78) scale(${1 + 0.04 * Math.abs(Math.sin(t * 8))})`}>
+      <rect x={-54} y={-78} width={108} height={156} rx={18} fill="#2A2450" stroke={OUT} strokeWidth={8} />
+      <circle cx={0} cy={-34} r={22} fill="#1A1638" stroke={CYAN} strokeWidth={5} />
+      <circle cx={0} cy={26} r={36} fill="#1A1638" stroke={PINK} strokeWidth={6} />
+      <circle cx={0} cy={26} r={12} fill={PINK} opacity={0.8} />
+    </g>
+    {Array.from({length: 7}, (_, k) => {
+      const a = ((t * 0.9 + k / 7) % 1);
+      return <Note key={k} x={-150 + a * 330} y={-170 - a * 230 + Math.sin(a * 7 + k) * 30} s={0.95} rot={Math.sin(a * 5 + k) * 14} o={Math.sin(Math.PI * a)} />;
+    })}
+    {[-30, 85, 200].map((hx, i) => (
       <g key={i}>
         {glow > 0 && <circle cx={hx} cy={-70} r={90} fill={CYAN} opacity={0.35 * glow * (0.8 + 0.2 * Math.sin(t * 5 + i))} filter="blur(18px)" />}
-        <ArtIcon name="headphones" s={150} x={hx} y={-70} />
+        <ArtIcon name="headphones" s={130} x={hx} y={-62} />
       </g>
     ))}
   </g>
@@ -696,15 +711,20 @@ export const S8: React.FC<{t: number}> = ({t}) => {
   const sx = moveTo(t, T.s8, 1820, 1400, 0.7);
   const walking = t < T.s8 + 0.7;
   const glow = clamp01((t - T.exp) / 0.3);
-  sfx('sparkle', 'c04-hp', t, T.exp, 700);
+  sfx('sparkle', 'c04-hp', t, T.exp, 1080);
   return (
     <g>
       <ScienceWorld t={t} id="c04sci8" />
-      <LabTable t={t} x={640} glow={glow} />
+      {/* the lab's back wall: a soft glowing panel with a shelf of flasks */}
+      <ellipse cx={1000} cy={430} rx={760} ry={300} fill={CYAN} opacity={0.13} filter="blur(50px)" />
+      <rect x={430} y={300} width={1180} height={390} rx={40} fill="#0E3A46" opacity={0.55} stroke="#2E8A9A" strokeWidth={5} />
+      <path d="M470 470 H1570" stroke="#2E8A9A" strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+      {[520, 600, 680].map((fx, k) => <g key={k} transform={`translate(${fx} 468) scale(0.9)`} opacity={0.85}><StoryPropIcon prop="flask" id={`c04fl${k}`} /></g>)}
+      <LabTable t={t} x={930} glow={glow} />
       <StoryPerson x={sx} y={960} s={1.1} role="scientist" outfit="labcoat" glasses prop="clipboard" rim={CYANRIM} t={t} id="c04beaman" flip pose={walking ? 'walk' : t > T.exp ? 'point' : 'idle'} />
       <NPill text="فيل بيمان" x={1400} y={440} size={48} kind="white" id="c04bea" p={(t - T.beaman) / 0.3} />
-      <NPill text="جامعة ريدينغ" x={880} y={250} size={48} kind="white" id="c04rea" p={(t - T.reading) / 0.3} />
-      <UnionJack t={t} at={T.brit} x={1100} y={330} size={100} id="c04uk8" />
+      <NPill text="جامعة ريدينغ" x={820} y={210} size={48} kind="white" id="c04rea" p={(t - T.reading) / 0.3} />
+      <UnionJack t={t} at={T.brit} x={1030} y={290} size={90} id="c04uk8" />
     </g>
   );
 };
