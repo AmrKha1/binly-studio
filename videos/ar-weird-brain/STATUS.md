@@ -35,3 +35,5 @@ Owner rules this session: full autonomy; keep changes to Studio tools minimal an
 - FULL RENDER started (real 2560×1440 60 fps) — background.
 - Hook Short 1 ready (local preview checked): 34.95–73.45, audioTo 73.42, holdAt 53.6 (the glowing door), title «دخلت المطبخ ونسيت ليش؟|العلماء: لوم الباب!». Kept WARN "starts mid-sentence": checker float rounding at 34.95 (subtitles start on «قاعد»); the stray title word «الباب» removed from shorts/short-1.json by hand. Render the Short AFTER the long master.
 - youtube/description-top.md + chapters-seo.txt drafted.
+- 2026-12-05 DELIVERED: master downloaded + verified (output/ar-weird-brain.mp4, 2.57 GB); Shorts 1–3 rendered (output/*-short-1/2/3.mp4); youtube/ package + 12 real sources + CHECKLIST.md; REPORT.md; LESSONS (count 5).
+- OPEN: thumbnail (owner: not now) · owner decisions: Sonnet for builders? · PIPELINE 7b "ONE Short" → several (docs/SHORTS.md)? · art.mjs ingest overwrite guard?

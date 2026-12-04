@@ -98,7 +98,7 @@
 
 ## Honest limitations
 - **Sound calibration (kit-wide, same as past videos):** ding/ping/tick/door etc. sit 2–4 dB under the reference target, and sparkle is a little loud on a phone (for /improve-studio).
-- **Description SOURCES lines are placeholders:** fill them with the script's sources before publishing.
+- **Thumbnail: not made yet (owner: later).** `publish-checklist` will warn until a `youtube/thumbnail*.jpg` exists. Sources: 12 real studies with DOI/publisher links in `youtube/sources.md` (metadata checked via Crossref), already in the description.
 - **Small things left as they are:**
   - C05's chip label sits near the right edge for 4 s.
   - C08's tally count uses strokes, not digits.
