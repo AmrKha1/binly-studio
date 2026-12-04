@@ -650,7 +650,7 @@ export const S10: React.FC<{t: number}> = ({t}) => {
 };
 
 // ═════════════════════════════ the RACE inside your head (S11 window → S12 full frame) — 1920×1080 coordinates ════════════
-const LANE_G = 610, LANE_B = 800, START = 640, FINISH = 1300;
+const LANE_G = 560, LANE_B = 860, START = 640, FINISH = 1300;
 const runnerX = (t: number) => {
   if (t < T.reflex) return START;
   if (t < T.act) return move(t, T.reflex, [START, 0], [FINISH - 110, 0], 0.62, ease.out)[0];
@@ -686,35 +686,57 @@ const GoldRunner: React.FC<{t: number; x: number; y: number; s?: number; run: nu
     </g>
   );
 };
-/** the BLUE THINKER: a StoryPerson that sleeps lying down (head on a book) and jolts up awake at `wake` */
-const Thinker: React.FC<{t: number; x: number; y: number; s: number; wake?: number; poses?: [number, 'idle' | 'shock' | 'think' | 'talk' | 'point' | 'hold' | 'up'][]; flip?: boolean; id: string}> = ({t, x, y, s, wake, poses = [], flip, id}) => {
-  const up = wake !== undefined ? ease.out(clamp01((t - wake) / 0.35)) : 0;
-  const rot = -84 * (1 - up);
-  const jolt = wake !== undefined && t >= wake ? Math.sin((t - wake) * 30) * 4 * Math.exp(-(t - wake) * 5) : 0;
-  let pose: 'idle' | 'shock' | 'think' | 'talk' | 'point' | 'hold' | 'up' = 'idle';
-  for (const [at, p] of poses) if (t >= at) pose = p;
-  const asleep = up < 0.05;
-  const zz = asleep ? (((t * 0.6) % 1) + 1) % 1 : 0;
+/** the BLUE THINKER: sits on a little stool, slumped ASLEEP (head tilted, eyes closed, a small moon over him) and jolts
+ *  upright awake at `wake` (eyes open, glasses). Never horizontal. Feet at (x, y). */
+type TPose = 'idle' | 'shock' | 'think' | 'talk' | 'point' | 'hold' | 'up';
+const Thinker: React.FC<{t: number; x: number; y: number; s: number; wake?: number; poses?: [number, TPose][]; flip?: boolean; id: string}> = ({t, x, y, s, wake, poses = [], flip, id}) => {
+  const up = wake !== undefined ? ease.out(clamp01((t - wake) / 0.3)) : 0;
+  const jolt = wake !== undefined && t >= wake ? Math.sin((t - wake) * 30) * 5 * Math.exp(-(t - wake) * 5) : 0;
+  const breath = (1 - up) * Math.sin(t * 1.6) * 2;
+  const slump = (1 - up) * 16 + breath;
+  const dir = flip ? -1 : 1;
+  const hip: [number, number] = [x, y - 100 * s];
+  const youPoses: [number, YouPose][] = poses.map(([at, p]) => [at, p === 'point' || p === 'hold' || p === 'up' ? p : p]);
+  const hx = x, hy = y - 330 * s, r = 78 * s;
+  const asleep = up < 0.5;
+  const moonK = 1 - up;
   return (
-    <g>
-      {up < 1 && (
-        <g opacity={1 - up}>
-          <rect x={x - 330 * s - 60 * s} y={y - 46 * s} width={130 * s} height={40 * s} rx={6} fill="#2A5FB8" stroke={OUT} strokeWidth={6} />
-          <rect x={x - 330 * s - 54 * s} y={y - 54 * s} width={118 * s} height={14 * s} rx={4} fill="#F4EFD8" stroke={OUT} strokeWidth={4} />
-        </g>
-      )}
-      <g transform={`translate(${jolt} ${-34 * s * (1 - up)}) rotate(${rot} ${x} ${y})`}>
-        <StoryPerson x={x} y={y} s={s} role="scientist" body="#2A5FB8" rim={BLUE} glasses hair="short" prop={pose === 'hold' ? 'pen' : 'none'} pose={pose} flip={flip} t={t} id={id} />
+    <g transform={`translate(${jolt} 0)`}>
+      {/* the stool */}
+      <g>
+        <rect x={x - 70 * s} y={y - 108 * s} width={140 * s} height={22 * s} rx={8 * s} fill="#6A4A3A" stroke={OUT} strokeWidth={6} />
+        <path d={`M${x - 52 * s} ${y - 86 * s} L${x - 64 * s} ${y} M${x + 52 * s} ${y - 86 * s} L${x + 64 * s} ${y}`} stroke={OUT} strokeWidth={16 * s} strokeLinecap="round" />
+        <path d={`M${x - 52 * s} ${y - 86 * s} L${x - 64 * s} ${y} M${x + 52 * s} ${y - 86 * s} L${x + 64 * s} ${y}`} stroke="#8A5E44" strokeWidth={8 * s} strokeLinecap="round" />
       </g>
-      {asleep && (
-        <g opacity={Math.sin(Math.PI * zz)}>
-          <GlowText text="z" x={x - 300 * s + 40 * zz * s} y={y - 150 * s - 80 * zz * s} size={56} tone="cyan" id={`${id}z`} />
+      <g transform={`rotate(${dir * slump} ${hip[0]} ${hip[1]})`}>
+        <YouPerson t={t} id={id} x={x} y={y} s={s} flip={flip} sit="none" body="#2A5FB8" rim={BLUE} poses={youPoses.length ? youPoses : undefined} />
+        {/* glasses; closed eyes while asleep */}
+        <g transform={`translate(${hx + dir * 18 * s} ${hy + 6 * s})`}>
+          {[-1, 1].map((k) => (
+            <g key={k}>
+              <circle cx={k * 28 * s} cy={0} r={22 * s} fill="#0E1238" stroke="#E8F6FF" strokeWidth={6 * s} />
+              {asleep ? (
+                <path d={`M${k * 28 * s - 11 * s} ${2 * s} Q${k * 28 * s} ${10 * s} ${k * 28 * s + 11 * s} ${2 * s}`} fill="none" stroke="#E8F6FF" strokeWidth={4 * s} strokeLinecap="round" />
+              ) : (
+                <circle cx={k * 28 * s + dir * 4 * s} cy={0} r={7 * s} fill="#E8F6FF" />
+              )}
+            </g>
+          ))}
+          <path d={`M${-6 * s} 0 H${6 * s}`} stroke="#E8F6FF" strokeWidth={5 * s} />
+        </g>
+      </g>
+      {/* sleep = a small moon floating over him (no letters) */}
+      {moonK > 0.02 && (
+        <g transform={`translate(${hx + dir * 150 * s} ${hy - 50 * s + Math.sin(t * 1.8) * 6}) scale(${s * 1.3})`} opacity={moonK}>
+          <circle r={40} fill="#FFE07A" opacity={0.3} />
+          <circle r={28} fill="#FFE07A" stroke={OUT} strokeWidth={5} />
+          <circle cx={13} cy={-9} r={24} fill="#2A0B52" />
         </g>
       )}
     </g>
   );
 };
-const RaceTrack: React.FC<{t: number; wake?: number; thinkerPoses?: [number, 'idle' | 'shock' | 'think' | 'talk' | 'point' | 'hold' | 'up'][]; prints?: number; thinkerFlip?: boolean}> = ({t, wake, thinkerPoses, prints, thinkerFlip}) => {
+const RaceTrack: React.FC<{t: number; wake?: number; thinkerPoses?: [number, TPose][]; prints?: number; thinkerFlip?: boolean}> = ({t, wake, thinkerPoses, prints, thinkerFlip}) => {
   const rx = runnerX(t);
   const moving = t >= T.reflex && t < T.reflex + 0.65 ? 1 : t >= T.act - 0.1 && t < T.act + 0.25 ? 0.8 : 0;
   const cheer = t >= T.act + 0.1 ? ease.out(clamp01((t - T.act - 0.1) / 0.25)) : 0;
@@ -724,10 +746,10 @@ const RaceTrack: React.FC<{t: number; wake?: number; thinkerPoses?: [number, 'id
     <g>
       <MindWorld t={t} id="c11mind" tone="violet" calm={0.8} />
       {/* the track */}
-      <path d={`M240 ${LANE_G - 70} H1680 L1760 ${LANE_B + 110} H160 Z`} fill="#1A0E44" stroke={OUT} strokeWidth={8} />
-      {[LANE_G - 70, (LANE_G + LANE_B) / 2 + 20, LANE_B + 110].map((y, i) => <line key={i} x1={200} x2={1720} y1={y} y2={y} stroke="#E2C8FF" strokeWidth={5} opacity={0.45} />)}
-      <rect x={START + 30} y={LANE_G - 70} width={14} height={LANE_B + 110 - LANE_G + 70} fill="#FFFFFF" opacity={0.8} />
-      <rect x={FINISH} y={LANE_G - 70} width={14} height={LANE_B + 110 - LANE_G + 70} fill="#FFFFFF" opacity={0.35} />
+      <path d={`M240 ${LANE_G - 70} H1680 L1760 ${LANE_B + 60} H160 Z`} fill="#1A0E44" stroke={OUT} strokeWidth={8} />
+      {[LANE_G - 70, (LANE_G + LANE_B) / 2 - 20, LANE_B + 60].map((y, i) => <line key={i} x1={200} x2={1720} y1={y} y2={y} stroke="#E2C8FF" strokeWidth={5} opacity={0.45} />)}
+      <rect x={START + 30} y={LANE_G - 70} width={14} height={LANE_B + 60 - LANE_G + 70} fill="#FFFFFF" opacity={0.8} />
+      <rect x={FINISH} y={LANE_G - 70} width={14} height={LANE_B + 60 - LANE_G + 70} fill="#FFFFFF" opacity={0.35} />
       {/* finish posts + gold ribbon (snaps at T.act) */}
       {[LANE_G - 200, LANE_G + 40].map((y, i) => <rect key={i} x={FINISH - 6} y={y - 130 * (1 - i)} width={20} height={i ? 30 : 160} fill="#E2C8FF" stroke={OUT} strokeWidth={5} opacity={i ? 0 : 1} />)}
       <rect x={FINISH - 6} y={LANE_G - 340} width={20} height={300} fill="#8C7BE0" stroke={OUT} strokeWidth={5} />
@@ -757,7 +779,7 @@ const RaceTrack: React.FC<{t: number; wake?: number; thinkerPoses?: [number, 'id
           fill="none" stroke="#FFE07A" strokeWidth={10} strokeLinejoin="round" opacity={0.85 * trail} />
       )}
       <GoldRunner t={t} x={rx} y={LANE_G} s={1.15} run={moving} cheer={cheer} id="race" />
-      <Thinker t={t} x={START + 300} y={LANE_B + 40} s={1.05} wake={wake} poses={thinkerPoses} flip={thinkerFlip} id="c11thinker" />
+      <Thinker t={t} x={START + 25} y={LANE_B} s={0.72} wake={wake} poses={thinkerPoses} flip={thinkerFlip} id="c11thinker" />
     </g>
   );
 };
@@ -765,9 +787,9 @@ const RaceTrack: React.FC<{t: number; wake?: number; thinkerPoses?: [number, 'id
 // ═════════════════════════════ S11 ★ · 698.34 · THE REFLEX — the gold runner yanks you back before the thinker wakes ═══
 const YOU11 = {x: 1300, y: 700, s: 0.9};
 const YOU11B = {x: 1415, y: 672, s: 0.86};
-const WIN = {x: 545, y: 455, r: 370};
+const WIN = {x: 700, y: 345, r: 325};
 export const S11: React.FC<{t: number}> = ({t}) => {
-  const v = viewAt(t, [[T.s11, 0.62, 0.5, 1.15], [T.s11 + 0.05, 0.7, 0.45, 1.25, 1.6]]);
+  const v = viewAt(t, [[T.s11, 0.68, 0.3, 1.15], [T.s11 + 0.05, 0.75, 0.15, 1.25, 1.6]]);
   const X = plateXf(v);
   const [x, y] = move(t, T.yank, [YOU11.x, YOU11.y], [YOU11B.x, YOU11B.y], 0.45);
   const s = moveTo(t, T.yank, YOU11.s, YOU11B.s, 0.45);
@@ -781,7 +803,7 @@ export const S11: React.FC<{t: number}> = ({t}) => {
   const op = ease.inOut(clamp01((t - T.slow) / 0.55));
   const grow = ease.inOut(clamp01((t - T.before - 0.35) / 0.45));
   const cx = lerp(hx, WIN.x, op), cy = lerp(hy, WIN.y, op), r = lerp(40, WIN.r, op) + 90 * grow;
-  const k = (2 * r) / 900;
+  const k = r / 470;
   const legs = t >= T.reflex + 0.95 ? clamp01((t - T.reflex - 0.95) / 0.2) * (1 - clamp01((t - T.yank - 0.6) / 0.6)) : 0;
   const yk = clamp01((t - T.yank) / 0.8);
   const g = uid('c11win', 's11');
@@ -808,11 +830,12 @@ export const S11: React.FC<{t: number}> = ({t}) => {
       {/* the window into his head: the race */}
       {op > 0.01 && (
         <g>
-          {op < 1 && [0.3, 0.55, 0.8].map((u, i) => <circle key={i} cx={lerp(hx, cx, u)} cy={lerp(hy, cy, u)} r={10 + i * 6} fill="#E2C8FF" opacity={0.6 * op} />)}
+          <path d={`M${hx} ${hy - 60} Q${lerp(hx, cx, 0.5)} ${Math.min(hy, cy) - 120} ${cx + r * 0.7} ${cy - r * 0.55}`} fill="none" stroke="#E2C8FF" strokeWidth={5} opacity={0.75 * op} strokeLinecap="round" />
+          <path d={`M${hx} ${hy - 60} Q${lerp(hx, cx, 0.5)} ${Math.min(hy, cy) - 120} ${cx + r * 0.7} ${cy - r * 0.55}`} fill="none" stroke="#B27CFF" strokeWidth={16} opacity={0.25 * op} strokeLinecap="round" />
           <defs><clipPath id={`${g}c`}><circle cx={cx} cy={cy} r={r - 6} /></clipPath></defs>
           <circle cx={cx} cy={cy} r={r + 16} fill="#B27CFF" opacity={0.3} />
           <g clipPath={`url(#${g}c)`}>
-            <g transform={`translate(${cx} ${cy}) scale(${k}) translate(-985 ${-LANE_G - 80})`}>
+            <g transform={`translate(${cx} ${cy}) scale(${k}) translate(-945 -570)`}>
               <RaceTrack t={t} />
             </g>
           </g>
@@ -821,18 +844,18 @@ export const S11: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       <NPill text="غريزة البقاء" x={WIN.x} y={WIN.y + WIN.r + 70} size={48} kind="gold" id="c11p-reflex" p={t < T.before + 0.3 ? pp(t, T.reflex) : 1 - (t - T.before - 0.3) / 0.3} />
-      <Bubble t={t} at={T.before} lines={['…']} x={WIN.x - 120} y={WIN.y + 120} tx={WIN.x - 40} ty={WIN.y + 190} size={64} out={T.s12 - 0.15} />
+      <Bubble t={t} at={T.before} lines={['…']} x={WIN.x - 120} y={WIN.y - 190} tx={WIN.x - 215} ty={WIN.y - 15} size={64} out={T.s12 - 0.15} />
     </g>
   );
 };
 
 // ═════════════════════════════ S12 · 706.04 · inside: the thinker wakes up — «ليش رجعت فجأة؟» ═══════════════════════
 export const S12: React.FC<{t: number}> = ({t}) => {
-  const z = lerp(1.0, 1.12, ease.inOut(clamp01((t - T.s12) / 6)));
-  const fx = START + 300, fy = LANE_B - 200;
+  const z = lerp(1.45, 1.55, ease.inOut(clamp01((t - T.s12) / 6)));
+  const fx = 568, fy = 520;
   return (
     <g>
-      <g transform={`translate(${fx} ${fy}) scale(${z}) translate(${-fx} ${-fy})`}>
+      <g transform={`translate(960 560) scale(${z}) translate(-900 -650)`}>
         <RaceTrack t={t} wake={T.s12 + 0.15} thinkerPoses={[[T.s12 + 0.15, 'shock'], [T.look, 'think'], [T.ask, 'talk']]} prints={T.look} thinkerFlip={t >= T.look + 0.35 && t < T.look + 0.8} />
         {/* the snapped gold tether lying on the track */}
         <Pop t={t} at={T.look + 0.5} x={1260} y={LANE_G + 60}>
@@ -841,8 +864,8 @@ export const S12: React.FC<{t: number}> = ({t}) => {
           <circle cx={1285} cy={LANE_G + 58} r={22} fill={GOLD} opacity={0.35} />
         </Pop>
       </g>
-      <NPill text="عقلك الواعي" x={fx} y={940} size={48} kind="cyan" id="c11p-aware" p={pp(t, T.aware)} />
-      <Bubble t={t} at={T.ask} lines={['ليش رجعت فجأة؟']} x={1250} y={300} tx={fx + 90} ty={fy - 160} size={64} />
+      <NPill text="عقلك الواعي" x={fx} y={945} size={48} kind="cyan" id="c11p-aware" p={pp(t, T.aware)} />
+      <Bubble t={t} at={T.ask} lines={['ليش رجعت فجأة؟']} x={1150} y={250} tx={fx + 60} ty={fy - 110} size={64} />
     </g>
   );
 };
@@ -923,7 +946,7 @@ export const S13: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       {sig}
-      <Thinker t={t} x={560} y={1240} s={2.0} wake={0} poses={[[0, 'idle'], [T.s13 + 0.5, 'think'], [T.note, 'hold'], [T.slap, 'up']]} id="c11thinker13" />
+      <StoryPerson x={560} y={1240} s={2.0} role="scientist" body="#2A5FB8" rim={BLUE} glasses hair="short" prop={t >= T.note && t < T.slap ? 'pen' : 'none'} pose={t >= T.slap ? 'up' : t >= T.note ? 'hold' : t >= T.s13 + 0.5 ? 'think' : 'idle'} t={t} id="c11thinker13" />
       {/* the red note: scribbled, then SLAPPED onto the gold signal (half of the gold still shows) */}
       {noteQ.o > 0 && (
         <g transform={`translate(${nx + (gl > 0 ? (noise1(t * 40, 2) > 0 ? 8 : -8) : 0)} ${ny}) rotate(${nrot}) scale(${noteQ.s * (t >= T.slap ? 0.88 : 1)})`} opacity={noteQ.o}>
