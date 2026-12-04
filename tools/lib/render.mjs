@@ -81,8 +81,22 @@ export async function getBundle() {
   return serveUrl;
 }
 
+// SELF-CLEANING (2026-12-04): a script that forgets done() used to keep node alive forever (the browser stays open) —
+// four such runs sat idle for an hour. Now the browser closes itself 90 s after the last still, so every script exits.
+let idleTimer = null;
+const IDLE_MS = 90 * 1000;
+const armIdle = () => {
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(async () => {
+    const b = browser;
+    browser = null;
+    if (b) await b.close({silent: true}).catch(() => {});
+  }, IDLE_MS);
+};
+
 export async function stills({id, props = {}, frames, outFiles, scale = 1, quiet = false}) {
   const url = await getBundle();
+  clearTimeout(idleTimer);
   browser ??= await openBrowser('chrome', {chromiumOptions: {gl: 'swangle'}});
   const composition = await selectComposition({serveUrl: url, id, inputProps: props, puppeteerInstance: browser});
   for (let i = 0; i < frames.length; i++) {
@@ -92,9 +106,11 @@ export async function stills({id, props = {}, frames, outFiles, scale = 1, quiet
     await renderStill({composition, serveUrl: url, frame, output: outFiles[i], imageFormat: 'png', inputProps: props, puppeteerInstance: browser, scale, chromiumOptions: {gl: 'swangle'}, overwrite: true});
     if (!quiet) console.log(`wrote ${path.relative(ROOT, outFiles[i])} (frame ${frame}, ${((Date.now() - t0) / 1000).toFixed(1)} s)`);
   }
+  armIdle();
 }
 
 export async function done() {
+  clearTimeout(idleTimer);
   if (browser) await browser.close({silent: true});
   removeMine();
 }
