@@ -1,0 +1,20 @@
+[
+  {"t": 0.0, "kind": "low_drone", "dur": 6.9, "gain": 0.5},
+  {"t": 3.0, "kind": "wind", "dur": 1.3, "gain": 0.8},
+  {"t": 6.05, "kind": "whoosh"},
+  {"t": 7.6, "kind": "glitch"},
+  {"t": 10.8, "kind": "tease"},
+  {"t": 11.35, "kind": "impact"},
+  {"t": 12.9, "kind": "heartbeat"},
+  {"t": 13.72, "kind": "thump"},
+  {"t": 13.8, "kind": "low_drone", "dur": 1.6, "gain": 0.4},
+  {"t": 16.1, "kind": "swish"},
+  {"t": 16.32, "kind": "ding"},
+  {"t": 19.95, "kind": "rise", "dur": 0.9},
+  {"t": 21.95, "kind": "boom"},
+  {"t": 22.3, "kind": "sparkle"},
+  {"t": 23.32, "kind": "thump"},
+  {"t": 27.8, "kind": "popup"},
+  {"t": 29.85, "kind": "tease"},
+  {"t": 31.3, "kind": "sparkle"}
+]

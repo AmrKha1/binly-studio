@@ -3,6 +3,7 @@
   {
    "id": "S1",
    "start": 0,
+   "drift": false,
    "custom": true,
    "mode": "scene",
    "size": "wide",
@@ -40,6 +41,7 @@
   {
    "id": "S3",
    "start": 7.1,
+   "drift": false,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -57,6 +59,8 @@
   {
    "id": "S4",
    "start": 10.7,
+   "drift": false,
+   "in": {"kind": "cut"},
    "custom": true,
    "mode": "character",
    "size": "close",
@@ -76,6 +80,8 @@
   {
    "id": "S5",
    "start": 14.12,
+   "drift": false,
+   "in": {"kind": "cut"},
    "custom": true,
    "mode": "scene",
    "size": "close",
@@ -145,6 +151,7 @@
   {
    "id": "S8",
    "start": 18.7,
+   "in": {"kind": "dissolve"},
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -165,6 +172,7 @@
   {
    "id": "S9",
    "start": 21.86,
+   "in": {"kind": "dissolve"},
    "custom": true,
    "mode": "diagram",
    "size": "wide",
@@ -187,6 +195,7 @@
   {
    "id": "S10",
    "start": 23.9,
+   "in": {"kind": "cut"},
    "custom": true,
    "mode": "diagram",
    "size": "wide",
@@ -208,6 +217,7 @@
   {
    "id": "S11",
    "start": 27.32,
+   "in": {"kind": "cut"},
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -230,6 +240,7 @@
   {
    "id": "S12",
    "start": 31,
+   "in": {"kind": "cut"},
    "custom": true,
    "mode": "diagram",
    "size": "close",

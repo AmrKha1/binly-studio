@@ -15,29 +15,29 @@ export const C01: React.FC<{t: number}> = ({t}) => (
         t={t}
         shots={[
       // S1 · 0.00–4.06 · custom: THE PAYOFF AT 0 s — PlateWorld look natural bg/balcony-night.jpg (10th-floor balcony at night, the city far be
-      {start: 0, render: (t: number) => <Custom.S1 t={t} />},
+      {start: 0, drift: false, render: (t: number) => <Custom.S1 t={t} />},
       // S2 · 4.06–7.10 · custom: THREE HIGH PLACES — NightSky + GridFloor (city-dusk violet). Lineup of 3 round glass frames (r≈150, gold rim, 
       {start: 4.06, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 7.10–10.70 · custom: the balcony plate again, SIDE view, medium-close on YouPerson in profile (h≈700) standing upright by the raili
-      {start: 7.1, render: (t: number) => <Custom.S3 t={t} />},
+      {start: 7.1, drift: false, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 10.70–14.12 · custom: ★ SIGNATURE (brief). Close on the translucent head (from S3's push, scale 1.3). ≈10.80 «نط» the red whisper «ن
-      {start: 10.7, render: (t: number) => <Custom.S4 t={t} />},
+      {start: 10.7, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S4 t={t} />},
       // S5 · 14.12–15.34 · custom: close: YouPerson with his back against the glass door (warm living-room light behind him, the city lights soft
-      {start: 14.12, render: (t: number) => <Custom.S5 t={t} />},
+      {start: 14.12, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S5 t={t} />},
       // S6 · 15.34–17.00 · custom: the home stage (NightSky + GridFloor + HoloRing): YouPerson small (h≈320) at x≈820 on the ring; ≈15.36 a red G
       {start: 15.34, render: (t: number) => <Custom.S6 t={t} />},
       // S7 · 17.00–18.70 · MysteryShot
       {start: 17, render: (t: number) => <MysteryShot t={t} a={17} b={18.7} {...({"at":17.7,"kind":"pillar","x":900,"words":[{"w":"له","at":17.74},{"w":"اسم","at":17.92},{"w":"علمي","at":18.34,"tone":"gold"}]} as Omit<React.ComponentProps<typeof MysteryShot>, 't' | 'a' | 'b'>)} />},
       // S8 · 18.70–21.86 · custom: the SAME MysteryPillar (kit, x 900) continues on the home stage, the camera a touch closer. ≈18.70 «والعلماء د
-      {start: 18.7, render: (t: number) => <Custom.S8 t={t} />},
+      {start: 18.7, in: {"kind":"dissolve"}, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 21.86–23.90 · custom: THE BRAIN BOARD IS BORN — NightSky + GridFloor wide + shared BrainBoard (x 960, y 470, items from board.json —
-      {start: 21.86, drift: false, render: (t: number) => <Custom.S9 t={t} />},
+      {start: 21.86, in: {"kind":"dissolve"}, drift: false, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 23.90–27.32 · custom: THE ROAD MAP — the camera travels from socket 10 back to the whole arc (brainCamT, eased 0.8 s, zoom 1.25 → 1.
-      {start: 23.9, drift: false, render: (t: number) => <Custom.S10 t={t} />},
+      {start: 23.9, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 27.32–31.00 · custom: the camera tilts down to the stage floor under the board (the brain's glow stays in the top of frame). ≈27.30 
-      {start: 27.32, drift: false, render: (t: number) => <Custom.S11 t={t} />},
+      {start: 27.32, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 31.00–33.48 · custom: the camera rises back to the board and travels to socket 1 at the RIGHT end (focus n 1, zoom 1.35, 31.00–31.90
-      {start: 31, drift: false, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 31, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S12 t={t} />},
         ]}
           hud={(t: number) => (
             <>
