@@ -13,3 +13,4 @@
 - C02 BUILT + reviewed → fix round 1 (black episode TV 1:17, black archived TV 1:25, empty arrival 1:32). C03 fix round 1 (empty arrival 2:17). Building: C04, C05, C06.
 - LESSON (for LESSONS.md): empty arrivals — the first element of every shot must be visible within 0.3 s (seen in C02 + C03 after dives/new sentences); sent to all builders.
 - polish: C05 4:30 «إنذار!» pill clipped at the top edge
+- C07 BUILT + reviewed: no fixes (AZTIKA present through the S11–S13 punchline in the mall — ok, he's beside the story, not over it)
