@@ -1,8 +1,92 @@
 {
- "go": false,
+ "go": true,
  "slug": "ar-weird-brain",
- "at": "2026-12-04T16:35:08.938Z",
- "rounds": 2,
+ "at": "2026-12-04T17:01:57.186Z",
+ "fingerprint": "3630bfd463c18ef3678a62f5d6dffd1ec4354efd",
+ "reviewed": "all 12 chapters on contact + phone sheets, two fix rounds, C11 safety on stills (thinker sits, nobody lying/leaning/falling, steps back, warm advice scene), board payoff without the host covering socket 1, label fixes verified on sheets (C05 Drouin, C07 board); sfx density 32/min, sync-check PASS",
+ "accepted": [
+  {
+   "match": "_TestSheet.tsx",
+   "why": "the shared-pieces test page (Gallery 'brain'), never part of the video"
+  },
+  {
+   "match": "the voiceover/script says \"و",
+   "why": "Arabic prefix: on-screen word without the spoken conjunction و (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ل",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ل (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ب",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ب (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ك",
+   "why": "Arabic prefix: «فيديو» on screen, «كفيديو» spoken (same word)"
+  },
+  {
+   "match": "\"جريدة\" — the voiceover/script says \"جديده\"",
+   "why": "two different words: the newspaper «جريدة» is spoken (جريدة أمريكية); «جديده» is another word one letter away"
+  },
+  {
+   "match": "\"افتراض\" — the voiceover/script says \"افتراضي\"",
+   "why": "«افتراض» (an assumption) is the stamp's meaning; «افتراضي» is a different word spoken elsewhere"
+  },
+  {
+   "match": "\"المعنى\" — the voiceover/script says \"للمعني\"",
+   "why": "same word: ل prefix + ى/ي spelling"
+  },
+  {
+   "match": "OFF THE EDGE: hero c",
+   "why": "BrainBoard sockets leave the frame when the board camera pushes in on one socket (brainCamT) — deliberate framing, the reference's board camera does the same"
+  },
+  {
+   "match": "-tag",
+   "why": "BrainBoard «خلل؟»/truth tags hang ON their own socket by design (the tag is the socket's label); near the frame edge only during a camera push"
+  },
+  {
+   "match": "TOO CROWDED",
+   "why": "the BrainBoard shows all its sockets and tags at once (10 numbered items, like the reference's game board); each tag is short and reads on the phone sheet"
+  },
+  {
+   "match": "-brain covers AZTIKA's face",
+   "why": "measured glow box of the brain art; AZTIKA stands in the corner in front of the glow, the brain and the host both read (checked on sheets)"
+  },
+  {
+   "match": "c05b1-pill4",
+   "why": "the socket-4 name pill on the board visit (BrainBoard focus pill) brushes the neighbour tag for 2 s; both read"
+  },
+  {
+   "match": "c09b16-pill8",
+   "why": "the socket-8 name pill on the board visit brushes the neighbour tags 6–7 for 2 s; all read"
+  },
+  {
+   "match": "reel",
+   "why": "MemoryReel episode frames CONTAIN the person inside the episode (the scan counts the frame as covering him)"
+  },
+  {
+   "match": "× c06yr__l",
+   "why": "the YearBadge's own small «سنة» label sits on its badge (kit piece design)"
+  },
+  {
+   "match": "× c11yb__l",
+   "why": "the YearBadge's own small «سنة» label sits on its badge (kit piece design)"
+  },
+  {
+   "match": "SAME WORDS TWICE: «علكة»",
+   "why": "deliberate contrast pair: the two test groups «علكة» vs «بدون علكة»"
+  },
+  {
+   "match": "c05nm0 reaches outside the safe area",
+   "why": "the chip label sits under its own chip; fully inside the frame (right edge 1896 of 1920), only past the title-safe margin for 4 s — moving it detaches it from its chip"
+  },
+  {
+   "match": "c12board-brain covers the head of",
+   "why": "deliberate depth: the retro TV (S3) and YOU on the puppet strings (S8) hang IN FRONT of the brain — the brain glow box only sits behind their heads"
+  }
+ ],
+ "rounds": 3,
  "history": [
   {
    "at": "2026-12-04T03:03:07.657Z",
@@ -11,6 +95,10 @@
   {
    "at": "2026-12-04T16:35:08.939Z",
    "issues": 5
+  },
+  {
+   "at": "2026-12-04T17:01:57.187Z",
+   "issues": 0
   }
  ]
 }
