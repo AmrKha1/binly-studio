@@ -18,19 +18,19 @@ export const C08: React.FC<{t: number}> = ({t}) => (
       // S2 · 426.98–431.00 · custom: PlateWorld natural bg/study-table.jpg (slow push, s 1.05 → 1.12) + PlateFx dust (lamp motes). YouPerson sits a
       {start: 426.98, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 431.00–435.50 · custom: INSIDE THE BUBBLE (continues the push, no dissolve): a clean dark silver-cyan stage (soft cyan bokeh). The wor
-      {start: 431, in: {"kind":"cut"}, render: (t: number) => <Custom.S3 t={t} />},
+      {start: 431, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 435.50–441.32 · custom: ★ SIGNATURE (brief). Same stage continues. ≈435.40 «عند المرة» the tick counter races; ≈436.20 «الخمسطعش» it i
-      {start: 435.5, in: {"kind":"cut"}, render: (t: number) => <Custom.S4 t={t} />},
+      {start: 435.5, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S4 t={t} />},
       // S5 · 441.32–444.06 · custom: Same stage: the squiggles snap back into two halves as the voice splits the word: ≈441.25 «مِل» (right side, x
-      {start: 441.32, in: {"kind":"cut"}, render: (t: number) => <Custom.S5 t={t} />},
+      {start: 441.32, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S5 t={t} />},
       // S6 · 444.06–446.50 · custom: the halves and squiggles are sucked into a tall glass (silver-cyan, on a HoloRing, x≈1180): ≈444.30 «ظاهرة» th
-      {start: 444.06, render: (t: number) => <Custom.S6 t={t} />},
+      {start: 444.06, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S6 t={t} />},
       // S7 · 446.50–452.90 · custom: SunsetWorld town (warm orange). The gold «التشبع الدلالي» carried from S6 shrinks to a gold NPill floating rig
       {start: 446.5, render: (t: number) => <Custom.S7 t={t} />},
       // S8 · 452.90–458.40 · custom: opens on a drawn close of YouPerson's head + shoulders at the study lamp (no plate) — ≈452.85 «ومن التفسيرات» 
       {start: 452.9, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 458.40–463.94 · custom: same cluster, close. ≈458.30 «تتعب من التكرار» pulses arrive faster and faster (a zap each); the neurons droop
-      {start: 458.4, render: (t: number) => <Custom.S9 t={t} />},
+      {start: 458.4, drift: false, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 463.94–471.16 · custom: a calm therapy room (RoomWorld, soft evening, a plant, two armchairs): a therapist (StoryPerson woman + hijab,
       {start: 463.94, in: {"kind":"match"}, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 471.16–476.84 · custom: bg/study-table.jpg again, wider (glide along the table). ≈472.55 «كريس مولان» StoryPerson scientist (man, labc

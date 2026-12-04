@@ -75,7 +75,8 @@
      "pose": "list",
      "why": "counts the repetitions on his fingers"
     }
-   ]
+   ],
+   "drift": false
   },
   {
    "id": "S4",
@@ -102,7 +103,8 @@
      "pose": "react",
      "why": "something strange happens to the word"
     }
-   ]
+   ],
+   "drift": false
   },
   {
    "id": "S5",
@@ -127,7 +129,8 @@
      "why": "«وش هذي الكلمة أصلاً؟» — the word looks alien"
     }
    ],
-   "ok": "the word itself splitting in two is the point («مِل… عَقة» spoken in halves) — the chapter's one word-led shot"
+   "ok": "the word itself splitting in two is the point («مِل… عَقة» spoken in halves) — the chapter's one word-led shot",
+   "drift": false
   },
   {
    "id": "S6",
@@ -152,7 +155,11 @@
      "at": 446.5,
      "off": true
     }
-   ]
+   ],
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   }
   },
   {
    "id": "S7",
@@ -195,7 +202,8 @@
     459.45,
     460.85,
     462.3
-   ]
+   ],
+   "drift": false
   },
   {
    "id": "S10",
