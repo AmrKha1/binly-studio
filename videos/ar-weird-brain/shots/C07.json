@@ -15,18 +15,6 @@
    "beats": [
     361.9,
     362.3
-   ],
-   "host": [
-    {
-     "at": 360.9,
-     "spot": "smallRight",
-     "pose": "present",
-     "why": "presents chapter 6's socket"
-    },
-    {
-     "at": 362.96,
-     "off": true
-    }
    ]
   },
   {

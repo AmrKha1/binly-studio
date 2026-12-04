@@ -345,7 +345,7 @@ export const S4: React.FC<{t: number}> = ({t}) => {
         <StoryPerson x={dx} y={DY} s={DS} role="woman" outfit="labcoat" hair="long" prop="clipboard" rim={CYANRIM} t={t} id="c05drouin"
           pose={walking ? 'walk' : t >= T.saalat ? 'talk' : 'idle'} flip />
       </g>
-      <NPill text="ميشيل دروين" x={1700} y={780} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
+      <NPill text="ميشيل دروين" x={1470} y={985} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
       <Bubble t={t} at={T.saalat} lines={['؟']} x={1000} y={360} tx={1350} ty={620} size={64} />
       <CountNumber t={t} at={T.n290 - 0.1} value="290" x={720} y={220} size={150} id="c05n290" dur={0.9} />
       <NPill text="طالب جامعي" x={720} y={360} size={48} kind="white" id="c05stu" p={(t - T.students + 0.1) / 0.3} />
