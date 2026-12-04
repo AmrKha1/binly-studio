@@ -12,5 +12,5 @@
 | C08 | opus | 273k | 51 | SpoonLab, tally count |
 | C09 | opus | 286k | 45 | Loop, Plan (floor-plan card) |
 | C10 | opus | 299k | 45 | code washer, MemCard, Headphones, Flame |
-| C11 | opus | … | … | building |
+| C11 | opus | 293k | 51 | RedWave, Whisper, GoldRunner, Friend |
 | C12 | opus | 251k | 47 | BoardWorld, camAtK, Puppeteers |

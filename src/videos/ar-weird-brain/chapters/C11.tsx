@@ -28,7 +28,7 @@ export const C11: React.FC<{t: number}> = ({t}) => (
       // S7 · 681.80–684.86 · custom: MassGrid of EXACTLY 431 small student icons (24 cols × 18 rows, the last cell empty; tiny grad caps) fills 681
       {start: 681.8, render: (t: number) => <Custom.S7 t={t} />},
       // S8 · 684.86–691.82 · custom: THE SURPRISE: 685.50 «صدمت» Flash (0.4) + the grid shakes once (boom); 686.20 «حوالي نص» about HALF the grid l
-      {start: 684.86, render: (t: number) => <Custom.S8 t={t} />},
+      {start: 684.86, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S8 t={t} />},
       // S9 · 691.82–695.16 · custom: The grid dissolves into a LINEUP of ordinary people on a warm floor (StoryPerson teacher, chef, student, oldMa
       {start: 691.82, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 695.16–698.34 · custom: RE-HOOK: dark violet stage + gold Rays (slow); a glass ORB centre-left (r≈200) holding the red whisper wave + 
@@ -36,7 +36,7 @@ export const C11: React.FC<{t: number}> = ({t}) => (
       // S11 · 698.34–706.04 · custom: ★ SIGNATURE 1 — THE REFLEX (see brief). bg/bridge-night.jpg, YouPerson upright near the waist-high railing (fe
       {start: 698.34, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 706.04–712.55 · custom: The window grows to fill the frame — MindWorld tone violet, the race track: 706.00 «وبعدها» the blue THINKER j
-      {start: 706.04, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 706.04, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 712.55–719.24 · custom: THE INVENTION: close on the thinker at a little desk: 712.50 «وما يلقى جواب» he pulls open a drawer (filing-ca
       {start: 712.55, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 719.24–725.66 · custom: THE STUDY: a glossy research paper (documentArt, h≈560, on a HoloRing, gold glow) rises; Jennifer Hames (small
