@@ -555,16 +555,6 @@ export const S7: React.FC<{t: number}> = ({t}) => {
 // ─────────────────────────────── S8 · 136.28 · «اللي يصير…» — the dive INTO your head
 const DIVE = {x: 960, y: 1150, s: 2.4};
 const headY = DIVE.y - 330 * DIVE.s; // ≈ 358
-const MindCapsule: React.FC<{t: number}> = ({t}) => {
-  const q = pop(t, T.store);
-  cueSfx('sparkle', 'c03-store', t >= T.store && t < T.store + 0.3, 960, {at: T.store, hit: 0.125});
-  if (q.o <= 0) return null;
-  return (
-    <g transform={`translate(960 ${500 + Math.sin(t * 2) * 6}) scale(${q.s})`} opacity={q.o}>
-      <NameCapsule t={t} id="c03cap8" x={0} y={0} w={330} h={96} />
-    </g>
-  );
-};
 export const S8: React.FC<{t: number}> = ({t}) => {
   const P = {at: T.dive, dur: 0.9, x: DIVE.x, y: headY, r: 78 * DIVE.s};
   return (
@@ -575,14 +565,14 @@ export const S8: React.FC<{t: number}> = ({t}) => {
         <YouPerson t={t} id="c03you8" x={DIVE.x} y={DIVE.y} s={DIVE.s} pose="think" />
       </g>
       <HeadPortal t={t} id="c03portal8" {...P} rim={TEAL}>
-        <MindWorld t={t} id="c03mind8" tone="teal" floor={820} />
-        <MindCapsule t={t} />
+        <MindScene t={t} />
       </HeadPortal>
     </g>
   );
 };
 
 // ─────────────────────────────── S9–S11 · ONE MindWorld: the meaning island (right), the sound island (left), the bridge
+const CAPW = 520, CAPH = 150, CAP_IN = 136.95; // the word card: big + glowing, pops inside the portal window as the dive lands
 const MEAN = {x: 1450, y: 640, w: 440};
 const SOUND = {x: 480, y: 640, w: 420};
 const BR = {a: [1236, 634] as [number, number], m: [958, 690] as [number, number], b: [690, 634] as [number, number]};
@@ -599,11 +589,14 @@ const youMindX = (t: number) => {
 };
 
 const MindIslands: React.FC<{t: number}> = ({t}) => {
-  const meanY = moveTo(t, T.meaning, 1250, MEAN.y, 0.55, ease.out);
-  const soundY = moveTo(t, T.sound, 1250, SOUND.y, 0.55, ease.out);
+  // the islands already peek up from below while the dive lands, then rise fully on their words
+  const meanY = t < T.meaning ? moveTo(t, T.store - 0.15, 1250, 930, 0.6, ease.out) : moveTo(t, T.meaning, 930, MEAN.y, 0.55, ease.out);
+  const soundY = t < T.sound ? moveTo(t, T.store - 0.05, 1250, 950, 0.6, ease.out) : moveTo(t, T.sound, 950, SOUND.y, 0.55, ease.out);
   cueSfx('whoosh', 'c03-isl-m', t >= T.meaning && t < T.meaning + 0.3, 1450, {at: T.meaning, hit: 0.3});
   cueSfx('whoosh', 'c03-isl-s', t >= T.sound && t < T.sound + 0.3, 480, {at: T.sound, hit: 0.3});
   // split halves of the word card
+  const capIn = pop(t, CAP_IN);
+  cueSfx("sparkle", "c03-cap-dive", t >= CAP_IN && t < CAP_IN + 0.3, 960, {at: CAP_IN, hit: 0.125});
   const splitK = clamp01((t - T.split) / 0.6);
   const halfR = move(t, T.split, [990, 500], [1440, 470], 0.6);
   const halfL = move(t, T.split + 0.05, [930, 500], [500, 470], 0.6);
@@ -651,7 +644,7 @@ const MindIslands: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       {/* MEANING island (right) */}
-      {t >= T.meaning && (
+      {t >= T.store - 0.15 && (
         <g>
           <Island x={MEAN.x} y={meanY} w={MEAN.w} t={t} id="c03im" />
           <g transform={`translate(0 ${meanY - MEAN.y})`}>
@@ -686,7 +679,7 @@ const MindIslands: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       {/* SOUND island (left): a small glowing doorway + sound-wave bars */}
-      {t >= T.sound && (
+      {t >= T.store - 0.05 && (
         <g>
           <Island x={SOUND.x} y={soundY} w={SOUND.w} t={t} id="c03is" />
           <g transform={`translate(0 ${soundY - SOUND.y})`}>
@@ -706,22 +699,24 @@ const MindIslands: React.FC<{t: number}> = ({t}) => {
       {splitK < 1 || t < T.sound + 0.5 ? (
         <g>
           {t < T.split ? (
-            <NameCapsule t={t} id="c03cap9" x={960} y={500} w={330} h={96} />
+            <g transform={`translate(960 ${500 + Math.sin(t * 2) * 6}) scale(${capIn.s})`} opacity={capIn.o}>
+              <NameCapsule t={t} id="c03cap9" x={0} y={0} w={CAPW} h={CAPH} bright={1.5} />
+            </g>
           ) : (
             <>
               {halfFadeR > 0 && (
                 <g opacity={halfFadeR}>
-                  <defs><clipPath id="c03halfR"><rect x={0} y={-80} width={200} height={160} /></clipPath></defs>
-                  <g transform={`translate(${halfR[0] - 30} ${halfR[1]}) rotate(${12 * splitK})`} clipPath="url(#c03halfR)">
-                    <NameCapsule t={t} id="c03capR" x={0} y={0} w={330} h={96} />
+                  <defs><clipPath id="c03halfR"><rect x={0} y={-120} width={300} height={240} /></clipPath></defs>
+                  <g transform={`translate(${halfR[0] - 50} ${halfR[1]}) rotate(${12 * splitK})`} clipPath="url(#c03halfR)">
+                    <NameCapsule t={t} id="c03capR" x={0} y={0} w={CAPW} h={CAPH} bright={1.5} />
                   </g>
                 </g>
               )}
               {halfFadeL > 0 && (
                 <g opacity={halfFadeL}>
-                  <defs><clipPath id="c03halfL"><rect x={-200} y={-80} width={200} height={160} /></clipPath></defs>
-                  <g transform={`translate(${halfL[0] + 30} ${halfL[1]}) rotate(${-12 * splitK})`} clipPath="url(#c03halfL)">
-                    <NameCapsule t={t} id="c03capL" x={0} y={0} w={330} h={96} />
+                  <defs><clipPath id="c03halfL"><rect x={-300} y={-120} width={300} height={240} /></clipPath></defs>
+                  <g transform={`translate(${halfL[0] + 50} ${halfL[1]}) rotate(${-12 * splitK})`} clipPath="url(#c03halfL)">
+                    <NameCapsule t={t} id="c03capL" x={0} y={0} w={CAPW} h={CAPH} bright={1.5} />
                   </g>
                 </g>
               )}
