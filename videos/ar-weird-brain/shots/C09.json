@@ -196,7 +196,11 @@
     546.7,
     547.45,
     548.4
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S11",
@@ -209,7 +213,11 @@
    "beats": [
     550.7,
     551.8
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S12",
@@ -237,7 +245,11 @@
      "pose": "sure",
      "why": "«مو عطل» — the checker works"
     }
-   ]
+   ],
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false
   },
   {
    "id": "S13",

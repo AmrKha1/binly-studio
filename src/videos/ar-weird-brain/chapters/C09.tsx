@@ -32,11 +32,11 @@ export const C09: React.FC<{t: number}> = ({t}) => (
       // S9 · 537.08–542.70 · custom: Dark blue lab (ScienceWorld) + HoloRing: Chris Moulin (man + labcoat + glasses, pen in hand) and two colleague
       {start: 537.08, render: (t: number) => <Custom.S9 t={t} />},
       // S10 · 542.70–549.12 · custom: INSIDE: MindWorld tone blue. A memory CARD (the hall picture, gold frame, h≈260) rides in on a glowing NeuronP
-      {start: 542.7, render: (t: number) => <Custom.S10 t={t} />},
+      {start: 542.7, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S10 t={t} />},
       // S11 · 549.12–552.30 · custom: Close on the card between lamp and checker: 549.15 «والتعارض» the gold beam and the blue scan press on the car
-      {start: 549.12, render: (t: number) => <Custom.S11 t={t} />},
+      {start: 549.12, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S11 t={t} />},
       // S12 · 552.30–556.34 · custom: OUTSIDE PUNCHLINE: HeadPortal reverse (552.30, 0.8 s) — the mind shrinks back into YouPerson's head in the hal
-      {start: 552.3, render: (t: number) => <Custom.S12 t={t} />},
+      {start: 552.3, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S12 t={t} />},
       // S13 · 556.34–559.82 · custom: Warm lantern-lit stage (DayWorld dusk or RoomWorld): a young man (StoryPerson man, short hair, cyan rim) centr
       {start: 556.34, render: (t: number) => <Custom.S13 t={t} />},
       // S14 · 559.82–567.32 · custom: THE SCARY PART: MindWorld tone red, lights dim (low boom). HeroObject glowing-brain (side view, h≈460, x≈1060,

@@ -10,6 +10,7 @@
 | C06 | opus | 287k | 50 | CarImg, NameSticker, WordChip, GoldRing |
 | C07 | opus | 271k | 59 | GazeLine, ArcArrow, EyeGlyph, FaceCard, TapeFx |
 | C08 | opus | 273k | 51 | SpoonLab, tally count |
-| C09 | opus | … | … | building |
+| C09 | opus | 286k | 45 | Loop, Plan (floor-plan card) |
 | C10 | opus | … | … | building |
 | C11 | opus | … | … | building |
+| C12 | opus | … | … | building |
