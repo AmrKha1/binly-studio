@@ -82,6 +82,12 @@ fingerprint + who approved it); plan-check, compile-shots and cloud analyze/rend
 missing or the voiceover changed after it was checked.
 It moves the inputs to `videos/<slug>/`, scaffolds `src/videos/<slug>/`, activates it, uploads the voiceover
 to GitHub (release `vo-<slug>`) and runs the cloud timing analysis (~5–10 min) → `videos/<slug>/timing/`.
+**1c · Punch holds (owner 2026-12-10: "a short breath before punchlines")** — once the timing is ready, pick the video's
+8–12 punch moments (the joke's last word, the big reveal word, the twist line — the plan's "near-silence before" list)
+and get each word's start with `node tools/cue.mjs "word"`. Then `node tools/vo-hold.mjs videos/<slug>/voiceover.wav
+--at "t1,t2,…"` lengthens ONLY the pause right before each one to 0.5 s with the voice's own room tone, runs the voice
+gate (it checks every hold; every other pause still follows the 0.23 → 0.19 rule) and re-locks the voiceover. Then run
+`node tools/cloud.mjs analyze <slug>` again (all later words moved) before planning the shot times.
 The VOICEOVER is the truth: transcript.md follows what was actually said (script only fixes spelling). If the output
 shows a WARNING (script differs a lot), tell the user in one line (maybe a wrong script file) and continue.
 While it runs: read `docs/PLAYBOOK.md`, `docs/RETENTION.md`, `docs/CRAFT.md`, `docs/KIT-INDEX.md`, `docs/LESSONS.md`, and `notes.md` if present (the user's special requests override defaults). Arabic video → also `references/README.md` + each `references/*/STUDY.md` (the owner's target videos; look closer with `tools/watch.mjs`)

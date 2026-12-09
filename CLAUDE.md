@@ -73,7 +73,7 @@ Delegate heavy work to subagents; read docs, not source (kit: docs/KIT-INDEX.md,
 `tools/cue.mjs`, `tools/transcript.mjs`); review with contact sheets; run cloud jobs in the background; keep messages short.
 
 ## Rules that never bend
-Voiceover prepared once at ingest (parts levelled + joined with 0.35 s, pauses > 0.23 s → 0.19 s; tone kept exactly as recorded — owner A/B 2026-11-10: a warmer polish sounded muffled, the original is better) and VERIFIED by the voice gate (vo-check), then LOCKED as the master clock · no invented facts/numbers/quotes · numbers exactly as spoken ·
+Voiceover prepared once at ingest (parts levelled + joined with 0.35 s, pauses > 0.23 s → 0.19 s, except ≤ 12 punch holds of 0.5 s before punchlines — owner 2026-12-10, `tools/vo-hold.mjs`, checked by the gate; tone kept exactly as recorded — owner A/B 2026-11-10: a warmer polish sounded muffled, the original is better) and VERIFIED by the voice gate (vo-check), then LOCKED as the master clock · no invented facts/numbers/quotes · numbers exactly as spoken ·
 Binly palette only · no logo/HUD/subtitles in the long videos (the hook Short has its own word-by-word subtitles) · the ONLY recurring characters are the channel hosts — ODDESTORY (English) and AZTIKA (Arabic), kit/image-host · deterministic code (`node tools/check.mjs`) ·
 final render only in the cloud (this PC is too slow; local = stills/sheets only) · designed at 1920×1080, the final render DRAWN at real 2560×1440 60 fps (owner 2026-12-02, TRIAL on the next video — `cloud.mjs render` does it and LOCKS it: a 1440p master is never a stretched 1080p) — Flow art always downloaded at the 2K upscale — delivered as a YOUTUBE MASTER at 2560×1440 60 fps (owner 2026-12-01, every channel — the ar-costly-mistakes DELIVERY settings: size, 60 fps, CRF 12, sound; its picture was a stretched 1080p, ours is drawn at real 2K; the hook Short: 1080×1920 60 fps) (H.264 High, BT.709 tagged, CFR, closed GOP, CRF 12 + aq-mode 3, AAC-LC 384k 48 kHz, faststart), −14 LUFS / −1 dBTP — checked in the QA report.
 
@@ -84,6 +84,7 @@ final render only in the cloud (this PC is too slow; local = stills/sheets only)
 | `node tools/new-video.mjs [--slug s --title t]` | ingest input/ (voiceover parts → vo-prep) + cloud timing |
 | `node tools/vo-prep.mjs <folder> --out v.wav` | voiceover parts → one voiceover: equal loudness, joined with 0.35 s, pauses > 0.23 s → 0.19 s |
 | `node tools/vo-check.mjs <voiceover.wav>` | STEP 1 voice gate: parts equal loudness, trim exactly > 0.23 s → 0.19 s (nothing left over 0.23 s), joins, cuts, clicks, noise, hum, clipping, delivery → PASS/WARN/FAIL; on a pass the voiceover is LOCKED (vo-gate.json) and later steps refuse to run without it |
+| `node tools/vo-hold.mjs <voiceover.wav> --at "t1,t2"` | PUNCH HOLDS (after the first timing): the pause before each punch word → 0.5 s of its own room tone (≤ 12), runs the voice gate + re-locks; then `cloud.mjs analyze` again |
 | `node tools/cue.mjs "phrase" ["phrase2"]` · `--range 120 185` | exact word times |
 | `node tools/transcript.mjs --from 120 --to 210` | transcript lines in a time window |
 | `node tools/scaffold.mjs <slug>` | regenerate index.tsx + placeholders from chapters.json |

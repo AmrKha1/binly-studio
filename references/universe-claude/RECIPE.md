@@ -24,7 +24,10 @@ row → "the universe gave us everything for free" → «في أمان الله�
 
 ## 3. The hook (0–60 s) — the reference: 22 visual changes, one every 2.7 s
 1. **0 s — a visible payoff at once**, never a title: the biggest image of the promise (money pile + counting calendar
-   + AZTIKA presenting). Counting numbers make the first second move.
+   + AZTIKA presenting). Counting numbers make the first second move. **(owner 2026-12-10) THE FIRST FRAME IS THE
+   PROMISE, BIG:** the thumbnail/title promise fills the screen at 0.2 s — a small figure, a back view, an empty stage or
+   a quiet establishing shot is NOT a first frame (ar-weird-brain v1 opened on a small back view on a balcony). Check
+   `node tools/still.mjs --at 0.2` in the hook review.
 2. **The question**, word by word (WordPop), key word gold.
 3. **The road map** (JourneyPath): a dotted path through what's coming, ending at the **MysteryBox** = the answer the
    viewer must wait for. Then a StripeWipe.
@@ -46,6 +49,14 @@ row → "the universe gave us everything for free" → «في أمان الله�
   BEAT_POSE (present · point · react · higher · wow · think · list · sure · you · awe…).
 - Every chapter switches the **world palette** (sunset = history, paper map = geography, city = money, red = war, teal =
   science, space = space, beige = everyday/funny) — the home stage stays purple.
+- **(owner 2026-12-10) VARY THE CHAPTER SHAPE** — the same step order chapter after chapter becomes predictable by
+  chapter 3–4 (the classic list-video dip at minutes 4–7; ar-weird-brain v1 used one shape 10 times). Never the same
+  shape three chapters in a row; a list video (≥ 6 chapters) uses at least 3 shapes: **FULL** (the table above) ·
+  **PUNCH** (≤ 40 s: one idea, one image, one reveal, straight back to the board) · **TRY-IT** (the viewer does it now:
+  say a word 20 times, stare at a picture, guess before the reveal — one per video when the topic allows) · **QUIZ**
+  (AZTIKA asks, a beat to guess, the answer). Declare it per chapter in the brief ("shape").
+- **Studies are little stories with people** (volunteers walking, a scientist reacting, a result shown on someone),
+  never empty grids, bars or diagrams on their own.
 
 ## 5. Sentence → picture (the reference never shows a sentence without a device)
 | the sentence says… | show |
@@ -84,6 +95,11 @@ row → "the universe gave us everything for free" → «في أمان الله�
    each PRESSED on its spoken word, the bell rings, gold arrows point DOWN (on a phone the real buttons are under the
    video), AZTIKA higher → lower → viewer. **The video ENDS on it** (owner 2026-11-12: "the video ends with the yellow
    one"): the CtaShot is the last shot and holds 5 s after the last word, silent (video.json "tail": time to tap like/subscribe). No blue end screen.
+   **(owner 2026-12-10) A SHORT ENDING:** viewers leave once the payoff is over, so after the last story: recap ≤ 6 s
+   (one board sweep, not a second explanation) → twist/thesis → ONE line teasing the next video → CtaShot. The CtaShot
+   holds **12 s** after the last word (video.json "tail": 12 — YouTube's end screen needs 5–20 s) and keeps the
+   **right half free** (CtaBoard `x` ≈ 560 + AZTIKA beside it, both in the left half): in YouTube Studio the owner
+   places ONE video box + the subscribe element in the right half (still our yellow CTA, no designed end screen).
    plan-check flags a missing CtaShot, or one that is not the last shot.
 - **When the ranking isn't by the number** (the winner is the smallest price, or the category changes: money → people
   → time), the board must SHOW the new rule — that turn is the video's signature moment, built new (PodiumGame value =
