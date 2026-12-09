@@ -4,8 +4,20 @@
  "images": [
   {
    "kind": "sheet",
-   "tags": ["everyday", "home", "cafe", "shop"],
-   "items": ["fridge", "cafe-table-set", "coffee-cup", "shopping-cart", "store-shelf", "desk-lamp"],
+   "tags": [
+    "everyday",
+    "home",
+    "cafe",
+    "shop"
+   ],
+   "items": [
+    "fridge",
+    "cafe-table-set",
+    "coffee-cup",
+    "shopping-cart",
+    "store-shelf",
+    "desk-lamp"
+   ],
    "what": [
     "a tall modern two-door silver kitchen fridge, closed, chrome handles",
     "a small round wooden cafe table with two matching wooden chairs facing each other",
@@ -17,8 +29,20 @@
   },
   {
    "kind": "sheet",
-   "tags": ["everyday", "city", "lab", "school"],
-   "items": ["traffic-light", "shopping-bags", "book-stack", "cash-register", "brain-scan-monitor", "wooden-stool"],
+   "tags": [
+    "everyday",
+    "city",
+    "lab",
+    "school"
+   ],
+   "items": [
+    "traffic-light",
+    "shopping-bags",
+    "book-stack",
+    "cash-register",
+    "brain-scan-monitor",
+    "wooden-stool"
+   ],
    "what": [
     "a modern street traffic light on a short pole, the red light glowing",
     "three colourful paper shopping bags with rope handles standing together",
@@ -26,6 +50,30 @@
     "a supermarket cash register with a small screen and a receipt coming out",
     "a hospital computer monitor on a stand showing two colourful brain scan images side by side",
     "a simple round wooden stool with three legs"
+   ]
+  },
+  {
+   "kind": "sheet",
+   "tags": [
+    "everyday",
+    "home",
+    "room"
+   ],
+   "items": [
+    "sofa",
+    "single-bed",
+    "metronome",
+    "armchair",
+    "newspaper",
+    "school-desk"
+   ],
+   "what": [
+    "a comfortable three-seat living-room sofa with cushions, teal fabric",
+    "a single bed with a pillow and a folded blue blanket, wooden frame",
+    "a classic wooden pyramid metronome with a silver pendulum",
+    "a cosy upholstered armchair",
+    "a folded daily newspaper with blurred columns and pictures, no readable letters",
+    "a simple school desk with a wooden top and metal legs"
    ]
   }
  ]

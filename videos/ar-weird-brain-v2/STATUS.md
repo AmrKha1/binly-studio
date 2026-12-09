@@ -10,4 +10,4 @@
   8 signatures (C01 S1, C01 S6, C02 S18, C06 S15, C08 S4, C10 S16, C11 S14, C11 S20); board.json times pinned to measured words.
   TIMING NOTE: cue.mjs times run 0.15–0.5 s EARLY vs the real audio in this recording — planners placed changes at cue + 0.3 s
   and measured key beats with silencedetect. (Investigate the timing tool after this video.)
-- NEXT: Flow 12 objects (+ sofa) once the owner fixes the Flow window → builders (3 at a time).
+- NEXT: Flow 18 objects (3 sheets incl. sofa, bed, metronome) once the owner fixes the Flow window → builders (3 at a time).
