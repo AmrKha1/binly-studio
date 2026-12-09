@@ -42,7 +42,7 @@ BOARD (10 sockets, #10 padlocked from the hook → opened in C11; red «خلل؟
 5. **A SHORT ENDING:** after C11's payoff: recap ≤ 6 s (one board sweep) → «ولا وحدة منها خلل» flip (big) → «يحميك / يوفر
    طاقته» → the next-video tease (strings) → comment line → CtaShot built custom: `<CtaBoard x={560}>` + AZTIKA in the LEFT
    half, the RIGHT HALF FREE for YouTube's end-screen video box + subscribe; it holds the 12 s tail.
-6. **Punch holds** (tools/vo-hold.mjs, after the first timing): the pause before ≤ 12 punch words → 0.5 s. Candidates
+6. **Punch holds: NO** (owner 2026-12-10, A/B by ear: the voice stays exactly as prepared).
    (v1's "near-silence before" list): «لوم الباب» · «3 الفجر» · «علكة» · «هلوسة لمسية» · «اللي تغيّر هو انت» · «لأنك انت
    التفتّ» · «جامي فو» · «مو عطل» · «غسالة للمشاعر» · «أنا أبي أعيش» · «ولا وحدة منها خلل». (Only if the owner approves the
    A/B samples in samples/vo-hold/.)

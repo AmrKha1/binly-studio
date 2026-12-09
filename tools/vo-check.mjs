@@ -69,19 +69,7 @@ for (let k = 0; k < db.length; ) {
     k = j;
   } else k++;
 }
-// PUNCH HOLDS (owner 2026-12-10, tools/vo-hold.mjs): ≤ 12 listed pauses before punchlines are held longer on purpose —
-// they are checked on their own below; every OTHER pause still follows the trim rule.
-const holds = prep?.marks?.holds ?? [];
-const inHold = (t) => holds.some((h) => t >= h.start - 0.03 && t <= h.end + 0.03);
-const inner = pauses.filter((p) => p.s > 0.05 && p.e < db.length / 100 - 0.05 && !inJoin((p.s + p.e) / 2) && !inHold((p.s + p.e) / 2));
-if (holds.length) {
-  const held = holds.map((h) => {
-    const p = pauses.find((q) => (q.s + q.e) / 2 >= h.start - 0.03 && (q.s + q.e) / 2 <= h.end + 0.03);
-    return {h, len: p?.len ?? 0};
-  });
-  const off = held.filter(({h, len}) => Math.abs(len - h.len) > 0.06);
-  add(off.length || holds.length > 12 ? 'FAIL' : 'PASS', 'Punch holds', `${holds.length} pause(s) before punchlines held at ${holds[0].len} s (owner 2026-12-10, ≤ 12): ${held.length - off.length}/${held.length} measure ${holds[0].len} s ±0.06` + (off.length ? ` → listen: ${off.slice(0, 6).map(({h, len}) => `${mm(h.start)} (${len.toFixed(2)} s)`).join(', ')}` : ''));
-}
+const inner = pauses.filter((p) => p.s > 0.05 && p.e < db.length / 100 - 0.05 && !inJoin((p.s + p.e) / 2));
 const tooLong = inner.filter((p) => p.len > maxPause);
 const hist = (lo, hi) => inner.filter((p) => p.len >= lo && p.len < hi).length;
 // the Studio's rule (owner 2026-11-10, chosen by ear): every pause longer than 0.23 s becomes exactly 0.19 s
@@ -95,7 +83,7 @@ add(tooLong.length ? 'FAIL' : 'PASS', 'No long pause left',
   `${inner.length} pauses · longest ${Math.max(0, ...inner.map((p) => p.len)).toFixed(2)} s · over ${(maxPause - 0.005).toFixed(2)} s: ${tooLong.length}` + (tooLong.length ? ` → listen: ${tooLong.slice(0, 6).map((p) => `${mm(p.s)} (${p.len.toFixed(2)} s)`).join(', ')}` : ''));
 // every trimmed pause really is the kept length (re-measured around each cut)
 {
-  const cutsAll = (prep?.marks?.cuts ?? []).filter((c) => !inHold(c)), keep = prep?.keep_s ?? RULE.keep;
+  const cutsAll = prep?.marks?.cuts ?? [], keep = prep?.keep_s ?? RULE.keep;
   const runs = cutsAll.map((c) => {
     let k0 = Math.round(c * 100), k1 = k0;
     if (!quiet(k0)) return {c, len: 0};
