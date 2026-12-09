@@ -209,10 +209,9 @@ Host beats: ${hb.length} (${hb.filter((b, i) => b.spot && i && hb[i - 1].spot &&
 // FLOW = A HELPER, CLAUDE = THE STANDARD (owner 2026-11-11): a shot that uses Flow art declares "flow": "plate" (a painted
 // background) or "object", and "fallback": the Claude-made version used when Flow is missing or fails. Painted backgrounds
 // stay a minority (≤ 25 % of the video) and are never a shot on their own — Claude's animation runs on top (beats).
-// EVERY REAL PLACE GETS ONE (owner 2026-11-28): video #1 used painted backgrounds for only 3 % of the screen time, so
-// Arabic videos also get a FLOOR — under 8 % is flagged (target 12–18 %). Accept a low share only with a reason in
-// videos/<slug>/art/plan.json: "platesOk": "few real places in this story". A plate held under 4 s is a flash → hold
-// it 5–10 s (or reuse it for the next shot of the same place).
+// AT MOST 5 BACKGROUNDS (owner 2026-12-09): like video #1 (ar-costly-mistakes, the best Arabic video) — 4–5 key painted
+// backgrounds in art/plan.json, never more than 5. (The 2026-11-28 floor "every real place gets one, < 8 % flagged, plates
+// under 4 s flagged" is cancelled.)
 if (!only && seq.length) {
   const fl = [];
   const total = seq[seq.length - 1].end - seq[0].start;
@@ -220,16 +219,13 @@ if (!only && seq.length) {
   const plateT = plates.reduce((q, x) => q + (x.end - x.start), 0);
   const share = total > 0 ? plateT / total : 0;
   if (share > 0.25) fl.push(`  FLOW painted backgrounds fill ${(100 * share).toFixed(0)} % of the video → ≤ 25 %: Claude's animation (board, reveals, counts, maps, screens, characters) carries the video`);
-  const vjf = path.join(vdir, 'video.json');
-  const arVideo = fs.existsSync(vjf) && JSON.parse(fs.readFileSync(vjf, 'utf8')).lang === 'ar';
   const apf = path.join(vdir, 'art', 'plan.json');
-  let platesOk = null;
-  try { platesOk = JSON.parse(fs.readFileSync(apf, 'utf8')).platesOk ?? null; } catch {}
-  if (arVideo && total > 0 && share < 0.08 && !platesOk) fl.push(`  FLOW painted backgrounds fill only ${(100 * share).toFixed(1)} % of the video (${plates.length} shot(s)) → aim for 12–18 %: every mini-story's real place + the hook + the climax gets its own background (usually 10–14, up to 18) — or set "platesOk": "why" in art/plan.json`);
+  let bgN = 0;
+  try { bgN = (JSON.parse(fs.readFileSync(apf, 'utf8')).images ?? []).filter((i) => i.kind === 'bg').length; } catch {}
+  if (bgN > 5) fl.push(`  FLOW art/plan.json has ${bgN} painted backgrounds → at most 5 (owner 2026-12-09, like video #1): keep the hook, the main places and the climax; Claude's night worlds carry the rest`);
   for (const x of seq.filter((y) => y.flow)) {
     if (!x.fallback && !x.ok) fl.push(`  FLOW ${x.ch} ${x.id} ${mmss(x.start)}: no "fallback" — name the Claude-made version used if Flow is missing or fails`);
     if (x.flow === 'plate' && x.beatsN < 1 && !x.ok) fl.push(`  FLOW ${x.ch} ${x.id} ${mmss(x.start)}: a painted background alone is never a shot → Claude animation on top ("beats": camera push, characters, objects, text, counts, particles)`);
-    if (x.flow === 'plate' && x.end - x.start < 4 && !x.ok) fl.push(`  FLOW ${x.ch} ${x.id} ${mmss(x.start)}: painted background held only ${(x.end - x.start).toFixed(1)} s → a flash the viewer barely sees: hold it 5–10 s with animation on top, or carry it into the next shot of the same place`);
   }
   if (fl.length) {
     flags += fl.length;

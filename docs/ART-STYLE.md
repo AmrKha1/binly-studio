@@ -72,11 +72,10 @@ tile 3:33, palace 6:16, antimatter capsule 10:18.
 > ground with its edge cut like a cake slice); planets, rocks and every other object float free with no base or ground. Background: plain pure flat white everywhere, no floor, no shadows, no glow, no light rays, no
 > sparkles in the background, no scenery, no text, no labels, no numbers, no logos, no watermark.
 
-## HOW MANY BACKGROUNDS (owner 2026-11-28 — PIPELINE step 1b)
-Every real place of the story (each mini-story's place + the hook + the climax) gets its own plate, made for that scene:
-usually 10–14 per 10–15 min video, up to 18 for a place-rich story — the story decides. Each held as a 5–10 s moment
-with animation on top and reused for later shots of the same place; 12–18 % of the screen time, never over 25 %.
-Video #1 had 5 plates in 2–3 s flashes (3 % of the screen) — too few, too short: plan-check now flags < 8 % and < 4 s.
+## HOW MANY BACKGROUNDS (owner 2026-12-09 — PIPELINE step 1b)
+AT MOST 5, like video #1 (ar-costly-mistakes, the owner's best Arabic video): 4–5 key plates — the hook, the story's
+main places, the climax — each made for that scene, never over 25 % of the screen time. Claude's night worlds (board,
+stages, rays, code-built places) carry the rest. (The 2026-11-28 rule "every real place gets a plate, 10–14" is cancelled.)
 
 ## NIGHT BACKGROUND block — "painted history plates" (worlds are code-built; plates are for REAL PLACES)
 Use a plate when the story stands in a real, recognisable place the code worlds can't show (the Roman Forum, Abbasid

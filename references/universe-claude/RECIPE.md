@@ -120,9 +120,8 @@ chapters.json (`{"recipe": {"device": "podium", "question": "…"}}`). plan-chec
   `"out"` (fly · wipe · whoosh) · a `stage` shot right after a `reveal` that is not `"in": "match"` (the hero object
   flies onto its podium — reference 0:24.2) — MOTION.md §4, §8
 - **FLOW** a shot using Flow art declares `"flow": "plate"|"object"` + `"fallback"` (the Claude-made version); painted
-  backgrounds ≤ 25 % of the video and never alone — Claude animation on top (`"beats"`) · UNDER 8 % (owner 2026-11-28:
-  every mini-story's real place gets its painted background, aim 12–18 %; accept with `"platesOk": "why"` in
-  art/plan.json) · a plate held under 4 s (a flash → hold it 5–10 s)
+  backgrounds ≤ 25 % of the video and never alone — Claude animation on top (`"beats"`) · more than 5 painted
+  backgrounds in art/plan.json (owner 2026-12-09: at most 5, like video #1)
 - **NUMBER** a `count` shot whose narration says مليون / مليار / ألف without `"spoken"` (the number in words under it,
   exactly as said — reference 0:23 «45 مليون دولار»)
 Accept a flag on purpose with `"ok": "why"` like every other plan-check flag.
