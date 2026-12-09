@@ -1,0 +1,296 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 0,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "signature": true,
+   "idea": "the first frame: your own brain, glowing and cracked by a red glitch, circled by question marks — the promise at 0.2 s",
+   "in": {
+    "kind": "cut"
+   },
+   "note": "★ THE FIRST FRAME IS THE PROMISE, BIG (check node tools/still.mjs --at 0.2). MindWorld tone violet (calm 0.7). HeroObject glowing-brain (art; fallback drawBrain from shared/icons) x 960, y 540, h≈900 (fills the frame), glow #D46BFF — NO entrance: fully lit at frame 0 (at = −1). A jagged RED glitch crack (code path, 14 px, red #FF3B4E core + white hot line) zig-zags across the brain from upper right to lower left and FLICKERS from frame 0 (on/off + 6 px RGB split, 3 times a second). 3 «؟» marks (GlowText, red 120 + gold 140 + red 90) already orbit the brain at frame 0. Camera close, push 1.0 → 1.12 (pushT). 0.75 «أكيد» the crack flickers WIDER for 0.25 s with a full RGB split of the brain (glitch buzz). 1.40 «مرة» 3 more «؟» pop in (popRef) around it (gold, white, red). 1.85 «الأقل» a red mini GlitchTag «خلل؟» (shared GlitchTag, s 1.2) swings onto the brain's top-left lobe on a string. 1.95 the camera DIVES into the crack (zoom 1.12 → 2.2, ease.in 0.35 s) — the red light fills the frame and S2 dissolves in",
+   "beats": [
+    0.75,
+    1.4,
+    1.85,
+    1.95
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 2.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "balcony-night missing → BUILT balcony of S4 (NightCity far below + drawn glass rail + tiles)",
+   "note": "PLATE OPENER (≤ 2 s): PlateWorld look natural bg/balcony-night.jpg (Remotion <Img>, never an SVG <image>), slow push 1.0 → 1.08, PlateFx dust (light, wind streaks) + city hum. YouPerson BIG (h≈640, x≈820, feet y≈1010, three-quarter back view toward the city) standing UPRIGHT about a step back from the glass rail (the rail is at y≈560–720 in the plate), hands at his sides — never leaning. 3.00 «فوق مكان» the camera cranes up and tilts DOWN over his shoulder toward the street lights below (move(), 1.0 s, vertigo zoom 1.08 → 1.18). 3.70 «عالي» a wind gust: his hoodie flutters, the far lights swim slightly (wind whoosh). SAFETY: the height is shown by the CAMERA, never by him",
+   "beats": [
+    3,
+    3.7
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 4.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "lineup",
+   "note": "THREE HIGH PLACES — NightSky + GridFloor (violet). Lineup of 3 round glass frames (r≈170, gold rim, y≈470) pop RIGHT → LEFT on their words, each a tiny BUILT night scene with a small YouPerson silhouette standing well BACK from the edge: 4.22 «سطح» a rooftop with a water tank + antenna under stars (x 1440) · 4.85 «جسر» a lit suspension bridge with cables (x 960) · 5.55 «بلكونة» a balcony on a tall tower (x 480); white NPill under each (48): «سطح» · «جسر» · «بلكونة» (tick each). 6.35 «الدور العاشر» the roof + bridge frames flyOut; the balcony frame GROWS into a tall tower facade (h≈900): windows light floor by floor from the ground — ten quick ticks 0.08 s apart — the 10th-floor balcony glows gold; 6.70 white NPill «الدور العاشر» (52) beside it. No digits",
+   "beats": [
+    4.85,
+    5.55,
+    6.35,
+    6.7
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 7.15,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "BUILT BALCONY (side view): NightCity (base lowered so only the lit tower TOPS and street glow sit far below the rail line — the height), a code glass railing (3 panels, steel posts, cyan glint, the plate's look) from x 1050 to the right edge at y 560–760, grey tile floor, a warm-lit glass door at the left edge (amber living-room glow). YouPerson in PROFILE (h≈700, x≈760, facing right) standing upright a step back from the rail. 7.20 «وفجأة» NEAR-SILENCE: city hum + wind drop out, the drift stops for 0.4 s. 7.95 «بدون أي سبب» a thin red static line flickers across the frame once (glitch tick). 9.10 «يطلع صوت» his dark head turns translucent dark glass, its rim flickers RED, a low whispery hum",
+   "beats": [
+    7.2,
+    7.95,
+    9.1
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 9.4,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "same BUILT balcony, close on his translucent head (head ≈ 40 % of the frame height, city bokeh behind). 9.48 «صوت» red sound-ripple rings pulse INSIDE the head (whisper hum). 10.05 «راسك» the camera pushes in (1.0 → 1.3, ease.inOut) until the head outline frames the shot. 10.45 «يقول لك» the ripples gather into one glowing red point (suspense)",
+   "beats": [
+    10.05,
+    10.45
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 10.85,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "signature": true,
+   "idea": "the whisper «نط» flickers inside his head and shatters to dust as he steps BACK from the rail — the body answers before the mind",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "★ SIGNATURE (brief). Continues S5's push (scale 1.3). 10.92 «نط» the red whisper «نط» (GlowText red, size 140, INSIDE the head outline only) flickers in and out 3× with RGB split (reversed whisper) — never a big card. 11.42 «وتنصدم» he flinches (pose shock), a white ring snaps around his head (soft hit). 12.80 «ترجع خطوة» he STEPS BACK away from the rail toward the warm door (move(), 0.7 s, eased) — a GOLD heartbeat pulse glows in his chest (thump-thump) and «نط» shatters into red dust that the wind blows off-frame; the camera pulls back 1.3 → 1.0 with him. 13.55 «لورا» his back meets the warm-lit glass door — safe; the city hum returns. SAFETY: no leaning, no edge close-up; the step back is the payoff",
+   "beats": [
+    10.92,
+    11.42,
+    12.8,
+    13.55
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 13.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "medium: YouPerson (h≈620) with his back against the warm glass door (amber light behind him, the rail + city soft on the right). 13.85 «وتقول» facepalm. 14.20 «وش فيني أنا؟» a Bubble (64) grows out of his head: «وش فيني أنا؟» (pop). 14.95 «أنا؟» a red GlitchTag «مجنون؟» (shared GlitchTag, s 1) slaps onto his head, tilted (glitch buzz, RGB split) — it rides into S8",
+   "beats": [
+    14.2,
+    14.95
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 15.2,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "reveal",
+   "note": "home stage (NightSky + GridFloor + HoloRing): YouPerson (h≈360, x≈820) on the ring wearing the red «مجنون؟» tag (carried from S7). AZTIKA rises at sideRight on «لا» (hud). 15.45 «انت» AZTIKA points at the viewer. 15.78 «مو مجنون» a gold light sweep crosses the tag — it CRACKS in two and drops off him (swish + soft ding); YouPerson's shoulders relax (pose idle → cheer, small)",
+   "beats": [
+    15.45,
+    15.78
+   ],
+   "host": [
+    {
+     "at": 15.22,
+     "spot": "sideRight",
+     "pose": "you",
+     "why": "«انت مو مجنون» — talks to the viewer"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 16.35,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "mystery",
+   "note": "home stage: 16.38 «هالشعور» MysteryPillar (kit, x 900) rises from the floor (boom low). WordPop (size 130, y≈160, right 1650): «له» white 17.14 · «اسم» white 17.26 · «علمي» GOLD 17.62. 17.94 «والعلماء» three faceless scientists (StoryPerson scientist, labcoat, glasses, cyan rim, h≈300; one woman with a bun) pop in around the pillar's base RIGHT → LEFT 0.15 s apart — clipboard, magnifier, book. 18.66 «درسوه» they lean in to study the box (pose think)",
+   "beats": [
+    17.14,
+    17.62,
+    17.94,
+    18.66
+   ],
+   "host": [
+    {
+     "at": 17.3,
+     "pose": "present",
+     "why": "presents the mystery"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 19.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "the same pillar, the camera closer (push 1.0 → 1.15). 19.22 «وتفسيره» the scientists lean closer, the box's «؟» glows brighter and brighter (hum rises). 20.10 «بيصدمك» the «؟» FLASHES white-gold (Flash 0.4 + RevealRing, boom) and the three jump back (pose shock)",
+   "beats": [
+    19.22,
+    20.1
+   ],
+   "host": [
+    {
+     "at": 19.8,
+     "pose": "wow",
+     "why": "«وتفسيره بيصدمك»"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 20.65,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "stage",
+   "drift": false,
+   "note": "THE BRAIN BOARD IS BORN — BoardStage (NightSky + wide GridFloor + BrainBoard {...board}, sockets all empty). 20.70 «بس» the pillar sinks into the floor as the camera pulls back and the big glowing brain rises over its HoloRing with the empty arc of 10 dark sockets (boom low + shimmer). 21.34 «له» the pillar's gold mystery box flies to socket 10 at the LEFT end (whoosh). lockAt 21.80 «آخر الفيديو» a gold PADLOCK with «؟» clamps on it (boom low + thump); focus n 10, zoom 1.25",
+   "beats": [
+    21.34,
+    21.8
+   ],
+   "host": [
+    {
+     "at": 21.35,
+     "spot": "smallRight",
+     "pose": "point",
+     "why": "points across at the padlocked socket"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 22.45,
+   "custom": true,
+   "mode": "diagram",
+   "size": "wide",
+   "device": "roadmap",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "THE ROAD MAP — the camera travels from socket 10 back to the whole arc (brainCamT, eased 0.8 s, 1.25 → 1.0). ghostAt 23.15 «تسعة»: sockets 1–9 pop in as dim «؟» discs RIGHT → LEFT (0.18 s apart, tick each, 23.15–24.60). WordPop (size 130, bottom band y≈960, never over a socket): «تسعة» GOLD 23.20 · «أشياء» 23.54 · «غريبة» 23.98. 24.84 «مخك» the brain pulses violet (ring) and every nerve line flashes out to the sockets (zap)",
+   "beats": [
+    23.15,
+    23.54,
+    23.98,
+    24.84
+   ],
+   "host": [
+    {
+     "at": 23.2,
+     "pose": "list",
+     "why": "counts the nine things"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 25.05,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "roadmap",
+   "note": "the camera tilts down to the stage floor under the board (the brain's glow stays in the top of frame). 25.20 «فيك» 7 glass DAY tiles (gold rim, no letters, w≈180) pop in a row on the floor RIGHT → LEFT 0.13 s apart (ticks), each with a tiny glowing icon of a coming chapter (ArtIcon): open-door · bubble-sin · headphones · smartphone · red-car · giant-eye · silver-spoon. 25.50 «تقريباً» white NPill «تقريباً كل أسبوع» (52) above the row",
+   "beats": [
+    25.2,
+    25.5
+   ],
+   "host": [
+    {
+     "at": 25.5,
+     "pose": "think",
+     "why": "«تقريباً كل أسبوع» — and you never noticed"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 26.65,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "same floor. 26.70 «وانت عايش» YouPerson (h≈430) walks in from the LEFT in front of the tiles looking at his phone (phoneHand, walk, move() x 200 → 1150 over 1.6 s). 27.02 each tile's icon flickers bright as he passes it (soft ticks). 27.84 «ولا تدري» he stops; a gold «؟» pops over his head. 28.44 «وش هي» he shrugs and glances back at the tiles. 29.20 (silence) the camera starts rising back toward the board (camAt, ease.inOut 0.9 s) — he exits right",
+   "beats": [
+    27.02,
+    27.84,
+    28.44,
+    29.2
+   ],
+   "host": [
+    {
+     "at": 26.65,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 30.1,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "stage",
+   "drift": false,
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BOARD — the camera arrives on socket 1 at the RIGHT end (focus n 1, zoom 1.3, eased). 30.30 «صار» socket 1's «؟» disc brightens (rim shimmer, soft pulse — chapter code ring at socketXY(1)). 30.75 «أمس» a small tear-off calendar card (gold rim, cream page, beside socket 1 toward the centre) shows «اليوم» and its page flips BACK (tear swish) to «أمس» (white-outlined text ≥ 56). C02 opens on this socket with the spoken title",
+   "beats": [
+    30.3,
+    30.75
+   ]
+  }
+ ]
+}

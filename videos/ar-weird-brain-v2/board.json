@@ -2,30 +2,30 @@
  "_about": "THE BRAIN BOARD (shared BrainBoard). n = socket (1 right end … 10 left end). at = icon snaps into its socket (planners report the exact time, the director writes it here). titleAt = the chapter's spoken title (the socket glows «؟» + title on the board). tagAt = the red «خلل؟» tag hangs on the socket. tag = what it flips to in C12. Times are absolute (voice clock).",
  "x": 960,
  "y": 470,
- "ghostAt": 22.78,
- "lockAt": 21.49,
- "unlockAt": 652.9,
- "recapAt": 737.97,
+ "ghostAt": 23.15,
+ "lockAt": 21.8,
+ "unlockAt": 653.25,
+ "recapAt": 738.3,
  "flipAt": [
-  749.48,
-  749.64,
-  749.79,
-  749.95,
-  750.11,
-  750.26,
-  750.42,
-  750.57,
-  750.73,
-  750.88
+  750,
+  750.155,
+  750.31,
+  750.465,
+  750.62,
+  750.775,
+  750.93,
+  751.085,
+  751.24,
+  751.395
  ],
- "stringsAt": 756.4,
+ "stringsAt": 758.25,
  "items": [
   {
    "n": 1,
    "name": "تأثير الباب",
    "titleAt": 30.88,
-   "at": 102.06,
-   "tagAt": 102.74,
+   "at": 102.95,
+   "tagAt": 103.35,
    "icon": {
     "src": "ar-weird-brain-v2/el/open-door.png"
    },
@@ -36,8 +36,8 @@
    "n": 2,
    "name": "طرف اللسان",
    "titleAt": 104.28,
-   "at": 157.32,
-   "tagAt": 157.87,
+   "at": 157.95,
+   "tagAt": 158.35,
    "icon": {
     "draw": "bubble-sin"
    },
@@ -48,8 +48,8 @@
    "n": 3,
    "name": "الأغنية العالقة",
    "titleAt": 158.7,
-   "at": 216.76,
-   "tagAt": 217.16,
+   "at": 217,
+   "tagAt": 217.22,
    "icon": {
     "src": "ar-weird-brain-v2/el/headphones.png"
    },
@@ -60,8 +60,8 @@
    "n": 4,
    "name": "الاهتزاز الوهمي",
    "titleAt": 217.26,
-   "at": 274.86,
-   "tagAt": 275.33,
+   "at": 275.3,
+   "tagAt": 275.65,
    "icon": {
     "src": "ar-weird-brain-v2/el/smartphone.png"
    },
@@ -72,8 +72,8 @@
    "n": 5,
    "name": "بادر-ماينهوف",
    "titleAt": 275.7,
-   "at": 356.92,
-   "tagAt": 357.72,
+   "at": 357.55,
+   "tagAt": 358.3,
    "icon": {
     "src": "ar-weird-brain-v2/el/red-car.png"
    },
@@ -84,8 +84,8 @@
    "n": 6,
    "name": "أحد يطالعك",
    "titleAt": 359.42,
-   "at": 421.56,
-   "tagAt": 422.56,
+   "at": 422.4,
+   "tagAt": 422.85,
    "icon": {
     "src": "ar-weird-brain-v2/el/giant-eye.png"
    },
@@ -96,8 +96,8 @@
    "n": 7,
    "name": "التشبع الدلالي",
    "titleAt": 423.22,
-   "at": 494.81,
-   "tagAt": 495.52,
+   "at": 494.75,
+   "tagAt": 495.7,
    "icon": {
     "src": "ar-weird-brain-v2/el/silver-spoon.png"
    },
@@ -108,8 +108,8 @@
    "n": 8,
    "name": "الديجافو",
    "titleAt": 497.98,
-   "at": 569.02,
-   "tagAt": 571.25,
+   "at": 570.5,
+   "tagAt": 571.35,
    "icon": {
     "src": "golden-hourglass"
    },
@@ -120,8 +120,8 @@
    "n": 9,
    "name": "الإحراج الليلي",
    "titleAt": 571.82,
-   "at": 650.92,
-   "tagAt": 651.47,
+   "at": 651.25,
+   "tagAt": 651.6,
    "icon": {
     "draw": "moon"
    },
@@ -132,7 +132,7 @@
    "n": 10,
    "name": "نداء الفراغ",
    "titleAt": 651.68,
-   "at": 727.97,
+   "at": 728.45,
    "tagAt": 0,
    "icon": {
     "draw": "heart"
@@ -141,6 +141,5 @@
    "tag": "shield",
    "noTag": true
   }
- ],
- "note": "v2: times mapped from v1 per chapter (planners pin each to its word)"
+ ]
 }

@@ -1,0 +1,442 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 30.88,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C01's camera on socket 1): BoardStage {...board}, focus n 1 (zoom ≈1.25 so socket 1 sits right of centre, clear of the smallRight corner). titleAt 30.88: socket 1 lights amber #FFB547 «؟» + ring pulse; a faint door outline flickers inside the disc 31.40. WordPop (size 130, bottom band y≈960): «تأثير» white 31.15 · «الباب» GOLD 31.80. flyOut of the title 32.10",
+   "beats": [
+    31.15,
+    31.8
+   ],
+   "host": [
+    {
+     "at": 31,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents socket 1"
+    },
+    {
+     "at": 32.2,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 32.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "living-room-door missing → the BUILT dollhouse of S3 (living-room half)",
+   "note": "PLATE OPENER (2.45 s): PlateWorld look natural bg/living-room-door.jpg (Remotion <Img>), slow push 1.0 → 1.06 toward the open kitchen doorway (left third), PlateFx dust (warm motes). YouPerson sit on the teal sofa (right, x≈1430, s≈1.05, phoneHand) — visible at frame 0; his phone screen shows a tiny red low-battery bar. 32.55 a small round THOUGHT bubble pops above his head holding the phone-charger art (the idea he carries). 33.00 «الصالة» white NPill «الصالة» (52) top right (y≈150). 33.45 «تقوم» he stands up, chest out (pose cheer → idle). 34.25 «بكل ثقة» a gold sparkle on his shoulder",
+   "beats": [
+    32.55,
+    33,
+    33.45,
+    34.25
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 34.65,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "THE DOLLHOUSE (BUILT, the chapter's home set — reused S3–S9, S16, S24): a cut-away house seen from the front, two rooms side by side on one plank floor under one ceiling line. RIGHT = the living room (warm amber wall, the plate's teal sofa with patterned cushions, a brass lantern, a floor lamp pool, a rug). LEFT = the kitchen (cool lilac wall, fridge art h≈470 — fallback: drawn tall two-door fridge, white-violet, chrome handles; a counter with 3 drawers, a pendant ceiling lamp, a window with night stars). The middle wall has an arched WOODEN DOOR, open (x≈960). 34.65 «تمشي للمطبخ» YouPerson walks R → L across the living room (walk, move() x 1500 → 960, 1.1 s), the charger bubble bobbing above him; the camera tracks with him. 35.85 «تدخل» as he crosses the door line the bubble POPS like a soap bubble (pop + sparkle burst) — the charger is gone",
+   "beats": [
+    35.85
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 36.45,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "the dollhouse KITCHEN half (camera settled left, medium). 36.45 «وتوقف» he FREEZES mid-step (the drift stops 0.3 s). 37.40 «الثلاجة» his head turns to the fridge — a thin gold outline glows on it + a small «؟» pops (tick). 38.60 «الدرج» head turns to the counter: a drawer slides open, empty — outline + «؟». 39.65 «السقف» he looks UP, the camera tilts up to the pendant lamp — outline + «؟»",
+   "beats": [
+    36.45,
+    37.4,
+    38.6,
+    39.65
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 40.75,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close (waist-up) in the kitchen, the three «؟» still glowing behind him. 40.80 «وش جيت» Bubble (64) «وش جيت أسوي هنا أصلاً؟» grows out of his head. 41.95 «ترجع» he turns and walks back out through the door (walk, flip; the camera pulls out and follows right into the living room, move() 1.0 s). 42.95 «مقهور» a small dark scribble cloud grumbles over his head (grumble)",
+   "beats": [
+    40.8,
+    41.95,
+    42.95
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 43.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "the dollhouse LIVING ROOM half. 43.45 «تجلس» he drops onto the sofa (thump, cushion squash). 44.30 «وبعد ثانيتين» a round stopwatch (gold rim, no digits) pops beside him; its hand JUMPS twice 44.55 · 45.05 (two ticks). 45.55 «آآآه» his head rim flashes gold and the thought bubble re-forms above him, empty, swelling",
+   "beats": [
+    44.3,
+    44.55,
+    45.05,
+    45.55
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 46.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "note": "THE CHARGER — the bubble fills the frame: gold Rays + RevealRing. 46.40 «الشاحن» (measured onset 46.54) the phone-charger HeroObject (art, h≈460, glow #FFC928, enter zoom) bursts BIG out of the bubble (Flash 0.3) + gold NPill «الشاحن» (60) under it; small in the lower left corner he FACEPALMS (YouPerson s 0.55)",
+   "beats": [
+    46.4
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 47.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "back in the dollhouse living room: he sits slumped on the sofa, charger in hand. 47.60 «العلماء» a scientist (StoryPerson scientist, labcoat, glasses, cyan rim) walks in through the middle door (walk, move()), two more labcoats (one woman, bun) peek in behind him. 48.30 «يقولون لك» the lead scientist raises a calm hand. 49.05 «لا تلوم نفسك» Bubble (64) «لا تلوم نفسك» from him; he pats YouPerson's shoulder",
+   "beats": [
+    48.3,
+    49.05
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 50.25,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "twist",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "THE JOKE — camera WHIPS to the middle wall (camAt 0.25 s): the wooden DOOR in a hard red spotlight (Spotlight red). WordPop (size 140, y≈170): «لوم» white 50.30 · «الباب» GOLD 50.60 (thump + boom). 50.60 YouPerson + the three scientists turn and glare / point at it. 51.00 the door creaks half-shut by itself, ashamed (door creak)",
+   "beats": [
+    50.3,
+    50.6,
+    51
+   ],
+   "host": [
+    {
+     "at": 50.3,
+     "spot": "sideLeft",
+     "pose": "point",
+     "why": "points at the guilty door"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 51.25,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "THE SCIENTIST — BUILT university office/lab: LabWorld (beige-violet light lab) + a desk with a desk-lamp (art; fallback drawn brass lamp) and a book-stack (art; fallback 3 drawn books). Gabriel Radvansky = StoryPerson scientist (labcoat, glasses, short grey hair, cyan rim, h≈480, x≈1200) with a CLIPBOARD (his one detail) steps into a Spotlight 51.30. 51.45 white NPill «غابرييل رادفانسكي» (52) under him. 52.85 «بروفيسور» (measured onset 52.96) cyan NPill «بروفيسور علم نفس» (48) + a tiny glowing brain icon lights on his clipboard. 54.30 «جامعة نوتردام» behind the lab window a drawn university hall with a gold dome rises (no letters) + white NPill «جامعة نوتردام» (48) top right",
+   "beats": [
+    51.45,
+    52.85,
+    54.3
+   ],
+   "host": [
+    {
+     "at": 51.8,
+     "pose": "present",
+     "why": "presents the scientist"
+    },
+    {
+     "at": 55.3,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 55.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "THE EXPERIMENT SET (BUILT): a cut-away row of 3 small rooms (cyan-rimmed walls, plank floors, a doorway between each), Radvansky at the right edge with his clipboard. 55.35 «سوى» a red REC light blinks on above the set (beep). 56.05 «تجارب» he ticks his clipboard. 57.05 «يمشون بين غرف» 3 volunteers (StoryPerson man/woman mix, cyan rim, h≈280) walk room to room through the doorways (walk, move()), each carrying a small closed box",
+   "beats": [
+    56.05,
+    57.05
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 58,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "note": "SPLIT with a gold vertical seam (draws down 58.00). RIGHT 58.70 «واقع افتراضي»: a volunteer wearing the vr-headset (art) walks through a glowing WIREFRAME room (cyan grid walls, a wire doorway) + cyan NPill «واقع افتراضي» (48). LEFT 59.75 «ومرة في غرف حقيقية»: the same walk through a real warm room (plank floor, wooden door, a lamp) + white NPill «غرف حقيقية» (48) 60.15",
+   "beats": [
+    58.7,
+    59.75,
+    60.15
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 61.1,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close: a volunteer (StoryPerson woman, hijab, cyan rim, h≈560) in a doorway carrying a small closed box; Radvansky leans in from the right edge with his clipboard 61.10. 62.25 «فجأة» a red quiz bell rings over her (ding) + a big gold «؟» bubble pops from him. 62.85 «الشي اللي معهم» her box turns see-through: a small glowing cube inside — and a grey «؟» flickers over her head (she can't recall)",
+   "beats": [
+    62.25,
+    62.85
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 63.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "note": "THE RESULT, on people — two corridors of EXACTLY the same length stacked (dark violet stage): TOP corridor has a wooden door in the middle; BOTTOM corridor is one long room. 63.62 «والنتيجة؟» a gold «؟» pulses at centre and splits into the two lanes. 64.65 «يعدّي من باب» the top volunteer (a glowing cube icon floating over his head) walks and passes through the door (creak). 65.20 his cube flickers out. 65.65 «ينسى أكثر» red NPill «ينسى أكثر» (52) + a red ✖ where the cube was",
+   "beats": [
+    64.65,
+    65.2,
+    65.65
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 67.05,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "measure",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "same stage, the camera glides down to the BOTTOM corridor (camAt 0.5 s). 67.10 «يمشي نفس المسافة» the bottom volunteer walks the same length inside one room (cube glowing over his head). 68.30 «بالضبط» two gold Measure lines snap under both corridors — equal, an «=» pops between them (ding). 69.30 «داخل نفس الغرفة» his cube stays bright + a green ✔ (sparkle)",
+   "beats": [
+    68.3,
+    69.3
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 70.05,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "OUTSIDE → IN: the dollhouse kitchen, YouPerson close scratching his head. 70.06 «ليش؟» a gold «؟» pops. 70.85 «لأن» HeadPortal (at 70.85, dur 0.9, on his head) — the camera dives INTO his head, MindWorld (tone violet, amber sparks) opens. 72.25 «يومك» ONE long film strip unrolls across the mind (gold frames with tiny moments: sofa, door, kitchen; tape whirr). 73.10 «واحد طويل» red MarkPill ✖ «فيديو واحد طويل» (48) stamps on it (thump)",
+   "beats": [
+    70.85,
+    72.25,
+    73.1
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 73.8,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "timeline",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "inside the MindWorld: 73.82 «يقطّعه» snip! snip! — the strip is cut (scissor flash + snip ×2) and the pieces become glossy EPISODE screens of the shared MemoryReel (x 960, y 540, w 1100) sliding in on their film strip. 74.20 «حلقات» the first episode's gold title pill «الصالة» pops (inside: he sits on the sofa). 75.60 «المسلسل» a film-clapper (art, h≈200) CLAPS above the episodes (clap)",
+   "beats": [
+    74.2,
+    75.6
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 76.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "signature": true,
+   "idea": "in the dollhouse episode of your living room you walk through the door and END CREDITS roll — «بطولة: أنت» · «ضيف الشرف: الشاحن» — the charger is left behind inside as the TV shuts",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "★ SIGNATURE (brief). The camera pushes into the «الصالة» episode (fills ~70 % of the frame, gold rim, film strip below); inside: the dollhouse living room, he stands from the sofa and walks toward the door. 76.58 «والباب» (measured 76.66) the doorway glows amber. 78.35 «شارة النهاية» END CREDITS roll over the episode (MemoryReel creditsAt 78.35): white bars scroll up with TWO readable lines «بطولة: أنت» (56) and «ضيف الشرف: الشاحن» (56, the charger icon beside it — it stays on the sofa inside the episode) and a gold pill «النهاية» (56) settles in the middle (soft whoosh). 79.55 «تعدّي» he steps through the glowing door INTO the credits. 80.85 «يقفل» the episode shuts like an old TV — collapses to a white line and a dot (click)",
+   "beats": [
+    78.35,
+    79.55,
+    80.85
+   ],
+   "ok": "v2 replaces v1 (the same script, re-made): the credits idea is kept on purpose (PLANNER: keep the ideas that worked) and gains the guest-star charger joke"
+  },
+  {
+   "id": "S19",
+   "start": 81.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "THE ARCHIVE — the camera pulls back. 81.65 «القديمة» the shut «الصالة» episode shrinks to a card, his charger thought bubble still glowing inside it. 82.45 «ويحطها» it flies into the open top drawer of the filing-cabinet (art, h≈560, x≈480; MemoryReel archiveAt 82.45, archiveItem phone-charger). 83.05 «الأرشيف» the drawer SLAMS (thump) + white NPill «الأرشيف» (52); the charger glow leaks through the crack. 83.60 «ويفتح» a new episode screen powers ON at the right (TV-on click + hum): he stands in the kitchen, lost. 85.45 «المطبخ» its gold title pill «المطبخ» (52) pops",
+   "beats": [
+    81.65,
+    82.45,
+    83.05,
+    83.6,
+    85.45
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 86.05,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "86.06 «وفكرتك؟» in the «المطبخ» episode a gold «؟» bubble pops over him. 86.90 «انحفظت» the camera glides left (move() 0.6 s) to the cabinet: the drawer slides open a crack — the charger bubble glows INSIDE, held by a small gold chain-lock. 87.85 «اللي قبل» the drawer's little label lights: gold pill «الصالة» (48)",
+   "beats": [
+    86.9,
+    87.85
+   ]
+  },
+  {
+   "id": "S21",
+   "start": 88.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "A SECOND STUDY — BUILT quiet lab (LabWorld, teal light): a volunteer (StoryPerson man, cyan rim, h≈440) already seated on a chair at right (sit), hands on knees. 88.30 «والأغرب» the lab light dims to a soft spotlight on him (near-silence 0.3 s). 89.35 «دراسة ثانية» a glowing study paper (documentArt, h≈300) pops at left + white NPill «دراسة ثانية» (48). 91.05 «مجرد إنك» he closes his eyes, head bowed — a gold dotted thought line rises from his head",
+   "beats": [
+    89.35,
+    91.05
+   ]
+  },
+  {
+   "id": "S22",
+   "start": 91.35,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "the thought line blooms into a big soft cloud above him (gold rim). 91.90 «تتخيل نفسك» a GHOST copy of him (dashed white outline, translucent) appears in the cloud. 92.80 «تمشي من باب» a dashed glowing imaginary door appears; 93.30 the ghost walks through it (dreamy creak). 94.70 «تنسى أكثر» the glowing key icon floating over the REAL volunteer dissolves into dust (poof) + red NPill «تنسى أكثر» (48)",
+   "beats": [
+    91.9,
+    92.8,
+    93.3,
+    94.7
+   ]
+  },
+  {
+   "id": "S23",
+   "start": 95.35,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "space",
+   "note": "INSIDE the mind (MindWorld violet): 95.40 «يعني» three dashed imaginary doors float in. 96.30 «الأبواب» they glow amber. 96.95 «خيالك» a row of memory tiles (glossy cards: key, charger, glasses icons) slides in in front of them. 97.40 «تمسح ذاكرتك» each door swings and a gust sweeps through — the tile in front wipes BLANK like an eraser (whoosh ×3: 97.40 · 97.62 · 97.84)",
+   "beats": [
+    96.3,
+    96.95,
+    97.4,
+    97.62,
+    97.84
+   ],
+   "host": [
+    {
+     "at": 95.4,
+     "spot": "peekRight",
+     "pose": "wow",
+     "why": "even imaginary doors erase memory"
+    },
+    {
+     "at": 98.35,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "start": 98.35,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "BACK OUT: HeadPortal reverse (at 98.35, dur 0.9) — the mind shrinks into his head and we are in the dollhouse KITCHEN, he stands in the doorway, lost again. 99.70 «تنسى» a «؟» pops over his head. 100.65 «المطبخ» he glances at the fridge again (glance). 101.20 «اعرف» (measured 101.30) a red GlitchTag «خلل؟» slaps onto his head, tilted (glitch buzz, RGB split). 102.25 «مو خربان» he glances up at it and shrugs",
+   "beats": [
+    99.7,
+    100.65,
+    101.2,
+    102.25
+   ]
+  },
+  {
+   "id": "S25",
+   "start": 102.7,
+   "custom": true,
+   "mode": "data",
+   "size": "close",
+   "device": "stage",
+   "drift": false,
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "whoosh"
+   },
+   "note": "BACK TO THE BOARD — carry: the open-door icon and the red tag fly from his head onto the BoardStage (focus n 1, zoom 1.3). Item 1 at 102.95: the door icon SNAPS into socket 1 (pressIn, amber light, ring pulse, nerve flash; thump + sparkle) + NPill «تأثير الباب» (48) 103.10. tagAt 103.35: the mini red «خلل؟» hangs on the socket, swinging. 103.62 «منظم» the brain gives a smug warm glow and a neat gold sparkle runs along its folds. The board continues into C03 (same camera)",
+   "beats": [
+    102.95,
+    103.35,
+    103.62
+   ],
+   "host": [
+    {
+     "at": 102.75,
+     "spot": "smallRight",
+     "pose": "you",
+     "why": "«منظم بزيادة» — grins at the viewer"
+    }
+   ]
+  }
+ ]
+}

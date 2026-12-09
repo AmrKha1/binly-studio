@@ -1,0 +1,315 @@
+{
+ "shape": "PUNCH",
+ "shots": [
+  {
+   "id": "S1",
+   "start": 217.26,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C04's board camera): <BoardStage> with board.json (sockets 1–3 snapped + red tags, #10 padlocked). titleAt 217.26: socket 4 glows blue #5AA8FF «؟» + ring pulse (automatic focus n=4). WordPop (size 120, bottom band y≈950, clear of the sockets): «الاهتزاز» white 217.26 · «الوهمي» gold 218.40. flyOut of the title 218.92",
+   "beats": [
+    218.4
+   ],
+   "host": [
+    {
+     "at": 217.4,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 219.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "THE NIGHT LIBRARY (BUILT — the chapter's one outside world, reused by S3–S6 and S14 with one continuous camera): RoomWorld (warm wall, no sunset: window off-frame) + a drawn BOOKSHELF back wall (3 tall dark-wood shelves of coloured book spines, gold edge light, a rolling ladder) + a long reading table (StoryTable, w≈1500, y≈760) with 2 desk-lamp art (h≈220, x≈620 and 1380, warm amber light pools on the table; fallback = drawn green banker's lamps) + book-stack art (h≈160, x≈1500; fallback = 4 drawn stacked books) + 2–3 far readers (StoryCrowd seated, dim cyan rim) at a back table. FIRST FRAME (≤ 0.3 s): YouPerson sit 'chair' at the table (x≈960), reading an open book (prop book), lamp light on him. Camera: slow pushT. 219.60 «ويدك» a faint blue shimmer flickers at his trouser pocket. 220.45 «فجأة» his hand DARTS to the pocket (pose change 0.3 s, whoosh). 221.60 «الجوال اهتز» blue vibration rings pulse from the pocket (buzz, twice: 221.60, 222.30) AND the HEAD-WINDOW pops (popRef) above-right of his head (x≈1180, y≈330, r≈110, gold rim, a small tail to his head like a thought bubble): inside, clipped, a blue MindWorld and the dark SILHOUETTE of a security guard (StoryPerson police role, cap, all-dark fill, no rim) dozing on a stool by a small gate — at 221.72 he JUMPS up and a tiny red siren on the gate blinks twice (siren blip). The window stays up to 222.85",
+   "beats": [
+    219.6,
+    220.45,
+    221.6
+   ],
+   "in": {
+    "kind": "match"
+   }
+  },
+  {
+   "id": "S3",
+   "start": 222.85,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "same library, one camera: OVER THE SHOULDER (his back-left shoulder + head dark in the left foreground, x≈420). FIRST FRAME: the phone already in his hand rising. 222.85 «تطلعه» the kit Phone (h≈760, x≈1180, y≈540) rises to fill the right half (move, eased 0.45 s), the library blurs softly behind (lamp bokeh). 223.45 «ولا شي» the screen is EMPTY: dark glass, a faint glow only. Then on the screen, each icon big (≈170 px) pops (popRef) → a red ✖ Mark slams on it (thump) → it greys and slides up: 224.60 «لا رسالة» a message-bubble icon · 225.55 «لا إشعار» a bell icon · 226.60 «لا أحد» a faceless contact avatar (dark round head, gold rim)",
+   "beats": [
+    223.45,
+    224.6,
+    225.55,
+    226.6
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 227.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "same library, WIDE (the lamps a touch warmer — another night; a small moon icon passes the high window strip). FIRST FRAME: YOU reading at the table (S2 pose). 227.20 «وأحياناً» he turns a page. 227.75 «تكتشف» he slaps his pocket — FLAT, empty (a small dust puff, pat); the head-window pops for 0.8 s: the guard's siren blinks once (blip), then the window shrinks back. 228.25 «الجوال» the camera pans along the table (camAt, ease.inOut 0.9 s) to the right: the smartphone (art, h≈150) lies next to the book-stack, glowing calmly. 229.40 «على الطاولة» a small gold RevealRing (boom=false) circles it (ding). 229.85 «جنبك» he looks at it (glance) and facepalms",
+   "beats": [
+    227.75,
+    228.25,
+    229.4,
+    229.85
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 230.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "spoken": "290 طالب جامعي",
+   "note": "the camera PULLS BACK and rises (s 1.0 → 0.85, ease.inOut 0.9 s): the library is a big READING HALL — 4 long tables under lamp pools, students seated at all of them (StoryCrowd seated rows, cyan rim, books/laptops) — FIRST FRAME: the hall already full (YOU small at the front table, gold rim). 230.40 «باحثة» MICHELLE DROUIN (StoryPerson woman + labcoat + long hair, cyan rim, prop clipboard) walks in from the right aisle (walk via move(), x 1700 → 1420). 231.25 «ميشيل دروين» white NPill «ميشيل دروين» (48) under her. 232.10 «سألت» a Bubble «؟» (size 64) grows from her toward the students; a few heads turn to her. 232.75 «290» CountNumber 290 (gold, size 150, x≈760, y≈220 over the hall). 233.40 «طالب جامعي» white NPill «طالب جامعي» (48) under the number",
+   "beats": [
+    230.4,
+    231.25,
+    232.1,
+    232.75,
+    233.4
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 234.75,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "count",
+   "spoken": "89%",
+   "note": "the RESULT ON PEOPLE (not a grid): the camera turns to a LECTURE HALL's curved tiers seen from the front — 10 curved rows of 10 seated students (heads + shoulders + desk edges, cyan rim, grey hoodies), a lamp strip along each tier. FIRST FRAME: the tiers full, dim. 234.80 «و89%» CountNumber 89 with «%» (gold, size 170, x≈1580, y≈200) counts up (S-curve) while students LIGHT BLUE one by one, row by row — each lit one's hand flinches to the pocket with a tiny buzz mark (ticks) — stopping at exactly 89 lit (11 stay grey, scattered). 236.75 «قالوا» little ✔ speech ticks pop over a few lit heads. 237.45 «حسوا بالاهتزاز» one blue buzz ripple runs across all 89 at once (buzz chord)",
+   "beats": [
+    234.8,
+    236.75,
+    237.45
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 239,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "note": "HOSPITAL (BUILT): LabWorld (clean light) as a hospital corridor — a row of ceiling lights, 2 doors with small round windows, a nurses' station desk at left, a bed edge with a green monitor line at right. FIRST FRAME: the corridor + the station lit. 239.05 «والطبيب» MICHAEL ROTHBERG (StoryPerson doctor: white coat + stethoscope, cyan rim) walks in (walk via move(), x 1500 → 1150). 239.85 «مايكل روثبرغ» white NPill «مايكل روثبرغ» (48) under him. 241.15 «درس الظاهرة» a clipboard pops into his hand. 242.00 «طاقم طبي» behind him 3 staff pop in (nurse + hijab, doctor, man in scrubs; cyan rim) — each has a phone at the hip that buzzes once, staggered (buzz ×3: 242.10, 242.35, 242.60), each glances down at it. 243.30 «لا تسميها» he holds up a card: StrikeSwap (x≈1150, y≈340, size 90) «متلازمة»; strikeAt 244.10 «متلازمة» a red strike slashes it (error buzz)",
+   "beats": [
+    239.85,
+    241.15,
+    242,
+    243.3,
+    244.1
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 245,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "reveal",
+   "note": "THE REVEAL: the struck «متلازمة» card is carried (carry) to centre-right top on a dark blue stage with blue Rays (tone cyan, x≈1150). FIRST FRAME: the struck card. 246.30 «هلوسة» StrikeSwap swapAt → «هلوسة لمسية» (gold, size 110, x≈1150, y≈260) + RevealRing (boom). 247.70 «يعني مخك» a big glowing blue OPEN HAND (drawn outline, palm up, h≈440, x≈1150, y≈730) rises from below. 248.70 «حس بشي» a phantom buzz ripple runs across the palm's skin. 249.30 «مو موجود» a DASHED phone outline over the palm flickers and vanishes (poof). Keep x < 640 free for AZTIKA",
+   "beats": [
+    246.3,
+    247.7,
+    248.7,
+    249.3
+   ],
+   "host": [
+    {
+     "at": 245.1,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the real name"
+    },
+    {
+     "at": 246.6,
+     "pose": "wow",
+     "why": "a hallucination!"
+    },
+    {
+     "at": 248.6,
+     "pose": "point",
+     "why": "points at the empty hand"
+    },
+    {
+     "at": 249.85,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 249.85,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "the DIVE through the head-window: YouPerson close (waist-up, head y≈380, x≈820) at the library table, amber lamp bokeh behind (S2's world). FIRST FRAME: him + the HEAD-WINDOW already up (x≈1140, y≈300, r≈110): the guard silhouette inside sitting by his gate. 250.00 «التفسير» the window's gold rim glows brighter. 250.60 «الأشهر» HeadPortal from the WINDOW (at 250.60, dur 0.9, x 1140, y 300, r 110) — the window grows to fill the frame → MindWorld tone blue. 251.70 «يرسل لمخك» from the RIGHT edge the first tiny signal chips flow in (SignalGate kind 'trash' starts, sparse)",
+   "beats": [
+    250,
+    250.6,
+    251.7
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 252.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "INSIDE (continues the portal camera): MindWorld blue + SignalGate kind 'trash' (x 960, y 560): a RIVER of tiny glowing chips flows right → the gate; beside the gate the guard's empty stool (he is not lit yet — the gate is calm). FIRST FRAME: the stream already flowing. 252.60 «آلاف» the rate jumps (hundreds of chips, sparse soft ticks). Parts first, one by one — a chip ENLARGES as it passes (x≈1380, h≈150) + white NPill (48) under it: 255.05 «احتكاك الثوب» a shirt-fabric icon with rub lines · 256.35 «عضلة تنقبض» a flexing-arm muscle icon · 257.60 «حكّة بسيطة» a finger-scratch icon with tiny lines",
+   "beats": [
+    252.6,
+    255.05,
+    256.35,
+    257.6
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 258.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "same gate, medium (camera eases in 0.8 s). FIRST FRAME: the three named chips still enlarged at the gate. 259.65 «يرميها» they and the stream tumble into the glowing bin under the gate (bin thud ×3), the pills fly out (flyOut). 260.90 «يتعلم» a blue PHONE-BUZZ chip arrives — it opens and a gold envelope pops out of it (ding). 262.80 «رسالة مهمة» the gate's lamp turns amber + gold NPill «رسالة مهمة» (48) pops over the envelope (heartbeat thump)",
+   "beats": [
+    259.65,
+    260.9,
+    262.8
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 263.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "idea": "a nervous security guard inside your head sounds a full siren alarm over one tiny itch — and the viewer had seen his silhouette in a little head-window since the first buzz",
+   "note": "★ SIGNATURE (brief). SignalGate kind 'guard' (x 960, y 560). FIRST FRAME: the gate with the amber lamp. 263.60 «يتحول» the gate's posts fold and the GUARD rises at it (StoryPerson police role, cap, torch, cyan rim — the SAME figure as the head-window silhouette, now lit) (popRef). Camera: slow push 1.0 → 1.2 toward him. 265.05 «أمن متوتر» he trembles, sweat drops fly, the torch beam darts left/right over the stream (nervous rattle). 265.90 «أي حركة صغيرة» one TINY grey itch chip (the smallest on screen) drifts in. PAYOFF 267.65 «يعلنها إنذار» alarmAt 267.65: siren-light (art, h≈160) spins on top of the gate, red flashes wash the whole MindWorld, the guard points at the speck with both arms, a red buzz mark stamps onto it + red NPill «إنذار!» (48) over him; a small punch-in on the guard (0.3 s)",
+   "beats": [
+    265.05,
+    265.9,
+    267.65
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 268.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "choice",
+   "drift": false,
+   "in": {
+    "kind": "cut"
+   },
+   "note": "close on the nervous guard (waist-up, x≈1150), red light fading. FIRST FRAME: him panting by the siren. 268.70 «بدل ما يفوّت» a thought bubble pops over him: a gold envelope sneaking past the gate behind his back; 269.50 «رسالة» a red ✖ slams on it (thump) — he shudders at the idea. 270.15 «يفضّل يخترع» he grabs a BLANK grey chip and DRAWS a buzz mark on it with his torch like a pen (scribble, glowing line). 271.20 «وحدة» the chip lights red as an alarm (beep) — he wipes his brow, relieved. Keep x < 600 free for AZTIKA (peekLeft)",
+   "beats": [
+    269.5,
+    270.15,
+    271.2
+   ],
+   "host": [
+    {
+     "at": 270.2,
+     "spot": "peekLeft",
+     "pose": "doubt",
+     "why": "the guard invents a buzz — AZTIKA's raised eyebrow"
+    },
+    {
+     "at": 271.55,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 271.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "HeadPortal reverse at 271.55 (the mind shrinks into the head-window, the window into his head) → YouPerson close at the library table edge (amber lamp bokeh), the smartphone (art, h≈170) on the table in front. FIRST FRAME: him + phone. 271.70 «يعني الجوال» the phone glows. 273.25 «ياخذ وقتك» a small gold clock (alarm-clock art, h≈110) floating over his head is SUCKED into the phone screen (slurp). 274.05 «صار يهلوس» blue buzz ripples crawl out of the phone, across the table and INTO his arm — glowing lines running under the sleeve (buzz crawl). 274.70 «داخل» he scratches the arm, baffled; the head-window blinks its tiny siren once more",
+   "beats": [
+    271.7,
+    273.25,
+    274.05,
+    274.7
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 275.2,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "whoosh"
+   },
+   "drift": false,
+   "note": "BOARD (return): <BoardStage> board.json, focus n=4. Item 4 at 275.30 «داخل جلدك»: the smartphone icon (art) flies from the brain and SNAPS into socket 4 (pressIn, thump), blue ring pulse, nerve flash, name NPill «الاهتزاز الوهمي» (48). tagAt 275.65: the red mini «خلل؟» GlitchTag hangs on socket 4. The board continues into C06's title (same camera)",
+   "beats": [
+    275.3,
+    275.65
+   ],
+   "ok": "a 0.8 s board beat that runs straight on into C06's board title (one 2.2 s board visit)",
+   "host": [
+    {
+     "at": 275.25,
+     "spot": "smallRight",
+     "pose": "scared",
+     "why": "a phone that buzzes under your skin"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 737.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "recap",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "RECAP (one sweep, AZTIKA OFF — every socket matters): BrainBoard pulled back WIDE (focus 'all', zoom 0.9): all 10 icons in place, red «خلل؟» tags on 1–9, the gold heart in 10 — visible at once. WordPop (size 120, bottom band y≈985): «عشرة» gold 737.80 · «أشياء» 739.06 · «يسويها» 739.46 · «مخك» 740.08 (white). recapAt 738.30: each socket pulses in order 1 → 10 with its pill, 0.35 s apart (ticks) — ends 741.45. 740.80 «ينسّيك» the door socket (#1) flashes again with a little grey puff (the 'forget' hop)",
+   "beats": [
+    738.3,
+    739.06,
+    740.8
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 741.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "recap",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "HOPS on the spoken verbs (same board, brainCamT focus moves, eased 0.4 s): 741.78 «ويوهمك» focus sockets 5–6 (zoom 1.3): the red car and the giant eye flash (pop ×2). 742.84 «ويخترع لك اهتزازات» focus socket 4: the smartphone icon BUZZES with vibration lines (buzz)",
+   "beats": [
+    741.78,
+    742.84
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 744.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "recap",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "fallback": "retro-tv is in el/ (copied from v1)",
+   "note": "close on socket 9 (the moon): a retro-tv (art, h≈380) pops out beside it glowing red (TV click) — visible within 0.1 s. 744.66 «ويعرض لك أفلام إحراج» its screen plays the tiny red «ماما» classroom moment from C10 (a film-clapper tick). 746.42 «الساعة 2 الفجر» white NPill «الساعة 2 الفجر» (48) + the alarm-clock (art, small) pops beside (tick)",
+   "beats": [
+    744.66,
+    746.42
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 747.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "twist",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "THE FLIP (hero-grade, AZTIKA OFF). Board WIDE again (visible at once). 747.64 «بس لو لاحظت» NEAR-QUIET: the light dims, all nine red tags glitch together (glitch buzz 747.70). WordPop BIG (size 130, bottom band y≈975): «ولا» white 748.62 · «وحدة» white 748.94 · «منها» white 749.56 · «خلل» gold, glitching 749.80; 749.95 a thick gold STRIKE line slashes «خلل» (swish). flipAt cascade (board.json flipAt) 750.00 → 751.40, 0.155 s apart, socket 1 → 10: each red tag flips to its truth — gold shield «يحميك» or green battery «يوفر» (swish + ding each). DONE WHEN no red is left by 751.45 and shield vs battery read on a phone",
+   "beats": [
+    748.62,
+    749.8,
+    749.95,
+    750
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 751.6,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "thesis",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "THE THESIS on the board (AZTIKA OFF): the brain warms gold (shimmer) — visible at once. 751.74 «يحميك» the shield sockets glow + GOLD WordPop «يحميك» (size 120, top band right=1800, y≈150). 752.52 «يوفر طاقته» the battery sockets charge up green (power-up) + WordPop «يوفر طاقته» (size 110, white with a green glow, top band left side, right=800, y≈150)",
+   "beats": [
+    751.74,
+    752.52
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 753.35,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "THE DANGEROUS QUESTION: the light drains cold red-violet, the camera pushes to the brain (1.0 → 1.3) — visible at once. WordPop (size 130, top band y≈160): «السؤال» white 753.65 · «الخطير» gold with a red glow 754.22 (low boom 753.65). 755.72 «ينخدع» the brain wobbles, flickering gold ↔ red, and three red «؟» orbit it (glitch)",
+   "beats": [
+    753.65,
+    754.22,
+    755.72
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 756.85,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "drift": false,
+   "fallback": "puppet-cross / money-pile / gold-coins are in el/",
+   "note": "THE TEASE: the camera pulls up above the brain (visible at once). stringsAt 758.25 (board.json): the puppet-cross (art) slides down into the top of frame, 4 gold strings drop onto the brain, it sways once like a marionette (swish + creak). 759.50 «شركات» cold glass towers (NightCity front towers, cold blue with red windows) rise behind (whoosh). 760.42 «ملايين» money-pile (art) + gold-coins glint at the towers' feet (coins). 761.30 «علماء نفس» two red-rim figures in labcoats (StoryPerson scientist, rim #FF5A4E) appear at the top, their hands on the cross",
+   "beats": [
+    758.25,
+    759.5,
+    760.42,
+    761.3
+   ],
+   "host": [
+    {
+     "at": 757,
+     "spot": "sideRight",
+     "pose": "doubt",
+     "why": "«تتوقع؟» — suspicious"
+    },
+    {
+     "at": 759.6,
+     "pose": "scared",
+     "why": "companies pull the strings"
+    },
+    {
+     "at": 762.1,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 762.1,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "fallback": "shopping-bags missing → drawn paper shopping bags with rope handles (pink, gold, teal; no writing)",
+   "note": "down a gold string to a BUILT mall at night (a glowing shop window, warm floor, StoryCrowd shoppers): YouPerson walks with a gold string tied to his wrist — visible at once. 762.96 «تلعب» the string tugs his wrist (tug) — his hand lifts toward the shop window. 764.14 «وتخليك تصرف» he pulls out a wallet, bills fly out (FlyingBills, flutter) and shopping-bags (art) pile into his arms (pop ×3 from 764.60). 764.94 «فلوس أكثر» gold NPill «فلوس أكثر» (48)",
+   "beats": [
+    762.96,
+    764.14,
+    764.94
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 765.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "the gold strings rise up into a gold MysteryBox «؟» (size 260) that drops into a spotlight at 765.60 (thump) — visible at once. 766.52 «الفيديو الجاي» gold NPill «الفيديو الجاي» (56) under it",
+   "beats": [
+    766.52
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 767.15,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "list",
+   "note": "THE COMMENT LINE (big): a glowing comment box (dark glass, gold rim, w≈1240, h≈600, centre x≈1160, y≈560) with a blinking cursor — visible at once. AZTIKA stands left (sideLeft with x≈250, h≈300 — outside the box). 767.76 «التعليقات» the box header «التعليقات» (GlowText size 90, white) + typing. 768.36 «أي واحد من العشرة» 10 icon chips (the 10 board icons on glossy round chips, Ø 110, 2 rows of 5) pop in one by one 768.36 → 769.26 (ticks). 770.22 «اليوم» two chips light gold with a ✔ (door #1, headphones #3; ding ×2). 771.43 «متأكد» two more light (phone #4, moon #9; ding ×2)",
+   "beats": [
+    767.76,
+    768.36,
+    770.22,
+    771.43
+   ],
+   "host": [
+    {
+     "at": 767.25,
+     "spot": "sideLeft",
+     "pose": "you",
+     "why": "asks the viewer which one happened to them"
+    },
+    {
+     "at": 771.5,
+     "pose": "viewer",
+     "why": "winks: surely more than one"
+    },
+    {
+     "at": 772.85,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 772.85,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "signoff",
+   "drift": false,
+   "note": "SIGN-OFF BEAT: the board glowing its truths (gold shields, green batteries, the gold heart), Rays dark + Bokeh, a calm slow pull-back — visible at once. 773.28 «هنا يخلص» the gold puppet strings lift away up out of frame (soft swish), the brain calm. 774.08 «مقطعنا» the sockets twinkle in a soft wave",
+   "beats": [
+    773.28,
+    774.08
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 774.55,
+   "custom": true,
+   "cta": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "signoff",
+   "drift": false,
+   "ok": "custom CtaShot (COMMON rule 7): CtaBoard x=560 + AZTIKA in the LEFT half, the RIGHT HALF FREE for YouTube's end screen; the LAST shot, holds the 12 s tail",
+   "note": "CTA built custom (= CtaShot): NightSky + GridFloor wide + kit <CtaBoard x={560} at={774.60} like={776.25} sub={776.72} bell={777.22}/> (like on «اللايك» 776.46, «اشترك» on «واشترك» 776.92, bell on «القناة» 777.38) — podiums at x 320 / 800, gold arrows DOWN. AZTIKA far left (x≈110, feet 1068, h≈260), never over the like button. WordPop GOLD «في أمان الله» (size 110, y≈150, right=930 — inside the left half): «في» 779.18 · «أمان» 779.48 · «الله» 779.82. THE RIGHT HALF (x > 980) STAYS EMPTY: night sky, grid floor, faint bokeh only — no text, no object (the owner places YouTube's video box + subscribe there). Holds to the end + the 12 s tail (video.json tail 12), silent after 780.20. Check a still at 785",
+   "beats": [
+    776.25,
+    776.72,
+    777.22,
+    779.18
+   ],
+   "host": [
+    {
+     "at": 774.65,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the like button (x≈110, h≈260)"
+    },
+    {
+     "at": 776.25,
+     "pose": "higher",
+     "why": "«اضغط زر اللايك» — points at the like button"
+    },
+    {
+     "at": 777.8,
+     "pose": "lower",
+     "why": "the arrows point down to the real buttons"
+    },
+    {
+     "at": 779.3,
+     "pose": "welcome",
+     "why": "«في أمان الله» — waves goodbye"
+    }
+   ]
+  }
+ ]
+}

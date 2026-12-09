@@ -1,0 +1,434 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 651.68,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C10's board camera): BrainBoard (board.json, #1–#9 snapped with tags). brainCamT focus n=10 at 651.68 (eased travel from socket 9, 0.6 s, zoom 1.4). titleAt 651.68: socket 10 (the gold PADLOCK «؟» since the hook) glows gold. WordPop (size 130, bottom band y≈965, right=1700 — clear of socket 10 at the left end): «نداء» white 651.95 · «الفراغ» gold 652.80. 653.25 «وصلنا» UNLOCK: the padlock bursts open (unlockAt 653.25; boom + shimmer) — a faint red whisper wave curls inside the open socket",
+   "beats": [
+    652.8,
+    653.25
+   ],
+   "host": [
+    {
+     "at": 652.1,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents the last, locked socket"
+    },
+    {
+     "at": 653.65,
+     "pose": "wow",
+     "why": "the padlock bursts open"
+    },
+    {
+     "at": 653.95,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 653.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "bridge-night missing → the S3 BUILT bridge wide; balcony-night missing → a drawn balcony door + railing inside the inset",
+   "note": "PLATE OPENER (4.35 s): PlateWorld look=\"natural\" bg/bridge-night.jpg (Remotion <Img>, slow push) + PlateFx dust (wind). SAFETY: YouPerson (small, full body) stands in the MIDDLE of the walkway, far behind the railing, hands in pockets — visible at once (wind). 654.88 «جسر» white place NPill «جسر عالي» (48) top right. 655.94 «بلكونة» a round inset (r≈170, gold rim, top-right under the pill) pops: bg/balcony-night.jpg crop (the C11 recall plate) with a tiny YouPerson standing by the balcony DOOR, far from the rail. 657.30 «حافة قارب» a second round inset (top-left): a BUILT small boat deck on dark night water, tiny YouPerson in the MIDDLE of the deck holding the mast rope (pop)",
+   "beats": [
+    654.88,
+    655.94,
+    657.3
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 658.3,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "BUILT bridge (code): a walkway with a waist-high railing and lamp posts, NightCity lights far below beyond it, wind particles. YouPerson waist-up, upright, the railing well behind him at a distance — visible at once. 658.36 «وفجأة» a gust (wind whoosh), the camera pushes in. 659.32 «دافع غريب» a thin red whisper wave curls near his head (glitch hiss). 660.04 «وش لو نطيت؟» a faint RED whisper bubble «وش لو نطيت؟» (56, 50 % opacity, wobbling, glitch flicker). 660.60 at once a GOLD pulse ring from his chest and he steps ONE step BACK (moveTo 0.45 s, eased, thump) — the whisper breaks into sparks",
+   "beats": [
+    659.32,
+    660.04,
+    660.6
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 661,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "fallback": "steering-wheel is in el/ (copied from v1)",
+   "note": "BUILT highway at night: NightCity road with lane-line streaks rushing toward the camera + street lamps passing; the steering-wheel (art, h≈420) bottom centre; two round gold-rim hands (teal sleeves) on it at ten and two — visible at once. 661.27 «تسوق» lamp light streams past (whoosh). 662.84 «وش لو لفيت الدركسون؟» a faint red whisper bubble «وش لو لفيت الدركسون؟» (56, 50 %) curls by. 663.40 the hands GRIP tighter (gold glow on them) — the wheel stays dead straight (it NEVER turns); the whisper fades 663.90",
+   "beats": [
+    661.27,
+    662.84,
+    663.4
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 664.25,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "reveal",
+   "note": "the camera tilts up off the road into the vast night sky (the void) — stars + the road's glow at the bottom visible at once. 664.28 «الفرنسيين» a small French Flag (kit Flag, vertical blue-white-red) rises top-right (flag swish). 666.20 «نداء الفراغ» WordPop (size 140, centre y≈520, right=1500): «نداء» white 666.20 · «الفراغ» gold 666.52 + RevealRing; the sky deepens to black-indigo with a soft red pull glow at the bottom",
+   "beats": [
+    664.28,
+    666.2,
+    666.52
+   ],
+   "host": [
+    {
+     "at": 664.35,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "names the feeling"
+    },
+    {
+     "at": 667.2,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 667.2,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "fallback": "cafe-table-set missing → drawn round café table with two chairs",
+   "note": "BUILT café terrace at night (NightCity + cafe-table-set (art) + a string of warm bulbs): YouPerson sits alone at a table; a group of grey-rimmed people (StoryCrowd, grey rim) stands to the right whispering behind their hands — visible at once. 668.36 «الناس افترضت» they point at him (point pose, murmur). 670.36 «أكيد» a red Stamp «افتراض» presses in over the group (stamp). 671.30 «أفكار سوداء» a grey DASHED doodle cloud (comic crayon outline, not dark) pops over his head with a grey «؟» — he looks up at it, puzzled",
+   "beats": [
+    668.36,
+    670.36,
+    671.3
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 671.95,
+   "custom": true,
+   "mode": "map",
+   "size": "medium",
+   "device": "map",
+   "spoken": "2012",
+   "note": "NightSky: YearBadge (label «سنة») counting 2026 → 2012 from 672.00 (visible at once; lands on 2012 at 672.27 «2012»). 673.67 «من جامعة» NightMap (neon) of the USA slides in on the right; a gold pin drops on Florida at 674.00 (pin pop). 674.38 «ولاية فلوريدا» white NPill «جامعة ولاية فلوريدا» (48) by the pin",
+   "beats": [
+    672.27,
+    674,
+    674.38
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 675.6,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "A STUDY AS A STORY: BUILT lecture room (ClassroomFront: a whiteboard, a desk, warm-cyan light). Jennifer Hames (StoryPerson scientist: woman, long hair, labcoat, cyan rim, clipboard) walks to the board (visible at once). 675.68 «جينيفر هيمز» white NPill «جينيفر هيمز» (48) under her. 676.50 «قرروا» two team members (a man + a woman with a bun, labcoats) step in beside her. 676.98 «يدرسونه» she pins a big card on the board: a simple drawing of a bridge with a red whisper squiggle and a «؟» (pin pop). 678.38 «لأول مرة» gold NPill «لأول مرة» (48) + sparkle",
+   "beats": [
+    676.5,
+    676.98,
+    678.38
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 679.2,
+   "custom": true,
+   "mode": "data",
+   "size": "wide",
+   "device": "count",
+   "spoken": "431",
+   "note": "the same room from the door side: students (StoryPerson student role, cyan rim) stream in through the door holding questionnaire sheets (footsteps) — visible at once; behind them the back rows fill with a MassGrid of small student heads (cols 24 × rows 18 = 432 cells, node(431) = empty → EXACTLY 431). 679.86 «431» CountNumber 431 (gold, size 150, top centre y≈150) counting up with the grid. 680.84 «طالب جامعي» white NPill «طالب جامعي» (48) under the number",
+   "beats": [
+    679.86,
+    680.84
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 682.3,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "reveal",
+   "note": "682.32 «والنتيجة» Flash 0.4 + boom: the 431-head grid, closer, all calm cyan (visible at once). 683.84 «حوالي نص» a gold line sweeps the grid in half — the right half lifts with a soft glow — white NPill «حوالي نص» (56) top centre",
+   "beats": [
+    682.32,
+    683.84
+   ],
+   "host": [
+    {
+     "at": 682.4,
+     "spot": "sideLeft",
+     "pose": "wow",
+     "why": "the result shocked everyone"
+    },
+    {
+     "at": 685.5,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 685.5,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close on six students in a row (waist-up, cyan rim, sheets in hand) — visible at once. 685.60 «عمرهم ما فكروا» each gets a calm green ✔ halo, sweeping across (they are fine, ticks). 688.10 «قالوا إن هالدافع جاهم» three of them (alternate) get a small faint red whisper-wave mark over the head that pulses once and fades (soft whoosh) — they look at each other, surprised",
+   "beats": [
+    685.6,
+    688.1
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 689.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "BUILT street at night: NightCity + a lit bus stop; everyday people wait in a row — a chef, a nurse, a student, an oldMan with a cane, a worker (hardhat), a woman — visible at once. 690.48 «شائع» a tiny faint red whisper wave pops and fades over each in turn (pop ×6 quick) + gold NPill «شائع جداً» (48). 691.94 «طبيعيين» green ✔ marks pop over all of them + white NPill «ناس طبيعيين تماماً» (48)",
+   "beats": [
+    690.48,
+    691.94
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 692.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "RE-HOOK: Rays gold + Bokeh; a glowing gold MysteryBox «؟» (size 240) drops in at centre-left x≈760 (boom) — visible at once. 694.24 «هنا أجمل جزء» gold sparkles stream around it, a riser builds. 695.70 «كله» the box cracks with light (shimmer)",
+   "beats": [
+    694.24,
+    695.7
+   ],
+   "host": [
+    {
+     "at": 693.05,
+     "spot": "closeRight",
+     "pose": "think",
+     "why": "«وش تفسيره؟» — asks with the viewer"
+    },
+    {
+     "at": 694.6,
+     "pose": "you",
+     "why": "«أجمل جزء في الفيديو كله» — to the viewer"
+    },
+    {
+     "at": 696.05,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 696.05,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "signature": true,
+   "idea": "on a night bridge a round window in your head shows a race: the gold survival reflex sprints out to your legs and yanks you a step back while the blue thinking mind still sleeps at the start line",
+   "ok": "v2 re-makes v1's script (COMMON: keep the ideas that worked) — the reflex race is kept on purpose, now on a BUILT bridge",
+   "note": "★ SIGNATURE (brief). BUILT bridge (S3's code bridge, wider). SAFETY: YouPerson full body, upright, LEFT third, feet flat on the walkway, the waist-high railing between him and the drop about a body-width in front of him — never leaning, never over it. Visible at once. 696.10 «تخيل نفسك» the camera eases in. 697.96 «قبل حتى ما تفكر» TIME SLOWS (blue tint, wind stops, slow hum) and a round HEAD WINDOW (HeadPortal inset, r≈330, x≈1350, y≈430) opens out of his head: a MindWorld race track with two lanes — the GOLD REFLEX (small glowing runner, lightning trail) crouched at the start, the BLUE THINKER (blue figure, glasses, asleep, head on a book) at his start line. 699.30 «غريزة البقاء» gold NPill «غريزة البقاء» (48) + the gold runner BOLTS (crack + whoosh) down a gold NeuronPath out of the window to his legs. PAYOFF 700.60 «تسحبك خطوة لورا» a gold tether of light yanks him ONE big step BACK from the railing (moveTo 0.45 s, eased, gold thump) — time snaps back, the wind returns. 702.16 «جسمك تصرّف» in the window the gold runner breaks a gold finish ribbon (sparkle burst). 703.24 «قبل عقلك» the blue thinker is still asleep — a «…» bubble over him",
+   "beats": [
+    697.96,
+    699.3,
+    700.6,
+    702.16,
+    703.24
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 703.85,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "the head window grows to fill the frame — MindWorld violet, the race track. 703.86 «وبعدها» the blue THINKER jolts awake and sits up, glasses askew (ding) — visible at once. 705.60 «عقلك الواعي» cyan NPill «عقلك الواعي» (48) under him. 707.22 «يحاول يفهم» he looks around: gold footprints and the snapped gold tether glowing on the track (pops). 708.12 «ويسأل» Bubble «ليش رجعت فجأة؟» (64) from him",
+   "beats": [
+    705.6,
+    707.22,
+    708.12
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 708.8,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "fallback": "filing-cabinet is in el/ (copied from v1)",
+   "note": "close on the thinker at a little desk, the filing-cabinet (art) beside him — visible at once. 710.16 «وما يلقى جواب» he pulls a drawer open — EMPTY (dust puff) + a grey «؟» pops. 711.80 «أكيد لأني كنت أبي أنط» he scribbles a red wobbly sticky note and holds it up: «أكيد لأني كنت أبي أنط» (56, red, whisper-thin glitchy look) (scribble)",
+   "beats": [
+    710.16,
+    711.8
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 713.3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "note": "the track: the GOLD survival signal (a glowing gold beam with an arrow pointing BACK and a tiny step-back figure icon) arrives on a gold NeuronPath — visible at once. 714.28 «إشارة النجاة» gold NPill «إشارة النجاة» (48) on it. 715.24 the thinker slaps the red note over the gold label (paper slap) — the gold half-hidden under red. 715.82 «رغبة في القفز» the mislabelled signal glitches red (RGB split, glitch buzz) + a grey «؟» over the thinker",
+   "beats": [
+    714.28,
+    715.24,
+    715.82
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 716.75,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "quote",
+   "note": "THE STUDY TITLE: a glossy journal page (documentArt, w≈900, cyan glow) slides in, Jennifer's team (S8 looks) small behind it, nodding — visible at once; the red note from S17 is pinned to the page's corner. 718.62 «اسم يلخص» a gold underline draws across the page. The title prints on the page word by word (GlowText size 72, two lines): «الرغبة في القفز» white 719.92 · «تؤكد» white 721.28 · «الرغبة في» white 721.88 · «الحياة» gold 722.36. 722.36 the red note falls off the corner and the gold signal icon glows (shimmer)",
+   "beats": [
+    718.62,
+    719.92,
+    721.28,
+    722.36
+   ],
+   "host": [
+    {
+     "at": 716.85,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the study title"
+    },
+    {
+     "at": 720.1,
+     "pose": "point",
+     "why": "points at the title as it prints"
+    },
+    {
+     "at": 722.75,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 722.75,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "back on the BUILT bridge: YouPerson upright, stepped back, safe and calm — visible at once. 723.01 «الصوت» a faint red whisper wave drifts in once more. 724.24 «الجسر» it bends into a thin red arrow pointing toward the railing. 724.66 «مو صوت يدفعك» a big gold ✖ slams over the red arrow (thump) — it shatters into sparks",
+   "beats": [
+    723.01,
+    724.24,
+    724.66
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 725.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "signature": true,
+   "idea": "the padlocked socket from the hook gets its answer: the red 'jump' whisper turns into a gold heartbeat that pulses through the whole brain and becomes a heart — «أنا أبي أعيش»",
+   "ok": "v2 re-makes v1's script (COMMON: keep the ideas that worked) — the heartbeat payoff on the board is kept on purpose",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "★ SIGNATURE (brief). BrainBoard focus [{at 725.95, n 10, zoom 1.8}] (socket 10 big, lower-left). Carry: the red whisper sparks from S19 fly into socket 10 (visible at once). 725.98 «هو صوت جسمك» the red wave turns GOLD and stretches into a HEARTBEAT line (ECG) running along the nerve line to the brain (shimmer). 727.28 «يصرخ» two big beats (727.28 · 727.70): the line spikes and the whole brain pulses gold with each (heartbeat thump ×2, rings). WordPop (size 150, top-right, clear of socket 10): «أنا» white 727.72 · «أبي» white 728.12 · «أعيش» gold 728.55. 728.45 item 10 HEART (code-drawn glossy gold heart, beating) SNAPS into socket 10 (board.json items[9].at = 728.45) + RevealRing tail + name NPill «نداء الفراغ» (48). No «خلل؟» tag (noTag)",
+   "beats": [
+    725.98,
+    727.28,
+    727.72,
+    728.45
+   ],
+   "host": [
+    {
+     "at": 726.05,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents the answer on the board"
+    },
+    {
+     "at": 728.2,
+     "pose": "joy",
+     "why": "«أنا أبي أعيش»"
+    },
+    {
+     "at": 728.85,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "start": 728.85,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "CALM: a BUILT warm evening living room (RoomWorld warm: a sofa, a floor lamp, a wall clock, a window, a small framed bridge picture on the wall). YouPerson sits on the sofa edge (sit), calm and upright — visible at once. 729.66 «هالأفكار» a thin light-grey wisp drifts by his head (soft whoosh). 730.96 «بشكل مستمر» the wall clock's hands spin round fast (whirr) and the wisp returns with each turn. 731.91 «في أي وقت» the window flips sun → moon (swish). 732.88 «مو بس فوق مكان عالي» the framed bridge picture dims — the wisp is here, at home. Nothing dark or sad: the warm light stays",
+   "beats": [
+    729.66,
+    730.96,
+    731.91,
+    732.88
+   ]
+  },
+  {
+   "id": "S22",
+   "start": 734,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "out": {
+    "kind": "match"
+   },
+   "ok": "the board visit of C11 is S20 (snap #10 at 728.45); the voice's advice line follows it and C12 opens on the board at 737.80",
+   "note": "KIND ADVICE: the same room grows WARMER — the floor lamp glows gold, a warm light pool. 734.06 «فهذا موضوع ثاني» a trusted friend (man + ghutra, warm gold rim) sits down beside him (visible at 734.05). 735.40 «يستاهل تكلّم» they turn to each other — soft «…» speech bubbles between them (pop), the grey wisp dissolves into gold sparkles (warm shimmer). 736.46 «أحد تثق فيه» white NPill «أحد تثق فيه» (48) over the friend. 737.45 «أو مختص» a kind specialist (woman, labcoat, clipboard, warm rim) smiles and waves from a lit doorway + white NPill «مختص» (48)",
+   "beats": [
+    735.4,
+    736.46,
+    737.45
+   ]
+  }
+ ]
+}

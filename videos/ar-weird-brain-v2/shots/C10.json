@@ -1,0 +1,385 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 571.82,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C09's board camera — one continuous board visit): BrainBoard (board.json, #1–#8 snapped with tags). brainCamT focus n=9 at 571.82 (eased travel from socket 8, 0.6 s). titleAt 571.82: socket 9 glows indigo #7F8CFF «؟» + ring pulse. WordPop (size 130, bottom band y≈965): «الإحراج» white 572.15 · «الليلي» gold 573.02. flyOut 573.30",
+   "beats": [
+    573.02
+   ],
+   "host": [
+    {
+     "at": 572.2,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents socket 9"
+    },
+    {
+     "at": 573.4,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 573.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "bedroom-2am missing → the S3 BUILT bedroom wide (RoomWorld navy, moon window, bed, nightstand)",
+   "note": "PLATE OPENER (3.4 s): PlateWorld look=\"natural\" bg/bedroom-2am.jpg (Remotion <Img>, slow push 1.0 → 1.07) + PlateFx dust (very light). alarm-clock (art, h≈150) glowing on the nightstand side, placed to sit on the plate's furniture — visible at once (tick-tock). 574.10 «2» gold NPill «الساعة 2 الفجر» (56) above the clock. 575.05 «الأنوار طافية» the room light drops (dim overlay 0.4 s, switch click) — only the moon window + the clock glow stay",
+   "beats": [
+    574.1,
+    575.05
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 576.8,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "BUILT bedroom: RoomWorld night variant (navy wall, a window with the moon, a drawn bed with pillow + blanket, the nightstand with the alarm-clock art). YouPerson lies in bed (lie) — visible at once; the blanket rises and falls slowly. 576.88 «مرتاح» a soft content sigh, warm moon light on him. 578.36 «بديت تغفى» three soft drifting dots «…» rise from his head + the camera eases in (NO letter z). 579.12 «وفجأة» a red flicker crackles inside his dark head (glitch) — the dots pop",
+   "beats": [
+    578.36,
+    579.12
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 580.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "fallback": "film-clapper is in el/ (copied from v1)",
+   "note": "THE 2 AM DOCUMENTARY — MemoryReel projector mode: the room goes black; YouPerson's silhouette in bed bottom-left foreground (blanket to the chin) visible at once. 580.50 «يعرض» a projector beam switches on from behind his head onto a big screen on the wall (TV-on click + hum). 581.22 «وثائقي» red pill «وثائقي» (48) on the screen's top edge + film-clapper (art, h≈120) claps in its corner (clap). 581.80 «الموقف» the screen plays a BUILT classroom (ClassroomFront, warm): the teacher (woman + hijab + glasses, gold rim) at the chalkboard, a small child in a teal hoodie (YouPerson look, child size) raises his hand. 583.68 «ماما» Bubble «ماما» (64) from the child to the teacher — 5 classmates (StoryCrowd) turn and laugh (shake, laugh). 584.22 «ثالث ابتدائي» white NPill «ثالث ابتدائي» (48) under the screen",
+   "beats": [
+    580.5,
+    581.22,
+    581.8,
+    583.68,
+    584.22
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 585,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "fallback": "cash-register missing → drawn boxy cash register with a gold drawer + receipt (hero finish)",
+   "note": "the same screen, closer: it flicks (channel-change static 0.15 s) to the next episode. 585.92 «الكاشير» a cashier (cap + vest, gold rim) behind a cash-register (art) hands a bag to grown-up YouPerson. 586.70 «بالعافية» Bubble «بالعافية» (64) from the cashier. 587.92 «وانت بعد» Bubble «وانت بعد» (64) from YouPerson. 588.52 «بعد» the whole screen flashes RED (cringe glitch), the cashier freezes with a grey «؟»",
+   "beats": [
+    585.92,
+    586.7,
+    587.92,
+    588.52
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 588.7,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "back in bed, lit only by the red screen glow (visible at once). 589.60 «في الفراش» he tosses (toss 0 → 1 → 0, blanket rustle ×2). 590.64 «تدفن نفسك» he pulls the blanket over his head — a lump under the blanket — and drags the pillow on top of it (comic, rustle)",
+   "beats": [
+    589.6,
+    590.64
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 591.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "outside: BUILT apartment block facade at night (NightCity front building: a grid of 12 windows, all dark and asleep, a crescent moon) — his window (centre) glows red, visible at once. 592.02 «موقف صار» a CalendarCard (kit) pops by his window, pages flip back fast (flutter) → white NPill «قبل 12 سنة» (48) at 592.88. 593.68 «ومحد متذكره» two neighbouring windows light softly: the teacher (hijab silhouette) and the cashier (cap silhouette) sleep peacefully (soft «…» dots). 594.58 «غيرك» only his window flickers red — the camera pushes to it",
+   "beats": [
+    592.88,
+    593.68,
+    594.58
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 594.9,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "note": "close on YouPerson peeking out from under the blanket (visible at once). 595.00 «ليش الليل بالذات؟» a gold «؟» pops over his head. 595.90 HeadPortal (dur 0.9) → the DAY ROAD in his mind: DayWorld bright, a road crossing the frame. 596.58 «النهار» the sun pops up. 598.02 «بالدوام» a car with a briefcase sign on its roof rolls in (honk). 598.68 «والجوال» a car with a phone sign. 599.46 «والناس» a bus full of little heads — the road JAMS (horns)",
+   "beats": [
+    595.9,
+    596.58,
+    598.02,
+    598.68,
+    599.46
+   ],
+   "host": [
+    {
+     "at": 595.05,
+     "spot": "peekRight",
+     "pose": "think",
+     "why": "«ليش الليل بالذات؟» — wonders with the viewer"
+    },
+    {
+     "at": 595.9,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 600.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "the same mind road, wider (visible at once). 600.24 «والذكريات» small RED memory cards (gold frames: the «ماما» classroom, the cashier) try to roll out of a side street onto the road. 602.32 «تنكتم» the traffic squashes them flat and shoves them back (thud ×2, horn). 603.67 «الليل» the sky sweeps to NIGHT (dusk wipe), the cars drive off. 605.48 «الطريق فاضي» the road is empty under street lamps. 605.90 «لها» the red cards roll out one by one onto the empty road toward the camera, glowing (whoosh)",
+   "beats": [
+    600.24,
+    602.32,
+    603.67,
+    605.48,
+    605.9
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 606.5,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "fallback": "brain-scan-monitor missing → drawn wall monitor with a glowing brain outline + wavy lines",
+   "note": "A STUDY AS A STORY: BUILT sleep lab: LabWorld (night variant) + a bed with sensor wires + brain-scan-monitor (art) on the wall. 606.52 «عالم النوم» the sleep scientist (man, labcoat, glasses, cyan rim) walks in (visible at once). 607.42 «الهولندي» a small Netherlands Flag (kit Flag horizontal red-white-blue) pops beside the monitor (swish). 607.94 «إيوس فان سومرين» white NPill «إيوس فان سومرين» (48) under him. 609.46 «تجربة عبقرية» a gold sparkle bursts over his head",
+   "beats": [
+    607.42,
+    607.94,
+    609.46
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 610.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "fallback": "karaoke-mic / headphones are in el/ (copied from v1)",
+   "note": "BUILT karaoke booth in the lab corner: a little stage, pink/cyan spotlights, the karaoke-mic (art) on a stand, a lyrics screen showing only bouncing note glyphs (no words) — visible at once. 611.03 «متطوعين» three volunteers (StoryPerson man/woman mix, cyan rim) walk in through the door one after another (footsteps). 611.96 «يغنون» the first grabs the mic and sings — note glyphs stream out (soft note pops, no melody). 613.02 «بدون ما يسمعون» headphones (art) pop onto their heads. 613.54 a red mute ✖ sign pops over the headphones — their notes go wobbly and crooked (off-key)",
+   "beats": [
+    611.03,
+    611.96,
+    613.02,
+    613.54
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 615.2,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "the booth, closer (visible at once). 615.88 «شغّل لهم» the scientist presses a big play button on a speaker — jagged off-key note waves blast out (squeal, soft). 616.32 «تسجيلاتهم» the volunteers cringe: hands over faces (facepalm), their rims flush RED, one hides behind the mic stand. 617.00 WordPop (size 110, top band y≈170): «إحراج» white 617.00 · «مصنوع» gold 617.76 · «في المختبر» white 618.22",
+   "beats": [
+    615.88,
+    616.32,
+    617,
+    617.76
+   ],
+   "host": [
+    {
+     "at": 617.1,
+     "spot": "peekRight",
+     "pose": "joy",
+     "why": "laughs at the lab-made cringe"
+    },
+    {
+     "at": 618.8,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 618.8,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "fallback": "brain-scan-monitor missing → drawn wall monitor",
+   "note": "BUILT lab bedroom at night: a volunteer asleep peacefully in the lab bed (sensors on his head), a tall glass SHAME TUBE beside the bed filled RED, the brain-scan-monitor on the wall showing a red hot spot, a window behind — visible at once. 620.00 «نومهم زين» cyan NPill «نومهم زين» (48) + a small moon. 620.72 «الإحراج» the red tube glows and bubbles. 621.98 «يخف في الصباح» the window fills with SUNRISE light (dawn sweep) and the red tube DRAINS low (drain gurgle). 624.06 «بان في صور المخ» the camera turns to the monitor; 624.64 its red hot spot cools to blue (shimmer)",
+   "beats": [
+    620,
+    620.72,
+    621.98,
+    624.06,
+    624.64
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 625.3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "note": "close on the sleeping volunteer's head (visible at once) → HeadPortal at 625.35 (dur 0.8) → MindWorld navy: the night drawn as a glowing HYPNOGRAM path (a stepped line going down and up across the frame, drawn on left → right). 626.72 «نوم حركة العين السريعة» the REM steps glow cyan + a big closed eyelid (drawn, glossy) with the eye darting underneath (motion lines) pops over that segment + cyan NPill «نوم حركة العين السريعة» (48)",
+   "beats": [
+    625.35,
+    626.72
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 628.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "fallback": "washing-machine is in el/ (copied from v1)",
+   "note": "the camera glides along the cyan REM segment into the WASHING MACHINE (art, HeroObject h≈470, x≈1060, glow #5AD0FF, shimmer) — visible at once. PARTS FIRST: 629.26 «جزء صغير في مخك» a tiny red glowing node pops above it, a red tube runs down into the drum, red drops drip (drip). 630.92 «يوقف» a valve on the tube turns shut (clunk) — the drip stops. 632.58 «النورأدرينالين» white NPill «النورأدرينالين» (48) on the tube, then the tube greys out. 633.10 the «ماما» memory card (gold frame, a RED FLAME on it, chained to the flame) floats in behind the drum's glass",
+   "beats": [
+    629.26,
+    630.92,
+    632.58,
+    633.1
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 633.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "signature": true,
+   "idea": "inside the sleeping brain a washing machine takes the burning «ماما» memory: the chain to its red flame snaps, the red swirls down the drain, and the same picture floats out calm and blue",
+   "ok": "v2 re-makes v1's script (COMMON: keep the ideas that worked) — the washing-machine signature is kept on purpose, now with the scene BUILT",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "★ SIGNATURE (brief). fg = the round glass door (~45 % of frame); mid = the «ماما» card chained to its red flame (visible at once); bg = navy MindWorld. Camera slow push 1.0 → 1.2, small pull-back on the payoff. 633.86 «يفك الارتباط» the chain SNAPS (clink), the drum spins — blue water swirling (swirl). 635.64 «والشعور» the red bleeds out of the picture into the water and spirals down a glowing drain (gurgle) — the picture stays whole. PAYOFF 636.64 «الذكرى تبقى» the door swings open and the SAME picture floats out CLEAN in calm blue light, gold frame shining (RevealRing, shimmer) + white NPill «الذكرى تبقى» (48). 637.96 «بس الحرقة تروح» the last red ember drops off and puffs into steam (hiss), cool blue sparkles",
+   "beats": [
+    633.86,
+    635.64,
+    636.64,
+    637.96
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 638.75,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "fallback": "alarm-clock is in el/",
+   "note": "the same machine, wider (visible at once). 638.76 «أما اللي نومهم متقطع» a second card (the cashier, red flame) goes in, a cycle bar on the machine's panel fills. 639.80 «متقطع» an alarm-clock (art) jolts in top-left and RINGS (ring) — the machine judders and STOPS, the bar freezes and cracks (thump). 641.66 «ما تكتمل» the door pops open: the card comes out still RED and burning (whoosh). 643.24 «يظل يعيد نفسه» a red ⟳ loop track pulls it round and back into the drum, again (loop swish ×2)",
+   "beats": [
+    639.8,
+    641.66,
+    643.24
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 644.25,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "note": "HeadPortal reverse at 644.25 → YouPerson asleep, calm, in the BUILT bedroom (S3), visible at once. 645.02 «مو بس راحة» white NPill «راحة» (48) above the bed; 645.60 it is pushed aside (slide). 645.74 «النوم حرفياً» the camera pulls back: his round dark head glows blue like the machine's round door (ring match). WordPop (size 130, top band y≈170): «النوم» white 645.74 · «غسالة» gold 647.04 · «للمشاعر» white 647.60",
+   "beats": [
+    645.02,
+    645.74,
+    647.04,
+    647.6
+   ],
+   "host": [
+    {
+     "at": 647.1,
+     "spot": "peekLeft",
+     "pose": "wow",
+     "why": "sleep is literally a washing machine"
+    },
+    {
+     "at": 648.3,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 648.3,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "THE JOKE: in bed, the red «ماما» card hovers over him buzzing like a mosquito (visible at once). 648.90 «والحل العلمي» he swats at it (swat swish ×2) + gold NPill «الحل العلمي» (48) top. 650.42 «يطاردك» the card dives at him again (zip)",
+   "beats": [
+    648.9,
+    650.42
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 650.5,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "ok": "a 1.5 s board beat that runs straight on into C11's board title (one 3.5 s board visit)",
+   "note": "BOARD (return): BrainBoard, brainCamT focus n=9 (eased). 650.55 the red «ماما» card flies in and buzzes over socket 9 (visible at once). 650.92 «إنك تنام» the MOON icon (draw 'moon') flies out of the brain. 651.25 «تنام» item 9 SNAPS into socket 9 ON TOP of the card (board.json items[8].at = 651.25; pressIn, thump, indigo ring pulse, nerve flash, name NPill «الإحراج الليلي» (48)) — the card flattens under it and turns blue (hiss). 651.6 «عليه» red mini «خلل؟» tag (tagAt 651.6). The board camera continues into C11",
+   "beats": [
+    650.92,
+    651.25,
+    651.6
+   ],
+   "host": [
+    {
+     "at": 650.55,
+     "spot": "smallRight",
+     "pose": "viewer",
+     "why": "winks: sleep on it"
+    }
+   ]
+  }
+ ]
+}

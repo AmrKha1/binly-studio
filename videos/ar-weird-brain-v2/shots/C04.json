@@ -1,0 +1,362 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 158.7,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C03's board camera): BoardStage {...board} — #1, #2 snapped with red tags. Focus n 3 at 158.70 (eased travel from socket 2, 0.8 s). titleAt 158.70: socket 3 glows pink #FF6FB5 «؟» + ring pulse. WordPop (size 130, bottom band y≈960): «الأغنية» white 159.00 · «العالقة» GOLD 159.75 (measured «الأغنية» 159.10). flyOut 160.15",
+   "beats": [
+    159,
+    159.75
+   ],
+   "host": [
+    {
+     "at": 160.25,
+     "off": true,
+     "why": "AZTIKA carries over from C03's shrug, then leaves for the supermarket"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 160.25,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "note": "THE SUPERMARKET (BUILT — reused S3, S17): two rows of store-shelf (art; fallback: drawn shelves with rows of coloured box blocks, cyan edge light) in one-point perspective toward a glowing back wall, a shiny floor with cyan light pools, ceiling-speaker (art h≈170, top right x≈1350, y≈150; fallback: drawn round white speaker on a rod), hanging price-tag strips (no letters). YouPerson pushes the shopping-cart (art; fallback: drawn chrome cart) down the aisle (walk, move() x 1350 → 950, 2.5 s) — visible at frame 0. 160.65 «إعلان» the speaker pulses and a wavy ribbon of PINK note glyphs (♪) pours out over the aisle. 161.36 «عشر ثواني» a thin ring timer fills once around the speaker + white NPill «عشر ثواني» (52) under it. 162.95 «وبس» click — the ribbon stops; ONE pink note keeps drifting down toward his head",
+   "beats": [
+    160.65,
+    161.36,
+    162.95
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 163.55,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "PUNCH-IN on his head (punchT 0.5 s, same aisle). 163.62 «هذا كان» the note slips into his ear (slurp). 164.80 «يوم» the picture fades to an OLD-PHOTO sepia with a white photo border + soft vignette (the comic 'good old days' frame). 165.45 «بسلام» a white dove silhouette flies up out of the frame (wing flaps)",
+   "beats": [
+    164.8,
+    165.45
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 165.8,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close, YouPerson side profile (head ≈ 40 % of frame height) on a pink/cyan aisle BOKEH (code). 165.84 «الإعلان» the head turns see-through (glowing outline, dark glass inside). 166.78 «ساكن» inside it a tiny house with a lit window and a doormat pops up (pop), a pink note on the doorstep. 167.25 «راسك» the notes start orbiting in a loop ring ⟳ inside the head (swish)",
+   "beats": [
+    166.78,
+    167.25
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 167.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "list",
+   "note": "THREE tall rounded panels (w≈560, h≈820, gold rim) slide in RIGHT → LEFT, each a small BUILT world with YouPerson and the SAME pink note ring orbiting his head: 167.72 «يعيد نفسه» the ring glows. 168.72 «تسوق» RIGHT panel: the aisle + cart, he walks. 169.78 «تذاكر» MIDDLE panel: a desk with desk-lamp (art; fallback drawn) + book-stack (art; fallback drawn), he sits writing. 170.78 «تحاول تنام» LEFT panel: a dark navy bedroom, he lies in bed (lie). 171.30 «تنام» he pulls the blanket over his head (toss) while the ring orbits faster",
+   "beats": [
+    168.72,
+    169.78,
+    170.78,
+    171.3
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 171.7,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "note": "REVEAL on pink/violet Rays: 171.72 «بالألماني» a small Flag of Germany (kit Flag: black/red/gold) + white NPill «بالألماني» (48) top right (y≈170). 172.95 «دودة» a giant drawn EAR (stylised, glowing pink outline, x≈1180, h≈460) — the EARWORM wiggles out of it: a glossy pink worm made of note-head segments (HeroObject draw, hero finish, two tiny glowing dot eyes, no mouth) + RevealRing (pink); WordPop (size 130, y≈900): «دودة» GOLD 172.98 · «الأذن» white 173.40. 173.80 «والعلماء» a small lab tag on a string swings onto the worm. 175.15 «صور موسيقية» white NPill «صور موسيقية لا إرادية» (48) slides in under the WordPop",
+   "beats": [
+    172.95,
+    173.4,
+    173.8,
+    175.15
+   ],
+   "host": [
+    {
+     "at": 171.8,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the earworm"
+    },
+    {
+     "at": 173.45,
+     "pose": "wow",
+     "why": "a worm in your ear"
+    },
+    {
+     "at": 175.2,
+     "pose": "point",
+     "why": "points at the scientific name"
+    },
+    {
+     "at": 177,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 177,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "spoken": "أكثر من 90%",
+   "note": "THE SURVEY (BUILT street): NightCity at evening + a sidewalk with a street lamp pool and a shop front glowing pink. A SURVEYOR (StoryPerson woman, hijab, clipboard, cyan rim, h≈420, x≈1400) stands on the sidewalk, passers-by walking behind. 177.36 «استطلاع» she stops a passer-by, holds out her clipboard + a tiny «؟» bubble (paper swish). 178.26 «أكثر من» white NPill «أكثر من» (52) at centre top (y≈200). 179.06 «90%» CountNumber 90 with «%» (gold, size 170, y≈380)",
+   "beats": [
+    177.36,
+    178.26,
+    179.06
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 179.95,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "count",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "same street, the camera eases left: 180.12 «الناس» a line of 10 passers-by (StoryPerson mix — man, woman, oldMan, student, sheikh, worker; cyan rim, h≈300) stops along the sidewalk (StoryCrowd). 180.54 «تعلق» pink note rings pop over 9 of them one by one RIGHT → LEFT (ticks) — the 10th stays plain (the picture of 90 %). 181.48 «أغنية» the 9 bob their heads to the same loop. 181.90 «مرة في الأسبوع» white NPill «مرة في الأسبوع على الأقل» (48) under the line",
+   "beats": [
+    180.54,
+    181.48,
+    181.9
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 183.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "mystery",
+   "note": "a pink spotlight on a dark stage: 183.42 «الحل؟» (measured 183.50) a gold MysteryBox «؟» (size 260) drops into the light (boom). 184.12 «لا تضحك» the box rattles once (hush). 184.82 «علكة» (measured 184.93) Flash 0.5 + the box bursts open → HeroObject chewing-gum (art, h≈420, glow #5BE38A, enter zoom) + RevealRing (green)",
+   "beats": [
+    184.12,
+    184.82
+   ],
+   "host": [
+    {
+     "at": 183.45,
+     "spot": "peekRight",
+     "pose": "sure",
+     "why": "«لا تضحك» — straight face before the joke answer"
+    },
+    {
+     "at": 184.95,
+     "pose": "you",
+     "why": "grins at the viewer: gum!"
+    },
+    {
+     "at": 185.45,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 185.45,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "BEAMAN'S LAB (BUILT): LabWorld (beige light lab) + a lab table with three pairs of headphones (art, small) and a small speaker, a whiteboard with drawn note squiggles (no letters). 185.48 «الدكتور» (measured 185.50) the scientist (StoryPerson scientist, labcoat + glasses, cyan rim, clipboard) walks in from the right (move()). 186.12 «فيل بيمان» white NPill «فيل بيمان» (52) under him. 186.90 «جامعة ريدينغ» white NPill «جامعة ريدينغ» (48) above-left. 187.58 «البريطانية» a small Flag of Britain pops beside that pill (kit Flag; if no UK flag: a NightMap inset of Britain with a gold pin) (swish). 188.66 «تجربة» the headphones on the table glow + a HoloRing lights under them",
+   "beats": [
+    186.12,
+    186.9,
+    187.58,
+    188.66
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 189.1,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "note": "same lab, wider. 189.18 «سمّع الناس» six volunteers (StoryPerson man/woman mix, cyan rim) sit along the long lab table (sit), headphones on. 189.96 «أغاني لاصقة» pink note rings orbit their heads, with a sticky honey-like sheen. 190.84 «ونص منهم» a gold divider line drops between them: 3 | 3. 191.72 «مضغوا علكة» the RIGHT three get a chewing-gum chip popping over them, their jaws bob (chew) + green NPill «علكة» (48) over the right group",
+   "beats": [
+    189.96,
+    190.84,
+    191.72
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 192.8,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "compare",
+   "note": "THE RESULT, on the people: the camera pushes to the two groups (left: no gum, right: gum). Beside each group a slim song-meter of 3 stacked pink segments (h≈420) — support only, the rings on their heads carry it. 192.80 «النتيجة» both groups' note rings spin up. 194.20 «مضغوا العلكة» the gum group glows green. 195.32 «يسمعون» notes pulse up both meters. 196.84 «أقل» the gum group's rings lose a THIRD of their notes (an arc fades) and the meter's top segment cracks off and drops out of frame (thump) — a dashed outline marks the gap. 198.02 «الثلث» gold NPill «أقل بمقدار الثلث» (56) pops beside the gap",
+   "beats": [
+    194.2,
+    195.32,
+    196.84,
+    198.02
+   ],
+   "host": [
+    {
+     "at": 192.9,
+     "spot": "sideLeft",
+     "pose": "present",
+     "why": "presents the result"
+    },
+    {
+     "at": 196.9,
+     "pose": "wow",
+     "why": "a third less"
+    },
+    {
+     "at": 198.45,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 198.45,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "the DIVE: YouPerson close (waist-up, head y≈360) on the pink/cyan aisle bokeh, the pink note ring orbiting his head. 198.46 «ليش؟» a gold «؟» pops over his head. 199.10 «لأن» HeadPortal at 199.10 (dur 0.9, x 960, y 360, r≈110) → MindWorld (tone teal, pink accents). 200.30 «تشتغل» in the centre the pink NOTE LOOP (a glowing ring of notes) spins up, playing",
+   "beats": [
+    199.1,
+    200.3
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 201.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "the camera follows the loop down to a TINY THEATRE STAGE in the mind (a glowing wooden stage, a red curtain edge, a spotlight, a music stand with a pink note sheet). 201.22 «عضلات الكلام» the spotlight snaps on (clunk). 202.90 «اللسان» a cute pink TONGUE (drawn, rounded, glossy, no face) rises on the stage + white NPill «اللسان» (48). 203.80 «والفك» a glowing JAW (drawn arch of teeth + jaw bone, white with gold rim, no face) rises beside it + white NPill «الفك» (48). 204.28 «تشتغل معها» the note loop passes over them and they BOB in sync; glowing mouth BARS (equaliser bars) rise and fall between them",
+   "beats": [
+    202.9,
+    203.8,
+    204.28
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 205.4,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "same stage, closer. 205.76 «خفيف جداً» a dimmer knob at the stage edge turns down — the bars shrink to tiny flickers. 207.38 «تدندن» tiny hum notes float up from the tongue. 208.22 «بصمت» a mute sign (speaker with a slash, drawn) pops over the stage while the tiny bars keep dancing. 208.68 «بدون ما تحس» the camera pulls back: the whole stage sits inside the glowing outline of YouPerson's head (side view) — his lips stay closed (a calm gold line)",
+   "beats": [
+    205.76,
+    207.38,
+    208.22,
+    208.68
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 209.55,
+   "custom": true,
+   "mode": "scene",
+   "size": "close",
+   "device": "story",
+   "idea": "the tongue and jaw secretly rehearse the stuck song on a tiny stage inside your head — a stick of gum lands and jams the rehearsal",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "ok": "v2 replaces v1 (the same script, re-made): the gum-jams-the-rehearsal idea is kept on purpose (PLANNER: keep the ideas that worked)",
+   "note": "★ SIGNATURE (brief). Back in on the stage, slow push to the jaw 1.0 → 1.25. fg = the music stand + pink note sheet; mid = tongue + jaw under the spotlight; bg = the note loop ring + MindWorld. 209.56 «والعلكة» a green chewing-gum stick drops onto the stage (plop). 210.24 «تشغّل» the jaw CHOMPS big on it (chomp ×3), the tongue wrestles it. PAYOFF 211.40 «فتخرّب» the mouth bars scramble out of sync and flash red (glitch), notes stick to the gum in stretchy strands, the music stand topples (clatter). 212.74 «البروفة» the loop ring loses a third of its notes (an arc fades) and slows",
+   "beats": [
+    210.24,
+    211.4,
+    212.74
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 213.65,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "HeadPortal reverse at 213.65 → back in the BUILT supermarket aisle (S2's set), YouPerson close by his cart, chewing (chew). 213.98 «الحل العلمي» he pulls a gum pack (chewing-gum art, h≈170) from his pocket — gold sparkle. 214.88 «لأغنية ما تبي تطلع» the pink note-worm peeks out of his ear, sees the gum, gasps and shrinks back in. 216.50 «علكة» he holds the pack up to the camera (move, eased). 216.78 «بريالين» a gold price tag NPill «بريالين» (60) swings onto the pack (coin ching)",
+   "beats": [
+    213.98,
+    214.88,
+    216.5,
+    216.78
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 216.95,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "out": {
+    "kind": "whoosh"
+   },
+   "ok": "a 0.3 s board beat: the voice runs on to 217.38 and C05's spoken title starts 217.74 (measured) — the board visit reads as one 0.8 s beat that continues into C05's board title (same camera)",
+   "note": "BOARD (return): BoardStage, focus n 3. Item 3 at 217.00: the headphones icon flies from the brain and SNAPS into socket 3 (pressIn, thump), pink ring pulse, nerve flash, name NPill «الأغنية العالقة» (48). tagAt 217.22: the red mini «خلل؟» hangs on socket 3. The board continues into C05 (same camera)",
+   "beats": [
+    217,
+    217.22
+   ],
+   "host": [
+    {
+     "at": 216.98,
+     "spot": "smallRight",
+     "pose": "you",
+     "why": "grins at the viewer: a 2-riyal cure"
+    }
+   ]
+  }
+ ]
+}

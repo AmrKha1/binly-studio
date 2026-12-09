@@ -1,0 +1,394 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "start": 497.98,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "drift": false,
+   "note": "BOARD (title, continues C08's board camera): BrainBoard (board.json — #1–#7 snapped with red tags, #10 padlocked). brainCamT focus n=8 at 497.98 (eased travel from socket 7, 0.6 s). titleAt 497.98: socket 8 glows cyan #5AD0FF «؟» + ring pulse. WordPop (size 130, bottom band y≈965, clear of the sockets): «الديجافو» gold 498.05. flyOut 499.05",
+   "beats": [],
+   "host": [
+    {
+     "at": 498.35,
+     "spot": "smallRight",
+     "pose": "present",
+     "why": "presents socket 8"
+    },
+    {
+     "at": 499.2,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 499.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "flow": "plate",
+   "fallback": "new-place missing → the S3 BUILT lantern hall (RoomWorld warm dusk + two drawn hanging lanterns + arched doorway + patterned rug) wide",
+   "note": "PLATE OPENER (≤ 3.2 s): PlateWorld look=\"natural\" bg/new-place.jpg (Remotion <Img>, slow push 1.0 → 1.08 from the right) + PlateFx dust (light). YouPerson walks in from the right edge (walk, visible at 499.20, move() x 1500 → 1150, feet on the plate's floor). 500.20 «لأول مرة» gold NPill «لأول مرة» (48) top right (y≈170). 501.74 «وفجأة» he STOPS mid-step (walk → idle) and the plate's light gives one soft BLUE pulse",
+   "beats": [
+    500.2,
+    501.74
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 502.4,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "BUILT lantern hall (code, the plate's colours): RoomWorld warm dusk + two drawn hanging lanterns (warm gold glow, gentle sway) + an arched doorway behind + a patterned rug. YouPerson waist-up at x≈1100 (visible at once). 502.46 «يجيك الإحساس» a BLUE double-exposure ripple sweeps over him (shimmer): a translucent blue copy of him separates 30 px to the left and breathes out of sync. 503.64 «انت عشت» WordPop (size 120, top band y≈170, right=1780): «عشت» white 504.02 · «هاللحظة» white 504.48 · «قبل» gold 504.96 + a thin blue ⟳ ring spins around his head (swish)",
+   "beats": [
+    502.46,
+    504.02,
+    504.96
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 505.15,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "compare",
+   "note": "MemoryReel (shared) replay: two episode screens side by side (each w≈720, gold rim): RIGHT white title pill «الحين», LEFT grey pill «قبل» (slightly blue-sepia). replayAt 505.20: the ⟳ loop icon between them (swish). children = the S3 hall drawn small, YouPerson standing by the lantern. The SAME thing happens in BOTH at the SAME frame: 505.54 «الكلام» a «…» speech bubble pops by his head; 506.70 «الإضاءة» the lantern flares gold; 507.90 «الصوت» a sound ring pulses out of the doorway (soft chime)",
+   "beats": [
+    505.54,
+    506.7,
+    507.9
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 508.45,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "the BUILT hall (S3), YouPerson full body at x≈1250 (visible at once). 508.54 «وتحس» a translucent BLUE GHOST of him steps out of him and walks two steps ahead to the left (move(), eased). 509.64 «تعرف» the ghost stops and turns its head to the doorway. 510.56 «بعد ثانيتين» a small gold ring timer + white NPill «بعد ثانيتين» (48) above the ghost (tick); the real him walks into the ghost's footprints and makes the SAME head turn. 511.60 «يختفي» the ghost dissolves into blue sparks (puff), the light returns plain. 512.60 «مخبوص» he scratches his head (think) — three grey «؟» circle his head (wobble)",
+   "beats": [
+    509.64,
+    510.56,
+    511.6,
+    512.6
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 513.25,
+   "custom": true,
+   "mode": "data",
+   "size": "medium",
+   "device": "choice",
+   "spoken": "ثلثين",
+   "note": "QUIZ 1 — AZTIKA asks the viewer. NightSky + GridFloor + Rays cyan (slow). AZTIKA pops in sideLeft at 513.25 (first element). WordPop (size 110, top band y≈160, right=1800): «كم» 513.30 · «واحد» 513.45 · «جرّبه؟» gold 513.60. ChoiceCards (kit) — three «؟» cards (w≈300, h≈330, gold rim) at x 1640 / 1270 / 900, y≈580, pop right → left 513.50/513.62/513.74 (ticks) and flip at 513.85 to their content: 3 small faceless people (heads-and-shoulders): card A 1 lit cyan + 2 dim grey · card B 2 lit + 1 dim · card C 3 lit. NO digits on the cards. A gold «؟» TIMER ring (r≈60, x 1270, y≈330) sweeps empty 513.80 → 515.15 with a tick every 0.33 s (the guess beat). 515.22 «ثلثين» card B slams a gold ✔ (Mark) + Flash 0.35 + RevealRing; A and C dim and drop 30 px; the question flies out and WordPop (size 130, y≈160): «ثلثين» gold 515.22 · «البشر» white 515.74. 516.10 «جربوه» the two lit people in card B get small blue ⟳ marks",
+   "beats": [
+    513.5,
+    513.85,
+    515.22,
+    515.74,
+    516.1
+   ],
+   "host": [
+    {
+     "at": 513.25,
+     "spot": "sideLeft",
+     "pose": "think",
+     "why": "asks the viewer: how many people felt it?"
+    },
+    {
+     "at": 515.25,
+     "pose": "wow",
+     "why": "two thirds of people!"
+    },
+    {
+     "at": 516.6,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 516.6,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "story",
+   "note": "SunsetWorld (skyline town, history light): three StoryPeople of three eras walk right → left in a row (walk, move(), visible at 516.60): an oldMan in a robe with a lantern and cane, an arabMan in thobe + ghutra holding a scroll, a man in a modern hoodie holding a phone. 517.40 «التاريخ» the sunset sky shifts a shade (time passing, soft swish). 517.84 «فسرته» a thought bubble «؟» pops over each in turn (pop ×3, 0.15 s apart)",
+   "beats": [
+    517.4,
+    517.84
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 518.75,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "lineup",
+   "note": "QUIZ 2 — the old answers. Rays violet + GridFloor. AZTIKA sideLeft (pop at 518.75). Lineup (kit) three round frames r≈150 at x 1640 / 1270 / 900, y≈520, label under each (56): 518.86 «حلم» — YouPerson asleep with a cloud dream-bubble + crescent; 520.24 «حياة سابقة» — YouPerson with a translucent gold-rim pharaoh StoryPerson standing behind him; 521.48 «خلل في المصفوفة» — YouPerson built of green glowing squares, RGB-split glitch, falling green 0/1 digit columns (digits only). 522.78 «العلم يقول» red ✖ slams on each (thump ×3: 522.85 / 523.00 / 523.15). 523.46 «شي ثاني» a cyan glowing «؟» disc with a tiny labcoat icon rises under the middle frame (y≈860, ding)",
+   "beats": [
+    520.24,
+    521.48,
+    522.85,
+    523.46
+   ],
+   "host": [
+    {
+     "at": 518.8,
+     "spot": "sideLeft",
+     "pose": "list",
+     "why": "counts the old explanations"
+    },
+    {
+     "at": 521.6,
+     "pose": "shrug",
+     "why": "the matrix joke"
+    },
+    {
+     "at": 523.2,
+     "pose": "sure",
+     "why": "science says something else"
+    },
+    {
+     "at": 524,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 524,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "fallback": "desk-lamp / book-stack missing → drawn brass desk lamp with a warm cone + three drawn books (hero finish)",
+   "note": "A STUDY AS A STORY: BUILT study (RoomWorld warm + StoryTable with desk-lamp (art) and book-stack (art)). Anne Cleary (StoryPerson scientist: woman, long hair, glasses, labcoat, cyan rim) stands by the table beside a little 3D ROOM MODEL under a cloth (a doll-house diorama) — visible at 524.00. 524.68 «آن كليري» white NPill «آن كليري» (48) under her. 525.72 «تفسير» she lifts the cloth off: the diorama = an open box room with an arched door, a floor lamp, a table, a window (RevealRing small, swish). 527.76 «لما يكون المكان الجديد» the camera pushes into the diorama (scale 1 → 1.6, eased 0.45 s) — it becomes the full room of S10",
+   "beats": [
+    524.68,
+    525.72,
+    527.76
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 528.2,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "compare",
+   "idea": "a forgotten room's floor plan slides over the new place and locks onto it in gold — the old furniture blows away, only the familiar shape stays",
+   "fallback": "cafe-table-set missing → drawn round café table with two chairs (hero finish)",
+   "note": "★ SIGNATURE (brief). BUILT new place (from S9's push): RoomWorld warm — arched door LEFT, cafe-table-set (art) left-centre, a drawn floor lamp centre, a window RIGHT; YouPerson stands centre (visible at once). Camera slow push 1.0 → 1.08. 528.74 «الجديد» gold dashed outlines trace the new room's layout (door / table / lamp / window as dashed boxes, DashedFrame-style, draw-on 0.4 s). 529.30 «يشبه في ترتيبه» a FADED sepia-grey MEMORY ROOM (an old living room: sofa, standing lamp, door, window — DIFFERENT furniture, SAME places) slides in from the left as a translucent layer (film grain, round vignette) with its own grey dashed outlines. PAYOFF 530.40 «مكان زرته قبل» the two layouts snap together — the outlines LOCK GOLD one by one (door, table, lamp, window: ding ×4 rising, 0.12 s apart) + white NPill «مكان زرته قبل» (48) top band. 531.68 «ونسيته تماماً» the memory room's furniture blows away to the left as grey dust (whoosh) — ONLY the gold layout lines stay glowing around the new room",
+   "beats": [
+    528.74,
+    529.3,
+    530.4,
+    531.68
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 532.6,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "YouPerson close (head + shoulders, side-on) in the new room, the gold layout lines soft behind; his head turns see-through (glowing outline, dark glass inside) — visible at once. 532.94 «يحس بالألفة» a warm gold glow fills the head + a soft warm pulse ring (shimmer). 534.02 «بس ما يقدر» inside the head a little searchlight switches on (clunk) and sweeps a grey fog bank. 534.84 «يحدد مصدرها» the beam finds only fog + a grey «؟» pops (pop)",
+   "beats": [
+    532.94,
+    534.02,
+    534.84
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 535.6,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "story",
+   "note": "A STUDY AS A STORY: BUILT lab (LabWorld counter, beige-teal light) + a HoloRing with a holographic glass HEAD (cyan outline, slowly turning). Chris Moulin (StoryPerson scientist: man, glasses, labcoat, cyan rim) stands at the ring (visible at 535.60). 535.96 «كريس مولان» white NPill «كريس مولان» (48). 536.60 «وزملاؤه» two colleagues (woman with a bun + a man, labcoats) walk in beside him. 538.46 «أجمل» a gold sparkle over the holo head. 539.90 «جهاز فحص» inside the holo head a small SCANNER gauge pops (round dial, sweeping beam) + cyan NPill «جهاز فحص في الذاكرة» (48). 540.50 HeadPortal (dur 0.8, into the holo head)",
+   "beats": [
+    535.96,
+    536.6,
+    538.46,
+    539.9,
+    540.5
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 541.3,
+   "custom": true,
+   "mode": "diagram",
+   "size": "medium",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "fallback": "desk-lamp missing → drawn brass lamp, hero finish",
+   "note": "INSIDE: MindWorld tone blue. Visible at once: RIGHT the «مألوف» LAMP (desk-lamp art, HeroObject h≈380, x≈1420, dim) and CENTRE a memory card (gold frame, the new-room picture) floating at x≈960. 542.46 «يطلق» the lamp FIRES a gold beam onto the card (zap) — the card glows gold; 543.34 Bubble «هذا مألوف» (64) from the lamp. 544.10 «بالغلط» a red glitch flicker on the lamp + a small red ✖ (glitch). 544.52 «وجزء ثاني» LEFT: the CHECKER — a little inspector (StoryPerson scientist, glasses, cyan rim) with a big Magnifier (kit) slides in (move()). 545.56 «يفحص» the magnifier sweeps over the card (scan). 546.36 Bubble «لا لا، هذا جديد» (64) from him. 547.30 «جديد» a green ✔ stamp lands on the card's corner (thump)",
+   "beats": [
+    542.46,
+    543.34,
+    544.1,
+    544.52,
+    545.56,
+    546.36,
+    547.3
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 547.8,
+   "custom": true,
+   "mode": "diagram",
+   "size": "close",
+   "device": "story",
+   "in": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "close on the card: the gold beam (from the right) and the cyan scan (from the left) hit it at the same time — sparks crackle where they meet (crackle), visible at once. 547.90 «والتعارض» cyan NPill «التعارض» (48) top. 549.50 «الإحساس الغريب» the card splits into a DOUBLE image (two copies offset, one blue), wobbling, and a blue ripple washes over the whole frame (shimmer)",
+   "beats": [
+    547.9,
+    549.5
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 551,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "reveal",
+   "note": "HeadPortal reverse at 551.00 (dur 0.5) → YouPerson in the BUILT new room (S10), the gold layout lines faintly glowing. 551.06 «يعني» a red GlitchTag «خلل؟» hangs beside him (glitch buzz). 551.94 «مو عطل» a gold ✖ slashes the tag, it shakes. 552.60 «دليل» GlitchTag flipAt 552.60 → truthKind check, truth «نظام الفحص شغال» (green ✔, swish + ding). 554.52 «شغال» a green indicator light blinks on by his head (ding)",
+   "beats": [
+    551.06,
+    551.94,
+    552.6,
+    554.52
+   ],
+   "host": [
+    {
+     "at": 552,
+     "spot": "peekRight",
+     "pose": "sure",
+     "why": "«مو عطل» — the brain is fine"
+    },
+    {
+     "at": 555.1,
+     "off": true
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "start": 555.1,
+   "custom": true,
+   "mode": "character",
+   "size": "medium",
+   "device": "compare",
+   "note": "GridFloor + Rays cyan: ONE figure on a glowing path, visible at once. 555.79 «الشباب» he is young (student role, teal hoodie) — five blue ⟳ sparks pop around his head (pop ×5). 556.90 «ويقل» he ages in 3 steps (557.00 man with a short beard · 557.50 grey beard · 558.00 oldMan with cane; soft swish each) while the ⟳ sparks thin out to one. 557.70 «كل ما كبرت» white NPill «كل ما كبرت» (48)",
+   "beats": [
+    555.79,
+    557,
+    557.7
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 558.3,
+   "custom": true,
+   "mode": "scene",
+   "size": "wide",
+   "device": "story",
+   "fallback": "glowing-brain is in el/ (copied from v1)",
+   "note": "THE SCARY PART (red light). BUILT hospital corridor: LabWorld tinted dim red + a row of doors, flickering ceiling lights, a bench (visible at once). 558.73 «المرعب» the ceiling lights flicker red (low boom). 559.58 «مولان درس» Moulin (S12 look) walks in with a clipboard. 560.58 «مرضى» a patient (StoryPerson man, light-blue robe, red rim) sits on the bench. 561.78 «الفص الصدغي» a small glowing-brain hologram (art, h≈260) pops above the patient, its temporal side glowing RED (pulse) + white NPill «الفص الصدغي» (48)",
+   "beats": [
+    558.73,
+    559.58,
+    560.58,
+    561.78
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 563.2,
+   "custom": true,
+   "mode": "character",
+   "size": "close",
+   "device": "story",
+   "note": "close on the patient (red light), visible at once. 563.92 «ديجافو مزمن» a red ⟳ loop circles his head + white NPill «ديجافو مزمن» (48). 564.84 «ما يوقف» the loop spins faster and faster into a blur (loop swish ×3)",
+   "beats": [
+    563.92,
+    564.84
+   ]
+  },
+  {
+   "id": "S19",
+   "start": 565.4,
+   "custom": true,
+   "mode": "character",
+   "size": "wide",
+   "device": "story",
+   "fallback": "traffic-light missing → drawn traffic light on a pole",
+   "note": "BUILT street: NightCity + a traffic-light (art) + StoryCrowd passers-by (visible at once). 565.50 «يسلّمون» the patient walks up to two strangers with open arms (cheer pose), big hello. 566.68 «غريبين» the strangers lean back, grey «؟» bubbles pop over them. 567.66 «أصحابهم من سنين» a gold photo frame pops above: an imagined 'old friends' picture (the three arm in arm). 568.42 «سنين» it glitches (RGB split) and cracks (glitch)",
+   "beats": [
+    566.68,
+    567.66,
+    568.42
+   ]
+  },
+  {
+   "id": "S20",
+   "start": 568.75,
+   "custom": true,
+   "mode": "scene",
+   "size": "medium",
+   "device": "stage",
+   "in": {
+    "kind": "match"
+   },
+   "out": {
+    "kind": "cut"
+   },
+   "drift": false,
+   "note": "BOARD (return): BrainBoard, brainCamT focus n=8 (eased). 568.84 «تخيل تعيش كل يوم» the golden-hourglass (art) flies out of the brain (visible within 0.2 s) and hovers by socket 8, FLIPPING over again and again (each flip = a day; a blue ⟳ ring; flip swish at 569.15 and 569.94). 570.50 «متأكد» item 8 SNAPS into socket 8 (board.json items[7].at = 570.50; pressIn, thump, cyan ring pulse, nerve flash, name NPill «الديجافو» (48)). 571.35 «عشته» red mini «خلل؟» tag (tagAt 571.35). The board camera runs straight on into C10's title",
+   "beats": [
+    569.15,
+    569.94,
+    570.5,
+    571.35
+   ],
+   "host": [
+    {
+     "at": 568.85,
+     "spot": "smallRight",
+     "pose": "scared",
+     "why": "living every day as a re-run"
+    },
+    {
+     "at": 570.65,
+     "pose": "point",
+     "why": "points at the hourglass snapping in"
+    }
+   ]
+  }
+ ]
+}
