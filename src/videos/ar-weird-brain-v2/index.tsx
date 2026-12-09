@@ -3,10 +3,32 @@ import React from 'react';
 import {Chapters, ChapterDef, VideoModule} from '../../kit/video';
 import {Stage} from '../../kit/stage';
 import META from '../../../videos/ar-weird-brain-v2/video.json';
-
+import {C01} from './chapters/C01';
+import {C02} from './chapters/C02';
+import {C03} from './chapters/C03';
+import {C04} from './chapters/C04';
+import {C05} from './chapters/C05';
+import {C06} from './chapters/C06';
+import {C07} from './chapters/C07';
+import {C08} from './chapters/C08';
+import {C09} from './chapters/C09';
+import {C10} from './chapters/C10';
+import {C11} from './chapters/C11';
+import {C12} from './chapters/C12';
 
 export const CHAPTERS: ChapterDef[] = [
-
+  {id: 'C01', start: 0, end: 30.88, C: C01},
+  {id: 'C02', start: 30.88, end: 104.28, C: C02, in: {"kind":"match"}},
+  {id: 'C03', start: 104.28, end: 158.7, C: C03, in: {"kind":"match"}},
+  {id: 'C04', start: 158.7, end: 217.26, C: C04, in: {"kind":"match"}},
+  {id: 'C05', start: 217.26, end: 275.7, C: C05, in: {"kind":"match"}},
+  {id: 'C06', start: 275.7, end: 359.42, C: C06, in: {"kind":"match"}},
+  {id: 'C07', start: 359.42, end: 423.22, C: C07, in: {"kind":"match"}},
+  {id: 'C08', start: 423.22, end: 497.98, C: C08, in: {"kind":"match"}},
+  {id: 'C09', start: 497.98, end: 571.82, C: C09, in: {"kind":"match"}},
+  {id: 'C10', start: 571.82, end: 651.68, C: C10, in: {"kind":"match"}},
+  {id: 'C11', start: 651.68, end: 737.8, C: C11, in: {"kind":"match"}},
+  {id: 'C12', start: 737.8, end: 780.29, C: C12, in: {"kind":"match"}},
 ];
 
 const Video: React.FC<{t: number}> = ({t}) => (CHAPTERS.length ? <Chapters t={t} chapters={CHAPTERS} /> : <Stage />);

@@ -1,0 +1,146 @@
+{
+ "_about": "THE BRAIN BOARD (shared BrainBoard). n = socket (1 right end … 10 left end). at = icon snaps into its socket (planners report the exact time, the director writes it here). titleAt = the chapter's spoken title (the socket glows «؟» + title on the board). tagAt = the red «خلل؟» tag hangs on the socket. tag = what it flips to in C12. Times are absolute (voice clock).",
+ "x": 960,
+ "y": 470,
+ "ghostAt": 22.78,
+ "lockAt": 21.49,
+ "unlockAt": 652.9,
+ "recapAt": 737.97,
+ "flipAt": [
+  749.48,
+  749.64,
+  749.79,
+  749.95,
+  750.11,
+  750.26,
+  750.42,
+  750.57,
+  750.73,
+  750.88
+ ],
+ "stringsAt": 756.4,
+ "items": [
+  {
+   "n": 1,
+   "name": "تأثير الباب",
+   "titleAt": 30.88,
+   "at": 102.06,
+   "tagAt": 102.74,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/open-door.png"
+   },
+   "tone": "#FFB547",
+   "tag": "battery"
+  },
+  {
+   "n": 2,
+   "name": "طرف اللسان",
+   "titleAt": 104.28,
+   "at": 157.32,
+   "tagAt": 157.87,
+   "icon": {
+    "draw": "bubble-sin"
+   },
+   "tone": "#4FE3C1",
+   "tag": "battery"
+  },
+  {
+   "n": 3,
+   "name": "الأغنية العالقة",
+   "titleAt": 158.7,
+   "at": 216.76,
+   "tagAt": 217.16,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/headphones.png"
+   },
+   "tone": "#FF6FB5",
+   "tag": "battery"
+  },
+  {
+   "n": 4,
+   "name": "الاهتزاز الوهمي",
+   "titleAt": 217.26,
+   "at": 274.86,
+   "tagAt": 275.33,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/smartphone.png"
+   },
+   "tone": "#5AA8FF",
+   "tag": "shield"
+  },
+  {
+   "n": 5,
+   "name": "بادر-ماينهوف",
+   "titleAt": 275.7,
+   "at": 356.92,
+   "tagAt": 357.72,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/red-car.png"
+   },
+   "tone": "#FF5A4E",
+   "tag": "battery"
+  },
+  {
+   "n": 6,
+   "name": "أحد يطالعك",
+   "titleAt": 359.42,
+   "at": 421.56,
+   "tagAt": 422.56,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/giant-eye.png"
+   },
+   "tone": "#B27CFF",
+   "tag": "shield"
+  },
+  {
+   "n": 7,
+   "name": "التشبع الدلالي",
+   "titleAt": 423.22,
+   "at": 494.81,
+   "tagAt": 495.52,
+   "icon": {
+    "src": "ar-weird-brain-v2/el/silver-spoon.png"
+   },
+   "tone": "#BFE6FF",
+   "tag": "battery"
+  },
+  {
+   "n": 8,
+   "name": "الديجافو",
+   "titleAt": 497.98,
+   "at": 569.02,
+   "tagAt": 571.25,
+   "icon": {
+    "src": "golden-hourglass"
+   },
+   "tone": "#5AD0FF",
+   "tag": "shield"
+  },
+  {
+   "n": 9,
+   "name": "الإحراج الليلي",
+   "titleAt": 571.82,
+   "at": 650.92,
+   "tagAt": 651.47,
+   "icon": {
+    "draw": "moon"
+   },
+   "tone": "#7F8CFF",
+   "tag": "shield"
+  },
+  {
+   "n": 10,
+   "name": "نداء الفراغ",
+   "titleAt": 651.68,
+   "at": 727.97,
+   "tagAt": 0,
+   "icon": {
+    "draw": "heart"
+   },
+   "tone": "#FFC928",
+   "tag": "shield",
+   "noTag": true
+  }
+ ],
+ "note": "v2: times mapped from v1 per chapter (planners pin each to its word)"
+}
