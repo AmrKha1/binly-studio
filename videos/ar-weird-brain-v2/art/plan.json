@@ -1,0 +1,32 @@
+{
+ "look": "night",
+ "note": "ar-weird-brain v2 — THE VIDEO #1 WAY (owner 2026-12-10): no new backgrounds; 5 of v1's 2K plates reused as short where+when openers (balcony-night, living-room-door, new-place, bedroom-2am, bridge-night) via art.mjs use. Everything else is BUILT (RoomWorld, LabWorld, NightCity, ClassroomFront, StoryTable…) with hero objects: v1's 24 objects + these 2 new sheets for the built everyday places.",
+ "images": [
+  {
+   "kind": "sheet",
+   "tags": ["everyday", "home", "cafe", "shop"],
+   "items": ["fridge", "cafe-table-set", "coffee-cup", "shopping-cart", "store-shelf", "desk-lamp"],
+   "what": [
+    "a tall modern two-door silver kitchen fridge, closed, chrome handles",
+    "a small round wooden cafe table with two matching wooden chairs facing each other",
+    "a white ceramic coffee cup on a saucer with light steam rising",
+    "a metal supermarket shopping cart, empty, seen from the side at an angle",
+    "a supermarket shelf unit full of colourful boxes, bottles and cans on four shelves",
+    "a green glass banker's desk lamp with a brass base, switched on, warm light"
+   ]
+  },
+  {
+   "kind": "sheet",
+   "tags": ["everyday", "city", "lab", "school"],
+   "items": ["traffic-light", "shopping-bags", "book-stack", "cash-register", "brain-scan-monitor", "wooden-stool"],
+   "what": [
+    "a modern street traffic light on a short pole, the red light glowing",
+    "three colourful paper shopping bags with rope handles standing together",
+    "a neat stack of five thick books with coloured covers",
+    "a supermarket cash register with a small screen and a receipt coming out",
+    "a hospital computer monitor on a stand showing two colourful brain scan images side by side",
+    "a simple round wooden stool with three legs"
+   ]
+  }
+ ]
+}

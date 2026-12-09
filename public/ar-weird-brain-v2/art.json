@@ -1,0 +1,167 @@
+{
+ "balcony-night": {
+  "kind": "bg",
+  "file": "balcony-night.jpg",
+  "ar": 1.792
+ },
+ "living-room-door": {
+  "kind": "bg",
+  "file": "living-room-door.jpg",
+  "ar": 1.792
+ },
+ "new-place": {
+  "kind": "bg",
+  "file": "new-place.jpg",
+  "ar": 1.792
+ },
+ "bedroom-2am": {
+  "kind": "bg",
+  "file": "bedroom-2am.jpg",
+  "ar": 1.792
+ },
+ "bridge-night": {
+  "kind": "bg",
+  "file": "bridge-night.jpg",
+  "ar": 1.792
+ },
+ "glowing-brain": {
+  "kind": "el",
+  "file": "glowing-brain.png",
+  "ar": 1.136
+ },
+ "open-door": {
+  "kind": "el",
+  "file": "open-door.png",
+  "ar": 0.679
+ },
+ "phone-charger": {
+  "kind": "el",
+  "file": "phone-charger.png",
+  "ar": 1.236
+ },
+ "filing-cabinet": {
+  "kind": "el",
+  "file": "filing-cabinet.png",
+  "ar": 0.829
+ },
+ "vr-headset": {
+  "kind": "el",
+  "file": "vr-headset.png",
+  "ar": 1.178
+ },
+ "film-clapper": {
+  "kind": "el",
+  "file": "film-clapper.png",
+  "ar": 0.823
+ },
+ "alarm-clock": {
+  "kind": "el",
+  "file": "alarm-clock.png",
+  "ar": 0.774
+ },
+ "ceiling-speaker": {
+  "kind": "el",
+  "file": "ceiling-speaker.png",
+  "ar": 1.022
+ },
+ "chewing-gum": {
+  "kind": "el",
+  "file": "chewing-gum.png",
+  "ar": 0.955
+ },
+ "headphones": {
+  "kind": "el",
+  "file": "headphones.png",
+  "ar": 0.892
+ },
+ "smartphone": {
+  "kind": "el",
+  "file": "smartphone.png",
+  "ar": 0.507
+ },
+ "red-car": {
+  "kind": "el",
+  "file": "red-car.png",
+  "ar": 1.915
+ },
+ "siren-light": {
+  "kind": "el",
+  "file": "siren-light.png",
+  "ar": 0.853
+ },
+ "old-envelope": {
+  "kind": "el",
+  "file": "old-envelope.png",
+  "ar": 1.274
+ },
+ "sunglasses": {
+  "kind": "el",
+  "file": "sunglasses.png",
+  "ar": 2.42
+ },
+ "giant-eye": {
+  "kind": "el",
+  "file": "giant-eye.png",
+  "ar": 1.459
+ },
+ "silver-spoon": {
+  "kind": "el",
+  "file": "silver-spoon.png",
+  "ar": 1.059
+ },
+ "karaoke-mic": {
+  "kind": "el",
+  "file": "karaoke-mic.png",
+  "ar": 0.955
+ },
+ "washing-machine": {
+  "kind": "el",
+  "file": "washing-machine.png",
+  "ar": 0.819
+ },
+ "steering-wheel": {
+  "kind": "el",
+  "file": "steering-wheel.png",
+  "ar": 0.997
+ },
+ "puppet-cross": {
+  "kind": "el",
+  "file": "puppet-cross.png",
+  "ar": 0.709
+ },
+ "retro-tv": {
+  "kind": "el",
+  "file": "retro-tv.png",
+  "ar": 0.914
+ },
+ "golden-shield": {
+  "kind": "el",
+  "file": "golden-shield.png",
+  "ar": 0.858
+ },
+ "green-battery": {
+  "kind": "el",
+  "file": "green-battery.png",
+  "ar": 0.568
+ },
+ "gold-coins": {
+  "kind": "el",
+  "file": "gold-coins.png",
+  "ar": 1.432
+ },
+ "gold-trophy": {
+  "kind": "el",
+  "file": "gold-trophy.png",
+  "ar": 0.842
+ },
+ "golden-hourglass": {
+  "kind": "el",
+  "file": "golden-hourglass.png",
+  "ar": 0.578
+ },
+ "money-pile": {
+  "kind": "el",
+  "file": "money-pile.png",
+  "ar": 1.3
+ }
+}
