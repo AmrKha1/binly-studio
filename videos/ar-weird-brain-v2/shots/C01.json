@@ -29,7 +29,7 @@
    "device": "story",
    "flow": "plate",
    "fallback": "balcony-night missing → BUILT balcony of S4 (NightCity far below + drawn glass rail + tiles)",
-   "note": "PLATE OPENER (≤ 2 s): PlateWorld look natural bg/balcony-night.jpg (Remotion <Img>, never an SVG <image>), slow push 1.0 → 1.08, PlateFx dust (light, wind streaks) + city hum. YouPerson BIG (h≈640, x≈820, feet y≈1010, three-quarter back view toward the city) standing UPRIGHT about a step back from the glass rail (the rail is at y≈560–720 in the plate), hands at his sides — never leaning. 3.00 «فوق مكان» the camera cranes up and tilts DOWN over his shoulder toward the street lights below (move(), 1.0 s, vertigo zoom 1.08 → 1.18). 3.70 «عالي» a wind gust: his hoodie flutters, the far lights swim slightly (wind whoosh). SAFETY: the height is shown by the CAMERA, never by him",
+   "note": "PLATE OPENER (≤ 2 s): PlateWorld look natural bg/balcony-night.jpg (Remotion Img in an HTML layer, never a plain SVG image), slow push 1.0 → 1.08, PlateFx dust (light, wind streaks) + city hum. YouPerson BIG (h≈640, x≈820, feet y≈1010, three-quarter back view toward the city) standing UPRIGHT about a step back from the glass rail (the rail is at y≈560–720 in the plate), hands at his sides — never leaning. 3.00 «فوق مكان» the camera cranes up and tilts DOWN over his shoulder toward the street lights below (move(), 1.0 s, vertigo zoom 1.08 → 1.18). 3.70 «عالي» a wind gust: his hoodie flutters, the far lights swim slightly (wind whoosh). SAFETY: the height is shown by the CAMERA, never by him",
    "beats": [
     3,
     3.7

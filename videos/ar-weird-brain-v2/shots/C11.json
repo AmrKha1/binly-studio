@@ -43,7 +43,7 @@
    "device": "story",
    "flow": "plate",
    "fallback": "bridge-night missing → the S3 BUILT bridge wide; balcony-night missing → a drawn balcony door + railing inside the inset",
-   "note": "PLATE OPENER (4.35 s): PlateWorld look=\"natural\" bg/bridge-night.jpg (Remotion <Img>, slow push) + PlateFx dust (wind). SAFETY: YouPerson (small, full body) stands in the MIDDLE of the walkway, far behind the railing, hands in pockets — visible at once (wind). 654.88 «جسر» white place NPill «جسر عالي» (48) top right. 655.94 «بلكونة» a round inset (r≈170, gold rim, top-right under the pill) pops: bg/balcony-night.jpg crop (the C11 recall plate) with a tiny YouPerson standing by the balcony DOOR, far from the rail. 657.30 «حافة قارب» a second round inset (top-left): a BUILT small boat deck on dark night water, tiny YouPerson in the MIDDLE of the deck holding the mast rope (pop)",
+   "note": "PLATE OPENER (4.35 s): PlateWorld look=\"natural\" bg/bridge-night.jpg (Remotion Img, slow push) + PlateFx dust (wind). SAFETY: YouPerson (small, full body) stands in the MIDDLE of the walkway, far behind the railing, hands in pockets — visible at once (wind). 654.88 «جسر» white place NPill «جسر عالي» (48) top right. 655.94 «بلكونة» a round inset (r≈170, gold rim, top-right under the pill) pops: bg/balcony-night.jpg crop (the C11 recall plate) with a tiny YouPerson standing by the balcony DOOR, far from the rail. 657.30 «حافة قارب» a second round inset (top-left): a BUILT small boat deck on dark night water, tiny YouPerson in the MIDDLE of the deck holding the mast rope (pop)",
    "beats": [
     654.88,
     655.94,

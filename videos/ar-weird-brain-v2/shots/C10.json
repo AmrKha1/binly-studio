@@ -37,7 +37,7 @@
    "device": "story",
    "flow": "plate",
    "fallback": "bedroom-2am missing → the S3 BUILT bedroom wide (RoomWorld navy, moon window, bed, nightstand)",
-   "note": "PLATE OPENER (3.4 s): PlateWorld look=\"natural\" bg/bedroom-2am.jpg (Remotion <Img>, slow push 1.0 → 1.07) + PlateFx dust (very light). alarm-clock (art, h≈150) glowing on the nightstand side, placed to sit on the plate's furniture — visible at once (tick-tock). 574.10 «2» gold NPill «الساعة 2 الفجر» (56) above the clock. 575.05 «الأنوار طافية» the room light drops (dim overlay 0.4 s, switch click) — only the moon window + the clock glow stay",
+   "note": "PLATE OPENER (3.4 s): PlateWorld look=\"natural\" bg/bedroom-2am.jpg (Remotion Img, slow push 1.0 → 1.07) + PlateFx dust (very light). alarm-clock (art, h≈150) glowing on the nightstand side, placed to sit on the plate's furniture — visible at once (tick-tock). 574.10 «2» gold NPill «الساعة 2 الفجر» (56) above the clock. 575.05 «الأنوار طافية» the room light drops (dim overlay 0.4 s, switch click) — only the moon window + the clock glow stay",
    "beats": [
     574.1,
     575.05

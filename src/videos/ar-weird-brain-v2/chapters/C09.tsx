@@ -15,7 +15,7 @@ export const C09: React.FC<{t: number}> = ({t}) => (
         shots={[
       // S1 · 497.98–499.20 · custom: BOARD (title, continues C08's board camera): BrainBoard (board.json — #1–#7 snapped with red tags, #10 padlock
       {start: 497.98, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 499.20–502.40 · custom: PLATE OPENER (≤ 3.2 s): PlateWorld look="natural" bg/new-place.jpg (Remotion <Img>, slow push 1.0 → 1.08 from 
+      // S2 · 499.20–502.40 · custom: PLATE OPENER (≤ 3.2 s): PlateWorld look="natural" bg/new-place.jpg (Remotion Img, slow push 1.0 → 1.08 from th
       {start: 499.2, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 502.40–505.15 · custom: BUILT lantern hall (code, the plate's colours): RoomWorld warm dusk + two drawn hanging lanterns (warm gold gl
       {start: 502.4, render: (t: number) => <Custom.S3 t={t} />},

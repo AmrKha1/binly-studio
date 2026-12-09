@@ -15,7 +15,7 @@ export const C02: React.FC<{t: number}> = ({t}) => (
         shots={[
       // S1 · 30.88–32.20 · custom: BOARD (title, continues C01's camera on socket 1): BoardStage {...board}, focus n 1 (zoom ≈1.25 so socket 1 si
       {start: 30.88, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 32.20–34.65 · custom: PLATE OPENER (2.45 s): PlateWorld look natural bg/living-room-door.jpg (Remotion <Img>), slow push 1.0 → 1.06 
+      // S2 · 32.20–34.65 · custom: PLATE OPENER (2.45 s): PlateWorld look natural bg/living-room-door.jpg (Remotion Img), slow push 1.0 → 1.06 to
       {start: 32.2, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 34.65–36.45 · custom: THE DOLLHOUSE (BUILT, the chapter's home set — reused S3–S9, S16, S24): a cut-away house seen from the front, 
       {start: 34.65, render: (t: number) => <Custom.S3 t={t} />},

@@ -35,7 +35,7 @@
    "device": "story",
    "flow": "plate",
    "fallback": "new-place missing → the S3 BUILT lantern hall (RoomWorld warm dusk + two drawn hanging lanterns + arched doorway + patterned rug) wide",
-   "note": "PLATE OPENER (≤ 3.2 s): PlateWorld look=\"natural\" bg/new-place.jpg (Remotion <Img>, slow push 1.0 → 1.08 from the right) + PlateFx dust (light). YouPerson walks in from the right edge (walk, visible at 499.20, move() x 1500 → 1150, feet on the plate's floor). 500.20 «لأول مرة» gold NPill «لأول مرة» (48) top right (y≈170). 501.74 «وفجأة» he STOPS mid-step (walk → idle) and the plate's light gives one soft BLUE pulse",
+   "note": "PLATE OPENER (≤ 3.2 s): PlateWorld look=\"natural\" bg/new-place.jpg (Remotion Img, slow push 1.0 → 1.08 from the right) + PlateFx dust (light). YouPerson walks in from the right edge (walk, visible at 499.20, move() x 1500 → 1150, feet on the plate's floor). 500.20 «لأول مرة» gold NPill «لأول مرة» (48) top right (y≈170). 501.74 «وفجأة» he STOPS mid-step (walk → idle) and the plate's light gives one soft BLUE pulse",
    "beats": [
     500.2,
     501.74

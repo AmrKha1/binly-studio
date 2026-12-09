@@ -15,7 +15,7 @@ export const C11: React.FC<{t: number}> = ({t}) => (
         shots={[
       // S1 · 651.68–653.95 · custom: BOARD (title, continues C10's board camera): BrainBoard (board.json, #1–#9 snapped with tags). brainCamT focus
       {start: 651.68, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 653.95–658.30 · custom: PLATE OPENER (4.35 s): PlateWorld look="natural" bg/bridge-night.jpg (Remotion <Img>, slow push) + PlateFx dus
+      // S2 · 653.95–658.30 · custom: PLATE OPENER (4.35 s): PlateWorld look="natural" bg/bridge-night.jpg (Remotion Img, slow push) + PlateFx dust 
       {start: 653.95, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 658.30–661.00 · custom: BUILT bridge (code): a walkway with a waist-high railing and lamp posts, NightCity lights far below beyond it,
       {start: 658.3, render: (t: number) => <Custom.S3 t={t} />},

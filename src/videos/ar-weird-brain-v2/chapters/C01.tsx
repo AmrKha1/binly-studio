@@ -15,7 +15,7 @@ export const C01: React.FC<{t: number}> = ({t}) => (
         shots={[
       // S1 · 0.00–2.30 · custom: ★ THE FIRST FRAME IS THE PROMISE, BIG (check node tools/still.mjs --at 0.2). MindWorld tone violet (calm 0.7).
       {start: 0, in: {"kind":"cut"}, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 2.30–4.20 · custom: PLATE OPENER (≤ 2 s): PlateWorld look natural bg/balcony-night.jpg (Remotion <Img>, never an SVG <image>), slo
+      // S2 · 2.30–4.20 · custom: PLATE OPENER (≤ 2 s): PlateWorld look natural bg/balcony-night.jpg (Remotion Img in an HTML layer, never a pla
       {start: 2.3, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 4.20–7.15 · custom: THREE HIGH PLACES — NightSky + GridFloor (violet). Lineup of 3 round glass frames (r≈170, gold rim, y≈470) pop
       {start: 4.2, render: (t: number) => <Custom.S3 t={t} />},

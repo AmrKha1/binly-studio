@@ -15,7 +15,7 @@ export const C10: React.FC<{t: number}> = ({t}) => (
         shots={[
       // S1 · 571.82–573.40 · custom: BOARD (title, continues C09's board camera — one continuous board visit): BrainBoard (board.json, #1–#8 snappe
       {start: 571.82, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 573.40–576.80 · custom: PLATE OPENER (3.4 s): PlateWorld look="natural" bg/bedroom-2am.jpg (Remotion <Img>, slow push 1.0 → 1.07) + Pl
+      // S2 · 573.40–576.80 · custom: PLATE OPENER (3.4 s): PlateWorld look="natural" bg/bedroom-2am.jpg (Remotion Img, slow push 1.0 → 1.07) + Plat
       {start: 573.4, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 576.80–580.40 · custom: BUILT bedroom: RoomWorld night variant (navy wall, a window with the moon, a drawn bed with pillow + blanket, 
       {start: 576.8, render: (t: number) => <Custom.S3 t={t} />},

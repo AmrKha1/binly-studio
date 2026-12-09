@@ -38,7 +38,7 @@
    "device": "story",
    "flow": "plate",
    "fallback": "living-room-door missing → the BUILT dollhouse of S3 (living-room half)",
-   "note": "PLATE OPENER (2.45 s): PlateWorld look natural bg/living-room-door.jpg (Remotion <Img>), slow push 1.0 → 1.06 toward the open kitchen doorway (left third), PlateFx dust (warm motes). YouPerson sit on the teal sofa (right, x≈1430, s≈1.05, phoneHand) — visible at frame 0; his phone screen shows a tiny red low-battery bar. 32.55 a small round THOUGHT bubble pops above his head holding the phone-charger art (the idea he carries). 33.00 «الصالة» white NPill «الصالة» (52) top right (y≈150). 33.45 «تقوم» he stands up, chest out (pose cheer → idle). 34.25 «بكل ثقة» a gold sparkle on his shoulder",
+   "note": "PLATE OPENER (2.45 s): PlateWorld look natural bg/living-room-door.jpg (Remotion Img), slow push 1.0 → 1.06 toward the open kitchen doorway (left third), PlateFx dust (warm motes). YouPerson sit on the teal sofa (right, x≈1430, s≈1.05, phoneHand) — visible at frame 0; his phone screen shows a tiny red low-battery bar. 32.55 a small round THOUGHT bubble pops above his head holding the phone-charger art (the idea he carries). 33.00 «الصالة» white NPill «الصالة» (52) top right (y≈150). 33.45 «تقوم» he stands up, chest out (pose cheer → idle). 34.25 «بكل ثقة» a gold sparkle on his shoulder",
    "beats": [
     32.55,
     33,
