@@ -103,6 +103,9 @@ the script/transcript, decide the generated art (rules + exact prompt blocks: do
    its scene/time in the plan, empty, an open area for host/objects) + 4–7 OBJECT SHEETS (6 objects each, in reading
    order — the hero objects carry the look). Claude's night worlds (board, stages, rays, code-built places) are the main
    look. No text, no real people/events presented as real (those stay archival), clean flat style only.
+   **How (docs/ART-STYLE.md "THE VIDEO #1 WAY"):** a background is a SUPPORTER — a short "where + when" opener (about
+   2–5 s: slow push, light PlateFx, YearBadge to the year, a place pill), then the built scenes take over; building the
+   scenes (characters + hero objects acting it out, counts, compares, timelines, the board) is the real work (~97 %).
 3. `node tools/art.mjs prompts <slug>` → art/prompts.json + art/prompts.md (owner fallback).
 4. ONE `flow_generate` call: project `art-<slug>`, scenes = art/prompts.json (model Nano Banana 2.1 = DEFAULT, omit `model`;
    Pro only if the owner asks; for speed → Nano Banana 2 Lite — docs/ART-STYLE.md "Image model ORDER"; max_credits 0 — free).

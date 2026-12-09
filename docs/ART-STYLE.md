@@ -77,10 +77,19 @@ AT MOST 5, like video #1 (ar-costly-mistakes, the owner's best Arabic video): 4�
 main places, the climax — each made for that scene, never over 25 % of the screen time. Claude's night worlds (board,
 stages, rays, code-built places) carry the rest. (The 2026-11-28 rule "every real place gets a plate, 10–14" is cancelled.)
 
+## THE VIDEO #1 WAY — a background is a SUPPORTER, building the scene is the work (owner 2026-12-09; a guide)
+Measured on ar-costly-mistakes: 7 background shots, 25 s of 13 min (about 3 % of the screen). Each painted background
+was a short "WHERE + WHEN" opener (about 2–5 s): a slow camera push, light PlateFx (dust, smoke, confetti), a YearBadge
+counting to the year (2026 → 1986), sometimes a place pill («قناة السويس») — then the story moved straight into
+Claude-built scenes. The other ~97 % was BUILT: story scenes with StoryPeople + hero objects acting the event out (37 %),
+counts (12 %), compares (8 %), timelines (6 %), the board (5 %), reveals (5 %), mysteries, maps, gauges. So: plan the
+built scenes first (that is where the effort and the identity go); give a background only to the moments that need a
+real "you are here", keep it short, and never let a painted background become the main stage of a chapter.
+
 ## NIGHT BACKGROUND block — "painted history plates" (worlds are code-built; plates are for REAL PLACES)
 Use a plate when the story stands in a real, recognisable place the code worlds can't show (the Roman Forum, Abbasid
 Baghdad, Tenochtitlan on its lake, the Great Wall, Constantinople's walls). Idea from the second reference
-(references/empires-flow): ONE plate per place, reused 3–6 times with different elements on top. Plan it as
+(references/empires-flow): ONE plate per place, used as a short "where + when" opener (THE VIDEO #1 WAY above). Plan it as
 `{"kind":"bg","name":"rome-forum","place":"the Roman Forum with the Colosseum behind it","open":"lower middle"}`, show it with
 `<PlateWorld src={`${slug}/bg/rome-forum.jpg`} …/>` (kit/night-places: slow camera move + night grade + vignette),
 then StoryPeople / pills / HeroObjects on top.
@@ -93,8 +102,8 @@ Like the creator's other videos (a 1945 harbour celebration, a palace corridor w
 car factory): a full, rich, warm illustrated SCENE behind a story moment, with Claude's animation on top (camera move,
 PlateFx particles, YearBadge, WordPop headline, StoryPeople, pills, objects). Planned in the shot list as
 `"flow": "plate"` + `"fallback"` (the night-kit world used when Flow is missing); ≤ 25 % of the video. Shown with
-`<PlateWorld look="natural" …/>` + `<PlateFx kind=…/>` (kit/night-places). One plate per place, reused with different
-elements on top. Name: `{"kind":"bg","name":"vienna-1909","place":"…","era":"…","open":"lower middle"}`.
+`<PlateWorld look="natural" …/>` + `<PlateFx kind=…/>` (kit/night-places). One plate per place, a short opener (THE
+VIDEO #1 WAY above), then the built scenes take over. Name: `{"kind":"bg","name":"vienna-1909","place":"…","era":"…","open":"lower middle"}`.
 **Made for THIS video (owner 2026-11-11):** every plate is written from this video's plan — its exact place, era, moment,
 time of day and mood, and the open area its animation needs. No generic pre-made background sets.
 > Wide 16:9 illustrated scene of <PLACE, ERA, MOMENT>, warm cinematic lighting, soft volumetric light and glow, rich
