@@ -397,8 +397,8 @@ export const S3: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ══ S4–S7 · THE BUILT BALCONY (side view): wall + warm glass door at the left, plants, glass rail at the right, the
-//    city FAR below. One world, one camera across four shots (S5/S6 are invisible cuts). ════════════════════════════════
+// ══ S4–S7 · THE BALCONY PLATE again (the city FAR below = the height): YouPerson, the glass head, the whisper, the step
+//    back. One world (plate coordinates), one camera across four shots (S5/S6 are invisible cuts). ══════════════════════
 const YOU0 = {x: 800, y: 1010, s: 1.7};
 const YOU1 = {x: 470, y: 1010, s: 1.7};
 const youAt = (t: number) => {
@@ -406,108 +406,40 @@ const youAt = (t: number) => {
   return {x, y, s: YOU0.s};
 };
 const headOf = (p: {x: number; y: number; s: number}) => ({cx: p.x, cy: p.y - 330 * p.s, r: 78 * p.s});
+// the camera continues S2's plate camera: a slow push toward his head, the close on the voice, a slight pull back on
+// the step back (world = plate coordinates; PlateWorld and camTr share the same maths)
 const camBal = (t: number): Cam => {
   const c = camAt(t, [
-    [T.s4, 960, 540, 1.0],
-    [T.s5 - 0.01, 940, 530, 1.06],
-    [T.s5, 810, 500, 1.55],
-    [T.push, 805, 495, 1.57],
+    [T.s4, 1060, 660, 1.2],
+    [T.voice, 900, 580, 1.4],
+    [T.s5, 880, 560, 1.48],
+    [T.push, 850, 520, 1.6],
     [T.gather, 800, 470, 2.0],
     [T.back, 800, 470, 2.04],
-    [T.door + 0.1, 600, 560, 1.3],
-    [T.s8, 600, 560, 1.34],
+    [T.door + 0.1, 640, 560, 1.4],
+    [T.s8, 620, 560, 1.44],
   ]);
   return clampCam(c.cx, c.cy, c.z);
 };
 
-const RAIL = {x0: 1060, x1: 1960, top: 560, bot: 790};
+/** the painted balcony plate (the city FAR below — the height) + a warm glow on the left door + dust */
 const BalconyBack: React.FC<{t: number; c: Cam; hush: number}> = ({t, c, hush}) => {
   const g = uid('balc', 'c01');
-  const drift = hush * 0; // the city never jumps; the hush is sound only
+  const warm = ease.inOut(clamp01((t - T.back) / 0.8));
   return (
     <g>
-      {/* far: sky + the city FAR below (moves less with the camera — depth) */}
-      <g transform={camTr(c, 0.45)}>
-        <NightSky t={t} id="c01bsky" />
-        <g transform={`translate(${drift} 470)`}>
-          <NightCity t={t} id="c01bcity" base={1020} />
-        </g>
-        <defs>
-          <linearGradient id={`${g}hz`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#11143E" stopOpacity="0" />
-            <stop offset="0.55" stopColor="#1A1650" stopOpacity="1" />
-            <stop offset="1" stopColor="#11143E" stopOpacity="0.2" />
-          </linearGradient>
-        </defs>
-        <rect x={-200} y={330} width={W + 400} height={330} fill={`url(#${g}hz)`} />
-        {/* distant lights on the horizon + the street glow far below */}
-        {Array.from({length: 70}, (_, i) => (
-          <circle key={i} cx={rand(i * 3.3) * W} cy={470 + rand(i * 5.1) * 120} r={1.5 + rand(i) * 2.5} fill={i % 4 ? '#FFD98A' : '#57D9FA'} opacity={0.5 + 0.4 * Math.sin(t * 2 + i)} />
-        ))}
-        <Bokeh t={t} n={10} color="#FFB547" seed={6} />
-      </g>
-      {/* near: the balcony itself */}
+      <PlateWorld t={t} src={PLATE} id="c01pb" look="natural" at={0} dur={1} from={{x: c.cx / W, y: c.cy / H, s: c.z}} to={{x: c.cx / W, y: c.cy / H, s: c.z}} />
       <g transform={camTr(c)}>
-        {/* floor (tiles in perspective) */}
-        <path d={`M0 ${RAIL.bot} H${W} V${H} H0 Z`} fill="#2B2A4C" />
-        {Array.from({length: 4}, (_, i) => {
-          const y = RAIL.bot + 40 + i * i * 22 + i * 40;
-          return <line key={i} x1={0} x2={W} y1={y} y2={y} stroke="#3C3A66" strokeWidth={4} />;
-        })}
-        {Array.from({length: 11}, (_, i) => {
-          const x = -200 + i * 230;
-          return <line key={i} x1={x} y1={RAIL.bot} x2={x + (x - 960) * 0.9} y2={H} stroke="#3C3A66" strokeWidth={4} />;
-        })}
-        <rect x={0} y={RAIL.bot} width={W} height={10} fill="#4A4878" />
-        {/* the low wall + planter at the back left */}
-        <rect x={330} y={640} width={RAIL.x0 - 330} height={RAIL.bot - 640} fill="#3A3766" stroke={OUT} strokeWidth={6} />
-        <rect x={330} y={630} width={RAIL.x0 - 330} height={18} fill="#56528C" stroke={OUT} strokeWidth={5} />
-        <g transform="translate(520 640)">
-          <path d="M-70 0 L-56 110 H56 L70 0 Z" fill="#5B3B6E" stroke={OUT} strokeWidth={6} />
-          {[-50, -20, 10, 40, 60].map((dx, i) => (
-            <path key={i} d={`M${dx * 0.4} 0 Q${dx} -60 ${dx * 1.3} ${-110 - (i % 2) * 40}`} fill="none" stroke="#2BD17E" strokeWidth={14} strokeLinecap="round" opacity={0.9} transform={`rotate(${Math.sin(t * 1.3 + i) * 2})`} />
-          ))}
-        </g>
-        {/* a small lantern on the low wall (warm life) */}
-        <g transform="translate(900 600)">
-          <rect x={-22} y={-50} width={44} height={60} rx={8} fill="#3A2E78" stroke={OUT} strokeWidth={5} />
-          <circle cx={0} cy={-20} r={13} fill="#FFD98A" opacity={0.85 + 0.15 * Math.sin(t * 7)} />
-          <circle cx={0} cy={-20} r={40} fill="#FFB547" opacity={0.18} />
-        </g>
-        {/* the glass rail: posts, top bar, glass with cyan glints */}
-        {[0, 1, 2].map((k) => {
-          const x = RAIL.x0 + 18 + k * 300;
-          return (
-            <g key={k}>
-              <rect x={x} y={RAIL.top + 20} width={282} height={RAIL.bot - RAIL.top - 30} fill="#7FD8FF" opacity={0.14} stroke="#BFE6FF" strokeWidth={3} />
-              <path d={`M${x + 40} ${RAIL.bot - 20} L${x + 150} ${RAIL.top + 30}`} stroke="#FFFFFF" strokeWidth={10} opacity={0.12} />
-              <path d={`M${x + 90} ${RAIL.bot - 20} L${x + 170} ${RAIL.top + 90}`} stroke="#FFFFFF" strokeWidth={5} opacity={0.1} />
-            </g>
-          );
-        })}
-        {[0, 1, 2, 3].map((k) => <rect key={k} x={RAIL.x0 + k * 300} y={RAIL.top} width={18} height={RAIL.bot - RAIL.top} fill="#8E8CB8" stroke={OUT} strokeWidth={5} />)}
-        <rect x={RAIL.x0 - 10} y={RAIL.top - 14} width={W} height={22} rx={6} fill="#A9A7D0" stroke={OUT} strokeWidth={5} />
-        <Sparkle x={RAIL.x0 + 420} y={RAIL.top - 4} r={10} o={0.6 + 0.4 * Math.sin(t * 3)} color="#BFE6FF" />
-        {/* the building wall + the warm glass door at the left */}
-        <rect x={-40} y={-20} width={370} height={H + 40} fill="#2A2552" stroke={OUT} strokeWidth={8} />
-        <defs>
-          <linearGradient id={`${g}dr`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#FFB547" />
-            <stop offset="1" stopColor="#FFDFA0" />
-          </linearGradient>
-          <filter id={`${g}db`} x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={30} /></filter>
-        </defs>
-        <rect x={60} y={180} width={250} height={RAIL.bot + 40 - 180} rx={8} fill={`url(#${g}dr)`} stroke={OUT} strokeWidth={8} />
-        <rect x={60} y={180} width={250} height={RAIL.bot + 40 - 180} fill="#FFB547" opacity={0.35} filter={`url(#${g}db)`} />
-        <path d={`M185 180 V${RAIL.bot + 40}`} stroke={OUT} strokeWidth={6} />
-        <rect x={160} y={470} width={10} height={70} rx={5} fill={OUT} />
-        <path d={`M100 220 L150 220 L100 330 Z`} fill="#FFFFFF" opacity={0.25} />
-        {/* the warm light spilling onto the floor */}
-        <path d={`M60 ${RAIL.bot + 40} L310 ${RAIL.bot + 40} L760 ${H} L-200 ${H} Z`} fill="#FFB547" opacity={0.16} />
+        <defs><filter id={`${g}db`} x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={40} /></filter></defs>
+        {/* the door at the left of the painting glows warm (home, safety) as he steps back toward it */}
+        <rect x={20} y={140} width={200} height={820} fill="#FFB547" opacity={0.12 + 0.3 * warm} filter={`url(#${g}db)`} />
+        <path d={`M60 960 L230 960 L700 ${H} L-100 ${H} Z`} fill="#FFB547" opacity={0.05 + 0.12 * warm} />
       </g>
+      <PlateFx t={t} kind="dust" density={0.5 * (1 - hush)} seed={9} />
     </g>
   );
 };
+
 
 /** his head turns to dark glass: red rim flicker + red sound ripples inside (world coordinates) */
 const HeadGlass: React.FC<{t: number; id: string; cx: number; cy: number; r: number; glass: number; red: number; gold?: number; gather?: number}> = ({t, id, cx, cy, r, glass, red, gold = 0, gather = 0}) => {
@@ -628,7 +560,7 @@ const Balcony: React.FC<{t: number; poses: [number, YouPose][]; walk?: boolean; 
   );
 };
 
-// S4 · 7.15–9.40 · the built balcony: near-silence, a red static line, his head turns to glass
+// S4 · 7.15–9.40 · the balcony plate: near-silence, a red static line, his head turns to glass
 export const S4: React.FC<{t: number}> = ({t}) => {
   const glass = ease.out(clamp01((t - T.voice) / 0.4));
   const c = camBal(t);
