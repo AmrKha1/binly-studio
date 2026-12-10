@@ -397,7 +397,7 @@ const ShopEp: React.FC<{t: number; k: string}> = ({t, k}) => {
           <rect x={-48} y={-60} width={20} height={110} fill="#FFFFFF" opacity={0.25} />
         </g>
       )}
-      <Bubble t={t} at={T.bilafia} lines={['بالعافية']} x={1300} y={250} tx={1300} ty={520} size={104} />
+      <Bubble t={t} at={T.bilafia} lines={['بالعافية']} x={1590} y={220} tx={1460} ty={420} size={104} />
       <Bubble t={t} at={T.wanta} lines={['وانت بعد']} x={600} y={250} tx={580} ty={560} size={104} />
       {frozen && (
         <g transform={`translate(1060 470) scale(${pop(t, T.cringe + 0.05).s})`}>

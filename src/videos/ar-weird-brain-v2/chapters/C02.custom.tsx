@@ -802,7 +802,7 @@ export const S10: React.FC<{t: number}> = ({t}) => {
         </g>
       )}
       <NPill text="غابرييل رادفانسكي" x={600} y={300} size={56} kind="white" id="c02-name" p={p3(t, T.name)} />
-      <NPill text="بروفيسور علم نفس" x={600} y={420} size={48} kind="cyan" id="c02-prof" p={p3(t, T.prof)} />
+      <NPill text="بروفيسور علم نفس" x={600} y={190} size={48} kind="cyan" id="c02-prof" p={p3(t, T.prof)} />
       <NPill text="جامعة نوتردام" x={win.x + win.w / 2} y={win.y + win.h + 56} size={48} kind="white" id="c02-uni" p={p3(t, T.uni)} />
     </g>
   );

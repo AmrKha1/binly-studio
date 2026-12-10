@@ -635,7 +635,7 @@ export const S5: React.FC<{t: number}> = ({t}) => {
             pose={walking ? 'walk' : t >= T.saalat ? 'talk' : 'idle'} flip />
         </Library>
       </g>
-      <NPill text="ميشيل دروين" x={sx + 230} y={sHead - 20} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
+      <NPill text="ميشيل دروين" x={Math.min(1640, sx)} y={985} size={48} kind="white" id="c05drp" p={(t - T.drouin + 0.1) / 0.3} />
       <Bubble t={t} at={T.saalat} lines={['؟']} x={1080} y={330} tx={sx - 40} ty={sHead - 60} size={64} />
       <CountNumber t={t} at={T.n290 - 0.1} value="290" x={640} y={220} size={150} id="c05n290" dur={0.9} />
       <NPill text="طالب جامعي" x={640} y={360} size={48} kind="white" id="c05stu" p={(t - T.students + 0.1) / 0.3} />
