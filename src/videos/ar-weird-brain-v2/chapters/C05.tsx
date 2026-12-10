@@ -13,10 +13,10 @@ export const C05: React.FC<{t: number}> = ({t}) => (
       <NightShots
         t={t}
         shots={[
-      // S1 · 217.26–219.10 · custom: BOARD (title, continues C04's board camera): <BoardStage> with board.json (sockets 1–3 snapped + red tags, #10
+      // S1 · 217.26–218.95 · custom: BOARD (title, continues C04's board camera): <BoardStage> with board.json (sockets 1–3 snapped + red tags, #10
       {start: 217.26, in: {"kind":"match"}, drift: false, render: (t: number) => <Custom.S1 t={t} />},
-      // S2 · 219.10–222.85 · custom: THE NIGHT LIBRARY (BUILT — the chapter's one outside world, reused by S3–S6 and S14 with one continuous camera
-      {start: 219.1, in: {"kind":"match"}, render: (t: number) => <Custom.S2 t={t} />},
+      // S2 · 218.95–222.85 · custom: THE NIGHT LIBRARY (BUILT — the chapter's one outside world, reused by S3–S6 and S14 with one continuous camera
+      {start: 218.95, in: {"kind":"cut"}, render: (t: number) => <Custom.S2 t={t} />},
       // S3 · 222.85–227.10 · custom: same library, one camera: OVER THE SHOULDER (his back-left shoulder + head dark in the left foreground, x≈420)
       {start: 222.85, in: {"kind":"cut"}, drift: false, render: (t: number) => <Custom.S3 t={t} />},
       // S4 · 227.10–230.30 · custom: same library, WIDE (the lamps a touch warmer — another night; a small moon icon passes the high window strip).

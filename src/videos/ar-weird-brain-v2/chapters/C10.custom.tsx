@@ -355,7 +355,7 @@ const RegisterDrawn: React.FC = () => (
   </g>
 );
 /** the shop (BUILT): shelves, counter, the cashier (cap + vest) hands you the bag — «بالعافية» … «وانت بعد» */
-const ShopEp: React.FC<{t: number; k: string}> = ({t, k}) => {
+const ShopEp: React.FC<{t: number; k: string; inCard?: boolean}> = ({t, k, inCard = false}) => {
   const bagK = ramp(t, T.cashier + 0.05, 0.55);
   const [bx, by0] = move(t, T.cashier + 0.05, [1150, 640], [720, 730], 0.55);
   const by = by0 - Math.sin(Math.PI * bagK) * 60;
@@ -397,8 +397,9 @@ const ShopEp: React.FC<{t: number; k: string}> = ({t, k}) => {
           <rect x={-48} y={-60} width={20} height={110} fill="#FFFFFF" opacity={0.25} />
         </g>
       )}
-      <Bubble t={t} at={T.bilafia} lines={['بالعافية']} x={1590} y={220} tx={1460} ty={420} size={104} />
-      <Bubble t={t} at={T.wanta} lines={['وانت بعد']} x={600} y={250} tx={580} ty={560} size={104} />
+      {/* in a memory card (the mind road) the bubbles sit BETWEEN the two, clear of both heads and of the card's right side */}
+      <Bubble t={t} at={T.bilafia} lines={['بالعافية']} {...(inCard ? {x: 880, y: 160, tx: 1200, ty: 400} : {x: 1590, y: 220, tx: 1460, ty: 420})} size={104} />
+      <Bubble t={t} at={T.wanta} lines={['وانت بعد']} {...(inCard ? {x: 330, y: 330, tx: 470, ty: 560} : {x: 600, y: 250, tx: 580, ty: 560})} size={104} />
       {frozen && (
         <g transform={`translate(1060 470) scale(${pop(t, T.cringe + 0.05).s})`}>
           <circle r={70} fill="#2A2F48" stroke="#C8CCE0" strokeWidth={8} />
@@ -426,7 +427,7 @@ const MemCard: React.FC<{t: number; id: string; kind: 'class' | 'shop'; x: numbe
       <clipPath id={cid}><rect x={-pw / 2} y={-ph / 2} width={pw} height={ph} rx={w * 0.025} /></clipPath>
       <g clipPath={`url(#${cid})`}>
         <g transform={`translate(${-pw / 2} ${-ph / 2}) scale(${pw / 1920} ${ph / 1080})`}>
-          {kind === 'class' ? <ClassEp t={snapT} k={`${id}e`} /> : <ShopEp t={snapT} k={`${id}e`} />}
+          {kind === 'class' ? <ClassEp t={snapT} k={`${id}e`} /> : <ShopEp t={snapT} k={`${id}e`} inCard />}
         </g>
         {heat > 0 && <rect x={-pw / 2} y={-ph / 2} width={pw} height={ph} fill={RED} opacity={0.42 * heat} />}
         {blue > 0 && <rect x={-pw / 2} y={-ph / 2} width={pw} height={ph} fill="#3D7BFF" opacity={0.22 * blue} />}
@@ -970,7 +971,7 @@ const RoadWorld: React.FC<{t: number}> = ({t}) => {
           if (q.o <= 0) return null;
           const rollK = ramp(t, c.rollAt, 0.75);
           const nudge = t < T.squash ? Math.sin((t - c.at) * 6 + i) * 10 : 0;
-          const push = (i ? 1 : -1) * 170 * ramp(t, T.squash, 0.3, ease.out) * (1 - rollK);
+          const push = (i ? 1 : -1) * (i ? 110 : 170) * ramp(t, T.squash, 0.3, ease.out) * (1 - rollK);
           const x = lerp(c.x0 + (i ? -nudge : nudge), c.x1, rollK) + push, y = lerp(c.y0, c.y1, rollK);
           const w = 250 * lerp(1, 1.5, rollK);
           const rot = c.rot + (rollK > 0 && rollK < 1 ? Math.sin(rollK * Math.PI) * (i ? -14 : 14) : 0);

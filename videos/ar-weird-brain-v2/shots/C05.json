@@ -25,7 +25,7 @@
   },
   {
    "id": "S2",
-   "start": 219.1,
+   "start": 218.95,
    "custom": true,
    "mode": "scene",
    "size": "medium",
@@ -37,7 +37,7 @@
     221.6
    ],
    "in": {
-    "kind": "match"
+    "kind": "cut"
    }
   },
   {

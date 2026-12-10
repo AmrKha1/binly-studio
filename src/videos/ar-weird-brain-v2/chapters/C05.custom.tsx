@@ -35,9 +35,9 @@ const T = {
   buzz2: 222.3,
   s3: 222.85, // «تطلعه» — over the shoulder
   lashi: 223.45, // «ولا شي»
-  msg: 224.6, // «لا رسالة»
-  notif: 225.55, // «لا إشعار»
-  ahad: 226.6, // «لا أحد»
+  msg: 224.75, // «رسالة» (real word ≈ 224.9) — ✖ 1
+  notif: 225.45, // «إشعار» (real word ≈ 225.6) — ✖ 2
+  ahad: 226.35, // «أحد» (real word ≈ 226.5) — ✖ 3
   s4: 227.1, // «وأحياناً» — another night
   page: 227.2,
   slap: 227.75, // «تكتشف»
@@ -546,30 +546,37 @@ const BigPhone: React.FC<{t: number}> = ({t}) => {
   const x = 1200, y = lerp(1500, 560, u), w = 390, h = 760;
   const wake = clamp01((t - T.lashi) / 0.25);
   const icons: [number, string][] = [[T.msg, 'msg'], [T.notif, 'bell'], [T.ahad, 'person']];
+  // one dimming step per ✖ (eased, lands 0.15–0.5 s after the mark)
+  const dimN = icons.reduce((a, [at]) => a + ease.inOut(clamp01((t - at - 0.15) / 0.35)), 0);
   return (
     <g transform={`translate(${x} ${y}) rotate(${4 * (1 - u)})`}>
       <rect x={-w / 2 - 30} y={-h / 2 - 30} width={w + 60} height={h + 60} rx={80} fill={BLUE} opacity={0.35} filter="blur(26px)" />
       <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={58} fill="#15142A" stroke={OUT} strokeWidth={12} />
-      <rect x={-w / 2 + 22} y={-h / 2 + 22} width={w - 44} height={h - 44} rx={40} fill={wake > 0 ? '#0F2350' : '#070B1C'} />
-      <rect x={-w / 2 + 22} y={-h / 2 + 22} width={w - 44} height={h - 44} rx={40} fill={BLUE} opacity={0.12 * wake} />
+      <rect x={-w / 2 + 22} y={-h / 2 + 22} width={w - 44} height={h - 44} rx={40} fill={wake > 0 ? '#1D4A9C' : '#070B1C'} />
+      <rect x={-w / 2 + 22} y={-h / 2 + 22} width={w - 44} height={h - 44} rx={40} fill={BLUE} opacity={0.3 * wake * (1 - 0.3 * dimN)} />
+      {/* the screen dims a step after each ✖ */}
+      <rect x={-w / 2 + 22} y={-h / 2 + 22} width={w - 44} height={h - 44} rx={40} fill="#03040C" opacity={0.26 * dimN} />
       <rect x={-46} y={-h / 2 + 34} width={92} height={22} rx={11} fill="#05060F" />
       <path d={`M${-w / 2 + 50} ${-h / 2 + 120} L${-w / 2 + 120} ${-h / 2 + 60}`} stroke="#FFFFFF" strokeWidth={14} strokeLinecap="round" opacity={0.12} />
       {icons.map(([at, k], i) => {
-        const q = pop(t, at - 0.12);
+        const q = pop(t, at - 0.32);
         if (q.o <= 0) return null;
         const iy = -230 + i * 230;
         const xk = t >= at ? pressIn((t - at) / 0.165) : {s: 1, o: 0};
         const grey = clamp01((t - at - 0.25) / 0.3);
         const col = grey > 0.5 ? '#6A6A82' : '#7FC4FF';
+        // a small decaying shake as the ✖ lands
+        const se = t - at;
+        const sh = se > 0 && se < 0.4 ? Math.sin(se * 55) * 12 * (1 - se / 0.4) : 0;
         return (
-          <g key={k} transform={`translate(0 ${iy}) scale(${q.s})`} opacity={q.o}>
+          <g key={k} transform={`translate(${sh} ${iy}) scale(${1.18 * q.s})`} opacity={q.o}>
             <circle r={92} fill={col} opacity={0.18 * (1 - grey)} />
             <g opacity={1 - 0.45 * grey}>
               {k === 'msg' && <path d="M-62 -44 Q-62 -60 -46 -60 H46 Q62 -60 62 -44 V20 Q62 36 46 36 H-6 L-32 60 L-26 36 H-46 Q-62 36 -62 20 Z" fill={col} stroke={OUT} strokeWidth={8} strokeLinejoin="round" />}
               {k === 'bell' && <g><path d="M-48 30 Q-44 -46 0 -54 Q44 -46 48 30 L62 46 H-62 Z" fill={col} stroke={OUT} strokeWidth={8} strokeLinejoin="round" /><circle cx={0} cy={60} r={14} fill={col} stroke={OUT} strokeWidth={6} /></g>}
               {k === 'person' && <g><circle cx={0} cy={-26} r={34} fill="#16121F" stroke={GOLD} strokeWidth={8} /><path d="M-60 58 Q-58 6 0 6 Q58 6 60 58 Z" fill={col} stroke={OUT} strokeWidth={8} strokeLinejoin="round" /></g>}
             </g>
-            {xk.o > 0 && <g transform={`translate(70 -50) scale(${xk.s})`} opacity={xk.o}><Mark kind="cross" x={0} y={0} r={42} /></g>}
+            {xk.o > 0 && <g transform={`translate(78 -44) scale(${xk.s})`} opacity={xk.o}><Mark kind="cross" x={0} y={0} r={58} /></g>}
           </g>
         );
       })}
