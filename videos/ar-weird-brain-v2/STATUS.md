@@ -30,3 +30,4 @@ if the files ever land before the render). Timing tool runs 0.15–0.5 s early (
   raise 18 story sound cues < 0.75 to 1.0 (C12 has 13; keep only ambience — crowd/wind/drone — low).
   ACCEPT (by design): board pills over neighbour sockets (c05b1-pill4, c08b1-pill7, c09b20-pill8) · c11yb YearBadge label ·
   «علكة» contrast pair · c12board-brain behind the TV teacher · the 10 prefix spellings (+ «جرّبه» = the quiz question text).
+- Short 2 first frame = the C05 board (S2 library starts 219.1 with a dissolve) → after gate round 2: C05 S2 start 218.95 + in cut, then gate round 3. Shorts 1/3 previews OK (v2 cuts measured: S1 32.31–70.40 audioTo 70.36 holdAt 50.9 · S2 218.98–249.95/249.90 holdAt 248.0 · S3 499.17–523.95/523.90 holdAt 522.2). youtube/ texts copied from v1 + chapters-seo re-timed.
