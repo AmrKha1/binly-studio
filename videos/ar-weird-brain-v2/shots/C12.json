@@ -187,7 +187,8 @@
      "at": 767.25,
      "spot": "sideLeft",
      "pose": "you",
-     "why": "asks the viewer which one happened to them"
+     "why": "asks the viewer which one happened to them",
+     "x": 250
     },
     {
      "at": 771.5,
@@ -236,7 +237,9 @@
      "at": 774.65,
      "spot": "sideLeft",
      "pose": "present",
-     "why": "presents the like button (x≈110, h≈260)"
+     "why": "presents the like button (x≈110, h≈260)",
+     "x": 110,
+     "h": 260
     },
     {
      "at": 776.25,
