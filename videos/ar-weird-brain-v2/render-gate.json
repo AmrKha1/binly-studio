@@ -1,8 +1,100 @@
 {
- "go": false,
+ "go": true,
  "slug": "ar-weird-brain-v2",
- "at": "2026-12-10T17:55:43.130Z",
- "rounds": 2,
+ "at": "2026-12-10T18:38:39.906Z",
+ "fingerprint": "5184308d0d51a7a01dcc331b6a7beb4112a9a50e",
+ "reviewed": "v2 (the video #1 way): all 12 chapters reviewed on contact + phone sheets; fix rounds C01 C02 C08 C10 C12; C11 safety frame by frame; gate rounds 1–2 fixed (sounds 1.0, host off sockets, labels off heads, C05 sync ✖ on words, C05 library cut for the Short, C10 bubble); board-by-design accepted with reasons",
+ "accepted": [
+  {
+   "match": "_TestSheet.tsx",
+   "why": "the shared-pieces test page (Gallery 'brain'), never part of the video"
+  },
+  {
+   "match": "the voiceover/script says \"و",
+   "why": "Arabic prefix: on-screen word without the spoken conjunction و (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ل",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ل (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ب",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ب (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ك",
+   "why": "Arabic prefix: «فيديو» on screen, «كفيديو» spoken (same word)"
+  },
+  {
+   "match": "\"جريدة\" — the voiceover/script says \"جديده\"",
+   "why": "two different words: the newspaper «جريدة» is spoken (جريدة أمريكية); «جديده» is another word one letter away"
+  },
+  {
+   "match": "\"افتراض\" — the voiceover/script says \"افتراضي\"",
+   "why": "«افتراض» (an assumption) is the stamp's meaning; «افتراضي» is a different word spoken elsewhere"
+  },
+  {
+   "match": "\"المعنى\" — the voiceover/script says \"للمعني\"",
+   "why": "same word: ل prefix + ى/ي spelling"
+  },
+  {
+   "match": "OFF THE EDGE: hero c",
+   "why": "BrainBoard sockets leave the frame when the board camera pushes in on one socket (brainCamT) — deliberate framing, the reference's board camera does the same"
+  },
+  {
+   "match": "-tag",
+   "why": "BrainBoard «خلل؟»/truth tags hang ON their own socket by design (the tag is the socket's label); near the frame edge only during a camera push"
+  },
+  {
+   "match": "TOO CROWDED",
+   "why": "the BrainBoard shows all its sockets and tags at once (10 numbered items, like the reference's game board); each tag is short and reads on the phone sheet"
+  },
+  {
+   "match": "-brain covers AZTIKA's face",
+   "why": "measured glow box of the brain art; AZTIKA stands in the corner in front of the glow, the brain and the host both read (checked on sheets)"
+  },
+  {
+   "match": "reel",
+   "why": "MemoryReel episode frames CONTAIN the person inside the episode (the scan counts the frame as covering him)"
+  },
+  {
+   "match": "c05b1-pill4",
+   "why": "the socket-4 name pill on the board visit (BrainBoard focus pill) brushes the neighbour socket for 2 s; both read"
+  },
+  {
+   "match": "c08b1-pill7",
+   "why": "the socket-7 name pill on the board visit brushes socket 8 for 2 s; both read"
+  },
+  {
+   "match": "c09b20-pill8",
+   "why": "the socket-8 name pill on the board visit brushes socket 7 for 2 s; both read"
+  },
+  {
+   "match": "× c11yb__l",
+   "why": "the YearBadge's own small «سنة» label sits on its badge (kit piece design)"
+  },
+  {
+   "match": "SAME WORDS TWICE: «علكة»",
+   "why": "deliberate contrast pair: the two test groups «علكة» vs «بدون علكة»"
+  },
+  {
+   "match": "c12board-brain covers the head of",
+   "why": "deliberate depth: the retro TV with its tiny classroom (S3) sits IN FRONT of the brain; only the brain glow box is behind the teacher"
+  },
+  {
+   "match": "fire at 393.9",
+   "why": "the savanna campfire crackle is ambience under the story (like crowd/wind), kept low"
+  },
+  {
+   "match": "\"جرّبه\" — the voiceover/script says \"تجربه\"",
+   "why": "«كم واحد جرّبه؟» is AZTIKA's quiz question card (the QUIZ shape), correctly spelled; not a copy of the spoken word"
+  },
+  {
+   "match": "\"التعارض\" — the voiceover/script says \"والتعارض\"",
+   "why": "same word: on screen without the spoken conjunction و"
+  }
+ ],
+ "rounds": 3,
  "history": [
   {
    "at": "2026-12-10T01:54:17.140Z",
@@ -11,6 +103,10 @@
   {
    "at": "2026-12-10T17:55:43.131Z",
    "issues": 3
+  },
+  {
+   "at": "2026-12-10T18:38:39.907Z",
+   "issues": 0
   }
  ]
 }
