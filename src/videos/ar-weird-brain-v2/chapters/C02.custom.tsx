@@ -11,12 +11,12 @@ import {Bubble, Flash, HeroObject, Mark, Rays} from '../../../kit/night-fx';
 import {StoryPerson} from '../../../kit/night-worlds';
 import {MarkPill} from '../../../kit/night-data';
 import {Spotlight} from '../../../kit/night-story';
-import {LabWorld, PlateFx, PlateWorld} from '../../../kit/night-places';
+import {PlateFx, PlateWorld} from '../../../kit/night-places';
 import {documentArt} from '../../../kit/night-objects';
 import {move, moveTo} from '../../../kit/night-scenes';
 import {cueSfx} from '../../../kit/sfx';
 import {ArtIcon, BrainBoard, BrainBoardProps, GlitchTag, HeadPortal, MemoryReel, MindWorld, YouPerson, brainCamT, portalT, socketXY} from '../shared';
-import {OUT, SLUG, swingKick} from '../shared/util';
+import {OUT, SLUG, keyv, swingKick} from '../shared/util';
 import board from '../../../../videos/ar-weird-brain-v2/board.json';
 
 // ── cue times (absolute, voice clock; the shot list's corrected times = cue + ~0.3 s) ─────────────────────────────────
@@ -285,7 +285,7 @@ const SOFA = {x: 1460, s: 1.05}; // he sits here (feet at FL)
 const YS = 1.0;          // his scale in the house
 
 /** the cut-away house: night garden around, roof, two rooms, the arched door (shut 0 = wide open, 1 = closed) */
-const House: React.FC<{t: number; id: string; doorGlow?: number; shut?: number; drawerOpen?: number; dim?: number}> = ({t, id, doorGlow = 0, shut = 0, drawerOpen = 0, dim = 0}) => {
+const House: React.FC<{t: number; id: string; doorGlow?: number; shut?: number; drawerOpen?: number; dim?: number; picture?: boolean}> = ({t, id, doorGlow = 0, shut = 0, drawerOpen = 0, dim = 0, picture = true}) => {
   const leafW = lerp(-58, DOOR.r - DOOR.l, shut);
   const flick = 0.9 + 0.1 * Math.sin(t * 7.3) * Math.sin(t * 3.1);
   return (
@@ -361,10 +361,14 @@ const House: React.FC<{t: number; id: string; doorGlow?: number; shut?: number; 
       {/* LIVING ROOM (right): amber wall, picture, floor lamp, teal sofa, lantern, rug */}
       <rect x={1060} y={150} width={770} height={BACK - 150} fill={`url(#${id}lw)`} />
       <g opacity={0.16} stroke="#5A2A1A" strokeWidth={5}>{Array.from({length: 9}, (_, i) => <line key={i} x1={1100 + i * 90} y1={150} x2={1100 + i * 90} y2={BACK} />)}</g>
-      <rect x={1370} y={250} width={200} height={150} rx={10} fill="#2A2A6A" stroke="#E0A63A" strokeWidth={12} />
-      <path d="M1380 390 L1440 320 L1480 360 L1520 300 L1560 390 Z" fill="#4FA8A0" />
-      <circle cx={1530} cy={290} r={14} fill="#FFD27A" />
-      <rect x={1370} y={250} width={200} height={150} rx={10} fill="none" stroke={OUT} strokeWidth={6} />
+      {picture && (
+        <g>
+          <rect x={1370} y={250} width={200} height={150} rx={10} fill="#2A2A6A" stroke="#E0A63A" strokeWidth={12} />
+          <path d="M1380 390 L1440 320 L1480 360 L1520 300 L1560 390 Z" fill="#4FA8A0" />
+          <circle cx={1530} cy={290} r={14} fill="#FFD27A" />
+          <rect x={1370} y={250} width={200} height={150} rx={10} fill="none" stroke={OUT} strokeWidth={6} />
+        </g>
+      )}
       {/* floor lamp + pool */}
       <ellipse cx={1150} cy={BACK - 20} rx={220} ry={260} fill={`url(#${id}pool)`} opacity={flick} />
       <line x1={1150} y1={450} x2={1150} y2={BACK} stroke={OUT} strokeWidth={10} />
@@ -700,7 +704,7 @@ export const S9: React.FC<{t: number}> = ({t}) => {
     <g>
       <NightSky t={t} id="c02sky9" />
       <g transform={camT(cam)}>
-        <House t={t} id="c02h9" shut={shut} dim={0.35} />
+        <House t={t} id="c02h9" shut={shut} dim={0.35} picture={false} />
         <path d={`M${DOOR.x - 70} 150 L${DOOR.x - 280} ${FL + 20} H${DOOR.x + 280} L${DOOR.x + 70} 150 Z`} fill="#FF3B55" opacity={0.32} />
         <ellipse cx={DOOR.x} cy={FL + 10} rx={300} ry={40} fill="#FF3B55" opacity={0.4} />
         <Sci t={t} id="c02s9a" x={1230} y={FL} s={1.0} flip pose={glare ? 'point' : 'idle'} />
@@ -709,6 +713,37 @@ export const S9: React.FC<{t: number}> = ({t}) => {
       </g>
       <WordPop t={t} id="c02-blame" y={170} size={140} right={960 + w / 2} words={[{w: 'لوم', at: T.lom}, {w: 'الباب', at: T.door, tone: 'gold'}]} />
       <Flash t={t} at={T.door} strength={0.35} />
+    </g>
+  );
+};
+
+/** an EVENING room (night look, the dollhouse's palette): indigo-violet panelled wall, a plank floor at `floor`, a warm
+ *  lamp pool at (poolX, poolY), optional small night window at (winX, winY) */
+const NightRoom: React.FC<{t: number; id: string; floor?: number; poolX: number; poolY: number; winX?: number; winY?: number}> = ({t, id, floor = 905, poolX, poolY, winX, winY}) => {
+  const flick = 0.92 + 0.08 * Math.sin(t * 6.1) * Math.sin(t * 2.3);
+  return (
+    <g>
+      <defs>
+        <linearGradient id={`${id}w`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2A1E66" /><stop offset="1" stopColor="#43348C" /></linearGradient>
+        <radialGradient id={`${id}p`} cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#FFD98A" stopOpacity="0.5" /><stop offset="1" stopColor="#FFD98A" stopOpacity="0" /></radialGradient>
+      </defs>
+      <rect x={0} y={0} width={1920} height={floor} fill={`url(#${id}w)`} />
+      <g opacity={0.22} stroke="#18104A" strokeWidth={6}>{Array.from({length: 12}, (_, i) => <line key={i} x1={80 + i * 160} y1={0} x2={80 + i * 160} y2={floor - 150} />)}</g>
+      <rect x={0} y={floor - 150} width={1920} height={150} fill="#34286E" />
+      <line x1={0} y1={floor - 150} x2={1920} y2={floor - 150} stroke="#5A4AA8" strokeWidth={10} />
+      {winX !== undefined && winY !== undefined && (
+        <g>
+          <rect x={winX} y={winY} width={240} height={200} rx={14} fill="#121848" stroke={OUT} strokeWidth={9} />
+          <circle cx={winX + 165} cy={winY + 60} r={24} fill="#FFF1C4" />
+          {[[30, 40], [90, 120], [200, 150], [60, 160]].map(([dx, dy], i) => <Sparkle key={i} x={winX + dx} y={winY + dy} r={8 + 3 * Math.sin(t * 2 + i)} o={0.9} color="#FFF4C8" />)}
+          <path d={`M${winX + 120} ${winY} V${winY + 200} M${winX} ${winY + 100} H${winX + 240}`} stroke="#8A7AD8" strokeWidth={9} />
+          <rect x={winX} y={winY} width={240} height={200} rx={14} fill="none" stroke={OUT} strokeWidth={9} />
+        </g>
+      )}
+      <ellipse cx={poolX} cy={poolY} rx={520} ry={420} fill={`url(#${id}p)`} opacity={flick} />
+      <rect x={0} y={floor} width={1920} height={1080 - floor} fill="#6A4232" />
+      {[floor + 30, floor + 75, floor + 125].map((y) => <line key={y} x1={0} y1={y} x2={1920} y2={y} stroke="#4A2A20" strokeWidth={5} />)}
+      <rect x={0} y={floor - 6} width={1920} height={14} fill="#2A1838" />
     </g>
   );
 };
@@ -739,7 +774,7 @@ export const S10: React.FC<{t: number}> = ({t}) => {
   const win = {x: 1280, y: 110, w: 500, h: 330};
   return (
     <g>
-      <LabWorld t={t} id="c02lab10" counter={905} />
+      <NightRoom t={t} id="c02lab10" poolX={1500} poolY={620} />
       {/* the window: night campus, the domed hall rises in it */}
       <clipPath id="c02win10"><rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} /></clipPath>
       <rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} fill="#1A1450" />
@@ -1422,16 +1457,16 @@ const Study: React.FC<{t: number; docOut?: number}> = ({t, docOut}) => {
   const [hx, hy] = headS;
   return (
     <g>
-      <LabWorld t={t} id="c02lab21" counter={905} />
+      <NightRoom t={t} id="c02lab21" poolX={1320} poolY={700} winX={900} winY={140} />
       {/* lab bench + flasks behind, so the room is a place */}
-      <rect x={160} y={560} width={560} height={26} rx={8} fill="#CDBB92" stroke={OUT} strokeWidth={7} />
+      <rect x={160} y={560} width={560} height={26} rx={8} fill="#8A6A4A" stroke={OUT} strokeWidth={7} />
       {[[240, '#57D9FA'], [330, '#2BD17E'], [420, '#FF6FB5']].map(([x, c], i) => (
         <g key={i}><path d={`M${(x as number) - 22} 556 L${(x as number) - 8} 500 V470 H${(x as number) + 8} V500 L${(x as number) + 22} 556 Z`} fill={c as string} stroke={OUT} strokeWidth={5} strokeLinejoin="round" opacity={0.9} /></g>
       ))}
       <rect x={1560} y={300} width={260} height={180} rx={12} fill="#16204E" stroke={OUT} strokeWidth={8} />
       <path d={`M1580 420 ${Array.from({length: 9}, (_, i) => `L${1600 + i * 24} ${400 - (i % 2 ? 50 : 0) + Math.sin(t * 3 + i) * 10}`).join(' ')}`} fill="none" stroke="#2BD17E" strokeWidth={5} />
       {/* the light dims to a soft spotlight on him */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#0A0620" opacity={0.62 * dimK} />
+      <rect x={0} y={0} width={1920} height={1080} fill="#0A0620" opacity={0.4 * dimK} />
       <Spotlight x={SIT.x} y={SIT.y} w={520} id="c02spot21" o={0.4 + 0.6 * dimK} />
       {(docOut === undefined || t < docOut + 0.3) && (
         <g opacity={docOut !== undefined ? 1 - clamp01((t - docOut) / 0.25) : 1} transform={`translate(${docOut !== undefined ? -700 * ease.in(clamp01((t - docOut) / 0.3)) : 0} 0)`}>
@@ -1526,44 +1561,60 @@ const DashDoor: React.FC<{x: number; y: number; sw: number; t: number; i: number
   );
 };
 
-// S23 · 95.35 · «يعني حتى الأبواب اللي في خيالك تمسح ذاكرتك»
+// S23 · 95.35 · «يعني حتى الأبواب اللي في خيالك تمسح ذاكرتك» — inside the volunteer's thought cloud, his ghost walks
+// R → L through three dashed doors; behind each door he passes, the memory tile under it crumbles
+const XS23 = [1180, 820, 460];
+const PASS23 = [96.5, 97.05, 97.6]; // he crosses door i
+const ghostX23 = (t: number) => keyv(t, [[T.s23, 1560], [PASS23[0], XS23[0]], [PASS23[1], XS23[1]], [PASS23[2], XS23[2]], [98.4, 150]]);
+/** a memory tile crumbling into falling pieces from `at` */
+const Crumble: React.FC<{t: number; at: number; children: React.ReactNode; id: string}> = ({t, at, children, id}) => {
+  const e = t - at;
+  if (e < 0) return <g>{children}</g>;
+  const k = clamp01(e / 0.7);
+  return (
+    <g>
+      {[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy], i) => (
+        <g key={i} opacity={1 - ease.in(k)} transform={`translate(${sx * 40 * k} ${sy * 20 * k + 260 * k * k}) rotate(${sx * 30 * k})`}>
+          <clipPath id={`${id}${i}`}><rect x={sx < 0 ? -112 : 0} y={sy < 0 ? -82 : 0} width={112} height={82} /></clipPath>
+          <g clipPath={`url(#${id}${i})`}>{children}</g>
+        </g>
+      ))}
+    </g>
+  );
+};
 export const S23: React.FC<{t: number}> = ({t}) => {
-  const XS = [1180, 820, 460]; // right → left (Arabic order); clear of AZTIKA's peek on the right
-  const wipeAt = (i: number) => T.wipe + i * 0.22;
   const glow = ease.out(clamp01((t - T.doorsGlow) / 0.35));
+  const gx = ghostX23(t);
   cueSfx('sparkle', 'c02-doorsglow', t >= T.doorsGlow && t < T.doorsGlow + 0.2, 820, {at: T.doorsGlow, hit: 0.1});
+  const cloud = 'M120 700 Q20 560 130 430 Q90 250 300 210 Q400 70 620 120 Q800 30 1000 110 Q1200 50 1360 150 Q1560 150 1580 330 Q1700 450 1600 600 Q1640 780 1440 820 Q1300 940 1080 880 Q860 960 660 880 Q440 940 300 860 Q130 860 120 700 Z';
   return (
     <g>
       <Mind t={t} />
-      <g transform="translate(820 560) scale(1.15) translate(-820 -560)">
-        {XS.map((x, i) => {
-          const at = T.doors + i * 0.12;
-          const sw = ease.out(clamp01((t - wipeAt(i)) / 0.25)) * (1 - ease.inOut(clamp01((t - wipeAt(i) - 0.6) / 0.5)));
-          return <Pop key={x} t={t} at={at} x={x} y={430} k={`dd${i}`} sfx={i === 0 ? 'popup' : null}><DashDoor x={x} y={580} sw={sw} t={t} i={i} glow={glow} /></Pop>;
+      <g transform="translate(860 520) scale(1.08) translate(-860 -520)">
+        <path d={cloud} fill="#24164E" stroke={GOLD} strokeWidth={10} strokeLinejoin="round" opacity={0.92} />
+        <path d={cloud} fill="none" stroke={GOLD} strokeWidth={34} opacity={0.15} />
+        <line x1={260} y1={600} x2={1480} y2={600} stroke="#C9B8FF" strokeWidth={5} strokeDasharray="20 14" opacity={0.6} />
+        {XS23.map((x, i) => {
+          const sw = ease.out(clamp01((t - PASS23[i] + 0.25) / 0.25)) * (1 - ease.inOut(clamp01((t - PASS23[i] - 0.4) / 0.5)));
+          return <DashDoor key={x} x={x} y={600} sw={sw} t={0} i={i} glow={glow} />;
         })}
-        {XS.map((x, i) => {
-          const at = T.tiles + i * 0.12;
-          const wk = ease.inOut(clamp01((t - wipeAt(i) - 0.05) / 0.3));
-          cueSfx('whoosh', `c02-gust-${i}`, t >= wipeAt(i) && t < wipeAt(i) + 0.2, x, {at: wipeAt(i), hit: 0.12});
-          const gust = t >= wipeAt(i) && t < wipeAt(i) + 0.5 ? 1 - (t - wipeAt(i)) / 0.5 : 0;
+        {XS23.map((x, i) => {
+          const at = PASS23[i] + 0.08;
+          cueSfx('whoosh', `c02-gust-${i}`, t >= at && t < at + 0.2, x, {at, hit: 0.12});
           return (
-            <g key={`t${x}`}>
-              {gust > 0 && [0, 1, 2].map((j) => <path key={j} d={`M${x - 70 + j * 60} 520 Q${x - 40 + j * 60} ${640 + 40 * (1 - gust)} ${x - 80 + j * 60} 720`} fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinecap="round" opacity={gust * 0.8} />)}
-              <Pop t={t} at={at} x={x} y={790} k={`tile${i}`} sfx={i === 0 ? 'pop' : null}>
-                <g transform={`translate(${x} 790)`}>
-                  <rect x={-110} y={-80} width={220} height={160} rx={18} fill="#2A1E52" stroke={GOLD} strokeWidth={7} />
-                  <clipPath id={`c02tile${i}`}><rect x={-110 + 220 * wk} y={-80} width={220} height={160} /></clipPath>
-                  <g clipPath={`url(#c02tile${i})`}>
-                    {i === 0 ? <Key s={0.9} /> : i === 1 ? <ArtIcon name="phone-charger" s={120} /> : (
-                      <g><circle cx={-32} r={24} fill="none" stroke="#DCE3F2" strokeWidth={8} /><circle cx={32} r={24} fill="none" stroke="#DCE3F2" strokeWidth={8} /><path d="M-8 0 H8" stroke="#DCE3F2" strokeWidth={8} /></g>
-                    )}
-                  </g>
-                  {wk > 0 && wk < 1 && <line x1={-110 + 220 * wk} y1={-80} x2={-110 + 220 * wk} y2={80} stroke="#FFFFFF" strokeWidth={10} />}
-                </g>
-              </Pop>
+            <g key={`t${x}`} transform={`translate(${x} 760)`}>
+              <Crumble t={t} at={at} id={`c02cr${i}`}>
+                <rect x={-110} y={-80} width={220} height={160} rx={18} fill="#2A1E52" stroke={GOLD} strokeWidth={7} />
+                {i === 0 ? <Key s={0.9} /> : i === 1 ? <ArtIcon name="phone-charger" s={120} /> : (
+                  <g><circle cx={-32} r={24} fill="none" stroke="#DCE3F2" strokeWidth={8} /><circle cx={32} r={24} fill="none" stroke="#DCE3F2" strokeWidth={8} /><path d="M-8 0 H8" stroke="#DCE3F2" strokeWidth={8} /></g>
+                )}
+              </Crumble>
             </g>
           );
         })}
+        <g opacity={0.85}>
+          <YouPerson t={t} id="c02ghost23" x={gx} y={600} s={0.6} flip walk={t < 98.4} rim="#FFFFFF" body="#7A8AD8" />
+        </g>
       </g>
     </g>
   );
