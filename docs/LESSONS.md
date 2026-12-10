@@ -5,7 +5,7 @@
 every fix, no Sonnet; record each chapter + time + limit pauses in videos/<slug>/builders.md (docs/MODEL-TEST.md); at
 delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 reminder). Remove this line once decided.
 
-**ARABIC VIDEOS FINISHED: 5** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30, ar-strange-places 2026-12-03, ar-weird-brain 2026-12-05) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
+**ARABIC VIDEOS FINISHED: 6** (ar-costly-mistakes 2026-11-17, ar-biggest-heists 2026-11-29, ar-lost-treasures 2026-11-30, ar-strange-places 2026-12-03, ar-weird-brain 2026-12-05, ar-weird-brain-v2 2026-12-11) (raise it after each final render; the full-video review pass stays full until 3 — PIPELINE "SMART REVIEW")
 > Lessons before 2026-10-20 were written for the OLD style (cream paper, Fraunces/Inter caps, music, small labels).
 > Where one contradicts PLAYBOOK / RETENTION / BUILDER, the docs win — lines marked (old style) are history only.
 
@@ -119,3 +119,15 @@ delivery report the numbers and the OWNER decides about Sonnet (PIPELINE step 8 
 
 - (owner 2026-12-09) BACKGROUNDS BACK TO VIDEO #1: at most 5 painted backgrounds per video (ar-costly-mistakes had 5 and is the best). The 2026-11-28 "every real place gets one, 10–14" rule (videos 2–5 had 14–17) is cancelled in PIPELINE 1b, ART-STYLE, RECIPE and plan-check (which now flags > 5). HOW (a guide, ART-STYLE "THE VIDEO #1 WAY"): a background is a SUPPORTER — a 2–5 s "where + when" opener — and the built scenes are the work (video #1: 3 % backgrounds, 97 % built).
 - (2026-12-10) YouTube colour/brightness checked (docs/research/youtube-colour.md): our masters already match YouTube's spec (BT.709 limited, 25.8 Mb/s), are slightly brighter than the reference, show no banding after a VP9 re-encode, and the white-on-pill text stays crisp → no grading change; keep the current settings.
+
+## ar-weird-brain-v2 (2026-12-11) — the same script, made THE VIDEO #1 WAY
+- ≤ 5 plates as 2–5 s openers + BUILT places (dollhouse, café, aisle, library, mall, labs…) read as well as paintings and
+  are fully animatable; the hook is the exception where a plate carries the feeling (the balcony's HEIGHT — the built
+  balcony looked flat).
+- Built rooms drift to DAY looks (cream walls, blue-sky windows) — tell builders up front: indigo walls, night windows,
+  warm lamp pools, nobody half-cut at the frame edge (also during pushes).
+- Varied shapes (FULL/PUNCH/QUIZ/TRY-IT) + studies told with people: 221 shots, 2.6 cuts/min (v1 1.2); render-gate round 1
+  dropped from 145 items to 28.
+- cue.mjs ran 0.15–0.5 s EARLY on this recording: planners used cue + 0.3 s and measured key beats with silencedetect.
+- A Short must not open on a board/title: when a chapter's first story shot dissolves in after the spoken title, cut it
+  in right at the title's end (C05 S2 → 218.95, cut) so the Short starting on the first story word opens on the story.
