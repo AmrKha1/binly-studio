@@ -20,13 +20,8 @@
    "host": [
     {
      "at": 359.9,
-     "spot": "smallRight",
-     "pose": "present",
-     "why": "presents socket 6"
-    },
-    {
-     "at": 361.8,
-     "off": true
+     "off": true,
+     "why": "leaves with chapter 6 (no corner jump onto the C07 board)"
     }
    ]
   },

@@ -52,10 +52,9 @@ export const C07: React.FC<{t: number}> = ({t}) => (
         ]}
           hud={(t: number) => (
             <>
-              {t >= 359.85 && t < 362.20 && <HostTrack t={t} id="host-C07-0" {...({"spots":[{"at":359.9,"spot":"smallRight"}],"poses":[[359.9,"present"]],"enter":{"kind":"riseSoft","at":359.9},"exit":{"kind":"fadeOut","at":361.8,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 369.25 && t < 371.20 && <HostTrack t={t} id="host-C07-1" {...({"spots":[{"at":369.3,"spot":"peekLeft"}],"poses":[[369.3,"you"]],"enter":{"kind":"riseSoft","at":369.3},"exit":{"kind":"fadeOut","at":370.8,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 390.87 && t < 394.25 && <HostTrack t={t} id="host-C07-2" {...({"spots":[{"at":390.92,"spot":"sideLeft"}],"poses":[[390.92,"think"],[393.4,"point"]],"enter":{"kind":"riseSoft","at":390.92},"exit":{"kind":"fadeOut","at":393.85,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 405.70 && <HostTrack t={t} id="host-C07-3" {...({"spots":[{"at":405.75,"spot":"sideLeft"},{"at":422.4,"spot":"smallRight"}],"poses":[[405.75,"think"],[409.7,"point"],[416.2,"sure"],[420.15,"shrug"],[422.4,"point"]],"enter":{"kind":"riseSoft","at":405.75}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 369.25 && t < 371.20 && <HostTrack t={t} id="host-C07-0" {...({"spots":[{"at":369.3,"spot":"peekLeft"}],"poses":[[369.3,"you"]],"enter":{"kind":"riseSoft","at":369.3},"exit":{"kind":"fadeOut","at":370.8,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 390.87 && t < 394.25 && <HostTrack t={t} id="host-C07-1" {...({"spots":[{"at":390.92,"spot":"sideLeft"}],"poses":[[390.92,"think"],[393.4,"point"]],"enter":{"kind":"riseSoft","at":390.92},"exit":{"kind":"fadeOut","at":393.85,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 405.70 && <HostTrack t={t} id="host-C07-2" {...({"spots":[{"at":405.75,"spot":"sideLeft"},{"at":422.4,"spot":"smallRight"}],"poses":[[405.75,"think"],[409.7,"point"],[416.2,"sure"],[420.15,"shrug"],[422.4,"point"]],"enter":{"kind":"riseSoft","at":405.75}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

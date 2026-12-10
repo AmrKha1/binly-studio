@@ -125,19 +125,9 @@
    ],
    "host": [
     {
-     "at": 757,
-     "spot": "sideRight",
-     "pose": "doubt",
-     "why": "«تتوقع؟» — suspicious"
-    },
-    {
-     "at": 759.6,
-     "pose": "scared",
-     "why": "companies pull the strings"
-    },
-    {
-     "at": 762.1,
-     "off": true
+     "at": 756.85,
+     "off": true,
+     "why": "the strings drop on the whole board: every socket clear (AZTIKA covered sockets 2–3)"
     }
    ]
   },

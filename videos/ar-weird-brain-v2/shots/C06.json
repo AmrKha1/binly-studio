@@ -396,7 +396,7 @@
    "host": [
     {
      "at": 357.55,
-     "spot": "smallRight",
+     "spot": "smallLeft",
      "pose": "point",
      "why": "points at the snapped car"
     }

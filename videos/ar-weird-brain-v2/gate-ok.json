@@ -51,6 +51,42 @@
   {
    "match": "reel",
    "why": "MemoryReel episode frames CONTAIN the person inside the episode (the scan counts the frame as covering him)"
+  },
+  {
+   "match": "c05b1-pill4",
+   "why": "the socket-4 name pill on the board visit (BrainBoard focus pill) brushes the neighbour socket for 2 s; both read"
+  },
+  {
+   "match": "c08b1-pill7",
+   "why": "the socket-7 name pill on the board visit brushes socket 8 for 2 s; both read"
+  },
+  {
+   "match": "c09b20-pill8",
+   "why": "the socket-8 name pill on the board visit brushes socket 7 for 2 s; both read"
+  },
+  {
+   "match": "× c11yb__l",
+   "why": "the YearBadge's own small «سنة» label sits on its badge (kit piece design)"
+  },
+  {
+   "match": "SAME WORDS TWICE: «علكة»",
+   "why": "deliberate contrast pair: the two test groups «علكة» vs «بدون علكة»"
+  },
+  {
+   "match": "c12board-brain covers the head of",
+   "why": "deliberate depth: the retro TV with its tiny classroom (S3) sits IN FRONT of the brain; only the brain glow box is behind the teacher"
+  },
+  {
+   "match": "fire at 393.9",
+   "why": "the savanna campfire crackle is ambience under the story (like crowd/wind), kept low"
+  },
+  {
+   "match": "\"جرّبه\" — the voiceover/script says \"تجربه\"",
+   "why": "«كم واحد جرّبه؟» is AZTIKA's quiz question card (the QUIZ shape), correctly spelled; not a copy of the spoken word"
+  },
+  {
+   "match": "\"التعارض\" — the voiceover/script says \"والتعارض\"",
+   "why": "same word: on screen without the spoken conjunction و"
   }
  ]
 }

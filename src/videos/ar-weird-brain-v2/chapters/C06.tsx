@@ -60,7 +60,7 @@ export const C06: React.FC<{t: number}> = ({t}) => (
             <>
               {t >= 276.75 && t < 277.70 && <HostTrack t={t} id="host-C06-0" {...({"spots":[{"at":276.8,"spot":"smallRight"}],"poses":[[276.8,"present"]],"enter":{"kind":"riseSoft","at":276.8},"exit":{"kind":"fadeOut","at":277.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 293.35 && t < 298.70 && <HostTrack t={t} id="host-C06-1" {...({"spots":[{"at":293.4,"spot":"sideLeft"}],"poses":[[293.4,"sure"],[295.4,"higher"],[297.05,"present"]],"enter":{"kind":"riseSoft","at":293.4},"exit":{"kind":"fadeOut","at":298.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 344.85 && <HostTrack t={t} id="host-C06-2" {...({"spots":[{"at":344.9,"spot":"sideLeft"},{"at":357.55,"spot":"smallRight"}],"poses":[[344.9,"you"],[349.75,"joy"],[353.7,"lower"],[355.9,"viewer"],[357.55,"point"]],"enter":{"kind":"riseSoft","at":344.9}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 344.85 && <HostTrack t={t} id="host-C06-2" {...({"spots":[{"at":344.9,"spot":"sideLeft"},{"at":357.55,"spot":"smallLeft"}],"poses":[[344.9,"you"],[349.75,"joy"],[353.7,"lower"],[355.9,"viewer"],[357.55,"point"]],"enter":{"kind":"riseSoft","at":344.9}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />

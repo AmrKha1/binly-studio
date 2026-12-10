@@ -1,5 +1,5 @@
 [
-  {"t": 499.3, "kind": "footsteps", "dur": 2.3, "gain": 0.6},
+  {"t": 499.3, "kind": "footsteps", "dur": 2.3},
   {"t": 501.74, "kind": "tease"},
   {"t": 502.46, "kind": "sparkle"},
   {"t": 505.2, "kind": "swish"},
@@ -11,7 +11,7 @@
   {"t": 515.22, "kind": "correct"},
   {"t": 517.84, "kind": "tease"},
   {"t": 522.85, "kind": "thump"},
-  {"t": 523.0, "kind": "thump"},
+  {"t": 523, "kind": "thump"},
   {"t": 523.15, "kind": "thump"},
   {"t": 525.72, "kind": "swish"},
   {"t": 530.4, "kind": "powerup"},

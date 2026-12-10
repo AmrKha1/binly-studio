@@ -4,7 +4,7 @@
   {"t": 45.6, "kind": "ding"},
   {"t": 50.6, "kind": "impact"},
   {"t": 54.2, "kind": "rise"},
-  {"t": 57.05, "kind": "footsteps", "dur": 1.2, "gain": 0.6},
+  {"t": 57.05, "kind": "footsteps", "dur": 1.2},
   {"t": 62.25, "kind": "bell"},
   {"t": 62.9, "kind": "tease"},
   {"t": 63.65, "kind": "suspense"},
