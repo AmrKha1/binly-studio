@@ -1,0 +1,23 @@
+[
+  {"t": 40.85, "kind": "tease"},
+  {"t": 44.3, "kind": "clock"},
+  {"t": 45.6, "kind": "ding"},
+  {"t": 50.6, "kind": "impact"},
+  {"t": 54.2, "kind": "rise"},
+  {"t": 57.05, "kind": "footsteps", "dur": 1.2, "gain": 0.6},
+  {"t": 62.25, "kind": "bell"},
+  {"t": 62.9, "kind": "tease"},
+  {"t": 63.65, "kind": "suspense"},
+  {"t": 65.2, "kind": "glitch"},
+  {"t": 65.7, "kind": "wrong"},
+  {"t": 69.35, "kind": "correct"},
+  {"t": 70.1, "kind": "tease"},
+  {"t": 76.6, "kind": "sparkle"},
+  {"t": 78.35, "kind": "whoosh"},
+  {"t": 79.55, "kind": "swish"},
+  {"t": 80.85, "kind": "click"},
+  {"t": 82.45, "kind": "whoosh"},
+  {"t": 91.9, "kind": "sparkle"},
+  {"t": 94.75, "kind": "wrong"},
+  {"t": 99.7, "kind": "tease"}
+]
