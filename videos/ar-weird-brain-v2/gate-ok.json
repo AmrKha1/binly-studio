@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "match": "_TestSheet.tsx",
+   "why": "the shared-pieces test page (Gallery 'brain'), never part of the video"
+  },
+  {
+   "match": "the voiceover/script says \"و",
+   "why": "Arabic prefix: on-screen word without the spoken conjunction و (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ل",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ل (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ب",
+   "why": "Arabic prefix: on-screen word without the spoken preposition ب (same word)"
+  },
+  {
+   "match": "the voiceover/script says \"ك",
+   "why": "Arabic prefix: «فيديو» on screen, «كفيديو» spoken (same word)"
+  },
+  {
+   "match": "\"جريدة\" — the voiceover/script says \"جديده\"",
+   "why": "two different words: the newspaper «جريدة» is spoken (جريدة أمريكية); «جديده» is another word one letter away"
+  },
+  {
+   "match": "\"افتراض\" — the voiceover/script says \"افتراضي\"",
+   "why": "«افتراض» (an assumption) is the stamp's meaning; «افتراضي» is a different word spoken elsewhere"
+  },
+  {
+   "match": "\"المعنى\" — the voiceover/script says \"للمعني\"",
+   "why": "same word: ل prefix + ى/ي spelling"
+  },
+  {
+   "match": "OFF THE EDGE: hero c",
+   "why": "BrainBoard sockets leave the frame when the board camera pushes in on one socket (brainCamT) — deliberate framing, the reference's board camera does the same"
+  },
+  {
+   "match": "-tag",
+   "why": "BrainBoard «خلل؟»/truth tags hang ON their own socket by design (the tag is the socket's label); near the frame edge only during a camera push"
+  },
+  {
+   "match": "TOO CROWDED",
+   "why": "the BrainBoard shows all its sockets and tags at once (10 numbered items, like the reference's game board); each tag is short and reads on the phone sheet"
+  },
+  {
+   "match": "-brain covers AZTIKA's face",
+   "why": "measured glow box of the brain art; AZTIKA stands in the corner in front of the glow, the brain and the host both read (checked on sheets)"
+  },
+  {
+   "match": "reel",
+   "why": "MemoryReel episode frames CONTAIN the person inside the episode (the scan counts the frame as covering him)"
+  }
+ ]
+}

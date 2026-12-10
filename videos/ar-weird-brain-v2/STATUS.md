@@ -11,3 +11,16 @@
   TIMING NOTE: cue.mjs times run 0.15–0.5 s EARLY vs the real audio in this recording — planners placed changes at cue + 0.3 s
   and measured key beats with silencedetect. (Investigate the timing tool after this video.)
 - NEXT: Flow 18 objects (3 sheets incl. sofa, bed, metronome) once the owner fixes the Flow window → builders (3 at a time).
+
+## ▶ RESUME HERE (2026-12-10 evening, owner: "render tomorrow")
+State: ALL 12 CHAPTERS BUILT + REVIEWED + fix rounds done (C01 C02 C08 C10 C12). check OK · plan-check PASS (221 shots) ·
+sound density 32/min, no quiet stretch. gate-ok.json = v1's general accepts (board by design, prefix spellings).
+Render gate was started at pause time — if videos/ar-weird-brain-v2/render-gate.json has no fresh GO, run it again:
+1. node tools/render-gate.mjs --reviewed "<what was reviewed>" (background, ~25 min) → fix real items, accept by-design ones.
+2. GO → chapter-1 preview: node tools/cloud.mjs render ar-weird-brain-v2 --scale 0.5 --from 0 --to 30.9 (background) → read QA.
+3. Full render (2560×1440 60 fps) → read QA → ASK the owner before cloud.mjs fetch (~2.5 GB).
+4. Shorts (3, docs/SHORTS.md — v1's picks: door, phantom vibration, déjà vu, re-timed on the v2 voice) · upload-pack · seo
+   (reuse v1 youtube/ texts: description-top, chapters-seo with v2 chapter times, tags, hashtags, sources) · publish-checklist ·
+   REPORT.md (v1 vs v2: the video #1 way) · LESSONS.
+OPEN: Flow window "no 16:9 option" — 18 new objects not generated; every scene uses its drawn fallback (art swaps in by name
+if the files ever land before the render). Timing tool runs 0.15–0.5 s early (investigate later).
