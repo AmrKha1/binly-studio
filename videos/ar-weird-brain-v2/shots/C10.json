@@ -211,18 +211,6 @@
     616.32,
     617,
     617.76
-   ],
-   "host": [
-    {
-     "at": 617.1,
-     "spot": "peekRight",
-     "pose": "joy",
-     "why": "laughs at the lab-made cringe"
-    },
-    {
-     "at": 618.8,
-     "off": true
-    }
    ]
   },
   {

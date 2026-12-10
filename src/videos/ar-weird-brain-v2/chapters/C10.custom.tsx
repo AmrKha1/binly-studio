@@ -509,12 +509,14 @@ export const S1: React.FC<{t: number}> = ({t}) => (
 // ─────────────────────────────── S2 · 573.40 · PLATE OPENER «الساعة 2 الفجر. الأنوار طافية»
 export const S2: React.FC<{t: number}> = ({t}) => {
   const k = ramp(t, T.s2, 3.4);
-  const v: PV = {x: lerp(0.5, 0.62, k), y: lerp(0.5, 0.52, k), s: lerp(1.0, 1.07, k)};
+  // slow push toward the clock standing on the books of the bedside table, by the bed
+  const v: PV = {x: lerp(0.5, 0.12, k), y: lerp(0.5, 0.62, k), s: lerp(1.0, 1.14, k)};
   const X = plateXf(v);
   const lamp = 1 - ramp(t, T.lamp, 0.4, ease.out);
   const [lx1, ly1] = X.pt(764, 343);
   const [lx2, ly2] = X.pt(127, 551);
-  const [cx, cy] = X.pt(1760, 672);
+  const [wx, wy] = X.pt(1560, 300);
+  const [cx, cy] = X.pt(205, 712);
   const cs = v.s;
   sfx('click', 'c10-lamp', t, T.lamp, lx1, 0.02);
   return (
@@ -528,13 +530,19 @@ export const S2: React.FC<{t: number}> = ({t}) => {
           <circle cx={lx2} cy={ly2} r={210} fill="#FFC870" opacity={0.45} filter="blur(40px)" />
         </g>
       )}
-      <rect x={-20} y={-20} width={1960} height={1120} fill="#05030F" opacity={0.32 * (1 - lamp)} />
+      {/* a light lift so the room reads at once; the moonlight from the window stays */}
+      <rect x={-20} y={-20} width={1960} height={1120} fill="#B8C4FF" opacity={0.1} />
+      <ellipse cx={wx} cy={wy + 220} rx={460} ry={560} fill="#9CC4FF" opacity={0.16 + 0.06 * (1 - lamp)} filter="blur(60px)" />
+      <defs>
+        <radialGradient id="c10vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.62" stopColor="#05030F" stopOpacity={0} /><stop offset="1" stopColor="#05030F" stopOpacity={0.3} /></radialGradient>
+      </defs>
+      <rect x={-20} y={-20} width={1960} height={1120} fill="url(#c10vig)" />
       <PlateFx t={t} kind="dust" density={0.35} color="#9CC4FF" seed={10} />
-      {/* the alarm clock on the dresser */}
-      <circle cx={cx} cy={cy - 80 * cs} r={130 * cs} fill={RED} opacity={0.3} filter="blur(28px)" />
-      <ellipse cx={cx} cy={cy + 2} rx={70 * cs} ry={10 * cs} fill="#000" opacity={0.35} />
-      <g transform={`translate(${cx} ${cy - 85 * cs}) rotate(${Math.sin(t * Math.PI * 2) * 3}) scale(${cs})`}><ArtIcon name="alarm-clock" s={180} /></g>
-      <NPill text="الساعة 2 الفجر" x={cx - 150} y={cy - 240 * cs} size={56} kind="gold" id="c10am" p={(t - T.clock) / 0.3} />
+      {/* the alarm clock on the books of the bedside table */}
+      <circle cx={cx} cy={cy - 95 * cs} r={150 * cs} fill={RED} opacity={0.32} filter="blur(30px)" />
+      <ellipse cx={cx} cy={cy + 2} rx={80 * cs} ry={12 * cs} fill="#000" opacity={0.35} />
+      <g transform={`translate(${cx} ${cy - 92 * cs}) rotate(${Math.sin(t * Math.PI * 2) * 3}) scale(${cs})`}><ArtIcon name="alarm-clock" s={190} /></g>
+      <NPill text="الساعة 2 الفجر" x={Math.max(380, cx + 280)} y={cy - 250 * cs} size={64} kind="gold" id="c10am" p={(t - T.clock) / 0.3} />
     </g>
   );
 };

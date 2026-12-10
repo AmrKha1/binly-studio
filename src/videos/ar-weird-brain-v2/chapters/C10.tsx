@@ -58,9 +58,8 @@ export const C10: React.FC<{t: number}> = ({t}) => (
             <>
               {t >= 572.15 && t < 573.80 && <HostTrack t={t} id="host-C10-0" {...({"spots":[{"at":572.2,"spot":"smallRight"}],"poses":[[572.2,"present"]],"enter":{"kind":"riseSoft","at":572.2},"exit":{"kind":"fadeOut","at":573.4,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
               {t >= 595.00 && t < 596.30 && <HostTrack t={t} id="host-C10-1" {...({"spots":[{"at":595.05,"spot":"peekRight"}],"poses":[[595.05,"think"]],"enter":{"kind":"riseSoft","at":595.05},"exit":{"kind":"fadeOut","at":595.9,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 617.05 && t < 619.20 && <HostTrack t={t} id="host-C10-2" {...({"spots":[{"at":617.1,"spot":"peekRight"}],"poses":[[617.1,"joy"]],"enter":{"kind":"riseSoft","at":617.1},"exit":{"kind":"fadeOut","at":618.8,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 647.05 && t < 648.70 && <HostTrack t={t} id="host-C10-3" {...({"spots":[{"at":647.1,"spot":"peekLeft"}],"poses":[[647.1,"wow"]],"enter":{"kind":"riseSoft","at":647.1},"exit":{"kind":"fadeOut","at":648.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
-              {t >= 650.50 && <HostTrack t={t} id="host-C10-4" {...({"spots":[{"at":650.55,"spot":"smallRight"}],"poses":[[650.55,"viewer"]],"enter":{"kind":"riseSoft","at":650.55}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 647.05 && t < 648.70 && <HostTrack t={t} id="host-C10-2" {...({"spots":[{"at":647.1,"spot":"peekLeft"}],"poses":[[647.1,"wow"]],"enter":{"kind":"riseSoft","at":647.1},"exit":{"kind":"fadeOut","at":648.3,"dur":0.3}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
+              {t >= 650.50 && <HostTrack t={t} id="host-C10-3" {...({"spots":[{"at":650.55,"spot":"smallRight"}],"poses":[[650.55,"viewer"]],"enter":{"kind":"riseSoft","at":650.55}} as Omit<React.ComponentProps<typeof HostTrack>, 't' | 'id'>)} />}
             </>
           )}
       />
