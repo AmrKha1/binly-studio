@@ -647,7 +647,7 @@ export const S6: React.FC<{t: number}> = ({t}) => <TryStage t={t} />;
 // ═════════════════════════════════════════════ S7 · 446.75 · a 1962 study at sunset: Leon, his thesis, 1962
 const FLOOR7 = 905;
 const DESK = {x0: 240, x1: 880, top: 700};
-const LEON = {x0: 1770, x1: 1010, s: 1.3};
+const LEON = {x0: 1580, x1: 1010, s: 1.3};
 const bookArt = (h: number) => {
   const w = h * 0.78;
   return (
@@ -757,10 +757,10 @@ export const S7: React.FC<{t: number}> = ({t}) => {
       </g>
       <rect x={170} y={476} width={560} height={14} rx={6} fill="#5A3420" stroke={OUT} strokeWidth={4} />
       {/* the door he walks in from */}
-      <rect x={1690} y={340} width={190} height={FLOOR7 - 340} fill="#FFD27A" opacity={0.75} />
-      <rect x={1690} y={340} width={190} height={FLOOR7 - 340} fill="none" stroke="#7A4A2A" strokeWidth={16} />
-      <path d={`M1690 340 L1600 380 L1600 ${FLOOR7 + 20} L1690 ${FLOOR7}`} fill="#6A3E24" stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
-      <ellipse cx={1780} cy={FLOOR7 + 40} rx={200} ry={30} fill="#FFD27A" opacity={0.25} style={{filter: 'blur(10px)'}} />
+      <rect x={1500} y={340} width={190} height={FLOOR7 - 340} fill="#FFD27A" opacity={0.75} />
+      <rect x={1500} y={340} width={190} height={FLOOR7 - 340} fill="none" stroke="#7A4A2A" strokeWidth={16} />
+      <path d={`M1500 340 L1410 380 L1410 ${FLOOR7 + 20} L1500 ${FLOOR7}`} fill="#6A3E24" stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+      <ellipse cx={1590} cy={FLOOR7 + 40} rx={200} ry={30} fill="#FFD27A" opacity={0.25} style={{filter: 'blur(10px)'}} />
       {/* the desk */}
       <rect x={DESK.x0 + 20} y={DESK.top} width={30} height={FLOOR7 - DESK.top} fill="#3A2214" stroke={OUT} strokeWidth={6} />
       <rect x={DESK.x1 - 250} y={DESK.top + 20} width={230} height={FLOOR7 - DESK.top - 20} rx={8} fill="#5A3420" stroke={OUT} strokeWidth={7} />
@@ -777,7 +777,7 @@ export const S7: React.FC<{t: number}> = ({t}) => {
         const u = clamp01((t - T.thesis + 0.1) / 0.7), a = i * 1.57 + 0.5;
         return <Sparkle key={i} x={LEON.x1 + Math.cos(a) * (60 + 80 * u)} y={headY - 60 + Math.sin(a) * (40 + 60 * u)} r={22 * (1 - u) + 4} o={1 - u} color={GOLD} />;
       })}
-      <NPill text="ليون جاكوبوفيتس جيمس" x={lx} y={headY - 120} size={48} kind="white" id="c08leonp" p={p3(t, T.leon)} />
+      <NPill text="ليون جاكوبوفيتس جيمس" x={Math.min(lx, 1500)} y={headY - 120} size={48} kind="white" id="c08leonp" p={p3(t, T.leon)} />
       <NPill text="التشبع الدلالي" x={tpx} y={tpy} size={48} kind="gold" id="c08term7" p={p3(t, T.s7 - 0.1)} />
       <YearBadge t={t} at={T.year} year={1962} from={2026} x={1580} y={225} size={120} id="c08year" />
     </g>
@@ -1091,10 +1091,10 @@ const WRITERS: {x: number; role: StoryRole; odd: boolean}[] = [
   {x: 1280, role: 'man', odd: true}, {x: 960, role: 'woman', odd: true}, {x: 640, role: 'student', odd: false},
 ];
 const WS = 1.3;
-const MOULIN = {x1: 1700, s: 1.2};
+const MOULIN = {x1: 1640, s: 1.2};
 const rowsAt = (k: number) => (k < 4 ? T.write + k * 0.32 : T.again - 0.05 + (k - 4) * 0.11);
 const TestRoom: React.FC<{t: number}> = ({t}) => {
-  const [cx, cy, z] = camKeys(t, [[T.s12, 960, 540, 1.0], [T.s13 - 0.01, 960, 540, 1.02], [T.s13, 990, 600, 1.28], [T.feel + 1, 985, 605, 1.33]]);
+  const [cx, cy, z] = camKeys(t, [[T.s12, 960, 540, 1.0], [T.s13 - 0.01, 960, 540, 1.02], [T.s13, 1040, 600, 1.18], [T.feel + 1, 1040, 605, 1.22]]);
   const fr = Math.floor(t * 30);
   const shiver = t >= T.feel - 0.1 ? clamp01((t - T.feel + 0.1) / 0.2) : 0;
   const mx = moveTo(t, T.moulin - 0.1, 2120, MOULIN.x1, 0.8);
@@ -1106,29 +1106,22 @@ const TestRoom: React.FC<{t: number}> = ({t}) => {
   return (
     <g transform={camT(cx, cy, z)}>
       <defs>
-        <linearGradient id="c08day12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4FA8F0" /><stop offset="1" stopColor="#BFE6FF" /></linearGradient>
+        <linearGradient id="c08day12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#120E3A" /><stop offset="0.6" stopColor="#3A2A7A" /><stop offset="1" stopColor="#C8567A" /></linearGradient>
         <clipPath id="c08win12"><rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} /></clipPath>
       </defs>
-      <NightRoom t={t} id="c08test" floor={TFLOOR} poolX={960} poolY={720} pool={0.5} poolColor="#DDF2FF" />
+      <NightRoom t={t} id="c08test" floor={TFLOOR} poolX={960} poolY={720} pool={1} />
       {/* the big daylight window */}
       <g clipPath="url(#c08win12)">
         <rect x={win.x} y={win.y} width={win.w} height={win.h} fill="url(#c08day12)" />
-        <circle cx={win.x + 860} cy={win.y + 110} r={60} fill="#FFF3B0" />
-        <circle cx={win.x + 860} cy={win.y + 110} r={100} fill="#FFF3B0" opacity={0.35} />
-        {[0, 1, 2].map((i) => {
-          const x = win.x + ((i * 380 + t * 14) % (win.w + 300)) - 150;
-          return (
-            <g key={i} transform={`translate(${x} ${win.y + 90 + i * 60})`} fill="#FFFFFF" stroke="#BFE3F7" strokeWidth={3}>
-              <ellipse cx={0} cy={0} rx={90} ry={30} /><ellipse cx={50} cy={-18} rx={50} ry={30} /><ellipse cx={-40} cy={-10} rx={40} ry={24} />
-            </g>
-          );
-        })}
-        <path d={`M${win.x} ${win.y + win.h} V${win.y + 380} q120 -60 240 -10 q160 -70 300 0 q140 -50 280 10 q120 -40 260 0 V${win.y + win.h} Z`} fill="#5AAE6A" />
+        <circle cx={win.x + 860} cy={win.y + 110} r={44} fill="#FFF1C4" />
+        <circle cx={win.x + 860} cy={win.y + 110} r={90} fill="#FFF1C4" opacity={0.2} />
+        {Array.from({length: 18}, (_, i) => <Sparkle key={i} x={win.x + 40 + rand(i * 7 + 1) * (win.w - 80)} y={win.y + 30 + rand(i * 7 + 2) * 260} r={5 + 3 * Math.sin(t * 2 + i)} o={0.85} color="#FFF4C8" />)}
+        <path d={`M${win.x} ${win.y + win.h} V${win.y + 380} q120 -60 240 -10 q160 -70 300 0 q140 -50 280 10 q120 -40 260 0 V${win.y + win.h} Z`} fill="#1E1648" />
       </g>
-      <rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} fill="none" stroke="#E8E6F2" strokeWidth={20} />
+      <rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} fill="none" stroke="#7A4A2A" strokeWidth={20} />
       <rect x={win.x} y={win.y} width={win.w} height={win.h} rx={16} fill="none" stroke={OUT} strokeWidth={6} />
-      {[1, 2, 3].map((i) => <line key={i} x1={win.x + (win.w * i) / 4} y1={win.y} x2={win.x + (win.w * i) / 4} y2={win.y + win.h} stroke="#E8E6F2" strokeWidth={12} />)}
-      <path d={`M${win.x + 60} ${win.y + win.h} H${win.x + win.w - 60} L${win.x + win.w + 200} ${TFLOOR + 40} H${win.x - 200} Z`} fill="#DDF2FF" opacity={0.1 + 0.02 * Math.sin(t * 1.2)} />
+      {[1, 2, 3].map((i) => <line key={i} x1={win.x + (win.w * i) / 4} y1={win.y} x2={win.x + (win.w * i) / 4} y2={win.y + win.h} stroke="#7A4A2A" strokeWidth={12} />)}
+      <path d={`M${win.x + 60} ${win.y + win.h} H${win.x + win.w - 60} L${win.x + win.w + 200} ${TFLOOR + 40} H${win.x - 200} Z`} fill="#FFE2A6" opacity={0.06 + 0.02 * Math.sin(t * 1.2)} />
       {/* the participants behind the long table */}
       {WRITERS.map((w, i) => {
         const stopped = w.odd && t >= T.qq + i * 0.15;
@@ -1250,12 +1243,12 @@ export const S14: React.FC<{t: number}> = ({t}) => {
           </g>
         </Magnifier>
         {/* the participant at the edge leans back */}
-        <g transform={`rotate(${-9 * leanK} 1760 1120)`}>
-          <StoryPerson t={t} x={1760} y={1120} s={1.35} role="woman" rim={CYANRIM} flip pose={leanK > 0.3 ? 'shock' : 'idle'} id="c08part14" />
+        <g transform={`rotate(${-7 * leanK} 1720 1040)`}>
+          <StoryPerson t={t} x={1720} y={1040} s={0.95} role="woman" rim={CYANRIM} flip pose={leanK > 0.3 ? 'shock' : 'idle'} id="c08part14" />
         </g>
-        {leanK > 0 && leanK < 1 && <Sparkle x={1640} y={580} r={34 * Math.sin(Math.PI * leanK)} o={1} color="#FFFFFF" />}
+        {leanK > 0 && leanK < 1 && <Sparkle x={1640} y={640} r={34 * Math.sin(Math.PI * leanK)} o={1} color="#FFFFFF" />}
       </g>
-      <NPill text="لأول مرة" x={1640} y={440} size={48} kind="white" id="c08first" p={p3(t, T.first - 0.05)} />
+      <NPill text="لأول مرة" x={1700} y={560} size={48} kind="white" id="c08first" p={p3(t, T.first - 0.05)} />
     </g>
   );
 };
