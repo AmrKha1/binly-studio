@@ -24,3 +24,9 @@ Render gate was started at pause time — if videos/ar-weird-brain-v2/render-gat
    REPORT.md (v1 vs v2: the video #1 way) · LESSONS.
 OPEN: Flow window "no 16:9 option" — 18 new objects not generated; every scene uses its drawn fallback (art swaps in by name
 if the files ever land before the render). Timing tool runs 0.15–0.5 s early (investigate later).
+- GATE round 1 (2026-12-10): 28 items (v1 had 145). REAL, fix tomorrow first: c02-prof pill over AZTIKA's face 53–55 ·
+  c05drp (Drouin pill) over readers' heads 232–235 · C06 S21 board: socket 1 over AZTIKA 358–360 (host → smallLeft, like v1) ·
+  C12 S6–S7 sockets 2/3 over AZTIKA 758–763 (host OFF until S8, like v1) · C10 memory bubble over the cashier's head 640–642 ·
+  raise 18 story sound cues < 0.75 to 1.0 (C12 has 13; keep only ambience — crowd/wind/drone — low).
+  ACCEPT (by design): board pills over neighbour sockets (c05b1-pill4, c08b1-pill7, c09b20-pill8) · c11yb YearBadge label ·
+  «علكة» contrast pair · c12board-brain behind the TV teacher · the 10 prefix spellings (+ «جرّبه» = the quiz question text).
